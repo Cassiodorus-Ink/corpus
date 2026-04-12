@@ -1,0 +1,4705 @@
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+        schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+     <fileDesc>
+         <titleStmt>
+              <title>Hymni et Sequentiae</title>
+              <author ref="http://viaf.org/viaf/88995118">Petrus Abaelardus<date>1079–1142</date> </author>
+         </titleStmt>
+         <editionStmt>
+              <edition>early modern edition, no apparatus</edition>
+              <editor>Jacques-Paul Migne</editor>
+         </editionStmt>
+         <publicationStmt>
+                 <publisher>J. P. Migne</publisher>
+                 <pubPlace>Parisiis</pubPlace>
+                 <date>1855</date>
+              </publicationStmt>
+          <seriesStmt>
+           <title>Patrologia Latina, vol. 178</title>
+           <idno>PetAba.HyEtSe</idno>
+          </seriesStmt>
+          <notesStmt>
+  			<note/>
+ 		  <note>XML corrections by Jan Ctibor in 2023: isolated heads moved to corresponding divs</note>
+      </notesStmt>
+  		<sourceDesc>
+    		<p>Patrologia Latina</p>
+  		</sourceDesc>
+ 	</fileDesc>
+      <encodingDesc>
+         <projectDesc>
+        <p>this file was encoded in TEI xml for the University of Zurich's <emph>Corpus Corporum</emph> project (www.mlat.uzh.ch) by Ph. Roelli in 2019</p>
+      </projectDesc>
+          <editorialDecl>
+             <normalization>
+          <p>Classical Latin orthography</p>
+        </normalization>
+          </editorialDecl>
+      </encodingDesc>
+ 	  <profileDesc>
+		<creation>
+ 		<date/>
+  		</creation>
+  	  <langUsage>
+  		<language ident="lat">latin</language>
+  	  </langUsage>
+  	  <textClass>
+  		<keywords>
+ 		 <list>
+ 		  <item/>
+		  <item/>
+	  	 </list>
+  		</keywords>
+  		<keywords scheme="genre">
+  		 <list>
+   			<item/>
+  		</list>
+  		</keywords>
+  		<keywords scheme="period">
+ 		 <list>
+   			<item/>
+  		 </list>
+  		</keywords>
+ 	   </textClass>
+ 	</profileDesc>
+ </teiHeader>
+<text>
+ <body>	
+
+<note>
+        <div1>
+          <head>MONITUM.</head>
+<p>
+            <pb n="1765"/> <hi>Nonaginta tria carmina, quae modo edituri sumus, conscripta fuisse ab Abaelardo, idque ab eo factum
+circa annum 1130, paulo antequam librum</hi> Sermonum <hi>in lucem daret, certissimum est. Ipse enim in
+epistola, quam praefationis loco</hi> Sermonibus <hi>his praemisit, scripsit ad Heloissam sese non ita pridem ad eam
+destinasse libellum Hymnorum vel Sequentiarum, quae Paraclitenses monachae inter divina celebranda officia
+concinerent.</hi> </p>
+<p> <hi>Non praeterivit hanc scriptionem Henricus Gandavensis seu quisquis ille est qui Appendicem ad Henrici
+Gandavensis</hi> Scriptores ecclesiasticos <hi>subjecit</hi>; <hi>nec plerique alii qui deinde commentarios de historia
+literaria publici juris fecerunt.</hi> </p>
+<p> <hi>Verum ambigi potest videritne ex eis ullus illa Abaelardi poemata, an ex solo prooemio</hi> Sermonum <hi>ea
+habuerint cognita. Sed vidit ea Ambaesius, deprehenditque (quemadmodum in Praefatione ad Opera Abaelardi
+apologetica testatur ipsemet)  « magnam in eis catholicae pietatis lucem seu legenti seu canenti effulgere. » 
+Quod ea reliquit in tenebris jure merito admiratus est Cl. V. Cousin, recentissimus Operum Abaelardi
+editor.</hi> </p>
+<p> <hi>Porro, ut fit, evanuere postmodum omnia Hymnorum et Sequentiarum illarum vestigia; adeo ut D. Clement
+ea inter Opera Abaelardi deperdita recensuerit</hi>. <hi>Et quidem nondum inventae Sequentiae ullae, sed Hymni
+nonaginta tres cum initio sequentis.</hi> </p>
+<p> <hi>Hi autem latebant in codice quincunciali, saeculo</hi> XIII <hi>magnam partem conscripto, et varii generis complexo
+opuscula.</hi> </p>
+<p> <hi>Belgicum origine hunc esse librum, res manifesta; ubi vero locorum scriptum dubium maxime. Fragmentum
+aliquod genealogicum, ad imos margines folii versi 75 et 76 adjectum, vicorum continet nomina qui Sabim inter
+et Mosam sunt positi; et folio 17 ad supremum marginem legitur versus Theotiscus seu Flandricus:</hi> Scone
+en ghi hebet mi ghevaen, ich . . . ; <hi>quae verba ad dialectum Limburgicam pertinere videntur: ita ut si dixeris
+olim id volumen exaratum et servatum fuisse in Leodiensi dioecesi, periculum errandi non incurreris; secus,
+si proprius libri patriam determinare libuerit.</hi> </p>
+<p> <hi>Occupato Belgio ab reipublicae Gallicanae militibus, Parisios delatus est codex, ibique detentus, donec
+Napoleonis I regnum stetit. Quo cadente, rediere in Belgium membranae, sigillo reipublicae et imperialibus
+insignibus notatae, deinceps vero bibliothecae Burgundicae Bruxellensis characterem laturae. Et quidem, quae
+his pergamenis chartis inscribuntur opuscula, in generali bibliothecae Burgundicae catalogo indicantur
+numeris</hi> 10147-10158.</p>
+<p> <hi>Jam vero forte fortuna factum est ut Oehlerus, domo Germanus, in ultimum hujus codicis libellum inciderit,
+maximam hymnorum Abaelardi partem continentem. Nec mora, octo prima cantica dedit in lucem,
+<pb n="1767"/>
+et reliqua manu propria descripsit. Quod deinde apographum justo pretio vendidit Cl. V. Cousin.</hi> </p>
+<p> <hi>Interea temporis Aemilius Gachet Belga, rei palaeographicae non infaustam dans operam, universas illius
+codicis partes exposuit, primusque initium Abaelardi epistolae, ipsis hymnis praemissum, cum eruditis communicavit</hi>, <hi>simul nuntians Cl. V. Cousin postulasse a gubernio Belgico Bruxellenses membranas quibuscum
+Oehieri conferret apographum.</hi> </p>
+<p> <hi>Hic enim, quum novam Abaelardi Operum moliretur editionem,  « officii sui ratus erat codicis Bruxellensis
+veluti imaginem quamdam fidelissime reddere, quum opus illud nondum fuisset editum. » </hi> </p>
+<p> <hi>Atque haec jam aliquot annos lucem vidit editio, quam accuratissime, si praefationi credere sit, juxta
+Bruxellensem codicem comparata. « Perpauca tantum, ait cl. editor, mutavimus, ubi aperta scripturae
+vitia occurrebant, variis etiam lectionibus in parte paginarum inferiore subjunctis. » </hi> </p>
+<p> <hi>Neque nobis alias leges praestituimus; sed curabimus alio eas observare modo. Quocirca quum Bruxellensis
+codex ubique habeat</hi> caelum, caelestis, <hi>etc., id non mutabimus in</hi> coelum, coelestis. <hi>Re quidem vera, dictionaria
+aliquot docent</hi> coelum <hi>scribendum esse, quasi radix hujus vocabuli esset Graecum</hi> <foreign xml:lang="greek">κοῖλον</foreign>; <hi>sed non
+putem eorum auctoritatem tantam esse ut praevaleat antiquissimis monumentis lapideis et pergamenis, non
+Latinis tantum, verum etiam Graecis, in quibus v. g. itacismi vitandi causa</hi> <foreign xml:lang="greek">Κελεστίνος</foreign> <hi>dicitur, qui Romanis est</hi> 
+Caelestinus. <hi>Similiter necesse non arbitror vocabulum</hi> ceteri ( <hi>quemadmodum in codice scribitur semper) mutare
+in</hi> caeteri; <hi>non enim</hi> apertum scripturae vitium <hi>appellari potest id de quo etiamnum litigant grammatici.
+Idem dixerim de voce</hi> seculum, <hi>quod in</hi> saeculum <hi>vertendum aestimavit Cl. V. Cousin; sane communius
+dixere Romani veteres</hi> saeculum, <hi>quod et Graeci</hi> <foreign xml:lang="greek">σαικουλον</foreign> <hi>scripsere; verumtamen fuere qui pro</hi> seculum <hi>pugnarint, arbitrati id vocabulum a</hi> 
+ senescere <hi>deductum, vel a</hi> secare: <hi>ridicula utique derivatio; sed non
+de ea, verum de vocis</hi> seculum <hi>orthographia hic quaeritur. Praeterea in codice Bruxellensi ubique</hi> sollemnitas,
+sollemnis <hi>legitur; quae in</hi> solemnitas, solemnis, <hi>mutanda visa sunt Cl. V. Cousin. Equidem iterum asserere
+non ausim</hi> sollemnitas, sollemnis, <hi>esse</hi> aperta scripturae vitia. <hi>Etenim, ut ex senatus consulto de bacchanalibus
+aliisque antiquissimis monumentis constat, non solebant Romani veteres duplicare consonantes.
+Postea alius usus paulatim invaluit, nullis tamen certis observatis legibus. Hinc factum est ut alii geminarent
+consonantes in his verbis, alii in illis. De vocabulo</hi> sollemnis <hi>multa disputatio: analogia tamen huic favet
+formae, eamque doctissimi grammatici plerumque tuentur. Demum, ut alia multa praetereantur, inter</hi> aperta
+scripturae vitia <hi>referri nequit</hi> cum <hi>conjunctio, quamquam Cl. V. Cousin contra fidem codicis ubique</hi> quum <hi>scribendum censuit. Antiquissima haec iterum grammaticorum lis. Certe</hi> 
+ quum <hi>ejusdem originis est ac</hi> 
+quando, qui, quis, <hi>etc.; sed id non firmum argumentum, quum</hi> sicubi, alicubi, alicunde, <hi>etc., scribamus
+omnes. Adeoque in priscis marmoribus</hi> cum <hi>aeque legitur ac</hi> quum. <hi>Subtiliora quaedam grammaticorum ingenia
+tres formas excogitasse</hi> qum, cum <hi>et</hi> quum <hi>testis est Quintilianus, quarum prima tempus, secunda
+comitatus, tertia significaretur causa: verumtamen ipse Quintilianus, non secus ac codex Bruxellensis, illo
+discrimine non utebatur, ubique scribens</hi> cum. <hi> « Frigidiora his alia, inquit idem grammaticus: ut quidquid</hi> 
+C <hi>quartam haberet, ne interrogare bis videremur. Et</hi> quotidie, <hi>non</hi> cotidie: <hi>ut sit quot diebus: verum haec
+jam inter ipsas ineptias evanuerunt. »  Unde simul patet quantum temporis duret certamen grammaticum de</hi> 
+quotidie <hi>et</hi> cotidie: <hi>quod ultimo animadvertimus loco, quoniam, quum in codice Bruxellensi ubique legatur</hi> cottidie,
+cottidianus, <hi>id in</hi> quotidie, quotidianus <hi>mutandum visum est Cl. V. Cousin. Minus recte; recenseatur,
+si lubet,</hi> cottidianus <hi>inter ipsas ineptias, nil repugnabimus, quamquam Quintilianus hanc notam inureret
+alteri formae; si inter</hi> aperta scripturae vitia, <hi>durius esset judicium. Neque duplex</hi> t <hi>culpandum severius,
+quum Catullus cecinerit, legem metricam satis notam secutus:</hi> 
+<l>Conjugis in culpa flagravit quottidiana.</l>
+          </p>
+<p> <hi>Sed de his quisquiliis grammaticis satis superque.</hi> </p>
+<p> <hi>Piget addere in majoribus nonnumquam rebus cespitasse cl. editorem, verbis interdum omissis, vocabulorum,
+quin etiam versuum ordine aliquando inverso, una voce substituta alteri, et id genus aliis: quos naevos
+ad imum marginem indicabimus, quando operae videbitur pretium.</hi> </p>
+<p> <hi>Mutationes alias vix non probamus omnes. Quum enim in Bruxellensi codice diphthongus</hi> ae <hi>litera</hi> e <hi>caudata
+passim scribatur, eadem diphthongus recte servata est ubi cauda illa a librario omissa fuit. Praeterea
+codex non novit diphthongum</hi> oe, <hi>sed ubique habet</hi> fedus, pena, cepit, <hi>etc.; placuit Cl. V. Cousin scribere
+ubique</hi> foedus, poena, coepit: <hi>placuit et nobis. Alius generis est fortuna literae</hi> y <hi>quae in paucis vocabulis,
+v. g.</hi> hymnus <hi>seu</hi> ymnus, <hi>legitur; alibi ejus locum occupante elemento Latino</hi> i. <hi>Praetulit cl. editor scribere</hi> 
+mysteria, martyr, <hi>etc.: non improbamus; verumtamen maluimus cum codice dicere</hi> misteria, martir, <hi>etc.
+quoniam hic iterum integrum systema grammaticum latet. Lege quae recentiores grammatici scripserunt de
+vocabulis aliquot Graecis jure Latii donatis, v. g.</hi> <foreign xml:lang="greek">στυλος,</foreign> stylus, stilus. <hi>In aspirationis signis codex varius
+<pb n="1769"/>
+quam maxime: praesentem, qui nunc in Gallia viget, usum secutus est ubique Cl. V. Cousin: idem fere fecimus;
+nisi quod</hi> hymnus <hi>diximus uno loco,</hi> ymnus <hi>alio, quoniam ipse librarius studiose in utramque ivisse
+partem visus est; et quod ad marginem notavimus, si quid in aspiratione correximus. Peculiare Bruxellensi
+codici est</hi> eicio <hi>pro</hi> ejicio, prodigi <hi>pro</hi> prodii, <hi>et contra</hi> prodii <hi>pro</hi> prodigi; <hi>quae ex aspirationis
+Theutonicae legibus fere explicanda sunt. Atque haec, ut rationem reddamus de decessorum nostrorum in eadem
+palaestra labore et ut ne nostra prorsus inutilis habeatur nova editio.</hi> </p>
+<p> <hi>Quod vero ad suscepti ab Abaelardo operis causas attinet, eas ipse aperit in prima epistolae seu praefationis
+parte; in secunda idem attingit argumentum, modumque quem secutus est his declarat verbis:  « Superiori
+namque libello cottidianos feriarum hymnos qui toti sufficere possint ebdomadae comprehendimus. Quos
+ita compositos esse cognoscatis ut bipartitus sit eorum cantus sicut et rythmus, et sit una omnibus nocturnis
+melodia communis atque altera diurnis, sic et rythmus. Hymnum etiam gratiarum actionum post epulas
+exsolvendum non praetermisimus, secundum quod in Evangelio scriptum est  « Hymno dicto exierunt. »  Caeteros
+vero suprapositos hymnos hac consideratione digessimus, ut, qui nocturni sunt, suarum opera feriarum
+contineant; diurni autem ipsorum operum allecoricam seu moralem expositionem tradant. Atque ita factum
+est ut obscuritas historiae nocti, lux vero expositionis reservetur diei. » </hi> </p>
+<p> <hi>Quum secundum scripsisset libellum Hymnorum, ejus quoque rationem explicuit in subjecta epistola seu,
+si praeplacet, praefatione tertia:  « Quod de ornatu, inquiens, deest eloquentiae, recompensavimus hymnorum
+multitudine, singulis videlicet singularum sollemnitatum nocturnis proprios componentes hymnos, quum unus
+solummodo hucusque hymnus in festis quoque, sicut in feriis, ad nocturnos praecineretur. Quattuor itaque
+hymnos, singulis festivitatibus ea ratione decrevimus ut in unoquoque trium nocturnorum proprius decantetur
+hymnus, et laudibus insuper matutinis non desit suus. Ex quibus rursus IIII instituimus ut duo in vigilia pro
+uno conjungantur hymno et duo reliqui similiter ad vesperas ipso die sollemni recitentur, aut ita bini et bini in
+singulis vesperis dividantur ut cum duobus prioribus psalmus unus et cum duobus reliquis alius decantetur.
+De cruce autem memini quinque conscripti sunt hymni; quorum primus singulis praeponatur horis, invitans
+diaconem crucem de altari tollere et in medio choro afferre, atque ibidem eam quasi adorandam ac salutandam
+statuere, ut in ejus quoque praesentia tota per singulas horas peragatur sollemnitas. » </hi> </p>
+<p> <hi>Sed quorsum haec hoc loco sistimus, quae inferius suo ordine recurrent? videlicet ut novae hujus editionis
+norma manifesto pateat. Quum enim in codice Bruxellensi nulli uspiam sint tituli atque ex hoc defectu
+multa oriantur incommoda, illa praesertim verba tamquam clarissima fax nobis continuo praeluxerunt. Atque
+secundum haec non tantum licuit sub singulis hymnis apponere indicia, verum etiam obscura quaedam
+illustrare et turbatum interdum ordinem agnoscere.</hi> </p>
+<p> <hi>Mutare tamen ordinem noluimus, tum ut codex Bruxellensis genuinus in lucem veniat, tum quoniam hoc
+mutationum genere (maxime quum jam alia praecessit editio) parum utilitatis lectoribus et plerumque multum
+turbationis creetur; aliis hunc ordinem in suis libris, aliis illum reperientibus in suis. Lege epistolas
+sanctorum Cypriani, Hieronymi, Augustini: quot enim secundum varias editiones eis apponuntur numeri?</hi> </p>
+<p> <hi>Ex quo tempore e tenebris prodire coeperunt hymni illi, conjecturae de his jam factae sunt multae; quas
+operae pretium non est memorare, si unam exceperis: videlicet ex adjuncta epistola et ex ipsis hymnis
+constare, consilium Abaelardi fuisse liturgiam sacram immutare. Improbanda opinio. Qui enim eam amplexi
+sunt, in ea videntur fuisse sententia easdem tunc viguisse leges, quas nunc servari praecipit Ecclesia.
+Sane, si quis impraesentiarum manus inferret Breviario, aliosque substitueret consuetis hymnis, non id impune
+ferret. Verum saeculo</hi> XII <hi>non eadem erat severitas, et multa permittebantur episcoporum, praepositorum,
+abbatum, aliorumque praestantium virorum auctoritati et religioni; praecipue quod ad hymnos pertinet et
+sequentias, quum aliae Ecclesiae eas omitterent, aliae adhiberent; et quae adhiberent, uterentur maxime variis.
+Sed nolim haec latius declarare quae passim in libris de rebus liturgicis exposita sunt. Caeterum omnia in
+hac hymnorum sylloge probe sunt catholica; et, quamquam quo eos Abaelardus scripsit tempore animo
+minus esset pacato, vix tamen aliquod eis impressit pugnacitatis suae vestigium; quinetiam ut nonnulla
+hic occurrunt satis poetica, sic quaedam quoque obvia sunt vere pia, maxime in libello secundo.</hi> </p>
+<p> <hi>Nemo tamen arbitretur thesaurum nunc tandem detectum fuisse pretii maximi; non ita est. Hymni Breviarii
+Romani aliorumque antiquorum generatim longe praestant pietate, numero, selectu verborum, sententiis;
+neque laus novitatis inest Abaelardi conatibus, quum plerumque nil aliud agat quam rhythmo qualicumque
+ligare quae jam pridem ante soluta oratione explicuerant alii. Facili negotio indicare possemus
+unde sua omnia deprompserit scriptor; verum his in immensum cresceret haec editio. Praeterea novissimis
+temporibus complures antiquarii, maxime R.  P. Carolus Cahier in opere De fenestris pictis Bituricensibus,
+explicuerunt symbola fere omnia et interpretationes Scripturae sacrae mysticas, quae in tribus Abaelardi
+hymnorum libellis occurrunt; ipsaque harum rerum origines et historiam felicissime patefecerunt Oxonienses
+aliquot theologi in sylloge tractatuum praesenti aevo opportunorum: ita ut nil fere spicilegis derelictum
+fuerit. Pluribus praefandum non videtur.</hi> </p>
+</div1>
+      </note>
+
+
+<div1>
+        <head>LIBELLUS PRIMUS. HYMNI FERIARUM.</head>
+        <pb n="1771"/>
+        <head>PRAEFATIO. DE CAUSIS SUSCEPTI OPERIS.</head>
+<p>Ad tuarum precum instanciam, soror mihi Heloysa, in seculo quondam cara, nunc in Christo karissima,
+ymnos Graece dictos, Hebraice tillim nominatos, composui; ad quos quidem me scribendos
+cum tam tu quam quae tecum morantur sanctae professionis feminae saepius urgueretis, vestram super
+hoc intentionem requisivi. Censebam quippe superfluum me vobis novos condere, cum veterum copiam
+haberetis, et quasi sacrilegium videri antiquis sanctorum carminibus nova peccatorum praeferre vel
+aequare. Cum autem a diversis diversa mihi responderentur, tu inter cetera talem, memini, subjecisti
+rationem: Scimus, inquiens, Latinam et maxime Gallicanam Ecclesiam, sicut in psalmis ita et in ymnis
+magis consuetudinem tenere quam auctoritatem sequi. Incertum etenim adhuc habemus cujus auctoris
+haec sit tanslatio Psalterii quam nostra, id est Gallicana, frequentat Ecclesia. Quam si ex eorum
+dictis dijudicare velimus qui translationum diversitates nobis aperuerunt, longe ab universis interpretationibus
+dissidebit, et nullam, ut arbitror, auctoritatis dignitatem obtinebit. In qua quidem adeo longaevae
+consuetudinis usus jam praevaluit, ut, cum in ceteris correcta beati Hieronimi teneamus exemplaria,
+in Psalterio, quod maxime frequentamus, sequamur apocrypha. Ymnorum vero quibus nunc
+utimur tanta est confusio, ut qui, quorum sint, nulla vel rara titulorum praescriptio distinguat; et si
+aliqui certos habere auctores videantur, quorum primi Hilarius atque Ambrosius exstitisse creduntur,
+deinde Prudentius et plerique alii, tanta est frequenter inaequalitas syllabarum, ut vix cantici melodiam
+recipiant, sine qua nullatenus ymnus consistere potest, cujus descriptio est laus Dei cum cantico. Plerisque
+etiam sollemnitatibus addebas deesse proprios ymnos, utpote Innocentum et Evangelistarum, seu
+illarum sanctarum quae virgines vel martires minime exstiterunt. Nonnullos denique asserebas esse
+in quibus nonnunquam hos a quibus decantantur mentiri necesse sit, tum videlicet pro temporis necessitate,
+tum pro falsitatis insertione. Casu quippe aliquo vel dispensatione, eo modo saepius praepediti
+fideles constituta horarum tempora vel praeveniunt, vel ab ipsis praeveniuntur, ut de ipso saltem tempore
+mentiri compellantur, dum videlicet aut nocturnos die, aut diurnos nocte hymnos decantant. Constat
+quippe secundum propheticam auctoritatem et ecclesiasticam institutionem, nec a laude Dei noctem
+ipsam vacare, sicut scriptum est:  « Memor fui nocte n. t. D., »  et iterum:  « Media nocte s. ad c.
+tibi, »  hoc est ad laudandum te; nec septem reliquas laudes de quibus idem meminit Propheta:
+ « Septies in die l. d. tibi, »  nisi in die persolvendas esse. Quarum quidem prima, quae matutinae
+laudes appellantur, de qua in eodem scriptum est Propheta:  « In matutinis D. m. in te, »  in ipso
+statim diei initio, illucescente aurora seu lucifero, praemittenda est: quod etiam in plerisque distinguitur
+hymnis. Cum enim dicit:  « Nocte surgentes v. o., »  et iterum:  « Noctem canendo r., »  vel.
+<pb n="1773"/>
+ « Ad confitendum surgimus morasque n. r., »  et alibi:  « Nox atra rerum contegit ter. c. o.. » 
+vel:  « Nam lectulo consurgimus n. q. t., »  et rursum:  « Ut quique horas noctium nunc c. r., » 
+et similia, ipsi sibi hymni quod nocturni sunt testimonium praebent. Sic et matutini hymni proprii temporis,
+quo dicendi sunt, institutionem nonnunquam profitentur: verbi gratia cum dicitur:  « Ecce jam
+n. t. u., »  et iterum:  « Lux ecce s. a., »  vel:  « Aurora jam s. polum, »  seu:  « Aurora
+lucis r., »  et alibi:  « Ales diei nuntius l. pro. praecinit, »  vel:  « Ortus refulget l., » 
+et si qui sunt hujusmodi, ipsi nos instruunt ymni quo tempore sint cantandi, ut si eis videlicet sua
+tempora non observemus, in ipsa eorum prolatione mendaces inveniamur. Hanc tamen observantiam
+non tam negligentia plerumque tollit, quam necessitas aliqua vel dispensatio praepedit; quod maxime
+in parochialibus, seu minoribus ecclesiis propter ipsas plebium occupationes cottidie fieri necesse est,
+in quibus omnia et fere continue peraguntur in die. Nec solum tempora non observata mendatium ingerunt,
+verum etiam quorumdam ymnorum compositores, vel ex proprii animi compunctione alienos
+pensantes, vel improvidae studio pietatis extollere sanctos cupientes, in aliquibus ita modum
+excesserunt, ut contra ipsam nostram conscientiam aliqua in ipsis saepius proferamus tanquam a veritate
+prorsus aliena. Paucissimi quippe sunt qui contemplationis ardore vel peccatorum suorum compunctione
+flentes ac gementes, illa digne valeant decantare:  « Preces gementes f. d. q. p., »  et iterum:
+ « Nostros pius cum canticis f. b. s., »  et similia quae sicut electis ita paucis conveniunt. Qua
+etiam praesumptione singulis annis decantare non vereamur:  « Martine, par apostolis, »  vel singulos
+confessores immoderate de miraculis glorificantes dicamus:  « Ad sacrum cujus tumulum frequenter
+membra languentum modo sanitati, etc., »  discretio vestra dijudicet. His vel consimilibus vestrarum
+persuasionibus rationum ad scribendos per totum anni circulum ymnos animum nostrum vestrae
+reverentiae sanctitas compulit. In hoc itaque mihi vobis supplicantibus, sponsae Christi vel ancillae,
+et nos e converso vobis supplicamus, ut quod nostris honus imposuistis humeris, vestrarum orationum
+manibus sublevetis, ut qui seminat et qui metit, simul operantes congaudeant.</p>
+</div1>
+
+<div1>
+        <head>HYMNI NOCTURNI.</head>
+<div2>
+          <head>I. DOMINICA AD MATUTINUM. <hi>In I Nocturno.</hi> </head>
+<pb n="1775A"/>
+<p>
+            <l rend="indent">Universorum Conditor,</l>
+<l rend="indent">Conditorum dispositor,</l>
+<l>Universa te laudant condita,</l>
+<l>Glorificant cuncta disposita.</l>
+          </p>
+<p>
+            <l rend="indent">Instrumento non indigens.</l> 
+<l rend="indent">Neque thema discutiens,</l>
+<l>Solo cuncta comples imperio.</l> 
+<l>Dicis: Fiant, et fiunt illico.</l>
+          </p>
+<p>
+            <l rend="indent">Auctor es praestantissimus,</l>
+<l rend="indent">Omnipotens, non haemulus;</l>
+<l>Tantum ergo quae facis omnia,</l>
+<l>Quantum decet facis eximia.</l>
+          </p>
+<p>
+            <l rend="indent">
+<pb n="1775B"/>Cujus enim judicium</l>
+<l rend="indent">Non censet illum imperium</l>
+<l>Qui commodum scienter subtrahit,</l>
+<l>Quod nec gravat tandem nec minuit.</l>
+          </p>
+<p>
+            <l rend="indent">Fit ergo mundus optimus,</l>
+<l rend="indent">Ac perfectus in omnibus;</l>
+<l>Fit pondere, mensura, numero,</l>
+<l>Ne vacillet in quoquam ratio.</l>
+          </p>
+<p>
+            <l rend="indent">Opus dignum opifice,</l>
+<l rend="indent">Pulchrum, indissolubile,</l>
+<l>Ad exemplar fit perfectissimum,</l>
+<l>Instar cuncta concludens optimum.</l>
+          </p>
+<p>
+            <l rend="indent">Nec minore disponitur</l>
+<l rend="indent">Bonitate quam conditur:</l>
+<l>Quidquid male gerit iniquitas,</l>
+<l>Summa bene disponit aequitas.</l>
+          </p>
+<p>
+            <l rend="indent">
+<pb n="1775C"/>Sit perpes Deo gloria,</l>
+<l rend="indent">Ex quo sunt quae sunt omnia.</l> 
+<l>Ipsum cuncta per quem sunt praedicent.</l> 
+<l>Ipsi semper in quo sunt jubilent.</l>
+          </p>
+<p>
+            <emph>AMEN.</emph>
+          </p>
+</div2>
+<div2>
+          <head>II. <hi>In II Nocturno.</hi> </head>
+<p>
+            <l rend="indent">Deus, qui tuos erudis</l>
+<l rend="indent">Testamentorum paginis,</l>
+<l>Ex eorum intelligentiae</l>
+<l>Cantus nostros condis dulcedine.</l>
+          </p>
+<p>
+            <l rend="indent">Tibi sit acceptabile,</l>
+<l rend="indent">Nobis sic fiet utile</l>
+<l>Quod de tuis solvemus laudibus,</l>
+<l>Si quod sonat intellexerimus.</l>
+          </p>
+<p>
+            <l rend="indent">
+<pb n="1775D"/>Triplex intelligentia</l>
+<l rend="indent">Diversa praebet fercuta.</l> 
+<l>Delitiis habundat variis</l>
+<l>Sacrae mensa Scripturae fertilis.</l>
+          </p>
+<p>
+            <l rend="indent">
+<pb n="1776A"/>Alunt parvos historica,</l>
+<l rend="indent">Pascunt adultos mistica,</l>
+<l>Perfectorum ferventi studio</l>
+<l>Suscipitur moralis lectio.</l>
+          </p>
+<p>
+            <l rend="indent">Illis fides astruitur,</l>
+<l rend="indent">Ex hac fructus colligitur,</l>
+<l>Fructus hic est et consummatio</l>
+<l>Quam des nobis, morum instructio</l>
+          </p>
+<p>
+            <l rend="indent">Haec nobis, Deus, fercula</l>
+<l rend="indent">Tua paravit gratia,</l>
+<l>Ut his nostra peregrinatio</l>
+<l>Sustentetur quasi viatico.</l> 
+<l>Sit perpes Deo gloria.</l>
+          </p>
+        </div2>
+<div2>
+          <head>III. <hi>In III nocturno.</hi> </head>
+<p>
+            <l rend="indent">In ortum mundi sensilis</l>
+<l rend="indent">
+<pb n="1776B"/>Mundus intelligibilis,</l>
+<l>Caelo simul et terra condito,</l>
+<l>De divino jam prodit animo.</l>
+          </p>
+<p>
+            <l rend="indent">Caelum mox spiritalibus</l>
+<l rend="indent">Redimitum est civibus;</l>
+<l>Haec auctorem suum laudantia</l>
+<l>Matutina sunt illa sidera.</l>
+          </p>
+<p>
+            <l rend="indent">Tellus inanis, vacua,</l>
+<l rend="indent">Latebat aquis obsita;</l>
+<l>Hac faties profundi gurgitis</l>
+<l>Caligabat obductis tenebris.</l>
+          </p>
+<p>
+            <l rend="indent">Aqua fovens vivificus</l>
+<l rend="indent">Jam incumbebat spiritus,</l>
+<l>Ut hinc aquae jam tunc conciperent</l>
+<l>Unde prolem nunc sacram parerent.</l>
+          </p>
+<p>
+            <l rend="indent">Mundi quoque primordia</l>
+<l rend="indent">
+<pb n="1776C"/>Lucis venustans gratia,</l>
+<l>Dixit Deus: Sit lux, et facta est</l>
+<l>A tenebris inde divisa est.</l> 
+<l>Sit perpes Deo gloria.</l>
+          </p>
+        </div2>
+<div2>
+          <head>IV FERIA SECUNDA. <hi>Ad matutinum.</hi> </head>
+<p>
+            <l rend="indent">In coaeterno Dominus</l>
+<l rend="indent">Verbo dixit altissimus:</l>
+<l>Firmamentum sit interpositum,</l>
+<l>Ut dividat aquarum medium.</l>
+          </p>
+<p>
+            <l rend="indent">Dictum effectus sequitur.</l> 
+<l rend="indent">Abissus interceditur;</l>
+<l>Jacentibus aquis inferius</l>
+<l>Suspenduntur aquae superius.</l>
+          </p>
+<p>
+            <l rend="indent">
+<pb n="1776D"/>Quibus has aquas usibus</l>
+<l rend="indent">Reservet, novit Dominus.</l> 
+<l>Constat autem et haec, et cetera</l>
+<l>Nobis esse, non sibi, condita.</l>
+          </p>
+<p>
+            <l rend="indent">
+<pb n="1777A"/>Nostris necessitatibus</l>
+<l rend="indent">Providetur in omnibus;</l>
+<l>Pro singulis a nobis Domino</l>
+<l>Gratiarum debetur actio.</l> 
+<l>Sit perpes Deo gloria.</l>
+          </p>
+        </div2>
+<div2>
+          <head>V. FERIA TERTIA. <hi>Ad Matutinum.</hi> </head>
+<p>
+            <l rend="indent">Ad laudes die tertia</l>
+<l rend="indent">Nos ejus monent opera;</l>
+<l>Congregatis inferioribus</l>
+<l>Aquis, terram detexit Dominus.</l>
+          </p>
+<p>
+            <l rend="indent">Terra detecta pululat;</l>
+<l rend="indent">Herbam et lignum germinat</l>
+<l>Omne genus herbae producitur;</l>
+<l>Omne ligni genus emittitur.</l>
+          </p>
+<p>
+            <l rend="indent">
+<pb n="1777B"/>In terra terrae principem</l>
+<l rend="indent">Collocaturus hominem,</l>
+<l>Locum Deus ornando praeparat</l>
+<l>Vitae nostrae quem usus postulat.</l>
+          </p>
+<p>
+            <l rend="indent">Recusamur in omnibus,</l>
+<l rend="indent">Si factorem contempnimus;</l>
+<l>Rationem pro cunctis exigit</l>
+<l>Is qui cuncta pro nobis condidit.</l>
+          </p>
+<p>
+            <l rend="indent">Disceptat mundus contra nos,</l>
+<l rend="indent">Factus ornatus propter nos,</l>
+<l>Si nos Deo non subdat gratia,</l>
+<l>Quibus ipse subjecit omnia.</l>
+          </p>
+<p>
+            <l rend="indent">Placemus ipsum laudibus,</l>
+<l rend="indent">Quem irritamus actibus.</l> 
+<l>Quanta laudis sit immolatio,</l>
+<l>Nos psalmorum docet instructio.</l> 
+<l>Sit perpes Deo gloria.</l>
+          </p>
+        </div2>
+<div2>
+          <head>VI. FERIA QUARTA. <hi>Ad Matutitum.</hi> </head>
+
+<pb n="1777C"/>
+<p>
+            <l rend="indent">Ornarunt terram germina,</l>
+<l rend="indent">Nunc caelum luminaria.</l> 
+<l>Sole, luna, stellis depingitur,</l>
+<l>Quorum multus usus cognoscitur.</l>
+          </p>
+<p>
+            <l rend="indent">Lucem distinguunt tempora,</l>
+<l rend="indent">Sunt in signa certissima,</l>
+<l>Cuncta fere terrarum commoda</l>
+<l>Planetarum ministrat phisica.</l>
+          </p>
+<p>
+            <l rend="indent">Haec quoque pro te condita</l>
+<l rend="indent">Sursum, homo, considera</l>
+<l>Esse tuam et caeli regio</l>
+<l>Se fatetur horum servitio.</l>
+          </p>
+<p>
+            <l rend="indent">Sole calet in hieme</l>
+<l rend="indent">
+<pb n="1777D"/>Qui caret ignis munere,</l>
+<l>Pro nocturnae lucernae gratia</l>
+<l>Pauper habet lunam et sidera.</l>
+          </p>
+<p>
+            <l rend="indent">Stratis dives eburneis,</l>
+<l rend="indent">Pauper jacet germineis;</l>
+<l>Hinc avium oblectant cantica,</l>
+<l>Inde florum spirat fragrantia.</l>
+          </p>
+<p>
+            <l rend="indent">Impensis, dives, nimiis</l>
+<l rend="indent">Domum casuram construis;</l>
+<l>Falso sole pingis testudinem,</l>
+<l>Falsis stellis in caeli speciem.</l>
+          </p>
+<p>
+            <l rend="indent">In veri caeli camera</l>
+<l rend="indent">Pauper jacet pulcherrima;</l>
+<l>
+<pb n="1778A"/>Vero sole, veris sideribus</l>
+<l>Istam illi depinxit Dominus.</l>
+          </p>
+<p>
+            <l rend="indent">Opus magis eximium</l>
+<l rend="indent">Est naturae quam hominum,</l>
+<l>Quod nec labor, nec sumptus praeparat,</l>
+<l>Nec vetustas solvendo dissipat.</l>
+          </p>
+<p>
+            <l rend="indent">Ministrat homo diviti,</l>
+<l rend="indent">Angelus autem pauperi,</l>
+<l>Ut hinc quoque constet caelestia</l>
+<l>Quam sint nobis a Deo subdita.</l> 
+<l>Sit perpes Deo gloria.</l>
+          </p>
+        </div2>
+<div2>
+          <head>VII. FERIA QUINTA. <hi>Ad Matutinum.</hi> </head>
+<p>
+            <l rend="indent">Ornatis luce partibus</l>
+<l rend="indent">
+<pb n="1778B"/>Mundi superioribus,</l>
+<l>Loca restat ornandum infima,</l>
+<l>Ex his ex quibus lux est jam condita.</l>
+          </p>
+<p>
+            <l rend="indent">Educunt aquae reptile,</l>
+<l rend="indent">Producunt et volatile;</l>
+<l>Uno jussu pisces et volucres</l>
+<l>Prodierunt in suas species.</l>
+          </p>
+<p>
+            <l rend="indent">Simul et cete grandia,</l>
+<l rend="indent">Et parva fiunt ostrea,</l>
+<l>Uno gripho momento maximus</l>
+<l>Perfectus est et passer modicus.</l>
+          </p>
+<p>
+            <l rend="indent">Dixit enim, et facta sunt,</l>
+<l rend="indent">Mandavit, et creata sunt;</l>
+<l>Magna simul complet et modica,</l>
+<l>Cui sunt aeque cuncta facilia.</l> 
+<l>Sit perpes Deo gloria.</l>
+          </p>
+        </div2>
+<div2>
+          <head>VIII. FERIA SEXTA. <hi>Ad Matutinum.</hi> </head>
+
+<pb n="1778C"/>
+<p>
+            <l rend="indent">Laus instat sextae feriae,</l>
+<l rend="indent">Pro qua debentur aliae,</l>
+<l>Qua formatur homo novissimus,</l>
+<l>Praeparatis ei jam omnibus.</l>
+          </p>
+<p>
+            <l rend="indent">Hac in luce terrestria</l>
+<l rend="indent">Creantur animantia;</l>
+<l>Omne terrae de terra reptile,</l>
+<l>Omne genus profertur bestiae.</l>
+          </p>
+<p>
+            <l rend="indent">Fit omnium novissimus</l>
+<l rend="indent">Homo qui praesit omnibus;</l>
+<l>Ad hunc cuncta spectabant terminum</l>
+<l>Tanquam finem cunctorum unicum</l>
+          </p>
+<p>
+            <l rend="indent">
+<pb n="1778D"/>Summus Creator omnium,</l>
+<l rend="indent">In quo summa stat operum,</l>
+<l>In hoc omnis expletur termino</l>
+<l>Consilii divini ratio.</l>
+          </p>
+<p>
+            <l rend="indent">Hoc unum plasma nobile</l>
+<l rend="indent">In quo resplendes, Domine.</l> 
+<l>Illud tuae decus imaginis,</l>
+<l>Et gloria similitudinis.</l>
+          </p>
+<p>
+            <l rend="indent">Vir primum, inde femina,</l>
+<l rend="indent">De costa viri condita,</l>
+<l>Postquam viro sopor immittitu,</l>
+<l>Sacramentum quo magnum geritur</l>
+          </p>
+<p>
+            <l rend="indent">Dantur his animantia</l>
+<l rend="indent">In potestate cetera.</l> 
+<l>
+<pb n="1779A"/>Potiuntur pro tabernaculis</l>
+<l>Paradisi templo gratissimis.</l> 
+<l>Sit perpes Deo gloria</l>
+          </p>
+        </div2>
+<div2>
+          <head>IX. SABBATO. <hi>Ad Matutinum.</hi> </head>
+<p>
+            <l rend="indent">Perfectis Deus omnibus</l>
+<l rend="indent">Et inspectis operibus,</l>
+<l>Summe bonus cuncta quae fecerat</l>
+<l>Valde bona videt et approbat.</l>
+          </p>
+<p>
+            <l rend="indent">Sunt perfecta senario</l>
+<l rend="indent">Cuncta dierum numero,</l>
+<l>Ut perfecto dierum operi</l>
+<l>Attestetur et virtus numeri.</l>
+          </p>
+<p>
+            <l rend="indent">
+<pb n="1780A"/>Quievit die septimo</l>
+<l rend="indent">Non lassatus in aliquo;</l>
+<l>Quies ipsa Deus perpetua,</l>
+<l>In quo cuncta quietis gaudia.</l>
+          </p>
+<p>
+            <l rend="indent">Diem ergo sanctificat,</l>
+<l rend="indent">Quo cessando quieverat,</l>
+<l>In sabbati veri misterio</l>
+<l>Benedicit diei septimo;</l>
+          </p>
+<p>
+            <l rend="indent">Illius, inquam, sabbati,</l>
+<l rend="indent">Quod est ignarum termini,</l>
+<l>Quo pax vera, summa tranquillitas</l>
+<l>Juges agit festorum ferias.</l> 
+<l>Sit perpes Deo gloria.</l>
+          </p>
+</div2>
+      </div1>
+
+<div1>
+        <head>HYMNI DIURNI.</head>
+<div2>
+          <head>X. DOMINICA. <hi>Ad Laudes.</hi> </head>
+
+<pb n="1779B"/>
+<p>
+            <l>Advenit veritas, umbra praeteriit,</l>
+<l>Post noctem claritas diei subiit,</l>
+<l>Ad ortum rutilant superni luminis</l>
+<l>Legis misteria plena caliginis.</l>
+          </p>
+<p>
+            <l>Nocturnum Moysi cedat praeconium,</l>
+<l>Diurnum congruit diei canticum.</l> 
+<l>Cum Christo prodeunt cuncta de latebris,</l>
+<l>Nec locum deserit lux tanta tenebris.</l>
+          </p>
+<p>
+            <l>Velamen exuunt figurae misticae;</l>
+<l>Est in re veritas, jam non in scemate;</l>
+<l>Promissa liquido complens prophetica</l>
+<l>Tota vel apicem non sinit irrita.</l>
+          </p>
+<p>
+            <l>Transacto flebili de morte vespere,</l>
+<l>Cum vita redditur mane laeticiae,</l>
+<l>Resurgit Dominus, apparent angeli,</l>
+<l>
+<pb n="1779C"/>Custodes fugiunt splendore territi.</l>
+          </p>
+<p>
+            <l>Sanctorum plurimi qui jam dormierant,</l>
+<l>Surgentis gloriam surgendo praedicant.</l> 
+<l>In testimonium surgentis Domini,</l>
+<l>Conscendunt mortui, descendunt angeli.</l>
+          </p>
+<p>
+            <l>Perhenni Domino perpes sit gloria,</l>
+<l>Ex quo sunt, per quem sunt, in quo sunt omnia,</l>
+<l>Ex quo sunt Pater est, per quem sunt Filius,</l>
+<l>In quo sunt Patris et Filii Spiritus.</l>
+          </p>
+<p>
+            <emph>AMEN.</emph>
+          </p>
+</div2>
+<div2>
+          <head>XI. QUOTIDIE. <hi>Ad Primam.</hi> </head>
+<p>
+            <l>Auroram lucifer praeit, sol sequitur.</l> 
+<l>Aurora fidei lux intelligitur,</l>
+<l>Quam verus lucifer surgendo contulit,</l>
+<l>
+<pb n="1779D"/>Caro Dominica cum refloruerit.</l>
+          </p>
+<p>
+            <l>Hic idem lucifer, ut sol, refulserit,</l>
+<l>Cum ad juditium commune venerit,</l>
+<l>Cujus lux fuerit tanta praesentiae,</l>
+<l>Ut conscientiae loquantur singulae.</l>
+          </p>
+<p>
+            <l>Nunc invisibilem quem intelligimus</l>
+<l>Solem annuntiat iste quem cernimus,</l>
+<l>Et invisibilem auctorem omnium</l>
+<l>Laudat visibilis effectus operum.</l>
+          </p>
+<p>
+            <l>Cunctis laudantibus, homo, ne taceas,</l>
+<l>Cum laudes Domino pro cunctis debeas.</l> 
+<l>
+<pb n="1780B"/>Urgeris singulis ex benefitiis,</l>
+<l>Ut grates laudibus solvas continuis.</l> 
+<l>Perhenni Domino perpes sit gloria.</l>
+          </p>
+        </div2>
+<div2>
+          <head>XII. <hi>Ad Tertiam.</hi> </head>
+<p>
+            <l>In altum orbita solis jam ducitur,</l>
+<l>Calorque proficit quo mundus alitur,</l>
+<l>Lux primum, deinde calor infunditur,</l>
+<l>Cum fidem caritas in nobis sequitur.</l>
+          </p>
+<p>
+            <l>Hanc lucem fidei sol verus attulit,</l>
+<l>In carne Verbum nos cum visitaverit,</l>
+<l>Caelum fortissimum amoris attulit</l>
+<l>Hac hora Spiritus quem Verbum miserit.</l>
+          </p>
+<p>
+            <l>Hinc recte Spiritus in igne visus est</l>
+<l>Super apostolos, cum hoc largitum est</l>
+<l>Nam ignis amor est qui mentes animat</l>
+<l>Ut testam luteam ignis corroborat.</l> 
+<l>
+<pb n="1780C"/>Perhenni Domino perpes sit gloria.</l>
+          </p>
+        </div2>
+<div2>
+          <head>XIII. <hi>Ad Sextam.</hi> </head>
+<p>
+            <l>Plena meridie lux solis radiat,</l>
+<l>Plenusque calor est quo mundus aestuat.</l> 
+<l>Beatitudinis haec est perfectio,</l>
+<l>Cum ipsa Dei nos incendet visio.</l>
+          </p>
+<p>
+            <l>Cujus quo fuerit major cognicio,</l>
+<l>Major in singulis erit dilectio,</l>
+<l>Quem nichil aliud erit conspicere,</l>
+<l>Quam vera perfrui beatitudine.</l>
+          </p>
+<p>
+            <l>Felices oculi, beata lumina,</l>
+<l>Quibus concessum est hac frui gloria.</l> 
+<l>Hujus te supplices rogamus, Domine,</l>
+<l>Loca vel ultima da nobis curiae.</l> 
+<l>
+<pb n="1780D"/>Perhenni Domino perpes sit gloria.</l>
+          </p>
+        </div2>
+<div2>
+          <head>XIV. <hi>Hymnus Gratiarum post epulas.</hi> </head>
+<p>
+            <l>Deus qui corpora creas et animas,</l>
+<l>Et cibis propriis utraque recreas,</l>
+<l>Tibi tam corpora psallant quam animae,</l>
+<l>Esse qui tribuis illis et vivere.</l>
+          </p>
+<p>
+            <l>Ignosce, Domine, nostris excessibus,</l>
+<l>Si plus quam decuit gulae indulsimus</l>
+<l>Immo, piissime, quia sic fecimus,</l>
+<l>Tam hoc quam cetera condona, quaesumus.</l>
+          </p>
+<p>
+            <l>
+<pb n="1781A"/>Hoc primi vitio parentes exulant,</l>
+<l>Et crebris posteros aerumnis implicant</l>
+<l>Hoc naturaliter est nobis insitum,</l>
+<l>Et quasi filiis hereditarium.</l>
+          </p>
+<p>
+            <l>Immoderatior et inter epulas</l>
+<l>Si quid addiderit culpae loquacitas,</l>
+<l>Id quoque tuum est tuis ignoscere,</l>
+<l>Qui nobis spacium reservas veniae.</l>
+          </p>
+<p>
+            <l>Tuum est gratiam dare supplicibus</l>
+<l>Qua sibi temperet ab his et talibus.</l> 
+<l>Tuum est omnibus modum praefigere</l>
+<l>Atque praecipitem naturam regere.</l>
+          </p>
+<p>
+            <l>Peregrinantibus nobis viaticum</l>
+<l>Da necessarium, tolle superfluum;</l>
+<l>Sit quae non honeret supellex modica,</l>
+<l>Ne tarde profugis occurrat patria.</l>
+          </p>
+<p>
+            <l>Quis in exilio quaerat delitias?</l> 
+<l>
+<pb n="1781B"/>Vel nudus utinam hinc tandem exeat!</l> 
+<l>Nudeque naufragum haerentem tabulae</l>
+<l>Cautes excipiant saxoso littore.</l>
+          </p>
+<p>
+            <l>Qui spiritalibus se cibis praeparat,</l>
+<l>Non quaerit qualibet stercus conficiat.</l> 
+<l>Caelesti pane qui saginat animam</l>
+<l>Ventris rugitibus non parat similam.</l>
+          </p>
+<p>
+            <l>O! Quem verae poculum vitis inebriat,</l>
+<l>Vini dulcedine gulam non incitat,</l>
+<l>Regum deliciae, non Christi pauperum,</l>
+<l>Sollicitudines sunt istae gentium.</l>
+          </p>
+<p>
+            <l>Terrena cogitant hii, non caelestia;</l>
+<l>Ponunt exilium sibi pro patria;</l>
+<l>Sortem cum bestiis hic suam faciunt,</l>
+<l>Et tales miseri comites eligunt.</l>
+          </p>
+<p>
+            <l>Averni facilem descensum appetunt,</l>
+<l>Arduum caelorum callem refugiunt.</l> 
+<l>
+<pb n="1781C"/>Ventre et pectore repentes penitus</l>
+<l>Se jam attollere valent nullatenus.</l>
+          </p>
+<p>
+            <l>Ut pronas corpore natura bestias,</l>
+<l>Sic istos animo fecit edacitas.</l> 
+<l>Bachi vel Cereris templis assidui,</l>
+<l>In cerimoniis sunt ventris prodigi.</l>
+          </p>
+<p>
+            <l>Tu autem exules factos ingluvie</l>
+<l>Per abstinentiam reduc nos, Domine,</l>
+<l>Nullumque deseras tuorum inopem,</l>
+<l>Qui vestis lilium, et pascis passerem.</l>
+          </p>
+<p>
+            <l>Nullum necessitas premat inopiae,</l>
+<l>Sed sit frugalitas sufficientiae.</l> 
+<l>Sit quod sufficere naturae valeat,</l>
+<l>Non quod lasciviae fomentum praebeat.</l> 
+<l>Perhenni Domino sit.</l>
+          </p>
+        </div2>
+<div2>
+          <head>XV. <hi>Ad Nonam.</hi> </head>
+
+<pb n="1781D"/>
+<p>
+            <l>Septem quas solvimus diurnis laudibus</l>
+<l>Nocturnis additis octo perficimus,</l>
+<l>Ex quibus quattuor ascribe vespere</l>
+<l>Et mane quattuor, diemque perfice.</l>
+          </p>
+<p>
+            <l>
+<pb n="1782A"/>A nona vesperam scimus incipere,</l>
+<l>Cum sol se coeperit terris immergere,</l>
+<l>E contra recte quis mane tribuerit</l>
+<l>Post noctis medium cum sol emerserit.</l>
+          </p>
+<p>
+            <l>Octo conficitur nostra substantia</l>
+<l>Quam demum perficit octavae gloria;</l>
+<l>Corpus ex quattuor constare novimus,</l>
+<l>Ornari totidem mentes virtutibus.</l>
+          </p>
+<p>
+            <l>Hinc recte gratias in octo laudibus</l>
+<l>Pro nobis Domino solvi statuimus</l>
+<l>Defectum corporis praebentes vespere,</l>
+<l>Mane tribuimus vigorem animae.</l> 
+<l>Perhenni Domino.</l>
+          </p>
+        </div2>
+<div2>
+          <head>XVI. DOMINICA. <hi>Ad Vesperas.</hi> </head>
+<p>
+            <l>Octavae titulo in Psalmis legimus</l>
+<l>
+<pb n="1782B"/>Futurae gloriam vitae canentibus,</l>
+<l>Cum lux subierit perpes fidelium</l>
+<l>Istius temporis post septenarium.</l>
+          </p>
+<p>
+            <l>Hanc jam in capite completam novimas,</l>
+<l>Cum resurrexerit hac luce Dominus,</l>
+<l>Ut sic certissimam spem membris propriis</l>
+<l>Ejusdem tribuat beatitudinis.</l>
+          </p>
+<p>
+            <l>Hinc a Christicolis haec dies merito</l>
+<l>Prae cunctis colitur hoc in misterio.</l> 
+<l>Aeternis etenim, non temporalibus</l>
+<l>Hii bonis inhiant quorum fons Dominus.</l>
+          </p>
+<p>
+            <l>Neve tam arduam viam tenentibus</l>
+<l>Ex diffidentia tepescat animus:</l>
+<l>Hac ipsa die Dominus paraclitum</l>
+<l>Misit discipulis in aeram Spiritum.</l>
+          </p>
+<p>
+            <l>Ad hujus addite diei gloriam</l>
+<l>Quo recte videas diem Dominicam,</l>
+<l>
+<pb n="1782C"/>Quod corporaliter hac luce Dominus</l>
+<l>Ut rex susceptus est et heres regius.</l>
+          </p>
+<p>
+            <l>Ingressus proprium statim palatium,</l>
+<l>Potentis exhibet regis imperium;</l>
+<l>Pravos ejiciens, caecos illuminat,</l>
+<l>Et domum Domini sic reconciliat.</l>
+          </p>
+<p>
+            <l>Octavae peragit Jhesus misterium</l>
+<l>In qua resederit ut judex omnium</l>
+<l>Suos illuminans sui praesentia,</l>
+<l>Pravos ejiciens a regni gloria.</l>
+          </p>
+<p>
+            <l>Nec a misterio vacare credimus,</l>
+<l>Quod soli dies haec datur a gentibus;</l>
+<l>Ipsi hae consecrent eam ex nomine,</l>
+<l>Cum sibi vindicet hanc sol justitiae.</l> 
+<l>Perhenni Domino.</l>
+          </p>
+        </div2>
+<div2>
+          <head>XVII. QUOTIDIE. <hi>Ad Completorium.</hi> </head>
+
+<pb n="1782D"/>
+<p>
+            <l>Ubique tuis nos et semper laudibus</l>
+<l>Vacare, Domine, debere novimus,</l>
+<l>Qui loca fabricas nobis et tempora,</l>
+<l>Noctem ad requiem, diem ad opera.</l>
+          </p>
+<p>
+            <l>
+<pb n="1783A"/>Et cum ferat non hoc nostra fragilitas,</l>
+<l>Horas instituit, fixit ecclesias,</l>
+<l>Ut ipsa loca nos ad haec admoneant,</l>
+<l>Invitent tempora vel segnes arguant.</l>
+          </p>
+<p>
+            <l>Hora jam requiem diei septima</l>
+<l>Completa poscimus laudum hebdomadam.</l> 
+<l>Tu nostro, Domine, benedic sabbato,</l>
+<l>Quos tuo reparet quies obsequio.</l>
+          </p>
+<p>
+            <l>Hanc tua dextera domum sanctificet</l>
+<l>Et immanissimum leonem religet;</l>
+<l>Somno pacifico sic corpus recrea,</l>
+<l>Ut in te vigilet mens semper sobria.</l> 
+<l>Perhenni Domino.</l>
+          </p>
+        </div2>
+<div2>
+          <head>XVIII. FERIA SECUNDA. <hi>Ad Laudes</hi> .</head>
+
+<pb n="1783B"/>
+<p>
+            <l>Aetates temporum nostrique corporis</l>
+<l>Divini numerus praesignat operis;</l>
+<l>Dierum novimus in hoc senarium,</l>
+<l>Et sex aetates sunt mundi vel hominum.</l>
+          </p>
+<p>
+            <l>In Noe primae fit aetatis terminus,</l>
+<l>Instar infantiae quam recte ponimus;</l>
+<l>Similitudine quadam a singula</l>
+<l>Lux prima continet horum misteria.</l>
+          </p>
+<p>
+            <l>Tunc incomposita facta materies,</l>
+<l>Formanda deinceps erat in species,</l>
+<l>Et rude seculum legem non noverat,</l>
+<l>Nec aetas terrena rectum quid cogitat.</l>
+          </p>
+<p>
+            <l>Deleta prior est aetas diluvio,</l>
+<l>Sic et infantiam delet oblivio;</l>
+<l>In primo die lux narratur condita</l>
+<l>Et istam incohat lucem infantia.</l>
+          </p>
+<p>
+            <l>
+<pb n="1783C"/>Est et lux fidei quaedam minoribus,</l>
+<l>Quam quasi parvuli primum suscepimus.</l> 
+<l>Hanc quoque species ipsa diluerit,</l>
+<l>Cum, vel nunc credimus, videri coeperit.</l> 
+<l>Perhenni Domino.</l>
+          </p>
+        </div2>
+<div2>
+          <head>XIX. <hi>Ad Vesperas</hi> </head>
+<p>
+            <l>Secunda desinit aetas in Abraham,</l>
+<l>Ac si jam ventum sit ad pueritiam,</l>
+<l>Non hanc diluvium aetatem diluit,</l>
+<l>Cum pueritiae quisque meminerit.</l>
+          </p>
+<p>
+            <l>Hac firmamentum est in die conditum,</l>
+<l>Ut aquas dividat his interpositum,</l>
+<l>A compluentibus et inundantibus</l>
+<l>
+<pb n="1783D"/>Aquis consuluit archa fidelibus.</l>
+          </p>
+<p>
+            <l>Non Dei populum haec aetas genuit,</l>
+<l>Legis instructio cum nondum fuerit,</l>
+<l>Nec vires suppetunt gignendi puero,</l>
+<l>Etsi memoriam jam firmet animo.</l>
+          </p>
+<p>
+            <l>Post lucem fidei, spes nos corroborat,</l>
+<l>Et jam ad fortia credentem animat,</l>
+<l>
+<pb n="1784A"/>Ut spe caelestium et verae gloriae</l>
+<l>Jam cuncta toleret hujus miseriae.</l> 
+<l>Perhenni Domino.</l>
+          </p>
+        </div2>
+<div2>
+          <head>XX. FERIA TERTIA. <hi>Ad Laudes</hi> </head>
+<p>
+            <l>Aetas perducitur ad David tertia.</l> 
+<l>Huic est similis adolescentia.</l> 
+<l>Interpres sapiens diei tertio</l>
+<l>Utramque comparat aetatem merito.</l>
+          </p>
+<p>
+            <l>Aquas ab arida lux ista removet,</l>
+<l>Et fluxa seculi data lex inhibet,</l>
+<l>Ne, deprimentibus nos libidinibus,</l>
+<l>Concupiscentiis se mergat animus.</l>
+          </p>
+<p>
+            <l>Haec aetas populum per legem genuit,</l>
+<l>Et patrem Habraam multorum statuit,</l>
+<l>
+<pb n="1784B"/>Et quasi prima sit haec terrae soboles,</l>
+<l>Nascuntur hodie cum herbis arbores.</l> 
+<l>Perhenni Domino.</l>
+          </p>
+        </div2>
+<div2>
+          <head>XXI. <hi>Ad Vesperas.</hi> </head>
+<p>
+            <l>Post fidem atque spem, timor incutitur,</l>
+<l>Quo mercenarius aut servus agitur,</l>
+<l>Dum hunc sollicitant sperata commoda</l>
+<l>Vel illum stimulant flagella condita.</l>
+          </p>
+<p>
+            <l>Antiquum timor hic possedit populum</l>
+<l>Legis pollicitis et minis subditum,</l>
+<l>Dum lex promitteret haec bona cupidis,</l>
+<l>Reos afficeret poenis gravissimis.</l>
+          </p>
+<p>
+            <l>Ex terra vivere plantas agnoscimus,</l>
+<l>Creatas hodie quas esse legimus,</l>
+<l>Et vitam Israel terrenam duxerit</l>
+<l>
+<pb n="1784C"/>Cujus promissio terrena fuerit.</l> 
+<l>Perhenni Domino.</l>
+          </p>
+        </div2>
+<div2>
+          <head>XXII. FERIA QUARTA. <hi>Ad Laudes.</hi> </head>
+<p>
+            <l>Quarta lux decorat caelum sideribus,</l>
+<l>Quorum perpetuus vigor est igneus,</l>
+<l>Quae nunquam excidit, sic fervet caritas</l>
+<l>Quae sibi vindicat sedes aethereas.</l>
+          </p>
+<p>
+            <l>Cujus quadrifida lex Evangelium</l>
+<l>Constat ad quattuor dierum numerum,</l>
+<l>Quadrati corporis est magna firmitas</l>
+<l>Et cuncta sustinet invicta caritas.</l>
+          </p>
+<p>
+            <l>Virtutum caritas est consummatio,</l>
+<l>Virilis virium aetas perfectio.</l> 
+<l>Ut corpus hominis hoc implet viribus,</l>
+<l>
+<pb n="1784D"/>Sic mentem caritas consummat moribus.</l>
+          </p>
+        </div2>
+<div2>
+          <head>XXIII. <hi>Ad Vesperas</hi> </head>
+<p>
+            <l>Aetatis seculi quartae primordium</l>
+<l>Ponunt theologi regnum Davidicum;</l>
+<l>Istius vespera sit transmigratio</l>
+<l>Israelitici sub Babylonio.</l>
+          </p>
+<p>
+            <l>
+<pb n="1785A"/>In David caritas perfecti noscitur,</l>
+<l>Quae saevos. . . et hostes amplectitur,</l>
+<l>Pepercit Sauli quem planxit mortuum,</l>
+<l>Morte mox puniens mendacem nuntium.</l>
+          </p>
+<p>
+            <l>Hostilem religat praedonem caritas,</l>
+<l>Nec erit animae cum hac captivitas;</l>
+<l>Ubi defuerit, salus amittitur,</l>
+<l>Et nostri pectoris urbs hosti traditur.</l> 
+<l>Perhenni Domino.</l>
+          </p>
+        </div2>
+<div2>
+          <head>XXIV. FERIA QUINTA. <hi>Ad Laudes.</hi> </head>
+<p>
+            <l>Quod aetas seculi quinta perducitur,</l>
+<l>Ad Christi tempora a multis traditur,</l>
+<l>In mundi senio novus ad veterem,</l>
+<l>Ut eum renovet, missus est hominem.</l>
+          </p>
+<p>
+            <l>
+<pb n="1785B"/>Defectum virium senectus patitur,</l>
+<l>Et mundi senium hoc recte dicitur,</l>
+<l>In quo consulere virtus Altissimi</l>
+<l>Bonorum omnium venit defectui.</l>
+          </p>
+<p>
+            <l>Jam praeterierat patrum religio,</l>
+<l>Prophetae deerant, defecit unctio,</l>
+<l>Cum hunc inunxerit divina gratia,</l>
+<l>Qui spiritaliter restauret omnia.</l> 
+<l>Perhenni Domino.</l>
+          </p>
+        </div2>
+<div2>
+          <head>XXV. <hi>Ad Vesperas.</hi> </head>
+<p>
+            <l>Ex aquis hodie viventes animas</l>
+<l>Produci docuit Scripturae veritas,</l>
+<l>Quia baptismatis absente lavacro</l>
+<l>Morum non sufficit catechizatio.</l>
+          </p>
+<p>
+            <l>
+<pb n="1785C"/>Hic mater gratia sepelit veterem,</l>
+<l>Hinc novum pia plebs suscipit hominem,</l>
+<l>Qui sacramentum hoc primum exhibuit,</l>
+<l>Adventum Domini Baptista praevenit.</l>
+          </p>
+<p>
+            <l>In quintae mittitur aetatis tempore,</l>
+<l>Quintae misterium qui pandat feriae.</l> 
+<l>Qui finis veterum nova dat lavacra,</l>
+<l>Quasi produceret hinc animantia.</l> 
+<l>Perhenni Domino.</l>
+          </p>
+        </div2>
+<div2>
+          <head>XXVI FERIA SEXTA. <hi>Ad Laudes.</hi> </head>
+<p>
+            <l>Sexta tam hominum aetas quam temporum</l>
+<l>Meta vel finis est aetatum omnium,</l>
+<l>Finis perfitiens bonorum Christus est,</l>
+<l>
+<pb n="1785D"/>Aetate seculi sexta qui passus est.</l>
+          </p>
+<p>
+            <l>Ipsius passio, nostra redemptio,</l>
+<l>Bonorum est omnium et consummatio;</l>
+<l>Salutis cetera sunt adminicula,</l>
+<l>Haec est completio salutis hostia</l>
+          </p>
+<p>
+            <l>Hac die conditus homo se perdidit;</l>
+<l>Eadem Conditor ipsum restituit,</l>
+<l>Propter quem subiens crucis suspendium,</l>
+<l>Ut servum redimat, se dedit pretium.</l>
+          </p>
+<p>
+            <emph>
+              <pb n="1786A"/> <hi>Ad Vesperas</hi>.</emph>
+          </p>
+<p>
+            <l>De costa viri fit sopiti femina:</l>
+<l>Ubi Christi sponsa ejus est Ecclesia;</l>
+<l>Mors Christi sopor est, de cujus latere</l>
+<l>Nos mundat prodiens aqua cum sanguine.</l>
+          </p>
+<p>
+            <l>Rei cujuslibet ejus imaginem</l>
+<l>Expressam dicimus similitudinem;</l>
+<l>Quod vero quamlibet rem munus exprimit,</l>
+<l>Similitudinis nomen non refugit.</l>
+          </p>
+<p>
+            <l>Virum et feminae praeesse novimus,</l>
+<l>Ejus de corpore quam sumpsit Dominus.</l> 
+<l>Hinc Dei dicimus virum imaginem,</l>
+<l>Ejusque feminam similitudinem.</l>
+          </p>
+<p>
+            <l>Quo nempe major est viri sublimitas,</l>
+<l>Atque potentiae praecellit dignitas,</l>
+<l>Eo vir amplius est Deo similis,</l>
+<l>Cum hanc et ratio praeponat ceteris.</l> 
+<l>
+<pb n="1786B"/>Perhenni Domino.</l>
+          </p>
+        </div2>
+<div2>
+          <head>XXVII. SABBATO. <hi>Ad Laudes.</hi> </head>
+<p>
+            <l>Finem ac requiem laborum omnium</l>
+<l>Beatitudinis imponit bravium.</l> 
+<l>Ad hanc pertingitur per praecedentia,</l>
+<l>Quae sex significant dierum opera.</l>
+          </p>
+<p>
+            <l>Fides, spes illa sunt, timor, dilectio,</l>
+<l>Baptismi gratia, Christique passio,</l>
+<l>Hujus senarii beatis gradibus</l>
+<l>Beatitudinis succedit aditus.</l>
+          </p>
+<p>
+            <l>Per gradus singulos deduc nos, Domine,</l>
+<l>Ut queant membra te caput apprendere,</l>
+<l>
+<pb n="1786C"/>In veri sabbati perhenni gloria,</l>
+<l>Cujus exuberant omne cor gaudia.</l> 
+<l>Perhenni Domino.</l>
+          </p>
+        </div2>
+<div2>
+          <head>XXVIII. <hi>Ad Vesperas</hi> </head>
+<p>
+            <l>O quanta, qualia sunt illa sabbata,</l>
+<l>Quae semper celebrat superna curia!</l> 
+<l>Quae fessis requies, quae merces fortibus,</l>
+<l>Cum erit omnia Deus in omnibus!</l>
+          </p>
+<p>
+            <l>Vere Jherusalem illic est civitas</l>
+<l>Cujus pax jugis est summa jocunditas,</l>
+<l>Ubi non praevenit rem desiderium,</l>
+<l>Nec desiderio minus est praemium.</l>
+          </p>
+<p>
+            <l>Quis rex! quae curia! quale palatium!</l> 
+<l>
+<pb n="1786D"/>Quae pax! quae requies! quod illud audium!</l> 
+<l>Hujus participes exponant gloriae</l>
+<l>Si, quantum sentiunt, possint exprimere.</l>
+          </p>
+<p>
+            <l>Nostrum est interim mentem erigere,</l>
+<l>Et totis patriam votis appetere,</l>
+<l>Et ad Jherusalem a Babilonia,</l>
+<l>Post longa regredi tandem exilia.</l>
+          </p>
+<p>
+            <l>Illic, molestiis finitis omnibus,</l>
+<l>Securi cantica Syon cantabimus,</l>
+<l>
+<pb n="1787A"/>Et juges gratias de donis gratiae</l>
+<l>Beata referet plebs tibi, Domine</l>
+          </p>
+<p>
+            <l>Illic ex sabbato succedet sabbatum,</l>
+<l>Perpes laeticia sabbatizantium,</l>
+<l>
+<pb n="1788A"/>Nec ineffabiles cessabunt jubili,</l>
+<l>Quos decantabimus et nos et angeli.</l> 
+<l>Perhenni Domino.</l> 
+</p>
+        </div2>
+      </div1>
+
+
+<div1>
+        <head>LIBELLUS SECUNDUS.</head>
+        <pb n="1787"/>
+        <head>PRAEFATIO. DE RATIONE PRAECEDENTIS LIBELLI.</head>
+<p>Tripartitum est divini cultus officium. Doctor gentium in Epistola <hi>ad Ephesios</hi> ordinavit dicens.
+ « Et nolite inebriari vino in quo est luxuria, sed implemini Spiritu loquentes vobismetipsis in psalmis
+et ymnis et canticis spiritualibus, cantantes et psallentes in cordibus vestris Domino. »  Et rursus <hi>ad
+Colosenses</hi> inquit:  « Verbum Christi habitet in vobis habundanter in omni sapientia, docentes et commonentes
+vosmetipsos in psalmis, ymnis et canticis spiritualibus, in gratia cantantes in cordibus vestris
+Domino. » </p>
+<p>Psalmi vero et cantica quoniam ex canonicis antiquitus praeparata sunt Scripturis, nec nostro nec
+alicujus egent studio ut modo componantur.</p>
+<p>De ymnis vero cum nihil in superpositis distinctum habeatur scripturis, quamvis et nonnulli psalmi
+nomen ymnorum sive canticorum sanctorum inscriptum titulis habeant, passim a pluribus postea scriptum
+est, et pro temporum aut horarum seu festivitatum varietate quibusque proprii hymni sunt constituti,
+et hos nunc proprie hymnos appellamus, quamvis antiquitus indifferenter nonnulli tam ymnos
+quam psalmos dicerent quaelibet divinae laudis cantica rithmo vel metro composita. Unde Eusebius Caesariensis <hi>Ecclesiasticae Historiae</hi> 
+ libri secundi capitulo XVII dissertissimi Judaei Philonis laudes
+erga Alexandrinam sub Marco Ecclesiam commemorans inter cetera adjecit. « Post pauca rursum
+etiam de eo quod psalmos faciant novos, ita scripsit:  « Itaque non solum subtilium intelligunt ymnos
+veterum, sed ipsi faciunt novos in Deum, omnibus eos et metris et sonis honesta satis et suavi compage
+modulantes. »  Haud fortassis incongruum est omnes psalmos Hebraice metro vel rithmo compositos
+et melica dulcedine conditos appellari etiam ymnos, juxta ipsam videlicet ymnorum diffinitionem
+quam in praephatione prima posuimus. At cum jam psalmi ex Hebraeo in aliam linguam translati a
+rithmi vel metri lege soluti sint, bene ad Ephesios qui Graeci sunt Apostolus scribens separatim a psalmis
+hymnos distinxit sicut et cantica.</p>
+<p>De his itaque quoniam nostrum saepe ingeniolum, dilectissimae Christi filiae, multis precibus pulsavistis,
+addentes insuper quibus de causis id necessarium vobis videatur, vestrae jam peticioni, prout Dominus
+annuerit, ex parte paruimus. Superiori namque libello cottidianos feriarum ymnos qui toti sufficere possint
+ebdomadae comprehendimus. Quos ita compositos esse cognoscatis ut bipartitus sit eorum cantus
+sicut et rithmus, et sit una omnibus nocturnis melodia communis atque altera diurnis, sicut et rithmus.
+Ymnum etiam gratiarum post epulas exsolvendum non praetermisimus, secundum quod in Evangelio
+scriptum est:  « Ymno dicto exierunt. » </p>
+<p>Ceteros vero suprapositos hymnos hac consideratione digessimus ut qui nocturni sunt suarum opera
+feriarum contineant, diurni autem ipsorum operum allecoricam seu moralem expositionem tradant. Atque
+ita factum est ut obscuritas historiae nocti, lux vero expositionis reservetur diei. Superest de cetero
+vestris me orationibus adjuvari ut optatum vobis munusculum transmittam.</p>
+</div1>
+
+<div1>
+        <head>HYMNI SOLEMNITATUM DIVINARUM.</head>
+
+<pb n="1789"/>
+<p>
+          <emph>
+            <pb n="1789A"/>IN NATIVITATE DOMINI</emph>
+        </p>
+
+<div2>
+          <head>XXIX. IN I NOCTURNO ET AD VESPERAS.</head>
+<p>
+            <l>Verbo Verbum virgo concipiens,</l>
+<l>Ex te verus ortus est Oriens,</l>
+<l>A quo vera diffusa claritas</l>
+<l>Circumductas abduxit tenebras.</l>
+          </p>
+<p>
+            <l>Felix dies, dierum gloria,</l>
+<l>Hujus ortus quae vidit gaudia!</l> 
+<l>Felix mater quae Deum genuit!</l> 
+<l>Felix stella quae solem peperit!</l>
+          </p>
+<p>
+            <l>O vere beata pauper puerpera!</l> 
+<l>Cujus partus ditavit omnia;</l>
+<l>Pauper, inquam, sed celsa genere,</l>
+<l>Pontificum et regum sanguine.</l>
+          </p>
+<p>
+            <l>Vitae viam in via peperit,</l>
+<l>
+<pb n="1789B"/>Hospicium non domum habuit,</l>
+<l>Regum proles et caeli domina,</l>
+<l>Pro cameris intravit stabula.</l>
+          </p>
+<p>
+            <l>Obstetrices in partu deerant,</l>
+<l>Sed angeli pro eis aderant,</l>
+<l>Quorum statim chorus non modica</l>
+<l>Hujus ortus eduxit gaudia.</l>
+          </p>
+<p>
+            <l>Defuerunt fortassis balnea,</l>
+<l>Sed quam lavent non erat macula.</l> 
+<l>Non est dolor quem illa relevent,</l>
+<l>Nec scissura quam illa reparent.</l>
+          </p>
+<p>
+            <l>In excelsis sit Deo gloria,</l>
+<l>Pacis in terra foedera,</l>
+<l>Quam super his voces angelicae</l>
+<l>Decantasse noscuntur hodie.</l>
+          </p>
+<p>
+            <emph>AMEN.</emph>
+</p>
+        </div2>
+<div2>
+          <head>XXX. IN II NOCTURNO ET AD VESPERAS.</head>
+
+<pb n="1789C"/>
+<p>
+            <l>Dei patris et matris unicus,</l>
+<l>In praesepe pro cunis positus,</l>
+<l>Angustias praesepis sustinet,</l>
+<l>Quem ambitus caeli non continet.</l>
+          </p>
+<p>
+            <l>Excipitur vili tugurio,</l>
+<l>Qui praesidet caeli palatio.</l> 
+<l>Quis super hoc, quis non obstupeat?</l> 
+<l>Cujus mentem hoc non commoveat?</l>
+          </p>
+<p>
+            <l>Pauper Deus, imo pauperrimus,</l>
+<l>Sic factus est pro nobis omnibus</l>
+<l>Quae sunt grates, quae retributio</l>
+<l>Super istis a nobis Domino?</l>
+          </p>
+<p>
+            <l>In praesepi vagit, ut parvulus,</l>
+<l>Qui concutit caelum tonitrubus</l>
+<l>
+<pb n="1789D"/>Stratum habet foeni reliquias,</l>
+<l>Qui regibus largitur purpuras.</l>
+          </p>
+<p>
+            <l>Bestiarum infertur pabulo,</l>
+<l>Angelorum ipsa refectio.</l> 
+<l>
+<pb n="1790A"/>Instat inde grex animalium,</l>
+<l>Hinc angeli praebent obsequium</l>
+<l>In excelsis sit Deo gloria.</l>
+          </p>
+        </div2>
+<div2>
+          <head>XXXI IN III NOCTURNO ET AD VESPERAS.</head>
+<p>
+            <l>Quam beatum stratum hoc straminis</l>
+<l>Tantae latus quod pressit virginis,</l>
+<l>Quo parvulus nascens excipitur,</l>
+<l>Cujus palmo caelum concluditur!</l>
+          </p>
+<p>
+            <l>In sericis reginae ceterae</l>
+<l>Summo solent dolore parere.</l> 
+<l>Vilis strati beatus lectulus</l>
+<l>Omni fuerit dolore nescius.</l>
+          </p>
+<p>
+            <l>Regum natis in alimonia</l>
+<l>Sunt subacta nutricum ubera.</l> 
+<l>
+<pb n="1790B"/>Educatur lacte virgineo,</l>
+<l>Virgo clauso quem fudit utero.</l>
+          </p>
+<p>
+            <l>Nulli regum inter tot epulas</l>
+<l>Inter tantas et tot delicias,</l>
+<l>Concessum est ut lacte virginis</l>
+<l>Quis de suis alatur parvulis.</l>
+          </p>
+<p>
+            <l>Virgo pauper fortassis esurit,</l>
+<l>Quae parvulum hoc lacte reficit.</l> 
+<l>Stupent caeli, mirantur angeli,</l>
+<l>Obsequio lactantis seduli.</l> 
+<l>In excelsis sit Deo gloria.</l>
+          </p>
+        </div2>
+<div2>
+          <head>XXXII. AD LAUDES ET AD VESPERAS.</head>
+<p>
+            <l>Gaude, virgo virginum gloria,</l>
+<l>Matrum decus et mater, jubila,</l>
+<l>
+<pb n="1790C"/>Quae commune sanctorum omnium</l>
+<l>Meruisti conferre gaudium.</l>
+          </p>
+<p>
+            <l>Patriarchis sanctis ac regibus</l>
+<l>Te filiam promisit Dominus;</l>
+<l>Te figurant legis aenigmata,</l>
+<l>Prophetarum canunt oracula.</l>
+          </p>
+<p>
+            <l>Te requirunt vota fidelium,</l>
+<l>Ad te corda suspirant omnium,</l>
+<l>Tu spes nostra post Deum unica,</l>
+<l>Advocata nobis es posita.</l>
+          </p>
+<p>
+            <l>Ad judicis matrem confugiunt,</l>
+<l>Qui judicis iram effugiunt.</l> 
+<l>Quae supplicare pro eis cogitur</l>
+<l>Quae pro reis mater efficitur.</l>
+          </p>
+<p>
+            <l>O pia . . . . . . . etas! filius</l>
+<l>
+<pb n="1790D"/>Ad hoc gignit, ad hoc est genitus,</l>
+<l>Ut salventur servi per [gratiam]!</l> 
+<l>Quam exhibet haec dies maximam</l>
+<l>In excelsis sit Deo gloria.</l>
+          </p>
+<p>
+            <emph>
+              <pb n="1791A"/>IN EPIPHANIA DOMINI.</emph>
+</p>
+        </div2>
+<div2>
+          <head>XXXIII. IN I NOCTURNO ET AD VESPERAS.</head>
+<p>
+            <l>Nasciturum sive natum</l>
+<l rend="indent">Caeli regem et terrae</l>
+<l>Miris signis eo dignis</l>
+<l rend="indent">Praedicarunt utraque.</l>
+          </p>
+<p>
+            <l>Nam, Auguste, te florente,</l>
+<l rend="indent">Solem cinxit corona;</l>
+<l>Inundavit quod mandavit</l>
+<l rend="indent">Oleum de taberna.</l>
+          </p>
+<p>
+            <l>Veniente Redemptore,</l>
+<l rend="indent">Servis datur libertas,</l>
+<l>Servitutis jugum tollis,</l>
+<l rend="indent">Et quem nescis praesignas.</l>
+          </p>
+<p>
+            <l>Interdicis nec permittis</l>
+<l rend="indent">Te Dominum vocari,</l>
+<l>
+<pb n="1791B"/>Ut venturo possit Christo</l>
+<l rend="indent">Decus hoc reservari.</l>
+          </p>
+<p>
+            <l>Jani portas tenet clausas</l>
+<l rend="indent">Pax a Christo praemissa,</l>
+<l>Quae prophetae quondam voce</l>
+<l rend="indent">Mundo fuit promissa.</l>
+          </p>
+<p>
+            <l>Pax in terris, in excelsis</l>
+<l rend="indent">Sit gloria, sit summa</l>
+<l>Regi summo Patri, Verbo,</l>
+<l rend="indent">Spiritui per saecula.</l>
+          </p>
+<p>
+            <emph>AMEN.</emph>
+          </p>
+</div2>
+<div2>
+          <head>XXXIV. IN II NOCTURNO ET AD VESPERAS</head>
+<p>
+            <l>Angelorum stupent cantu</l>
+<l rend="indent">Admoniti pastores;</l>
+<l>Magos nova ducit stella:</l>
+<l rend="indent">
+<pb n="1791C"/>Metu languet Herodes.</l>
+          </p>
+<p>
+            <l>Dat mandata magis stulta,</l>
+<l rend="indent">Loquens eis in dolo</l>
+<l>Sed illusus fuit dolus</l>
+<l rend="indent">Fraudulento fraudato.</l>
+          </p>
+<p>
+            <l>Illi coeptam tenent viam,</l>
+<l rend="indent">Reperiunt quem quaerunt,</l>
+<l>Et oblatis tribus donis</l>
+<l rend="indent">Per haec ipsum describunt</l>
+          </p>
+<p>
+            <l>Ad Herodem ne redirent</l>
+<l rend="indent">Admonentur in somnis,</l>
+<l>Et divino documento</l>
+<l rend="indent">Sunt quid agant edocti.</l> 
+<l>Pax in terris.</l>
+          </p>
+        </div2>
+<div2>
+          <head>XXXV. IN III NOCTURNO ET AD VESPERAS.</head>
+<p>
+            <l>
+<pb n="1791D"/>Consecrandas intrat aquas,</l>
+<l rend="indent">Baptizatus a servo,</l>
+<l>Qui peccata tollit nostra,</l>
+<l rend="indent">Qui non eget baptismo</l>
+          </p>
+<p>
+            <l>Baptizato qui baptismo</l>
+<l rend="indent">Vere suo baptizat,</l>
+<l>Statim caeli sunt aperti</l>
+<l rend="indent">Quos peccatum claudebat.</l>
+          </p>
+<p>
+            <l>Revelatus est descensus</l>
+<l rend="indent">Spiritus in columba;</l>
+<l>
+<pb n="1792A"/>Baptizandis renascendis</l>
+<l rend="indent">Gratia demonstrata.</l>
+          </p>
+<p>
+            <l>Est audita vox paterna,</l>
+<l rend="indent">Filium protestata,</l>
+<l>Et renatos facit veros</l>
+<l rend="indent">Filios illa data;</l>
+          </p>
+<p>
+            <l>Quae vox blanda, mansueta</l>
+<l rend="indent">Deum monstrat placatum,</l>
+<l>Nec divinae quemquam aequa</l>
+<l rend="indent">Gratiae tenet tipum.</l> 
+<l>Pax in terris.</l>
+          </p>
+        </div2>
+<div2>
+          <head>XXXVI. AD LAUDES ET AD VESPERAS.</head>
+<p>
+            <l>Qui baptismo nobis suo</l>
+<l rend="indent">Aquas sanctificavit,</l>
+<l>Has in merum vertit vinum</l>
+<l rend="indent">
+<pb n="1792B"/>Et convivas reficit.</l>
+          </p>
+<p>
+            <l>Unde clara dies ista</l>
+<l rend="indent">Trino facto resplendet;</l>
+<l>Quia per tot mundo signa</l>
+<l rend="indent">Mundi salus apparet.</l>
+          </p>
+<p>
+            <l>Nec post tanta vel majora</l>
+<l rend="indent">Signa credit Judaeus,</l>
+<l>Quem ad unam statim stellam</l>
+<l rend="indent">Requisivit Chaldaeus.</l>
+          </p>
+<p>
+            <l>Elementa suum cuncta</l>
+<l rend="indent">Recognoscunt auctorem.</l> 
+<l>Te nec signa, nec lex ipsa</l>
+<l rend="indent">Movent, miser, ad fidem?</l>
+          </p>
+<p>
+            <l>Si nec signis, nec prophetis</l>
+<l rend="indent">Arbitraris credendum,</l>
+<l>Exul longa saltem poena</l>
+<l rend="indent">Tuum disce reatum.</l> 
+<l>
+<pb n="1792C"/>Pax in terris</l>
+          </p>
+<p>
+            <emph>IN PURIFICATIONE B. MARIAE VIRGINIS.</emph>
+</p>
+        </div2>
+<div2>
+          <head>XXXVII. IN I NOCTURNO ET AD VESPERAS.</head>
+<p>
+            <l>Adorna, Sion, thalamum,</l>
+<l>Quae praestolaris Dominum;</l>
+<l>Sponsum et sponsam suscipe</l>
+<l>Cum cereorum lumine.</l>
+          </p>
+<p>
+            <l>Prudentes illae virgines,</l>
+<l>Vestras aptate lampades,</l>
+<l>Et occurrentes Dominae,</l>
+<l>Surgant adolescentulae.</l>
+          </p>
+<p>
+            <l>Faces accendant famuli,</l>
+<l>Veroque mundi lumini</l>
+<l>
+<pb n="1792D"/>Domus dominis cum omnibus</l>
+<l>Occurrat luminaribus</l>
+          </p>
+<p>
+            <l>Beate senex, propera,</l>
+<l>Promissa comple gaudia</l>
+<l>Et revelandum gentibus</l>
+<l>Revela lumen omnibus.</l>
+          </p>
+<p>
+            <l>Devota Deo vidua,</l>
+<l>Ejusque templo dedita,</l>
+<l>Pari propheta gaudio,</l>
+<l>Et confitere Domino.</l>
+          </p>
+<p>
+            <l>
+<pb n="1793A"/>Deo patri cum Filio,</l>
+<l>Cum Spiritu paraclito,</l>
+<l>Ut est una substantia</l>
+<l>Sic et una sit gloria.</l>
+          </p>
+<p>
+            <emph>AMEN.</emph>
+          </p>
+</div2>
+<div2>
+          <head>XXXVIII. IN II NOCTURNO ET AD VESPERAS.</head>
+<p>
+            <l>Parentes Christum deferunt,</l>
+<l>In templo templum offerunt.</l> 
+<l>Legi parere voluit,</l>
+<l>Qui legi nichil debuit.</l>
+          </p>
+<p>
+            <l>Offer, Beata, parvulum</l>
+<l>Tuum et Patris unicum;</l>
+<l>Offer per quem offerimur,</l>
+<l>Pretium quo redimimur.</l>
+          </p>
+<p>
+            <l>Procede, virgo regia,</l>
+<l>Profer natum cum hostia,</l>
+<l>
+<pb n="1793B"/>Tollantur aves misticae,</l>
+<l>Tibi vel ipsi congruae.</l>
+          </p>
+<p>
+            <l>Monstret columba simplicem,</l>
+<l>Designet turtur virginem;</l>
+<l>Pauper quidem [est] hostia,</l>
+<l>Sed magna sunt misteria.</l>
+          </p>
+<p>
+            <l>Haec quidem erat pauperum,</l>
+<l>Cum esset agnus divitum,</l>
+<l>Sed agni veri latio</l>
+<l>Non eget agno mistico.</l>
+          </p>
+<p>
+            <l>Deo patri cum Filio,</l>
+<l>Cum Spiritu Paraclito.</l>
+          </p>
+        </div2>
+<div2>
+          <head>XXXIX. IN III NOCTURNO ET AD VESPERAS.</head>
+<p>
+            <l>Qui paupertatem admonet,</l>
+<l>
+<pb n="1793C"/>Hanc in se prius exhibet;</l>
+<l>Deus dives in omnibus,</l>
+<l>Ut nos ditet pauperrimus.</l>
+          </p>
+<p>
+            <l>Factis primum exhibuit,</l>
+<l>Quod verbis tandem docuit,</l>
+<l>A cunis mox incipiens,</l>
+<l>Et re vocem praeveniens.</l>
+          </p>
+<p>
+            <l>
+<pb n="1794A"/>Hic est ille funiculus,</l>
+<l>In manu viri lineus,</l>
+<l>Subtilis evangelicae</l>
+<l>Sermo legis in opere.</l>
+          </p>
+<p>
+            <l>Hic est mensurae calamus</l>
+<l>Quem gestat manu parvulus,</l>
+<l>Ut super montem positum</l>
+<l>Mensuret aedificium.</l>
+          </p>
+<p>
+            <l>Mensurae quippe calamus</l>
+<l>Liber est evangelicus,</l>
+<l>Quem manu fertur gerere</l>
+<l>Qui scriptum complet opere.</l>
+          </p>
+<p>
+            <l>Hoc super ipsum posita</l>
+<l>Mensuratur Ecclesia,</l>
+<l>Dum in hoc quisque percipit</l>
+<l>Quantum crescit ac deficit.</l> 
+<l>Deo patri.</l>
+          </p>
+        </div2>
+<div2>
+          <head>XL. AD LAUDES ET AD VESPERAS.</head>
+
+<pb n="1794B"/>
+<p>
+            <l>Omnis sexus et quaelibet</l>
+<l>Aetas plaudat et jubilet.</l> 
+<l>Monet omnes ad gaudium</l>
+<l>Qui venit salus omnium.</l>
+          </p>
+<p>
+            <l>Gaude, vir, gaude, femina,</l>
+<l>Communi laeti gloria.</l> 
+<l>Virum, quem Deus induit,</l>
+<l>Ignara viri peperit.</l>
+          </p>
+<p>
+            <l>Congaude, virgo, virgini!</l> 
+<l>Mater est haec Altissimi;</l>
+<l>Nupta nuptae congaudeat,</l>
+<l>Quae mox conceptum praedicat.</l>
+          </p>
+<p>
+            <l>Conclusus adhuc utero,</l>
+<l>Quo potens infans gaudio</l>
+<l>Vitam mundi quam senserat</l>
+<l>
+<pb n="1794B"/>Mundo statim adnuntiat!</l>
+          </p>
+<p>
+            <l>Hinc senex, inde vidua</l>
+<l>Laude Christum prophetica</l>
+<l>Confitentes dominicam</l>
+<l>Ostenderunt praesentiam.</l> 
+<l>Deo patri.</l>
+          </p>
+<p>
+            <emph>IN RESURRECTIONE DOMINI.</emph>
+</p>
+        </div2>
+<div2>
+          <head>XLI. IN I NOCTURNO ET AD VESPERAS.</head>
+<p>
+            <l>Christiani, plaudite,</l>
+<l>(Resurrexit Dominus!)</l>
+<l>Victo mortis principe</l>
+<l rend="indent">Christus imperat,</l>
+<l>Victori occurrite,</l>
+<l rend="indent">Qui nos liberat.</l>
+          </p>
+<p>
+            <l>Superato Zabulo,</l>
+<l>(Resurrexit Dominus!)</l>
+<l>Spoliato barathro,</l>
+<l rend="indent">Suos eruit,</l>
+<l>Stipatus angelico</l>
+<l rend="indent">Coetu rediit.</l>
+          </p>
+<p>
+            <l>Fraus in hamo fallitur,</l>
+<l>(Resurrexit Dominus!)</l>
+<l>Quae dum carne vescitur</l>
+<l rend="indent">Circumposita,</l>
+<l>Virtute transfigitur</l>
+<l rend="indent">Carni insita.</l>
+          </p>
+<p>
+            <l>
+<pb n="1793"/>Captivatis inferis,</l>
+<l>(Resurrexit Dominus!)</l>
+<l>Ditatisque superis,</l>
+<l rend="indent">Caelum jubilat,</l>
+<l>Hymnis, psalmis, canticis</l>
+<l rend="indent">Terra resonat.</l>
+          </p>
+<p>
+            <l>Deo patri gloria,</l>
+<l>(Resurrexit Dominus!)</l>
+<l>Salus et victoria,</l>
+<l rend="indent">Christo Domini;</l>
+<l>Par honor per secula</l>
+<l rend="indent">Sit Spiritui.</l>
+          </p>
+<p>
+            <emph>AMEN.</emph>
+</p>
+        </div2>
+<div2>
+          <head>XLII. IN II NOCTURNO ET AD VESPERAS.</head>
+<p>
+            <l>Da Mariae timpanum,</l>
+<l>(Resurrexit Dominus!)</l>
+<l>Hebraeas ad canticum</l>
+<l rend="indent">Cantans provocet,</l>
+<l>Holocausta carminum</l>
+<l rend="indent">Jacob immolet.</l>
+          </p>
+<p>
+            <l>
+<pb n="1794"/>Subvertens Aegyptios,</l>
+<l>(Resurrexit Dominus!)</l>
+<l>Rubri maris alveos</l>
+<l rend="indent">Deus replens hostibus,</l>
+<l>Quos involvit obrutos</l>
+<l rend="indent">Undis pelagus.</l>
+          </p>
+<p>
+            <l>Dicat tympanistria:</l>
+<l>Resurrexit Dominus!</l> 
+<l>Illa quidem altera.</l> 
+<l rend="indent">Re non nomine,</l>
+<l>Resurgentem merita</l>
+<l rend="indent">Prima cernere.</l>
+          </p>
+<p>
+            <l>Cantet carmen dulcius,</l>
+<l>(Resurrexit Dominus!)</l>
+<l>Reliquis fidelibus</l>
+<l rend="indent">Mixta feminis,</l>
+<l>Cum ipsa narrantibus</l>
+<l rend="indent">Hoc discipulis.</l>
+          </p>
+<p>
+            <l>Deo patri cum filio,</l>
+<l>Cum Spiritu paraclito.</l>
+          </p>
+        </div2>
+<div2>
+          <head>XLIII. IN III NOCTURNO ET AD VESPERAS.</head>
+
+<pb n="1795"/>
+<p>
+            <l>Golias prostratus est,</l>
+<l>(Resurrexit Dominus!</l> 
+<l>Ense jugulatus est,</l>
+<l rend="indent">Hostis proprio;</l>
+<l>Cum suis submersus est</l>
+<l rend="indent">Ille Pharao.</l>
+          </p>
+<p>
+            <l>Dicant Sion filiae:</l>
+<l>(Resurrexit Dominus!)</l>
+<l>Vero David obviae</l>
+<l rend="indent">Choros proferant,</l>
+<l>Victori victoriae</l>
+<l rend="indent">Laudes concinant.</l>
+          </p>
+<p>
+            <l>Sanson noster validus,</l>
+<l>(Resurrexit Dominus!)</l>
+<l>Circumseptus hostibus</l>
+<l rend="indent">Portas sustulit.</l> 
+<l>Frustratus alophilus</l>
+<l rend="indent">Stupens ingemit.</l>
+          </p>
+<p>
+            <l>Ut leonis catulus,</l>
+<l>Resurrexit Dominus!</l> 
+<l>Quem rugitus patrius</l>
+<l rend="indent">Die tertia</l>
+<l>Suscitat vivificus,</l>
+<l rend="indent">Teste phisica.</l> 
+<l>Deo patri.</l>
+          </p>
+        </div2>
+<div2>
+          <head>XLIV. AD LAUDES ET AD VESPERAS</head>
+<p>
+            <l>Veris grato tempore,</l>
+<l>Resurrexit Dominus.</l> 
+<l>Mundus reviviscere</l>
+<l rend="indent">Cum jam incipit,</l>
+<l>Auctorem resurgere</l>
+<l rend="indent">Mundi decuit.</l>
+          </p>
+<p>
+            <l>Cunctis exultantibus,</l>
+<l>Resurrexit Dominus;</l>
+<l>Herbis renascentibus,</l>
+<l rend="indent">Frondent arbores,</l>
+<l>Odores et floribus</l>
+<l rend="indent">Dant multiplices.</l>
+          </p>
+<p>
+            <l>Transacta jam hieme,</l>
+<l>Resurrexit Dominus</l>
+<l>In illa perpetuae</l>
+<l rend="indent">Vitae gaudia,</l>
+<l>Nullius molestiae</l>
+<l rend="indent">Quae sunt conscia.</l>
+          </p>
+<p>
+            <l>
+<pb n="1795"/>[Ut] restauret omnia,</l>
+<l>Resurrexit Dominus.</l> 
+<l>Tanquam ista gaudia</l>
+<l rend="indent">Mundus senserit,</l>
+<l>Cum carne dominica</l>
+<l rend="indent">Jam refloruit.</l> 
+<l>Deo patri.</l>
+          </p>
+<p>
+            <emph>IN ASCENSIONE DOMINI</emph>
+          </p>
+</div2>
+<div2>
+          <head>XLV. IN I NOCTURNO ET AD VESPERAS.</head>
+<p>
+            <l rend="indent">In montibus hic saliens,</l>
+<l rend="indent">Venit colles transiliens,</l>
+<l>Sponsam vocat de montis vertice:</l>
+<l>Surge, soror, et me jam sequere.</l>
+          </p>
+<p>
+            <l rend="indent">Ad paternum palatium,</l>
+<l rend="indent">Ad patris scandens solium,</l>
+<l>Sponsae clamat: Dilecta, propera;</l>
+<l>Sede mecum in Patris dextera.</l>
+          </p>
+<p>
+            <l rend="indent">Omnis turba te civium,</l>
+<l rend="indent">Te regnum manet patrium.</l> 
+<l>Tuae tota cum Patre curia</l>
+<l>Praesentiae requirit gaudia.</l>
+          </p>
+<p>
+            <l rend="indent">Quae regis sponsae congruant,</l>
+<l rend="indent">Quae reginae conveniant,</l>
+<l>Hic intextas ex auro ciclades</l>
+<l>Cum purpuris gemmatis indues.</l>
+          </p>
+<p>
+            <l rend="indent">Sit Christo summo gloria,</l>
+<l rend="indent">Qui scandens super sidera,</l>
+<l>Cum Spiritu, cum patre, supera</l>
+<l>Deus unus regit et infera.</l>
+          </p>
+<p>
+            <emph>AMEN.</emph>
+</p>
+        </div2>
+<div2>
+          <head>XLVI. IN II NOCTURNO ET AD VESPERAS.</head>
+<p>
+            <l rend="indent">Quibusdam quasi saltibus</l>
+<l rend="indent">Superni patris filius,</l>
+<l>Ad terrena venit a superis,</l>
+<l>Spoliatis nunc redit Tartaris.</l>
+          </p>
+<p>
+            <l rend="indent">A sinu venit patrio,</l>
+<l rend="indent">Matris susceptus utero;</l>
+<l>In sepulchro de cruce positus</l>
+<l>Resurrexit per quem resurgimus.</l>
+          </p>
+<p>
+            <l rend="indent">Ascendentem ad aethera,</l>
+<l rend="indent">Nubes excepit lucida;</l>
+<l>
+<pb n="1796"/>Ferebatur erectis manibus,</l>
+<l>Benedicens suis astantibus.</l>
+          </p>
+<p>
+            <l rend="indent">Ascendentem cernentibus</l>
+<l rend="indent">Ac super hoc mirantibus,</l>
+<l>Astiterunt in albis angeli,</l>
+<l>Tam facie quam veste nitidi.</l>
+          </p>
+<p>
+            <l rend="indent">Quid, inquiunt, attoniti,</l>
+<l rend="indent">Sic caelum intuemini?</l> 
+<l>Quem euntem in caelum cernitis,</l>
+<l>Sic veniet in forma judicis.</l> 
+<l>Sit summo.</l>
+          </p>
+        </div2>
+<div2>
+          <head>XLVII. IN III NOCTURNO ET AD VESPERAS.</head>
+<p>
+            <l rend="indent">In terris adhuc positam,</l>
+<l rend="indent">Sponsam Christus Ecclesiam</l>
+<l>Ad se sursum vocat cottidie,</l>
+<l>Et hortatur mente conscendere.</l>
+          </p>
+<p>
+            <l rend="indent"> Dicat haec: Post te trahe me,</l>
+<l rend="indent">Nitenti dexteram porrige;</l>
+<l>Super pennas ventorum evolas;</l>
+<l>Quis sequetur nisi pennas conferas?</l>
+          </p>
+<p>
+            <l rend="indent">Columbae pennas postulet,</l>
+<l rend="indent">Ut ad quietem properet.</l> 
+<l>Alas petat potentis aquilae,</l>
+<l>Quibus alta possit conscendere.</l>
+          </p>
+<p>
+            <l rend="indent">Dabit cum alis oculos,</l>
+<l rend="indent">Ut veri solis radios</l>
+<l>Irreflexis possit obtutibus</l>
+<l>Intueri, quo nil felicius.</l>
+          </p>
+<p>
+            <l rend="indent">Pennatis animantibus</l>
+<l rend="indent">Ille locus aethereus</l>
+<l>Pro meritis virtutum congruit</l>
+<l>Quibus alas has Deus dederit.</l> 
+<l>Sit Christo summo.</l>
+          </p>
+<p>
+            <emph>IN FESTO INVENTIONIS SANCTAE
+CRUCIS.</emph>
+</p>
+        </div2>
+<div2>
+          <head>XLVIII. IN I VEL II NOCTURNO ET AD VESPERAS .</head>
+<p>
+            <l>Salve, caelestis</l>
+<l>Vexillum regis;</l>
+<l>Salve, crux sancta;</l>
+<l>
+<pb n="1797"/>Qua, spoliato</l>
+<l>Praedone diro,</l>
+<l>Praeda reducta.</l>
+          </p>
+<p>
+            <l>Averni portae</l>
+<l>Jacent contritae,</l>
+<l>Claustra confracta;</l>
+          </p>
+<p>
+            <l>Tau beatum,</l>
+<l>Quo, poenitentum</l>
+<l>Fronte signata,</l>
+          </p>
+<p>
+            <l>Interfectoris</l>
+<l>Ira crudelis</l>
+<l>Est religata.</l>
+          </p>
+<p>
+            <l>Vide latronum</l>
+<l>Quondam tormentum</l>
+<l>Eras pro poena,</l>
+          </p>
+<p>
+            <l>Nunc gloriosum</l>
+<l>Frontibus regum</l>
+<l>Signum impressa.</l>
+          </p>
+<p>
+            <l>Tu lignum vitae,</l>
+<l>In qua rex ipse</l>
+<l>Conscendit palma,</l>
+          </p>
+<p>
+            <l>Ut fructu tui</l>
+<l>Letalis pomi</l>
+<l>Restauret dampna.</l>
+          </p>
+<p>
+            <l>Felici nautae,</l>
+<l>Qui quasi nave</l>
+<l>Fruitur vita,</l>
+          </p>
+<p>
+            <l>Per mare magnum</l>
+<l>Hoc navigandum</l>
+<l>Est ad superna.</l> 
+<l>Personis trino.</l>
+          </p>
+        </div2>
+<div2>
+          <head>XLIX. IN III NOCTURNO ET AD VESPERAS.</head>
+<p>
+            <l>Serpens erectus</l>
+<l>Serpentum morsus</l>
+<l>Conspectu sanat.</l>
+          </p>
+<p>
+            <l>Antiqui virus</l>
+<l>Serpentis Christus</l>
+<l>Suspensus curat.</l>
+          </p>
+<p>
+            <l>Sophia patris</l>
+<l>Medelam cunctis</l>
+<l>Ex se ministrat</l>
+          </p>
+<p>
+            <l>Prophetae virga</l>
+<l>Silex bis icta</l>
+<l>Aqua redundat.</l>
+          </p>
+<p>
+            <l>Lignis duobus</l>
+<l>Christus appensus</l>
+<l>De se nos potat.</l>
+          </p>
+<p>
+            <l>Bibit Judaeus,</l>
+<l>Sed Christianus</l>
+<l>Refectus extat.</l> 
+<l>Personis.</l>
+          </p>
+        </div2>
+<div2>
+          <head>L. AD LAUDES ET AD VESPERAS.</head>
+
+<pb n="1797"/>
+<p>
+            <l>Lignum amaras</l>
+<l>Indulcat aquas</l>
+<l>Eis immissum.</l>
+          </p>
+<p>
+            <l>Omnes agones</l>
+<l>Sunt sanctis dulces</l>
+<l>Per crucifixum.</l>
+          </p>
+<p>
+            <l>Salix praeclarus</l>
+<l>Mortis est potus</l>
+<l>Ipsis per ipsum.</l>
+          </p>
+<p>
+            <l>Quaeque tormenta</l>
+<l>Sunt eis grata</l>
+<l>Per hoc exemplum.</l>
+          </p>
+<p>
+            <l>Ut dolor meus</l>
+<l>Dolor est nullus;</l>
+<l>Attendunt scriptum.</l>
+          </p>
+<p>
+            <l>Quippe qui cuncta</l>
+<l>Portat peccata,</l>
+<l>Nescit peccatum.</l>
+          </p>
+<p>
+            <l>Passo pro cunctis</l>
+<l>Est universis</l>
+<l>Compatiendum.</l> 
+<l>Personis trino.</l>
+          </p>
+<p>
+            <emph>IN FESTO ASCENSIONIS DOMINI
+.</emph>
+</p>
+        </div2>
+<div2>
+          <head>LI. AD LAUDES ET VESPERAS</head>
+<p>
+            <l rend="indent">Cum in altum Deus ascenderet,</l>
+<l rend="indent">Et una secum traheret</l>
+<l>Triumphantis majestas Domini,</l>
+<l>Circumstabant victorem eruti.</l>
+          </p>
+<p>
+            <l rend="indent">Superna regis civitas</l>
+<l rend="indent">Pompas educit obvias,</l>
+<l>Chere, cantant victori angeli</l>
+<l>Et hosanna salvati populi.</l>
+          </p>
+<p>
+            <l rend="indent">Illis tanquam quaerentibus</l>
+<l rend="indent">Et super hoc mirantibus</l>
+<l>Hii respondent, et alternantibus</l>
+<l>Ita cantum mulcent sermonibus:</l>
+          </p>
+<p>
+            <l rend="indent">Quis est iste rex gloriae?</l> 
+<l rend="indent">Quod hoc decus victoriae?</l> 
+<l>Quis est iste de Edon veniens,</l>
+<l>Purpureo vestitu renitens?</l>
+          </p>
+<p>
+            <l rend="indent">Fortis et potens Dominus,</l>
+<l rend="indent">Triumphans victis hostibus,</l>
+<l>Manu forti potens in praelio</l>
+<l>Victor redit subacto Zabulo.</l> 
+<l>Sit Christo summo.</l>
+          </p>
+<p>
+            <emph>IN FESTO PENTECOSTES.</emph>
+</p>
+        </div2>
+<div2>
+          <head>LII IN I NORTURNO ET AD VESPERAS.</head>
+<p>
+            <l rend="indent">Adventu sancti Spiritus,</l>
+<l rend="indent">
+<pb n="1798"/>Nostri cordis altaria</l>
+<l rend="indent">Ornans Deus virtutibus,</l>
+<l rend="indent">Tu tibi templa dedica</l>
+<l>Illa septemformi, quam habet, gratia,</l>
+<l rend="indent">Contra septem illa daemonia;</l>
+<l rend="indent">Cujus dona bona sunt omnia.</l>
+          </p>
+<p>
+            <l rend="indent(1)">Per timorem nos Domini</l>
+<l rend="indent(1)">Primum a malo liberat,</l>
+<l rend="indent(1)">Ut pauper hujus seculi,</l>
+<l rend="indent(1)">Caelum dives introeat.</l> 
+<l>Tu hanc da nobis, Domine gratiam,</l>
+<l rend="indent">Poenam reis ne reddas debitam,</l>
+<l rend="indent">Sed nomini tuo da gloriam.</l>
+          </p>
+<p>
+            <l rend="indent">Da pietatis viscera,</l>
+<l rend="indent">Ne superet temptatio;</l>
+<l rend="indent">Mites facit haec gratia</l>
+<l rend="indent">Quorum terra possessio.</l> 
+<l>Et hanc da nobis, Domine, etc.</l>
+          </p>
+<p>
+            <l rend="indent">Apponis et scientiam,</l>
+<l rend="indent">Per quam flenda cognoscimus;</l>
+<l rend="indent">Consolaris per veniam</l>
+<l rend="indent">Cum hanc primo fecerimus.</l> 
+<l>Et hanc, etc.</l>
+          </p>
+<p>
+            <l rend="indent">Fortitudine roboras</l>
+<l rend="indent">Esuriem justiciae.</l> 
+<l rend="indent">Veri panis saturitas</l>
+<l rend="indent">Viaticum est animae.</l> 
+<l>Et hanc, etc.</l>
+          </p>
+<p>
+            <l rend="indent">Summum illud consilium</l>
+<l rend="indent">Das de misericordia,</l>
+<l rend="indent">Ut idem reddas praemium;</l>
+<l rend="indent">Vis hanc, non sacrificia.</l> 
+<l>Et hanc da, etc.</l>
+          </p>
+<p>
+            <l rend="indent">Intellectus es spiritus,</l>
+<l rend="indent">Quo videtur divinitas</l>
+<l rend="indent">Mundi cordis luminibus,</l>
+<l rend="indent">Haec est regni sublimitas.</l> 
+<l>Et hanc da, etc.</l>
+          </p>
+<p>
+            <l rend="indent">Das tandem sapientiam</l>
+<l rend="indent">Per quam fiant pacifici,</l>
+<l rend="indent">Nomen patris sanctificans,</l>
+<l rend="indent">In quo sint Dei filii.</l> 
+<l>Et hanc da, Domine, etc.</l>
+          </p>
+<p>
+            <l rend="indent">Populorum precibus,</l>
+<l rend="indent">Quos hac in die consecras,</l>
+<l rend="indent">Isdem nos charismatibus</l>
+<l rend="indent">Confirma quos regeneras.</l> 
+<l>Illa septiformi, et cetera.</l>
+          </p>
+        </div2>
+<div2>
+          <head>LIII IN II NOCTURNO ET AD VESPERAS.</head>
+<p>
+            <l rend="indent(1)">Remissionis numerum</l>
+<l rend="indent(1)">Lux signat quinquagessima,</l>
+<l rend="indent(1)">Quo jubileus omnium</l>
+<l rend="indent(1)">Annus relaxat debita.</l> 
+<l>Summa summo regi Deo sit gloria,</l>
+<l rend="indent">Cujus cuncta subsistunt gratia,</l>
+<l rend="indent">Ex quo, per quem, in quo sunt omnia.</l>
+          </p>
+<p>
+            <l rend="indent">
+<pb n="1799"/>Sub hoc dierum numero</l>
+<l rend="indent">Remissionis Spiritus,</l>
+<l rend="indent">A summi Patris solio</l>
+<l rend="indent">Venit, quem misit, Filius.</l> 
+<l>Summa summo, etc.</l>
+          </p>
+<p>
+            <l rend="indent">Divinum quippe Spiritum</l>
+<l rend="indent">Amorem ejus dicimus,</l>
+<l rend="indent">Quo reis hunc propitium,</l>
+<l rend="indent">Quo mittem esse novimus.</l> 
+<l>Summa, etc.</l>
+          </p>
+<p>
+            <l rend="indent">Cujus amoris hodie</l>
+<l rend="indent">Flamma mundus accenditur,</l>
+<l rend="indent">Quem venit Christus mittere</l>
+<l rend="indent">In terram, ignis mittitur.</l> 
+<l>Summa, etc.</l>
+          </p>
+<p>
+            <l rend="indent">In igneis hunc hodie</l>
+<l rend="indent">Linguis super apostolos</l>
+<l rend="indent">Demonstrans legis igneae</l>
+<l rend="indent">Praesignavit hos nuntios.</l> 
+<l>Summa, etc.</l>
+          </p>
+<p>
+            <l rend="indent">Lex vetus tanquam frigida</l>
+<l rend="indent">Servos metu cohercuit,</l>
+<l rend="indent">In Christo mater gratia</l>
+<l rend="indent">Filios Deo genuit.</l> 
+<l>Summa summo regi Deo, etc.</l>
+          </p>
+        </div2>
+<div2>
+          <head>LIV. IN III NOCTURNO ET AD VESPERAS.</head>
+<p>
+            <l rend="indent">Tradente legem Domino,</l>
+<l rend="indent">Mens tremens metum attulit;</l>
+<l rend="indent">Spiritus in coenaculo</l>
+<l rend="indent">Susceptus illum abstulit.</l> 
+<l>Summa, etc.</l>
+          </p>
+<p>
+            <l rend="indent">Micabant illic fulgura,</l>
+<l rend="indent">Mons caligabat fumigans;</l>
+<l rend="indent">Hic est flamma multifida</l>
+<l rend="indent">Non urens, sed illuminans</l>
+<l>Summa, etc.</l>
+          </p>
+<p>
+            <l rend="indent">Horrendae sonum buccinae</l>
+<l rend="indent">Pavebat illic populus;</l>
+<l rend="indent">Verbum intelligentiae</l>
+<l rend="indent">Sonus hic fuit Spiritus.</l> 
+<l>Summa, etc.</l>
+          </p>
+<p>
+            <l rend="indent">Fumus illic caliginem</l>
+<l rend="indent">Obscurae signat litterae;</l>
+<l rend="indent">Splendentis ignis speciem</l>
+<l rend="indent">Clarae signum hic accipe.</l> 
+<l>Summa, etc.</l>
+          </p>
+<p>
+            <l rend="indent">Terroris ac caliginis</l>
+<l rend="indent">Illic plena sunt omnia,</l>
+<l rend="indent">Curat hic ex contrariis</l>
+<l rend="indent">Paraclitus contraria.</l> 
+<l>Summa, etc.</l>
+          </p>
+<p>
+            <l rend="indent">Omnes aufert molestias</l>
+<l rend="indent">Divina consolatio:</l>
+<l rend="indent">
+<pb n="1799"/>Cordis exarat tabulas</l>
+<l rend="indent">Ut reparetur ratio.</l> 
+<l>Summa summo, etc.</l>
+          </p>
+        </div2>
+<div2>
+          <head>LV. AD LAUDES ET AD VESPERAS</head>
+<p>
+            <l rend="indent">Apostolorum pectora</l>
+<l rend="indent">Divinus replens spiritus,</l>
+<l rend="indent">Corda ditat sententia,</l>
+<l rend="indent">Linguas loquelis omnibus.</l> 
+<l>Summa, etc.</l>
+          </p>
+<p>
+            <l rend="indent">Ut superbos disperserat</l>
+<l rend="indent">Linguae quondam divisio,</l>
+<l rend="indent">Sic humiles nunc aggregat</l>
+<l rend="indent">Diversarum collectio.</l> 
+<l>Summa, etc.</l>
+          </p>
+<p>
+            <l rend="indent">Laudari linguis omnibus</l>
+<l rend="indent">Et praedicari debuit</l>
+<l rend="indent">In cunctis mundi partibus,</l>
+<l rend="indent">Qui has, qui cuncta condidit.</l> 
+<l>Summa, etc.</l>
+          </p>
+<p>
+            <l rend="indent">Johelis testimonium</l>
+<l rend="indent">Completum esse novimus,</l>
+<l rend="indent">Petrus calumniantibus</l>
+<l rend="indent">Quod opponit latrantibus.</l> 
+<l>Summa, etc.</l>
+          </p>
+<p>
+            <l rend="indent">Divinorum completio</l>
+<l rend="indent">Festorum haec festivitas;</l>
+<l rend="indent">Divini consummatio</l>
+<l rend="indent">Promissi sit haec largitas</l>
+          </p>
+<p>
+            <l rend="indent">Qui verum omne doceat</l>
+<l>Promissus hic est qui cuncta suggerat</l>
+<l rend="indent">Quae suis dixit filius.</l> 
+<l>Summa, etc.</l>
+          </p>
+<p>
+            <emph>IN FESTO DEDICATIONIS ECCLESIAE.</emph>
+          </p>
+</div2>
+<div2>
+          <head>LVI. IN I NOCTURNO ET AD VESPERAS.</head>
+<p>
+            <l>Sacra Yerosolimis</l>
+<l>Facta sunt encaenia,</l>
+<l>Quum lux esset celebris</l>
+<l>Domini praesentia.</l>
+          </p>
+<p>
+            <l>Ipse nostris hodie</l>
+<l>Festis adsit, quaesumus,</l>
+<l>Praesentis basilicae</l>
+<l>Basileon proprius.</l>
+          </p>
+<p>
+            <l>Nostri templum pectoris</l>
+<l>Ipse sibi consecret,</l>
+<l>Et signis extrinsecis</l>
+<l>Res internas aggreget</l>
+          </p>
+<p>
+            <l>Quae fiunt exterius</l>
+<l>Intus ipse compleat</l>
+<l>Mundi penetralibus</l>
+<l>Qui cordis inhabitat.</l>
+          </p>
+<p>
+            <l>
+<pb n="1800"/>Deo Patri gloria,</l>
+<l>Par sit honor Filio,</l>
+<l>Compar sit Spiritui</l>
+<l>Gratiarum actio.</l>
+          </p>
+<p>
+            <emph>AMEN.</emph>
+</p>
+        </div2>
+<div2>
+          <head>LVII. IN II NOCTURNO ET AD VESPERAS.</head>
+<p>
+            <l>Spiritale signum est</l>
+<l>Templum hoc visibile,</l>
+<l>Et in illo totum est</l>
+<l>Quod in hoc fit mistice.</l>
+          </p>
+<p>
+            <l>Aqua benedicitur,</l>
+<l>Salis fit comixtio,</l>
+<l>Templum his conspergitur</l>
+<l>Circum vectis tertio.</l>
+          </p>
+<p>
+            <l>Accenduntur interim</l>
+<l>Intus luminaria,</l>
+<l>Numero duodecim</l>
+<l>In giro disposita.</l>
+          </p>
+<p>
+            <l>Aspergendo circuit</l>
+<l>Templum ter episcopus.</l> 
+<l>Portae frontem percutit</l>
+<l>Virga ter superius.</l>
+          </p>
+<p>
+            <l>Aperiri praecipit,</l>
+<l>Ut rex intret gloriae,</l>
+<l>Quod quum ter expleverit,</l>
+<l>Patefiunt januae.</l>
+          </p>
+<p>
+            <l>Ingressus basilicam</l>
+<l>Preces offert Domino,</l>
+<l>Pro se primum hostiam</l>
+<l>Deinde pro populo.</l>
+          </p>
+<p>
+            <l>Alphabeti duplicis</l>
+<l>Dum figuras imprimit</l>
+<l>Cancellatis lineis</l>
+<l>Crucis signum exprimit.</l> 
+<l>Quae fiunt exterius, etc.</l> 
+<l>Deo Patri gloria.</l>
+          </p>
+        </div2>
+<div2>
+          <head>LVIII. IN III NOCTURNO ET AD VESPERAS.</head>
+<p>
+            <l>Ad altare pontifex</l>
+<l>Sacrandum se praeparat,</l>
+<l>Aquae salem, cinerem,</l>
+<l>Atque humum sociat.</l>
+          </p>
+<p>
+            <l>Bis intincto digito</l>
+<l>Per altaris cornua</l>
+<l>Signum crucis imprimit</l>
+<l>Consecrantis dextera.</l>
+          </p>
+<p>
+            <l>De ysopo deinde</l>
+<l>Tenens aspersorium</l>
+<l>In altare septies</l>
+<l>Aspergit circumdatum.</l>
+          </p>
+<p>
+            <l>
+<pb n="1801"/>Rigatis ter deinceps</l>
+<l>Intus parietibus,</l>
+<l>Orat ut exaudiat</l>
+<l>Ibi quosque Dominus.</l>
+          </p>
+<p>
+            <l>Ad altare praesul, his</l>
+<l>Peractis, convertitur;</l>
+<l>Psalmus cum antiphona</l>
+<l>Praeeunte dicitur.</l>
+          </p>
+<p>
+            <l>Ad altaris funditur</l>
+<l>Basim aquae reliquum;</l>
+<l>Quo extergi debeat,</l>
+<l>Mundum adest linteum.</l>
+          </p>
+<p>
+            <l>Thus antistes adolet</l>
+<l>Super ipsum Domino;</l>
+<l>Tam ipsum quam anguli</l>
+<l>Consignantur oleo.</l>
+          </p>
+<p>
+            <l>Unctione chrismatis</l>
+<l>Altare perfunditur,</l>
+<l>Et simul antiphona</l>
+<l>Decantanda sumitur.</l>
+          </p>
+<p>
+            <l>Cruces hinc duodecim</l>
+<l>Chrismantur parietum,</l>
+<l>Altare contegitur,</l>
+<l>Et fit sacrificium.</l> 
+<l>Quae fiunt exterius, et cetera.</l> 
+<l>Deo patri gloria.</l>
+          </p>
+        </div2>
+<div2>
+          <head>LIX. AD LAUDES ET AD VESPERAS.</head>
+<p>
+            <l>Ecce domus Domini,</l>
+<l>En fidelis populus,</l>
+<l>Psalmis, hymnis, canticis</l>
+<l>Vacans spiritalibus.</l>
+          </p>
+<p>
+            <l>Christus cujus domus est,</l>
+<l>Ipsam sibi protegat,</l>
+<l>Et ovile proprii</l>
+<l>Gregis pastor muniat.</l>
+          </p>
+<p>
+            <l>Manum spiritalium</l>
+<l>Tutelam adhibeat.</l> 
+<l>Lupos invisibiles</l>
+<l>Super illos arceat.</l>
+          </p>
+<p>
+            <l>Angelorum praesidens</l>
+<l>Semper hic custodia</l>
+<l>Ad fidelis populi</l>
+<l>Vigilat praesidia.</l>
+          </p>
+<p>
+            <l>Ad superbum Zabulon</l>
+<l>Conterendum Michael,</l>
+<l>Ad medendum sauciis</l>
+<l>Dirigatur Raphael.</l>
+          </p>
+<p>
+            <l>Corda titubantium</l>
+<l>Grabriel corroboret,</l>
+<l>Et perseverantia</l>
+<l>Stantes idem adjuvet.</l>
+          </p>
+<p>
+            <l>
+<pb n="1802"/>Nunquam, cum sit regis hoc</l>
+<l>Caelestis palatium,</l>
+<l>Ministris caelestibus</l>
+<l>Decet esse vacuum.</l>
+          </p>
+<p>
+            <l>Horum ministerio</l>
+<l>Disponantur omnia,</l>
+<l>Qui norunt quae Domino</l>
+<l>Sint vel non sint placita.</l>
+          </p>
+<p>
+            <l>Christi vota populi</l>
+<l>Ipsi preces offerant,</l>
+<l>Et quid ipse voveat,</l>
+<l>Quid precetur doceant.</l>
+          </p>
+<p>
+            <l>Nichil cassis precibus,</l>
+<l>Nichil votis irritis</l>
+<l>Hic fideles postulent</l>
+<l>Vel sibi vel aliis.</l>
+          </p>
+<p>
+            <l>Quisquis hic fidelium</l>
+<l>Preces Deo fuderit,</l>
+<l>Impetrasse gaudeat</l>
+<l>Se, quidquid petierit.</l>
+          </p>
+<p>
+            <l>Hiezita nullus hic,</l>
+<l>Nullus simoniacus,</l>
+<l>Corrumpat hereticis</l>
+<l>Gregem Christi pestibus.</l>
+          </p>
+<p>
+            <l>Quos a domo propria</l>
+<l>Per semet expulerit,</l>
+<l>Iram ejus sentiat</l>
+<l>Quisquis hos reduxerit.</l>
+          </p>
+</div2>
+      </div1>
+
+
+<div1>
+        <head>LIBELLUS TERTIUS HYMNI FESTIVITATUM SANCTORUM.</head>
+        <pb n="1801"/>
+        <head>PRAEFATIO. DE RATIONE PRAECEDENTIS LIBELLI.</head>
+<p>Superioribus duobus libellis cottidianos feriarum hymnos et sollemnitatum divinarum proprios digessimus.
+Nunc vero superest ad caelestis gloriam regis et communem fidelium exortationem ipsam quoque
+superni curiam palatii debitis himnorum, prout possumus, efferre praeconiis. In quo quidem opere ipsi
+me praecipue adjuvent meritis quorum gloriosae memoriae qualiumcunque laudum munuscula cupio
+persolvere, juxta quod scriptum est:  « Memoria justi cum laude, »  et iterum:  « Laudemus viros
+gloriosos, etc.. » </p>
+<p>
+          <pb n="1803"/>Vos quoque obsecro, sorores karissimae Christoque dicatae, quarum maxime precibus hoc opus
+aggressus sum, vestrarum adjungite devotionem orationum, illius memores beatissimi legislatoris qui
+plus orando quam populus potuit dimicando. Et ut caritatem vestram in orationum copia largam
+inveniam, pensate diligenter quam prodigam vestra petitio nostram habeat facultatem. Dum enim
+divinae gratiae laudes pro nostri ingenioli prosequi studeremus, quod de ornatu deest eloquentiae,
+recompensavimus hymnorum multitudine, singulis videlicet singularum sollemnitatum nocturnis proprios
+componentes hymnos, quum unus solummodo hucusque hymnus in festis quoque sicut in feriis ad
+nocturnos praecineretur.</p>
+<p>Quattuor itaque hymnos singulis festivitatibus ea ratione decrevimus, ut in unoquoque trium nocturnorum
+proprius decantetur hymnus, et laudibus insuper matutinis non desit suus. Ex quibus rursus
+quattuor instituimus, ut duo in vigilia pro uno conjungantur hymno et duo reliqui similiter ad vesperas
+ipso die sollemni recitentur, aut ita bini et bini in singulis vesperis dividantur, ut cum duobus prioribus
+psalmis unus, et cum duobus reliquis alius decantetur. De cruce autem memini, quinque conscripti
+sunt hymni quorum primus singulis praeponatur horis, invitans diaconem crucem de altari tollere et in
+medio chori afferre atque ibidem eam quasi adorandam ac salutandam statuere, ut in ejus quoque praesentia
+tota per singulas horas peragatur sollemnitas.</p>
+<p>
+          <emph>IN FESTIS B. MARIAE.</emph>
+
+</p>
+      </div1>
+
+<div1>
+        <head>LX. AD MATUTINUM ET VESPERAS.</head>
+<p>
+          <l>Deus Dei verbum,</l>
+<l>Patri coaeternum,</l>
+<l>Mens ex Deo nata</l>
+<l>Non creata.</l>
+        </p>
+<p>
+          <l>Per quem factus mundus,</l>
+<l>Per quem reparatus,</l>
+<l>Votis supplicantum</l>
+<l>Intende servorum.</l>
+        </p>
+<p>
+          <l>Judex noster Christe,</l>
+<l>Nostri miserere,</l>
+<l>Ignosce nunc bonus,</l>
+<l>Ne condempnes justus.</l>
+        </p>
+<p>
+          <l>Esto nobis natus,</l>
+<l>Esto nobis passus,</l>
+<l>Qui das spem salutis</l>
+<l>In utroque nobis.</l>
+        </p>
+<p>
+          <l>Ne sit nasci vanum,</l>
+<l>Ne sit pati cassum,</l>
+<l>Nec insultet hostis</l>
+<l>Nobis in te fisis.</l>
+        </p>
+<p>
+          <l>
+<pb n="1803"/>Mater pietatis,</l>
+<l>Adsis pia nobis,</l>
+<l>Nec spe sua fraudes</l>
+<l>De te praesumentes.</l>
+        </p>
+<p>
+          <l>Per te Dei factus</l>
+<l>Ad nos est descensus,</l>
+<l>Per te conscendendum</l>
+<l>Nobis est ad ipsum.</l>
+        </p>
+<p>
+          <l>Per te reducamur,</l>
+<l>Qui te profitemur,</l>
+<l>Ejus ad nos portam</l>
+<l>Et ad eum nostram.</l>
+        </p>
+<p>
+          <l>Cui sit et trino</l>
+<l>Perpes honor Deo,</l>
+<l>Ex quo, per quem cuncta,</l>
+<l>In quo sunt creata.</l>
+        </p>
+<p>
+          <emph>AMEN.</emph>
+
+</p>
+      </div1>
+
+<div1>
+        <head>LXI. AD LAUDES ET AD VESPERAS.</head>
+<p>
+          <l>Mater Salvatoris</l>
+<l>Vide quid dicaris,</l>
+<l>Pensa singularem</l>
+<l>Nominis honorem.</l>
+        </p>
+<p>
+          <l>
+<pb n="1804"/>Comple dictum facto,</l>
+<l>Sed labore nullo,</l>
+<l>Quamvis una prece</l>
+<l>Reos absolvente.</l>
+        </p>
+<p>
+          <l>Aure quippe matris</l>
+<l>Quidquid postulabis,</l>
+<l>Apud tam benignum</l>
+<l>Impetrabis natum.</l>
+        </p>
+<p>
+          <l>Sanctam matrem justus</l>
+<l>Non offendet natus,</l>
+<l>Nec ferent repulsam</l>
+<l>Tuae preces ullam.</l>
+        </p>
+<p>
+          <l>Virtus sanctitatis</l>
+<l>Et potestas matris</l>
+<l>Quantumcunque magnum</l>
+<l>Obtinebunt donum.</l>
+        </p>
+<p>
+          <l>Preces subplicantis</l>
+<l>Non contempnet matris,</l>
+<l>Qui parere patri</l>
+<l>Jubet sive matri.</l> 
+<l>Cui sit.</l>
+        </p>
+<p>
+          <emph>
+            <pb n="1803"/>COMMUNE APOSTOLORUM.</emph>
+</p>
+</div1>
+
+<div1>
+        <head>LXII. IN I NOCTURNO ET AD VESPERAS.</head>
+<p>
+          <l>Apostolici culmen ordinis</l>
+<l>Novis recreat mundum gaudiis,</l>
+<l>Quem exilarat festis annuis.</l>
+        </p>
+<p>
+          <l>Hi signiferi sunt Ecclesiae.</l> 
+<l>In dominica duces acie,</l>
+<l>Post hos martirum laus militiae.</l>
+        </p>
+<p>
+          <l>Tamquam pedites sancti reliqui,</l>
+<l>Abstinentiae longae dediti,</l>
+<l>Non deficiunt castris Domini.</l>
+        </p>
+<p>
+          <l>
+<pb n="1804"/>Perpes gloria regi perpeti,</l>
+<l>Exercituum Christo principi,</l>
+<l>Patri pariter et Spiritui.</l>
+        </p>
+<p>
+          <emph>AMEN.</emph>
+</p>
+</div1>
+
+<div1>
+        <head>LXIII. IN II NOCTURNO ET AD VESPERAS.</head>
+<p>
+          <l>Apostolicis recte laudibus</l>
+<l>Cunctis intonat mundus partibus</l>
+<l>Per quos cunctis est Deus cognitus.</l>
+        </p>
+<p>
+          <l>Apud Israel notum antea,</l>
+<l>Nomen Domini nunc ad omnia</l>
+<l>Per hos prodiit mundi climata.</l>
+        </p>
+<p>
+          <l>
+<pb n="1805A"/>Ad hoc omnium linguis praediti</l>
+<l>Et miraculis erant splendidi,</l>
+<l>Verbo pariter et re maximi.</l> 
+<l>Perpes gloria.</l>
+        </p>
+</div1>
+
+<div1>
+        <head>LXIV. IN III NOCTURNO ET AD VESPERAS.</head>
+<p>
+          <l>Regum solia, filosophici</l>
+<l>Celsas cathedras magisterii,</l>
+<l>Hii subjiciunt jugo Domini.</l>
+        </p>
+<p>
+          <l>Si res bellicas plebs invalida,</l>
+<l>Eloquentiam lingua rustica,</l>
+<l>Mundum subigit turba modica.</l>
+        </p>
+<p>
+          <l>Inde gladiis reges dimicant,</l>
+<l>Hinc philosophi verbis intonant,</l>
+<l>Sed miraculis victi supplicant.</l> 
+<l>Perpes gloria regi perpeti.</l>
+        </p>
+</div1>
+
+<div1>
+        <head>LXV. AD LAUDES ET AD VESPERAS.</head>
+
+<pb n="1805B"/>
+<p>
+          <l>Stulta seculi, mundi infima,</l>
+<l>Christus eligens sapientia</l>
+<l>Quaeque conterit et sublimia.</l>
+        </p>
+<p>
+          <l>Nil urbanitas hic rhetoricae,</l>
+<l>Nil verbositas [valet] logicae,</l>
+<l>Sed simplicitas fidei sacrae.</l>
+        </p>
+<p>
+          <l>Eloquentia cessit Tulii,</l>
+<l>Tace dictum est Aristoteli;</l>
+<l>Leges proferunt mundo rustici.</l> 
+<l>Perpes gloria.</l>
+        </p>
+<p>
+          <emph>IN FESTO SS. APOSTOLORUM PETRI ET PAULI.</emph>
+
+</p>
+      </div1>
+
+<div1>
+        <head>LXVI. IN I NOCTURNO ET AD VESPERAS.</head>
+
+<pb n="1805C"/>
+<p>
+          <l>Piscatoris modo linia,</l>
+<l>Imperatoris saepe genua</l>
+<l>Deo subplicant procumbentia.</l>
+        </p>
+<p>
+          <l>Non impar Paulus vitae merito</l>
+<l>Diademate pollet gemino,</l>
+<l>Virgo candido, martir rubeo.</l>
+        </p>
+<p>
+          <l>Beatissimos mundi principes</l>
+<l>Bello socios, morte comites,</l>
+<l>Haec ad superos transmisit dies.</l> 
+<l>Perpes gloria.</l>
+        </p>
+</div1>
+
+<div1>
+        <head>LXVII. IN II NOCTURNO ET AD VESPERAS.</head>
+<p>
+          <l>Princeps apicis apostolici,</l>
+<l>Pastor ovium gregis Domini,</l>
+<l>
+<pb n="1805D"/>Has custodia serva vigili.</l>
+        </p>
+<p>
+          <l>Arte melius utens pristina,</l>
+<l>Piscans homines trahe retia,</l>
+<l>Complens Domini sic pollicita.</l>
+        </p>
+<p>
+          <l>Forte claviger aulae caelicae,</l>
+<l>Fores aperi, manum porrige;</l>
+<l>Quos ad Dominum ducis, suscipe.</l> 
+<l>Perpes gloria.</l>
+        </p>
+</div1>
+
+<div1>
+        <head>LXVIII. IN III NOCTURNO ET AD VESPERAS.</head>
+
+<pb n="1806A"/>
+<p>
+          <l>Tuba Domini, Paule, maxima,</l>
+<l>De caelestibus dans tonitrua,</l>
+<l>Hostes dissipans, cives aggrega.</l>
+        </p>
+<p>
+          <l>Doctor gentium es praecipuus,</l>
+<l>Vas in poculum factus omnibus,</l>
+<l>Sapientiae plenum haustibus.</l>
+        </p>
+<p>
+          <l>Mane Benjamin praedam rapuit,</l>
+<l>Escas vespere largas dividit,</l>
+<l>Vitae ferculis mundum reficit.</l>
+        </p>
+<p>
+          <l>Ut rinoceros est indomitus,</l>
+<l>Quem ad aratrum ligans Dominus,</l>
+<l>Glebas vallium frangit protinus.</l>
+        </p>
+<p>
+          <l>Nunc nequitiae laudat villicum,</l>
+<l>Quem prudentiae dicit praeditum</l>
+<l>
+<pb n="1806B"/>Ac pro filiis lucis providum.</l> 
+<l>Perpes gloria.</l>
+        </p>
+<p>
+          <emph>IN FESTO S. JOANNIS EVANGELISTAE.</emph>
+
+</p>
+      </div1>
+
+<div1>
+        <head>LXIX. IN I NOCTURNO ET AD VESPERAS.</head>
+<p>
+          <l>Caelo celsius volans aquila,</l>
+<l>Ad dominici sinus abdita</l>
+<l>Nidi contulit habitacula.</l>
+        </p>
+<p>
+          <l>Solis intuens illic radios</l>
+<l>Summo jubare beatissimos,</l>
+<l>Visum reficit, pascit oculos.</l>
+        </p>
+<p>
+          <l>Ex substantia solis ignea</l>
+<l>Calor prodiens et lux genita</l>
+<l>Oblectamina praebent maxima.</l> 
+<l>Perpes.</l>
+        </p>
+<p>
+          <emph>
+            <pb n="1806C"/>COMMUNE EVANGELISTARUM.</emph>
+
+</p>
+      </div1>
+
+<div1>
+        <head>LXX. IN I NOCTURNO ET AD VESPERAS.</head>
+<p>
+          <l>Quadrigae Christi vehiculum</l>
+<l>Torcular gestat dominicum,</l>
+<l>Quo botrus pressus in poculum</l>
+<l>Reficit corda fidelium.</l>
+        </p>
+<p>
+          <l>Scripturae testum dominicae</l>
+<l>Quadrigae corpus intellige,</l>
+<l>Qua Dei verbum innumerae</l>
+<l>Delatum tenent ecclesiae.</l>
+        </p>
+<p>
+          <l>Quadrigae rotae volumina</l>
+<l>Quattuor sunt Evangelia,</l>
+<l>Quorum scriptores clarissima</l>
+<l>Promeruere sollempnia.</l>
+        </p>
+<p>
+          <l>
+<pb n="1806D"/>Gloria Patri et Filio,</l>
+<l>Spirituique paraclito</l>
+<l>Uni tam Deo quam Domino,</l>
+<l>Cum sint personae tres numero.</l>
+        </p>
+<p>
+          <emph>AMEN.</emph>
+</p>
+</div1>
+
+<div1>
+        <head>LXXI. IN II NOCTURNO ET AD VESPERAS.</head>
+<p>
+          <l>Torcular crux est dominica;</l>
+<l>Botrum hic Christum considera;</l>
+<l>
+<pb n="1807"/>Vecte suspensum hunc mistica</l>
+<l>Praefiguravit hystoria.</l>
+        </p>
+<p>
+          <l>Hunc deferentes ad populum</l>
+<l>Fertilitatis indicium,</l>
+<l>Hii sunt qui crucis misterium,</l>
+<l>Mundi salutem, aperiunt.</l>
+        </p>
+<p>
+          <l>Prior non videns quem bajolat</l>
+<l>Christi prophetas significat.</l> 
+<l>Is qui succedit ut videat,</l>
+<l>Visa narrantes hos denotat.</l> 
+<l>Gloria Patri.</l>
+        </p>
+</div1>
+
+<div1>
+        <head>LXXII. IN III NOCTURNO ET AD VESPERAS.</head>
+<p>
+          <l>Quattuor sunt haec animalia</l>
+<l>Variis formis distantia.</l> 
+<l>Visio refert prophetica</l>
+<l>Apocalipsisque mistica.</l>
+        </p>
+<p>
+          <l>A dextris homo concipitur</l>
+<l>Eique leo conjungitur,</l>
+<l>Vitulo laeva conceditur,</l>
+<l>Aquila super extollitur.</l>
+        </p>
+<p>
+          <l>
+<pb n="1808"/>Alis quaternis haec praedita</l>
+<l>Vel faciebus sunt singula;</l>
+<l>Occulis plena sunt corpora,</l>
+<l>Ut nec his dorsa sint vacua.</l> 
+<l>Gloria Patri.</l>
+        </p>
+</div1>
+
+<div1>
+        <head>LXXIII. AD LAUDES ET AD VESPERAS.</head>
+<p>
+          <l>Eunt cum illis euntibus</l>
+<l>Atque stant rotae cum stantibus;</l>
+<l>Levantur cum elevantibus;</l>
+<l>Cum his vitae sit spiritus.</l>
+        </p>
+<p>
+          <l>Pedes eorum pedes recti,</l>
+<l>Plantaque pedis ut vituli</l>
+<l>Tanquam ex aere sint candenti,</l>
+<l>Scintillae visae sunt progredi.</l>
+        </p>
+<p>
+          <l>Carbonum instar ardentium</l>
+<l>Lampadum habent splendentium</l>
+<l>In modum visa micantium</l>
+<l>Ire redire sunt fulgorum.</l> 
+<l>Gloria Patri.</l>
+        </p>
+<p>
+          <emph>
+            <pb n="1807"/>IN FESTO SS. INNOCENTIUM</emph>
+
+</p>
+      </div1>
+
+<div1>
+        <head>LXXIV. IN I NOCTURNO ET AD VESPERAS.</head>
+<p>
+          <l>Ad caelestis</l>
+<l>Ortum regis,</l>
+<l>Rex terrenus</l>
+<l>Jus auferri</l>
+<l>Timet sibi</l>
+<l>Principatus.</l>
+        </p>
+<p>
+          <l>Inauditum</l>
+<l>Stellae signum</l>
+<l>Ubi narrant,</l>
+<l>Civitatem</l>
+<l>Atque regem</l>
+<l>Magi turbant.</l>
+        </p>
+<p>
+          <l>Hinc commotus</l>
+<l>Rex iniquus</l>
+<l>In infantes,</l>
+<l>Ut infantum</l>
+<l>Perdat unum,</l>
+<l>Perdit plures.</l>
+        </p>
+<p>
+          <l>Propter unum</l>
+<l>Multi Christum</l>
+<l>Sunt perempti,</l>
+<l>Sed per unum</l>
+<l>Omnes Christum</l>
+<l>Coronati.</l> 
+</p>
+      </div1>
+
+<div1>
+        <head>LXXV. AD II NOCTURNUM ET AD VESPERAS.</head>
+<p>
+          <l>Rex tirannos</l>
+<l>Universos</l>
+<l>Supergressus,</l>
+<l>Et plus ipsis</l>
+<l>
+<pb n="1807"/>Quoque feris</l>
+<l>Inhumanus,</l>
+        </p>
+<p>
+          <l>In infantes,</l>
+<l>Ut in hostes,</l>
+<l>Castra cogit,</l>
+<l>Et in nullos</l>
+<l>Nisi suos</l>
+<l>Arma vertit.</l>
+        </p>
+<p>
+          <l>Furor irae</l>
+<l>Nec ferinae</l>
+<l>Comparandus</l>
+<l>Perdit eos</l>
+<l>Quos arreptos</l>
+<l>Fovet lupus.</l>
+        </p>
+<p>
+          <l>Ad mandatum</l>
+<l>Regis datum</l>
+<l>Generale. . . .</l>
+        </p>
+<p>
+          <l>Ad Augustum</l>
+<l>Hoc delatum</l>
+<l>Risum movit,</l>
+<l>Et rex mitis</l>
+<l>De immiti</l>
+<l>Digne lusit.</l>
+        </p>
+<p>
+          <l>Malum, inquit,</l>
+<l>Est Herodis</l>
+<l>Esse natum;</l>
+<l>Prodest magis</l>
+<l>Talis regis</l>
+<l>Esse porcum.</l> 
+</p>
+      </div1>
+
+<div1>
+        <head>LXXVI. AD III NOCTURNUM ET AD VESPERAS.</head>
+<p>
+          <l>Ad lactantum</l>
+<l>Sinus matrum,</l>
+<l>
+<pb n="1808"/>Ut ad castra,</l>
+<l>In lactentes</l>
+<l>Ruit omnis</l>
+<l>Plebs armata.</l>
+        </p>
+<p>
+          <l>Ad micantem</l>
+<l>Infans ensem</l>
+<l>Laetabundus,</l>
+<l>Irruenti</l>
+<l>Ridet hosti</l>
+<l>Perimendus.</l>
+        </p>
+<p>
+          <l>Quid est dictu</l>
+<l>Vel auditu</l>
+<l>Tam stupendum?</l> 
+<l>A natura</l>
+<l>Quid humana</l>
+<l>Tam remotum?</l>
+        </p>
+<p>
+          <l>Quid, Herodes,</l>
+<l>Metu langues</l>
+<l>Super Christo?</l> 
+<l>Non est meum,</l>
+<l>Inquit, regnum</l>
+<l>De hoc mundo.</l>
+        </p>
+<p>
+          <l>In aeternis,</l>
+<l>Non caducis,</l>
+<l>Iste regnat:</l>
+<l>Non haec tollit</l>
+<l>Neque cupit</l>
+<l>Qui dat illa.</l>
+        </p>
+</div1>
+
+<div1>
+        <head>LXXVII. AD LAUDES ET AD VESPERAS.</head>
+<p>
+          <l>Est in Rama</l>
+<l>Vox audita</l>
+<l>Rachel flentis,</l>
+<l>
+<pb n="1809"/>Super natos</l>
+<l>Interfectos</l>
+<l>Ejulantis.</l>
+        </p>
+<p>
+          <l>Lacerata</l>
+<l>Jacent menbra</l>
+<l>Parvulorum,</l>
+<l>Et tam lacte</l>
+<l>Quam cruore</l>
+<l>Rigant humum.</l>
+        </p>
+<p>
+          <l>His incumbens</l>
+<l>Orba parens,</l>
+<l>Ejulando</l>
+<l>Recollecta</l>
+<l>Fovet frustra</l>
+<l>Sinu pio.</l>
+        </p>
+<p>
+          <l>Fundit pectus,</l>
+<l>Scindit sinus</l>
+<l>Caecus furor</l>
+<l>Quem maternus</l>
+<l>Et humanus</l>
+<l>Facit amor.</l>
+        </p>
+<p>
+          <l>Interfecti</l>
+<l>Sunt inviti,</l>
+<l>Sed pro vita</l>
+<l>Meritorum</l>
+<l>Fuit nullum,</l>
+<l>Merces multa.</l>
+        </p>
+<p>
+          <l>
+<pb n="1809"/>Merces ipsa</l>
+<l>Fuit vita,</l>
+<l>Quam et ipsi</l>
+<l>Moriendo,</l>
+<l>Non loquendo,</l>
+<l>Sunt confessi.</l>
+        </p>
+<p>
+          <emph>COMMUNE MARTYRUM.</emph>
+</p>
+</div1>
+
+<div1>
+        <head>LXXVIII. IN I NOCTURNO ET AD VESPERAS.</head>
+<l rend="indent">Scutum, Deus, omnium,</l>
+<l rend="indent">Et corona martirum,</l>
+<l rend="indent">Tam causa certaminum</l>
+<l rend="indent">Quam palma certantium,</l>
+<l rend="indent">Per inermes dimicas,</l>
+<l rend="indent">Et armatos superas.</l> 
+<l rend="indent">Intus arma fabricas,</l>
+<l rend="indent">Quibus pugnat charitas.</l> 
+<l>His confisa bene virtus</l>
+<l>Nudum hosti praebet pectus</l>
+<l rend="indent(1)">Quam a dextris</l>
+<l rend="indent(1)">Et sinistris</l>
+<l rend="indent(2)">Muniunt,</l>
+<l rend="indent(1)">A laesuris</l>
+<l rend="indent(1)">Universis</l>
+<l rend="indent(2)">Protegunt.</l> 
+<l rend="indent(1)">In hanc pugnae</l>
+<l rend="indent(1)">Quantaecunque</l>
+<l rend="indent(2)">Saeviunt,</l>
+<l rend="indent(1)">Spes securam,</l>
+<l rend="indent(1)">Fides certam</l>
+<l rend="indent(2)">Fatiunt.</l> 
+<l rend="indent">
+<pb n="1810"/>Per hanc pectus martiris,</l>
+<l rend="indent">Turris fortitudinis</l>
+<l rend="indent">In cunctis periculis</l>
+<l rend="indent">Persistit immobilis.</l> 
+<l rend="indent">Eriguntur machinae</l>
+<l rend="indent">Hinc illinc innumerae;</l>
+<l rend="indent">Diriguntur saxeae</l>
+<l rend="indent">Moles in hanc undique.</l> 
+<l>Pugnat thoris mundus extra,</l>
+<l>Salvat unus Deus intra.</l> 
+<l rend="indent(1)">Ferro, flammis</l>
+<l rend="indent(1)">Secus hostis</l>
+<l rend="indent(2)">Saeviens;</l>
+<l rend="indent(1)">Noscunt intus</l>
+<l rend="indent(1)">Quae sit virtus</l>
+<l rend="indent(2)">Protegens.</l> 
+<l rend="indent(1)">Crebros ictus</l>
+<l rend="indent(1)">Dat assultus</l>
+<l rend="indent(2)">Vehemens,</l>
+<l rend="indent(1)">Sed est intus</l>
+<l rend="indent(1)">Dei virtus</l>
+<l rend="indent(2)">Praevalens.</l> 
+<l rend="indent">Multa sunt, magna sunt</l>
+<l rend="indent">In sanctos praelia:</l>
+<l rend="indent">Sed pauca vel parva</l>
+<l rend="indent">Quantum ad praemia.</l> 
+<l rend="indent">Cujus haec dona sunt,</l>
+<l rend="indent">Regi sit gloria.</l> 
+<p>
+          <emph>AMEN.</emph>
+</p>
+</div1>
+
+<div1>
+        <head>LXXIX. IN II NOCTURNO ET AD VESPERAS.</head>
+
+<pb n="1809A"/>
+<p>
+          <l rend="indent(1)">Exquiruntur omnia</l>
+<l rend="indent(1)">Tormentorum genera,</l>
+<l rend="indent(1)">Ut probetur maxima</l>
+<l rend="indent(1)">Martirum constantia.</l> 
+<l rend="indent(1)">Fornax aurum exquoquit</l>
+<l rend="indent(1)">Sicque purum efficit,</l>
+<l rend="indent(1)">Sinapis vim accipit,</l>
+<l rend="indent(1)">Dum quis eam atterit.</l> 
+<l rend="indent">Exercentur ferramenta;</l>
+<l rend="indent">Dampno suo parant cuncta.</l> 
+<l>Consumuntur dum tunduntur lapides,</l>
+<l>Hebetantur dum dolantur arbores.</l> 
+<l>Illis malos, istis bonos compares,</l>
+<l>Cum affligi vides Christi milites.</l>
+        </p>
+<p>
+          <l rend="indent(1)">Probra, carcer, vincula,</l>
+<l rend="indent(1)">Flagella, spectacula,</l>
+<l rend="indent(1)">
+<pb n="1809B"/>Nuditas, inedia,</l>
+<l rend="indent(1)">Poenae sunt praeludia.</l> 
+<l rend="indent(1)">Flammis, aquis, gladio,</l>
+<l rend="indent(1)">Ungulis, equuleo,</l>
+<l rend="indent(1)">Omnique patibulo</l>
+<l rend="indent(1)">Pugnatur in ultimo.</l> 
+<l rend="indent">Sed ut poena protenditur,</l>
+<l rend="indent">Poenae finis mors differtur.</l> 
+<l>Optant mori diu torti martires.</l> 
+<l>Sed qui necant, mori vetant principes.</l> 
+<l>Delicatae viris mixtae virgines,</l>
+<l>Ut in poena, sunt in palma comites.</l> 
+<l>Multa sunt, magna.</l> 
+</p>
+      </div1>
+
+<div1>
+        <head>LXXX. IN III NOCTURNO ET AD VESPERAS.</head>
+<p>
+          <l rend="indent(1)">Pugnant mundi principes,</l>
+<l rend="indent(1)">
+<pb n="1810A"/>Daemonum satellites;</l>
+<l rend="indent(1)">Vincunt Christi milites,</l>
+<l rend="indent(1)">Voti sui compotes.</l> 
+<l rend="indent(1)">Nec huic militiae,</l>
+<l rend="indent(1)">Vel tantae victoriae,</l>
+<l rend="indent(1)">Praemiique gloriae</l>
+<l rend="indent(1)">Desunt quoque feminae.</l> 
+<l rend="indent">Sicut fortis, sic infirmus</l>
+<l rend="indent">Pugnat et triumphat sexus;</l>
+<l>Ut haberent summi regis acies</l>
+<l>Suas quoque cum viris amazones,</l>
+<l>Quae quo magis natura sunt debiles,</l>
+<l>Palmae harum magis sunt mirabiles.</l>
+        </p>
+<p>
+          <l rend="indent(1)">Viri cum uxoribus,</l>
+<l rend="indent(1)">Fratres cum sororibus,</l>
+<l rend="indent(1)">Filii cum matribus,</l>
+<l rend="indent(1)">Belli stant congressibus.</l> 
+<l rend="indent(1)">Virum uxor animat,</l>
+<l rend="indent(1)">
+<pb n="1810B"/>Natos mater roborat,</l>
+<l rend="indent(1)">Et coelo regenerat,</l>
+<l rend="indent(1)">Quos terrae genuerat.</l> 
+<l rend="indent">Ipsos statim secutura,</l>
+<l rend="indent">Holocaustum Christi facta</l>
+<l>Soror fratrem provocat ut dimicet,</l>
+<l>Et tam verbis quam exemplis admonet.</l> 
+<l>Quid agant, nisi pugnent, juvenes,</l>
+<l>Cum bellantes intuentur virgines?</l> 
+<l>Multa sunt.</l> 
+</p>
+      </div1>
+
+<div1>
+        <head>LXXXI. AD LAUDES ET AD VESPERAS.</head>
+<p>
+          <l rend="indent(1)">Turris his davitica</l>
+<l rend="indent(1)">Certa dat praesidia,</l>
+<l rend="indent(1)">Habent ad munimina</l>
+<l rend="indent(1)">Scuta, propugnacula.</l> 
+<l rend="indent(1)">Armatura fortium</l>
+<l rend="indent(1)">
+<pb n="1811A"/>Omnis haec est omnium</l>
+<l rend="indent(1)">Ad quorumvis hostium</l>
+<l rend="indent(1)">Propulsandum impetum.</l> 
+<l rend="indent">Hinc athletae pugnant Christi,</l>
+<l rend="indent">Et irrident hostes tuti.</l> 
+<l>Adamante bitumen robustius</l>
+<l>Nec securis dissipat, nec malleus.</l> 
+<l>Circumseptus miles hic ab hostibus</l>
+<l>Cassis horum insultat conatibus.</l>
+        </p>
+<p>
+          <l rend="indent(1)">Hac nos quoque, Domine,</l>
+<l rend="indent(1)">Turre semper protege,</l>
+<l rend="indent(1)">Vallo nos et aggere</l>
+<l rend="indent(1)">Tuo vallans undique,</l>
+<l rend="indent(1)">Ne quis hosti pateat</l>
+<l rend="indent(1)">Aditus quo feriat.</l> 
+<l rend="indent(1)">Hic te quisquis invocat,</l>
+<l rend="indent(1)">Tutos somnos capiat;</l>
+<l rend="indent">Et quo sumus plus ignavi,</l>
+<l rend="indent">Ope muni nos majori.</l> 
+<l>
+<pb n="1811B"/>Qui si palma non pollemus, nostrum</l>
+<l>Vice quadam asistamus peditum;</l>
+<l>Si victorum non meremur bravium,</l>
+<l>Evasisse satis sit periculum.</l> 
+<l>Multa sunt.</l>
+        </p>
+<p>
+          <emph>COMMUNE CONFESSORUM.</emph>
+</p>
+</div1>
+
+<div1>
+        <head>LXXXII. IN I NOCTURNO ET AD VESPERAS.</head>
+<l>Justorum memoriam dignam laudibus</l>
+<l>Psalmis, ymnis, canticis spiritalibus</l>
+<l>Mater ovans celebrat Ecclesia;</l>
+<l>Quorum fidens postulat sufragia.</l> 
+<l>Summe pater, tibi grates et sollempnes hostiae</l>
+<l>De collatis tuae donis exsolvuntur gratiae,</l>
+<l>Per quem sunt justi quicunque sunt,</l>
+<l>Per quem sunt beati quicunque sunt.</l> 
+<l>
+<pb n="1811C"/>Horum bona dona sunt tuae gratiae,</l>
+<l>Horum laudes ymni sunt tuae gloriae;</l>
+<l>Laudat quisquis, laudat hos veraciter,</l>
+<l>Te in ipsis, ipsos in te pariter.</l> 
+<l>Horum festa celebrandi summa non est alia,</l>
+<l>Nisi quaedam recitandi tua beneficia</l>
+<l>Per quem sunt justi quicunque sunt.</l> 
+<l>In sanctis mirabili Deo gloria,</l>
+<l>Ex quo, per quem, in quo sunt omnia,</l>
+<l>Cujus agit quidquid vult potentia,</l>
+<l>Optimeque disponit prudentia,</l>
+<l>Quem et velle geri bene disponique singula</l>
+<l>Dubitari non permittit ejus summa bonitas.</l> 
+</div1>
+
+<div1>
+        <head>LXXXIII. IN II NOCTURNO ET AD VESPERAS.</head>
+<l rend="indent">Tu quae carnem edomet</l>
+<l rend="indent(1)">Abstinentiam,</l>
+<l rend="indent">
+<pb n="1811D"/>Tu quae carnem decoret</l>
+<l rend="indent(1)">Continentiam,</l>
+<l>Tu velle quod bonum est his ingeris</l>
+<l>Ac ipsum perficere tu tribuis.</l> 
+<l rend="indent(1)">Instrumenta</l>
+<l rend="indent(1)">Sunt his tua</l>
+<l rend="indent">Per quos mira peragis,</l>
+<l rend="indent(1)">Et humana</l>
+<l rend="indent(1)">Moves corda</l>
+<l rend="indent">Signis et prodigiis,</l>
+<l>Per quem.</l> 
+<l rend="indent">
+<pb n="1812A"/>Obsessos daemonibus</l>
+<l rend="indent(1)">Ab his liberant,</l>
+<l rend="indent">Audacter languoribus</l>
+<l rend="indent(1)">Cunctis imperant,</l>
+<l>Verbo paracliticis subveniunt;</l>
+<l>Leprae fert oratio remedium;</l>
+<l rend="indent(1)">Caecis visum,</l>
+<l rend="indent(1)">Claudis gressum,</l>
+<l rend="indent">Vitam reddunt mortuis;</l>
+<l rend="indent(1)">Quidquid petunt,</l>
+<l rend="indent(1)">Per te possunt,</l>
+<l rend="indent">Qui, quae jubes, perficis;</l>
+<l>Per quem.</l> 
+<l>In sanctis.</l> 
+</div1>
+
+<div1>
+        <head>LXXXIV. IN III NOCTURNO ET AD VESPERAS.</head>
+<p>
+          <l>Praesens vita fuit his sexta feria,</l>
+<l>Qua Christo compassi sunt abstinentia.</l> 
+<l>
+<pb n="1812B"/>Sicut ipse tolli crucem praecipit,</l>
+<l>Et se Paulus crucifixum asserit.</l> 
+<l>Post hanc quies animarum subit tanquam sabbatum</l>
+<l>Stolam tandem in octava reddes illis corporum.</l> 
+<l rend="indent">Per quem.</l>
+        </p>
+<p>
+          <l>Persequentis gladius illis defuit,</l>
+<l>Sed paratus animus illis affuit.</l> 
+<l>Si non tulit corpus ictus gladii,</l>
+<l>Palmam tamen habet mens martirii.</l> 
+<l>Cesset lictor, cessent cuncta tormentorum genera.</l> 
+<l>Tu qui cordis es inspector, ad hoc refers praemia.</l> 
+<l rend="indent">Per quem.</l> 
+<l rend="indent">In sanctis mirabili.</l> 
+</p>
+      </div1>
+
+<div1>
+        <head>LXXXV. AD LAUDES ET AD VESPERAS.</head>
+<p>
+          <l>
+<pb n="1812C"/>Justorum exequiae laudes exigunt,</l>
+<l>Impiorum funera luctus ingerunt;</l>
+<l>Hos ad vitam mors aeternam evehit,</l>
+<l>Illos duplex mors in morte conterit.</l> 
+<l>Gravis ista sanctis vita carcer est et vincula.</l> 
+<l>His contritis ad te fugit erepta hinc anima.</l> 
+<l rend="indent">Per quem.</l>
+        </p>
+<p>
+          <l>Ad te cum pervenerit felix anima,</l>
+<l>Quis narrare sufficit ejus gaudia?</l> 
+<l>Quae majestas illa sit, quam conspicit,</l>
+<l>Quae circumstans curia, quis dixerit?</l> 
+<l>Nemo miser illam potest gloriam conspicere</l>
+<l>Qua laetare cum electis, ad quam et nos pertrahe.</l> 
+<l rend="indent">Per quem sunt justi.</l> 
+<l>In sanctis.</l>
+        </p>
+<p>
+          <emph>COMMUNE SS. MULIERUM.</emph>
+</p>
+</div1>
+
+<div1>
+        <head>LXXXVI. IN I NOCTURNO ET AD VESPERAS.</head>
+
+<pb n="1812D"/>
+<p>
+          <l>Ab utroque sexu plagam traximus,</l>
+<l>Ab utroque medelam suscepimus,</l>
+<l>Virum Deus induit in virgine</l>
+<l>Quo salventur tam viri quam feminae:</l>
+<l rend="indent">Orta salus est ex femina;</l>
+<l rend="indent">Unde culpa, coepit gratia.</l>
+        </p>
+<p>
+          <l>Quo post culpam sexus hic abjectior</l>
+<l>Per naturam fuerat inferior,</l>
+<l>Hoc nimirum divina clementia</l>
+<l>
+<pb n="1813A"/>Hunc majori sublimavit gratia;</l>
+<l rend="indent">Quod ab ejus matre virgine</l>
+<l rend="indent">Per singulos gradus inspice.</l>
+        </p>
+<p>
+          <l>Quis sanctarum eam aemulantium</l>
+<l>Numerare possit choros virginum?</l> 
+<l>Post has esse quis nescit innumeras</l>
+<l>Sacrum votum amplectentes viduas?</l> 
+<l rend="indent">Nec deesse matrimonio</l>
+<l rend="indent">Quae flagrent hoc desiderio.</l>
+        </p>
+<p>
+          <l>Post has omnes, si scorta respiciam,</l>
+<l>Magdalenae ungens Aegyptiacam,</l>
+<l>Ubi culpa prius habundaverat,</l>
+<l>Cerno quia virtus postea liberat.</l> 
+<l rend="indent">Christo decus, ipsi gloria,</l>
+<l rend="indent">Qui tot facit mirabilia.</l> 
+</p>
+      </div1>
+
+<div1>
+        <head>LXXXVII. IN II NOCTURNO ET AD VESPERAS.</head>
+<p>
+          <l>
+<pb n="1813B"/>Post honorem singularem virginis,</l>
+<l>Quae sic pollet, ut sit Dei genitrix,</l>
+<l>Qua virtute vel honore praediti</l>
+<l>Sint istius gradus sexus singuli,</l>
+<l rend="indent">Multiplici rerum specie</l>
+<l rend="indent">Sacrae docent nos historiae.</l>
+        </p>
+<p>
+          <l>Paradisi primus Adam incola</l>
+<l>Extra factus fuit, intus femina,</l>
+<l>Ut et locus ipse sit inditio,</l>
+<l>Quam excellens harum sit creatio,</l>
+<l rend="indent">Quae de costa viri conditae</l>
+<l rend="indent">Fortes essent velut osseae.</l>
+        </p>
+<p>
+          <l>Haec in multis fortitudo irruit,</l>
+<l>Cum virorum virtus exaruerit.</l> 
+<l>In exemplo perstat judex Debora,</l>
+<l>Et quae stravit Holophernem vidua,</l>
+<l rend="indent">Sollempnemque missam merita,</l>
+<l rend="indent">Septem fratrum mater inclita.</l> 
+<l>
+<pb n="1813C"/>Jepte nata victoris in proprium</l>
+<l>Patris dextram animavit jugulum,</l>
+<l>Mori magis eligens, quam gratiam</l>
+<l>Voto pater fraudet sibi praestitam.</l> 
+<l>Christi decus.</l>
+        </p>
+</div1>
+
+<div1>
+        <head>LXXXVIII. IN III NOCTURNO ET AD VESPERAS.</head>
+<p>
+          <l>Si cum viris feminas contendere</l>
+<l>De virtute liceat constantiae;</l>
+<l>Quis virorum mentis fortitudine</l>
+<l>Adaequari possit Jepte filiae,</l>
+<l rend="indent">Quae ne voti pater reus sit,</l>
+<l rend="indent">Se victimam patri praebuit?</l>
+        </p>
+<p>
+          <l>Quid fecisset in agone martirum,</l>
+<l>Si negare cogeretur Dominum?</l> 
+<l>Unde tanta virginis constantia</l>
+<l>
+<pb n="1813D"/>Quadam pollet spiritali gratia,</l>
+<l rend="indent">Ut sollemnes hymni virginum</l>
+<l rend="indent">Virgineum colant exitum.</l>
+        </p>
+<p>
+          <l>Multi viri factis excellentibus</l>
+<l>Liberarunt fideles ab hostibus,</l>
+<l>Hester sola liberando populum</l>
+<l>Hinc festivum meruit praeconium,</l>
+<l rend="indent">Ut scilicet, quantum emineat</l>
+<l rend="indent">Feminarum virtus, pateat.</l> 
+<l>
+<pb n="1814A"/>Quantum quippe sexus hic est fragilis,</l>
+<l>Eo virtus ipsius mirabilis</l>
+<l>Majus laudis erigit praeconium,</l>
+<l>In praecelsum erigenda titulum.</l> 
+<l>Christi decus.</l>
+        </p>
+</div1>
+
+<div1>
+        <head>LXXXIX. AD LAUDES ET AD VESPERAS.</head>
+<p>
+          <l>Ut ad nostra veniamus tempora,</l>
+<l>Quae divina superfudit gratia,</l>
+<l>Quis in ista feminas praecellere</l>
+<l>Non valebit ex multis colligere,</l>
+<l rend="indent">Post Mariam Annam intuens,</l>
+<l rend="indent">Elizabeth quoque contuens?</l>
+        </p>
+<p>
+          <l>Christi pedes capit unguens mulier,</l>
+<l>Christum eum fecit corporaliter.</l> 
+<l>Sacerdotis et regis misteria</l>
+<l>Suscepisse constat hunc a femina,</l>
+<l rend="indent">
+<pb n="1814B"/>Et qui eum sexus peperit</l>
+<l rend="indent">Sacramenta quoque tradidit.</l>
+        </p>
+<p>
+          <l>Et sepulto ferens hic aromata</l>
+<l>Resurgentis prior vidit gaudia,</l>
+<l>Et ex culpa vile magis femina</l>
+<l>In hac omnes antecessit gratia,</l>
+<l rend="indent">Ut pateat quanto gaudio</l>
+<l rend="indent">Peccantium sit conversio.</l>
+        </p>
+<p>
+          <emph>COMMUNE VIRGINUM.</emph>
+
+</p>
+      </div1>
+
+<div1>
+        <head>XC. IN I NOCTURNO ET AD VESPERAS.</head>
+<p>
+          <l>Sponsa Christi, tam virgo quam mater,</l>
+<l>Cujus palma celebris haec dies est,</l>
+<l>Palma duplex festum praesens geminat,</l>
+<l>Virgo carnem, martir hostem superat.</l> 
+<l rend="indent">Hinc igitur psalmi resonent,</l>
+<l rend="indent">Lectiones inde concrepent.</l>
+        </p>
+<p>
+          <l>
+<pb n="1814C"/>Haec in viris duplex palma rarior;</l>
+<l>Eminet in feminis uberior;</l>
+<l>Ut sexus harum est infirmior,</l>
+<l>Sic ipsarum virtus mirabilior,</l>
+<l rend="indent">Et ipsarum tanto gratior</l>
+<l rend="indent">Sit hostia, quanto purior.</l>
+        </p>
+<p>
+          <l>Integra tam spiritu quam corpore,</l>
+<l>Holocaustum verum fit ex virgine.</l> 
+<l>Ad incensum hujus refer hostiae</l>
+<l>Rufae tipum et tenellae vitulae.</l> 
+<l rend="indent">Illic umbra, sed hic veritas,</l>
+<l rend="indent">Si res signis bene conferas.</l>
+        </p>
+<p>
+          <l>Quae cor Deo per se consecraverat,</l>
+<l>Per lictorem nunc et corpus immolat;</l>
+<l>Consecratus Deo primum animus</l>
+<l>Hosti corpus exponit intrepidus.</l> 
+<l rend="indent">Christi decus.</l> 
+</p>
+      </div1>
+
+<div1>
+        <head>XCI. IN II NOCTURNO ET AD VESPERAS.</head>
+
+<pb n="1814D"/>
+<p>
+          <l>Cum in sanctis sit Deus mirabilis,</l>
+<l>Praeminet in meritum victoriis.</l> 
+<l>Sed cum dat feminis victoriam,</l>
+<l>Quis non cunctis praeferat gratiam?</l> 
+<l rend="indent">Ut sexus est fragilior,</l>
+<l rend="indent">Hoc sit virtus mirabilior.</l>
+        </p>
+<p>
+          <l>
+<pb n="1815A"/>Exquisita tormentorum genera</l>
+<l>Feminarum superat constantia.</l> 
+<l>Aut istarum virtus est mirabilis,</l>
+<l>Aut agonum horum poena facilis;</l>
+<l rend="indent">Sed utrumque geri melius,</l>
+<l rend="indent">Disponente Deo, credimus.</l>
+        </p>
+<p>
+          <l>Valida est, sicut mors, dilectio,</l>
+<l>Nec istius ignis est extinctio.</l> 
+<l>Aquae multae non possunt extinguere</l>
+<l>Caritatis flammam invictissimae;</l>
+<l rend="indent">Nec est unquam cum hac debilis</l>
+<l rend="indent">Sexus, quantumcunque fragilis.</l>
+        </p>
+<p>
+          <l>Quid barbati dicturi sunt juvenes,</l>
+<l>Delicatae quum haec ferant virgines?</l> 
+<l>Erubescat ad haec sexus fortior,</l>
+<l>Ubi tanta sustinet infirmior.</l> 
+<l rend="indent">Christi decus.</l> 
+</p>
+      </div1>
+
+<div1>
+        <head>XCII. IN III NOCTURNO ET AD VESPERAS.</head>
+
+<pb n="1815B"/>
+<p>
+          <l>Quantum sponso fidelis haec fuerit,</l>
+<l>Tam ipsius vita quam mors docuit.</l> 
+<l>Illa corpus integrum custodiens,</l>
+<l>Haec ipsius holocaustum offerens,</l>
+<l rend="indent">Virgo sponsa, virgo sponsus est,</l>
+<l rend="indent">Sponsa mater, sponsus martir est.</l>
+        </p>
+<p>
+          <l>Talem sponsum talis sponsa decuit,</l>
+<l>Quae secuta sit, quocunque ierit,</l>
+<l>Quos nec sacrae carnis decor dividat,</l>
+<l>Nec in morte dispar amor pateat.</l> 
+<l rend="indent">Subsecuuntur sponsum ceterae;</l>
+<l rend="indent">Haec incedit juncto latere.</l>
+        </p>
+<p>
+          <l>Et regina sponsi tenens dexteram,</l>
+<l>Subsequentem turbam habet ceteram.</l> 
+<l>In vestitu deaurato renitet,</l>
+<l>
+<pb n="1815C"/>Et quae coronas supradictas possidet.</l> 
+<l rend="indent">Ceterarum hoc est optimum,</l>
+<l rend="indent">Incorruptum est et rutilum.</l>
+        </p>
+<p>
+          <l>Sertum rosis, intextum et liliis</l>
+<l>Sunt insigne martiris et virginis,</l>
+<l>In odorem Christo suavissimum.</l> 
+<l>
+<pb n="1816A"/>Martir rosam, virgo profert lilium.</l> 
+<l rend="indent">Indumenta dant insignia,</l>
+<l rend="indent">Candens bissus, rubra purpura.</l>
+        </p>
+<p>
+          <l>Pulcri gressus ejus sunt in calceis,</l>
+<l>Quos et sponsus conlaudat in canticis.</l> 
+<l>Quis sit ejus ornatus, praedictum est;</l>
+<l>Quo sit ejus progressus, dicendum est.</l> 
+<l rend="indent">Christi decus.</l>
+        </p>
+</div1>
+
+<div1>
+        <head>XCIII. AD LAUDES ET AD VESPERAS.</head>
+<p>
+          <l>Ut aurora consurgens progreditur,</l>
+<l>Quae caelestis sponsi thoro jungitur;</l>
+<l>Sicut sponsa foederata fecerat,</l>
+<l>Illic tanquam uxor jam cohabitat.</l> 
+<l rend="indent">Sic in fide facta foedera,</l>
+<l rend="indent">Illic in re perpes copula.</l>
+        </p>
+<p>
+          <l>Paranymphos illic habet angelos,</l>
+<l>
+<pb n="1816B"/>Quos custodes habemus hic proprios</l>
+<l>Ad superna thalamorum gaudia</l>
+<l>Illam pompa deducit angelica.</l> 
+<l rend="indent">Hinc obviam virgo virgines,</l>
+<l rend="indent">Illinc mater habet martires.</l>
+        </p>
+<p>
+          <l>Cum ad sponsum sic deducta venerit,</l>
+<l>Et in ejus complexu quieverit,</l>
+<l>Qua fruatur gloria quis dixerit?</l> 
+<l>Quae mens tanta gaudia conceperit?</l> 
+<l rend="indent">Ad haec certe nemo sufficit,</l>
+<l rend="indent">Nisi forte cum haec senserit.</l>
+        </p>
+<p>
+          <l>Haec sunt illa quae non vidit oculus,</l>
+<l>Nec humanis capi possunt cordibus</l>
+<l>Quae se Deus praebet diligentibus,</l>
+<l>Ab aeternis parata temporibus,</l>
+<l rend="indent">Christi decus.</l>
+        </p>
+<p>
+          <emph>IN FESTO S. MARIAE MAGDALENAE.</emph>
+</p>
+</div1>
+
+<div1>
+        <head>XCIV. IN I NOCTURNO ET AD VESPERAS.</head>
+
+<pb n="1816C"/>
+<p>
+          <l>Peccatricis beatae sollempnitas</l>
+<l>Peccatores maxime laetificat.</l> 
+<l>. . . . . . . .</l>
+        </p>
+</div1>
+
+<div1>
+        <head>HYMNUS IN ANNUNTIATIONE BEATAE MARIAE VIRGINIS.<note>(Daniel, <hi>Thesaur. hymnologic.,</hi> II, 59.)</note>
+        </head>
+<p>
+          <l>
+<pb n="1815C"/>Mittit ad virginem</l>
+<l>Non quemvis angelum</l>
+<l>Sed fortitudinem</l>
+<l>Suam, archangelum,</l>
+<l>Amator hominis.</l>
+        </p>
+<p>
+          <l>Fortem expediat</l>
+<l>Pro nobis nuntium,</l>
+<l>Naturae faciat</l>
+<l>Ut praejudicium</l>
+<l>In partu virginis.</l>
+        </p>
+<p>
+          <l>
+<pb n="1815"/>Naturam superat</l>
+<l>Natus rex gloriae,</l>
+<l>Regnat et imperat</l>
+<l>Et zyma scoriae</l>
+<l>Tollit de medio.</l>
+        </p>
+<p>
+          <l>Superbientium</l>
+<l>Terat fastigia,</l>
+<l>Colla sublimium</l>
+<l>Calcet vi propria</l>
+<l>Potens in proelio.</l>
+        </p>
+<p>
+          <l>
+<pb n="1816C"/>Foras ejiciat</l>
+<l>Mundanum principem,</l>
+<l>Matremque faciat</l>
+<l>Secum participem</l>
+<l>Patris imperii.</l>
+        </p>
+<p>
+          <l>Exi qui mitteris,</l>
+<l>Haec dona dissere,</l>
+<l>Revela veteris</l>
+<l>Velamen literae</l>
+<l>Virtute nuntii.</l>
+        </p>
+<p>
+          <l>
+<pb n="1817"/>Accede, nuncia,</l>
+<l>Dic <hi>Ave</hi> cominus,</l>
+<l>Dic <hi>plena gratia,</hi> </l>
+<l>Dic <hi>tecum Dominus</hi> </l>
+<l>Et dic <hi>Ne timeas.</hi> </l>
+        </p>
+<p>
+          <l>Virgo suscipiens</l>
+<l>Dei depositum,</l>
+<l>In quo perficiens</l>
+<l>Castum propositum</l>
+<l>Et votum teneat.</l>
+        </p>
+<p>
+          <l>Audit et suscipit</l>
+<l>Puella nuntium</l>
+<l>
+<pb n="1817"/>Credit et concipit</l>
+<l>Et parit filium</l>
+<l>Sed admirabilem.</l>
+        </p>
+<p>
+          <l>Consiliarium</l>
+<l>Humani generis</l>
+<l>Et deum fortium</l>
+<l>Et patrem posteris,</l>
+<l>In fide stabilem.</l>
+        </p>
+<p>
+          <l>Cujus stabilitas</l>
+<l>Nos reddat stabiles</l>
+<l>Ne nos labilitas</l>
+<l>Mundana labiles</l>
+<l>
+<pb n="1818"/>Secum praecipitet.</l>
+        </p>
+<p>
+          <l>Sed dator veniae</l>
+<l>Concessa venia</l>
+<l>Per matrem gratiae</l>
+<l>Obtenta gratia</l>
+<l>In nobis habitet.</l>
+        </p>
+<p>
+          <l>Qui nobis tribuat</l>
+<l>Peccati veniam,</l>
+<l>Reatus diluat</l>
+<l>Et donet patriam</l>
+<l>In arce siderum.</l>
+        </p>
+</div1>
+
+<div1>
+        <head>RHYTHMUS DE S. TRINITATE.</head>
+<p>
+          <note>(Vide <hi>Patrologiae</hi> tom. CLXXI, col. 1411, inter ven. Hildeberti Carmina Miscellanca. Incipit <hi>Alpha et Omega,</hi> 
+ etc.)</note> </p>
+</div1>
+
+
+<div1>
+        <head>PLANCTUS VARII<note>(GREITH, <hi>Spicilegium Vaticanum,</hi> Frauenfeld 1838, in 8º, p. 123.)</note>
+        </head>
+        <pb n="1817"/>
+        <head>I. PETRI ABAELARDI PLANCTUS DINAE FILIAE JACOB.</head>
+<l>Abrahae proles, Israelis nata,</l>
+<l>Patriarcharum sanguine clara,</l>
+<l>Incircumcisi viri rapina,</l>
+<l>Hominis spurii facta sum praeda.</l> 
+<l>Generis sancti macula summa,</l>
+<l>Plebis adversae ludis illusa!</l> 
+<l rend="indent">Vae mihi miserae</l>
+<l rend="indent">Per memet perditae!</l> 
+<l rend="indent">Quid alienigenas</l>
+<l rend="indent">Juvabat me cernere?</l> 
+<l rend="indent">Quam male sum cognita</l>
+<l rend="indent">Volens has cognoscere?</l> 
+<l rend="indent(1)">Vae mihi miserae,</l>
+<l rend="indent(1)">Per memet perditae!</l> 
+<l rend="indent">Sichem in exitium</l>
+<l rend="indent">Nate tui generis,</l>
+<l rend="indent">Nostris in opprobrium</l>
+<l rend="indent">Perpes facta posteris!</l> 
+<l rend="indent(1)">Vae tibi misero</l>
+<l rend="indent(1)">Per temet perdito!</l> 
+<l rend="indent">Frustra circumcisio</l>
+<l rend="indent">Fecit te proselytum,</l>
+<l rend="indent">Non volens infamiae</l>
+<l rend="indent">Tollere praeputium.</l> 
+<l rend="indent(1)">Vae tibi misero</l>
+<l rend="indent(1)">Per temet perdito!</l> 
+<l rend="indent">
+<pb n="1817"/>Coactus me rapere,</l>
+<l rend="indent">Mea raptus specie,</l>
+<l rend="indent">Quovis expers veniae</l>
+<l rend="indent">Non fuisses judice.</l> 
+<l rend="indent(1)">Non sic censuistis,</l>
+<l rend="indent(1)">Simeon et Levi,</l>
+<l rend="indent(1)">In eodem facto</l>
+<l rend="indent(1)">Nimis crudeles et pii.</l> 
+<l rend="indent">Innocentes coaequastis</l>
+<l rend="indent(1)">In poena nocenti,</l>
+<l rend="indent">Quin et patrem perturbastis,</l>
+<l rend="indent(1)">Ob haec execrandi.</l> 
+<l rend="indent(1)">Amoris impulsio,</l>
+<l rend="indent(1)">Culpae sanctificatio,</l>
+<l rend="indent(1)">Quis sunt judicio</l>
+<l rend="indent(1)">Culpae diminutio?</l> 
+<l rend="indent">Levis aetas juvenilis</l>
+<l rend="indent(1)">Minusque discreta,</l>
+<l rend="indent">Ferre minus a discretis</l>
+<l rend="indent(1)">Debuit in pena.</l> 
+<l rend="indent">Ira fratrum ex honore</l>
+<l rend="indent(1)">Fuit lenienda,</l>
+<l rend="indent">Quem his fecit princeps terrae</l>
+<l rend="indent(1)">Ducta peregrina.</l> 
+<l rend="indent(2)">Vae mihi,</l>
+<l rend="indent(2)">Vae tibi,</l>
+<l rend="indent">Miserande juvenis.</l> 
+<l rend="indent">In stragem communem</l>
+<l rend="indent">Gentis tantae concidis!</l> 
+</div1>
+
+<div1>
+        <head>II. PLANCTUS JACOB SUPER FILIOS SUOS.</head>
+
+<pb n="1818"/>
+<p>
+          <l>Infelices filii,</l>
+<l>Patre nati misero,</l>
+<l>Novo meo sceleri</l>
+<l>Talis datur ultio.</l>
+        </p>
+<p>
+          <l>Cujus est flagitii</l>
+<l>Tantum damnum passio,</l>
+<l>Quo peccato merui</l>
+<l>Hoc feriri gladio?</l>
+        </p>
+<p>
+          <l>Joseph decus generis,</l>
+<l>Filiorum gloria,</l>
+<l>Devoratus bestiis</l>
+<l>Morte ruit pessima.</l>
+        </p>
+<p>
+          <l>Simeon in vinculis</l>
+<l>Mea luit crimina;</l>
+<l>Post matrem et Benjamin</l>
+<l>Nunc amisi gaudia.</l>
+        </p>
+<p>
+          <l>Joseph fratrum invidia,</l>
+<l>Divina pollens gratia,</l>
+<l>Quae, fili mi, praesagia</l>
+<l>Fuerunt illa somnia!</l>
+        </p>
+<p>
+          <l>Quid sol, quid luna, fili mi,</l>
+<l>Quid stellae, quid manipuli,</l>
+<l>Quae mecum diu contuli,</l>
+<l>Gerebant in se mystici?</l>
+        </p>
+<p>
+          <l>
+<pb n="1819"/>Posterior natu fratribus,</l>
+<l>Suis amore prior omnibus,</l>
+<l>Quem moriens mater Bennonim,</l>
+<l>Pater gaudens dixit Benjamin.</l>
+        </p>
+<p>
+          <l>Blanditiis tuis miserum</l>
+<l>Revelabas patri sennium,</l>
+<l>Fratris mihi reddens speciem</l>
+<l>Et decorae matris faciem.</l>
+        </p>
+<p>
+          <l rend="indent">Pueriles naeniae</l>
+<l rend="indent">Super cantus omnes</l>
+<l rend="indent">Orbati miseriae</l>
+<l rend="indent">Senis erant dulces.</l>
+        </p>
+<p>
+          <l rend="indent">Informes in facie</l>
+<l rend="indent">Teneri sermones,</l>
+<l rend="indent">Omnem eloquentiae</l>
+<l rend="indent">Favum transcendentes.</l>
+        </p>
+<p>
+          <l rend="indent">Duorum solatia</l>
+<l rend="indent">Perditorum maxima</l>
+<l rend="indent">Gerebas in te, fili</l>
+        </p>
+<p>
+          <l rend="indent">Pari pulchritudine</l>
+<l rend="indent">Repraesentans utrosque,</l>
+<l rend="indent">Reddebas sic me mihi.</l>
+        </p>
+<p>
+          <l rend="indent">Hinc tecum hos perdidi,</l>
+<l rend="indent">Et plus justo tenui</l>
+<l rend="indent">Hanc animam, fili mi.</l>
+        </p>
+<p>
+          <l rend="indent">Aetate tu parvulus,</l>
+<l rend="indent">In dolore maximus,</l>
+<l rend="indent">Sicut matri sic patri.</l>
+        </p>
+<p>
+          <l>Deus, cui servio,</l>
+<l rend="indent">Tu nos nobis facito</l>
+<l rend="indent">Apud te conjungi.</l>
+        </p>
+</div1>
+
+<div1>
+        <head>III. PLANCTUS VIRGINUM ISRAELIS SUPER FILIA JEPHTAE GALADITAE.</head>
+<l rend="indent">Ad festas choreas coelibes</l>
+<l rend="indent">Ex more venite virgines!</l> 
+<l rend="indent">Ex more sint odae flebiles,</l>
+<l rend="indent">Et planctus ut cantus celebres.</l> 
+<l rend="indent">Incultae sint moestae facies</l>
+<l rend="indent">Plangentum et flentum similes,</l>
+<l rend="indent">Auratae sint longe ciclades,</l>
+<l rend="indent">Et cultus sint procul divites.</l> 
+<l>Galadithae virgo Jephtae filia</l>
+<l>Miseranda patris facta victima,</l>
+<l rend="indent">Annuos virginum elegos,</l>
+<l rend="indent">Et pii carminis modulos</l>
+<l rend="indent">Virtuti virginis debitos</l>
+<l rend="indent">Per annos exigit singulos.</l> 
+<l>O stupendam plus quam flendam virginem!</l> 
+<l>O quam rarum illi virum similem!</l> 
+<l rend="indent">Ne votum sit patris irritum,</l>
+<l rend="indent">Promissaque fraudet Dominum,</l>
+<l rend="indent">Per hunc solavit populum,</l>
+<l rend="indent">In suum hunc urget jugulum.</l> 
+<l rend="indent(1)">Victor hic de praelio</l>
+<l rend="indent(1)">Dum redit cum populo,</l>
+<l rend="indent(1)">Prior haec prae gaudio</l>
+<l rend="indent(1)">Accurrit cum tympano:</l>
+<l>Quam videns et gemens pater anxius</l>
+<l>Dat plausum in planctum voti conscius.</l> 
+<l>Triumphum in luctum vertit populus.</l> 
+<l rend="indent(1)"> « Decepisti, filia mea,</l>
+<l rend="indent(1)">Dux ait, unica,</l>
+<l rend="indent(1)">Et decepta cujus</l>
+<l rend="indent(1)">Nostra lues gaudia,</l>
+<l rend="indent(1)">
+<pb n="1819"/>Quamque dedit Dominus</l>
+<l rend="indent(1)">Perdit te victoria. » </l>
+<l rend="indent(1)">Illa refert:  « Utinam</l>
+<l rend="indent(1)">Mea ignorantia</l>
+<l rend="indent(1)">Tantae rei victimam</l>
+<l rend="indent(1)">Aptet sic placidam.</l> 
+<l rend="indent(1)">Immolare filium</l>
+<l rend="indent(1)">Volens Abraham,</l>
+<l rend="indent(1)">Non hanc apud Dominum</l>
+<l rend="indent(1)">Habuit gratiam,</l>
+<l rend="indent(1)">Ut ab ipso puerum</l>
+<l rend="indent(1)">Vellet hostiam.</l> 
+<l rend="indent(1)">Puerum qui respuit,</l>
+<l rend="indent(1)">Sic puellam suscipit.</l> 
+<l>Quod decus sit sexus mei percipe,</l>
+<l>Uteri qui tui fructus inspice.</l> 
+<l>Quid enim, quid tibi sit hoc gloriae,</l>
+<l rend="indent(1)">Ut sexu sic animo</l>
+<l rend="indent(1)">Vir esto, nunc obsecro.</l> 
+<l rend="indent(1)">Nec meae nec obstes tuae,</l>
+<l>Si tuae praeferre me vis animae,</l>
+<l>Exemploque pravo cunctos laedere</l>
+<l rend="indent(1)">Sinat te delectio,</l>
+<l rend="indent(1)">Proferat hanc Domino,</l>
+<l rend="indent(1)">Unaque tu Dominum</l>
+<l rend="indent(1)">Offendes cum populo,</l>
+<l rend="indent(1)">Ammittas et propterea</l>
+<l rend="indent(1)">Displicendo Domino.</l> 
+<l rend="indent(1)">Hoc est hic crudelitas,</l>
+<l rend="indent(1)">Sed pro Domino pietas,</l>
+<l rend="indent(1)">Qui, ni vellet hostiam,</l>
+<l rend="indent(1)">Non daret victoriam.</l> 
+<l rend="indent(1)">Solvens ergo debitum,</l>
+<l rend="indent(1)">Placa, pater, Dominum,</l>
+<l rend="indent(1)">Ne forte quum placitum</l>
+<l rend="indent(1)">Erit, non sit licitum.</l> 
+<l rend="indent(1)">Quod ferre non trepidat</l>
+<l rend="indent(2)">Virgo tenera,</l>
+<l rend="indent(1)">Inferre sustineat</l>
+<l rend="indent(2)">Viri dextera.</l> 
+<l rend="indent(1)">Sponsio quae obligat</l>
+<l rend="indent(2)">Voti propria.</l> 
+<l rend="indent(1)">Sed duorum mensium</l>
+<l rend="indent(1)">Indulgebis spatium,</l>
+<l>Quo valles et colles cum sodalibus</l>
+<l>Peragrans et plorans vocem planctibus,</l>
+<l>Quod sic me semine privet Dominus.</l> 
+<l rend="indent(1)">Sitque legis sanctio</l>
+<l rend="indent(1)">Mea maledictio!</l> 
+<l rend="indent(1)">Non sit remedio</l>
+<l rend="indent(1)">Mundae carnis hostia,</l>
+<l rend="indent(1)">Quam nulla pollutio,</l>
+<l rend="indent(1)">Nulla novit macula. » </l>
+<l>His gestis rediit ad patrem unica;</l>
+<l>Secreti thalami subintrans abdita,</l>
+<l>Lugubris habitus deponit tegmina.</l> 
+<l rend="indent">Quae statim ingressa balneum,</l>
+<l rend="indent">Circumstante choro virginum,</l>
+<l rend="indent">Fessam se refovet paululum</l>
+<l rend="indent">Et corpus pulvere squalidum</l>
+<l rend="indent">Laboremque viae languidum</l>
+<l rend="indent">Mundat ac recreat lavacrum.</l> 
+<l rend="indent">Varias unquenti species</l>
+<l rend="indent">Amatae continent pixides,</l>
+<l rend="indent">Quas flentes afferunt virgines.</l> 
+<l rend="indent(1)">His illam condiunt</l>
+<l rend="indent">Aliae, capillos componunt</l>
+<l>Reliquae, ut praeparent Domino.</l> 
+<l rend="indent(1)">
+<pb n="1820"/>Egressa post paululum,</l>
+<l rend="indent(1)">Virgo lota balneum,</l>
+<l rend="indent(1)">Mittit patri nuntium.</l> 
+<l rend="indent(2)">Ut aram extruat,</l>
+<l rend="indent(2)">Ignem acceleret,</l>
+<l>Dum ipsa victimam interim praeparet;</l>
+<l rend="indent(2)">Quae Deo convenit,</l>
+<l rend="indent(2)">Principem condecet.</l> 
+<l rend="indent(1)">O quantis ab omnibus</l>
+<l rend="indent(1)">Istud ejulantibus</l>
+<l rend="indent(2)">Nuntium excipit!</l> 
+<l rend="indent(2)">Urget dux populum,</l>
+<l rend="indent(2)">Ut haec accelerent,</l>
+<l rend="indent(2)">Et illa virgines</l>
+<l rend="indent(2)">Ut cultum praeparent,</l>
+<l rend="indent(2)">Et tanquam nuptiis</l>
+<l rend="indent(2)">Morti se praeparent.</l> 
+<l rend="indent(1)">Illa byssum propriis,</l>
+<l rend="indent(1)">Madefactum lacrymis</l>
+<l rend="indent(1)">Porrigit, haec humidam</l>
+<l rend="indent(1)">Fletu suo purpuram.</l> 
+<l rend="indent">Auro, gemmis, margaritis</l>
+<l rend="indent">Variatum est monile,</l>
+<l rend="indent">Quod sic pectus ornat,</l>
+<l rend="indent">Et ut ornet magis inde;</l>
+<l rend="indent">Inaures et annuli,</l>
+<l rend="indent">Cum armillis aurei</l>
+<l rend="indent">Virginis tenerrimum</l>
+<l rend="indent">Onerant corpusculum.</l> 
+<l rend="indent">Rerum pondus et ornatus</l>
+<l rend="indent">Moram virgo jam non ferens,</l>
+<l rend="indent">Lecto surgit et repellit.</l> 
+<l rend="indent">Quae restabant ita dicens:</l>
+<l rend="indent"> « Quae nuptae satis sunt,</l>
+<l rend="indent">Periturae nimis sunt. » </l>
+<l rend="indent">Mox quem patri detulit,</l>
+<l rend="indent">Ensem nudum arripuit,</l>
+<l>Quid plura, quid ultra dicimus</l>
+<l>Quid fletus, quid planctus gerimus?</l> 
+<l rend="indent">Ad finem quod tamen cepimus</l>
+<l rend="indent">Plangentes et flentes ducimus.</l> 
+<l rend="indent">Collatis circa se vestibus</l>
+<l rend="indent">In arae succensae gradibus,</l>
+<l rend="indent">Traditur ab ipsa gladius;</l>
+<l rend="indent">Peremit hanc flexis genibus.</l> 
+<l rend="indent">O mentem amentem judicis,</l>
+<l rend="indent">O zelum insanum principis,</l>
+<l rend="indent">O patrem, sed hostem generis,</l>
+<l rend="indent">Unicae quod nece diluit!</l> 
+<l rend="indent">Hebraeae dicite virgines,</l>
+<l rend="indent">Insignis virginis memores,</l>
+<l rend="indent">Inclytae puellae Israel,</l>
+<l rend="indent">Hac valde virgine nobiles!</l> 
+</div1>
+
+<div1>
+        <head>IV. PLANCTUS ISRAEL SUPER SAMSON.</head>
+<l rend="indent(3)">Abyssus vere multa</l>
+<l rend="indent(3)">Judicia, Deus, tua,</l>
+<l rend="indent(3)">Eo plus formidanda,</l>
+<l rend="indent(3)">Quo magis sunt occulta,</l>
+<l rend="indent(3)">Et quo plus est ad illa</l>
+<l rend="indent(3)">Quaelibet vis infirma.</l> 
+<l rend="indent(3)">Virorum fortissimum</l>
+<l rend="indent(3)">Nuntiatum per angelum,</l>
+<l rend="indent(3)">Nazarenum inclytum,</l>
+<l rend="indent(3)">Israelis clypeum,</l>
+<l rend="indent(3)">Cujus cor ut saxeum</l>
+<l rend="indent(3)">Non fleat sic perditum;</l>
+<l rend="indent(3)">
+<pb n="1821"/>Quem primum Dalida</l>
+<l rend="indent(3)">Sacra cesarie,</l>
+<l rend="indent(3)">Hunc hostes postea</l>
+<l rend="indent(3)">Privarunt lumine.</l> 
+<l rend="indent(3)">Exhaustus viribus,</l>
+<l rend="indent(3)">Orbatus oculis,</l>
+<l rend="indent(3)">Molae fit deditus,</l>
+<l rend="indent(3)">Athleta nobilis.</l> 
+<l rend="indent(4)">Clausus carcere,</l>
+<l rend="indent(2)">Oculorumque lumine</l>
+<l rend="indent(1)">Jam privatus, quasi geminis</l>
+<l>Ad molam sudans tenebris oppressus.</l> 
+<l rend="indent(4)">Ludos martios</l>
+<l rend="indent(2)">Plus exercere solitos,</l>
+<l rend="indent(5)">Frangit artus.</l> 
+<l rend="indent(4)">Quid tu, Dalida,</l>
+<l>Quid ad haec elicis impia?</l> 
+<l>Quid fecisti, quaenam munera,</l>
+<l>Per tanta tibi scelera conquiris?</l> 
+<l rend="indent(4)">Nulla gratia</l>
+<l rend="indent(2)">Per longa manet tempora</l>
+<l rend="indent(5)">Proditori.</l> 
+<l rend="indent(4)">Hos cibario</l>
+<l rend="indent(3)">Vix sustentat edulio,</l>
+<l rend="indent">Jumentorum quod et durus</l>
+<l rend="indent(1)">Labor hunc et insolitus</l>
+<l rend="indent">Sumit rarus, crebris stimulis</l>
+<l rend="indent">Agitatus et ab aemulis</l>
+<l rend="indent(2)">Ut jumentum.</l> 
+<l rend="indent">Renatis jam viribus,</l>
+<l rend="indent">Reparatis juribus,</l>
+<l rend="indent">Tremulentis hostibus,</l>
+<l rend="indent">Caesui inducitur,</l>
+<l rend="indent">Ut morte doloribus</l>
+<l rend="indent">Finem ponat omnibus.</l> 
+<l rend="indent">A jocis ad seria,</l>
+<l>Fertur mens diu concita,</l>
+<l>Tam laeva quam dextera</l>
+<l rend="indent">In columnis applicita,</l>
+<l rend="indent">Hostium et propria</l>
+<l rend="indent">Miscet dolor funera.</l> 
+<l rend="indent(1)">O semper fortium</l>
+<l rend="indent(1)">Ruinam maximam,</l>
+<l rend="indent(1)">Et in exitium</l>
+<l rend="indent(1)">Creatam feminam!</l> 
+<l rend="indent(1)">Haec patrem omnium,</l>
+<l rend="indent(1)">Dejecit protinus,</l>
+<l rend="indent(1)">Et mortis poculum,</l>
+<l rend="indent(1)">Propinat omnibus.</l> 
+<l rend="indent(2)">David sanctior,</l>
+<l>Salomone prudentior</l>
+<l rend="indent(2)">Quis putetur?</l> 
+<l rend="indent(1)">Aut quis ineptus</l>
+<l rend="indent">Magis per hanc fatuus</l>
+<l rend="indent(3)">Reperitur?</l> 
+<l rend="indent(1)">Quis ex fortibus</l>
+<l>Sicut Samson fortissimus</l>
+<l rend="indent(3)">Enervatur?</l> 
+<l rend="indent(3)">Adam nobile,</l>
+<l>Divinae plasma dexterae,</l>
+<l rend="indent(4)">Mox haec stravit;</l>
+<l rend="indent(2)">Quam in proprium</l>
+<l>Acceperat auxilium,</l>
+<l rend="indent(4)">Hostem sensit.</l> 
+<l rend="indent(2)">Ex tunc femina</l>
+<l>Virorum tela maxima</l>
+<l rend="indent(4)">Fabricavit.</l> 
+<l rend="indent(3)">Sinum aspidi</l>
+<l rend="indent(2)">Vel igni pectus aperi,</l>
+<l rend="indent(2)">Quisquis sapis,</l>
+<l rend="indent(2)">Quam femineis</l>
+<l rend="indent(2)">Te committas illecebris,</l>
+<l>
+<pb n="1821"/>Nisi malis ad exitium</l>
+<l rend="indent">Properare certissimum</l>
+<l rend="indent(2)">Cum praedictis.</l> 
+</div1>
+
+<div1>
+        <head>V. PLANCTUS DAVID SUPER ABNER FILI NER QUEM JOAB OCCIDIT.</head>
+<l rend="indent(2)">Abner fidelissime,</l>
+<l rend="indent(2)">Bello strenuissime,</l>
+<l rend="indent(2)">Amor ac deliciae</l>
+<l rend="indent(2)">Militaris gloriae,</l>
+<l rend="indent(2)">Quod vis non praevaluit,</l>
+<l rend="indent(2)">Dolus in te potuit;</l>
+<l rend="indent(2)">Per quem peris perditus</l>
+<l rend="indent(2)">Par ejus sit exitus.</l> 
+<l rend="indent(2)">Nullis dignus fletibus,</l>
+<l rend="indent(2)">Quos tuus dat omnibus</l>
+<l rend="indent(2)">Dolus execrabilis.</l> 
+<l rend="indent(2)">Casus miserabilis</l>
+<l rend="indent(2)">Cogit ad continuas</l>
+<l rend="indent(2)">Hostem quoque lacrymas,</l>
+<l rend="indent(2)">Dissolvitque pietas</l>
+<l rend="indent(2)">Mentes adamantinas,</l>
+<l>Hostis regni dum fuisti manifestus</l>
+<l>Semper claris et triumphis sublimatus.</l> 
+<l rend="indent">Multis damnis nos mulctasti</l>
+<l rend="indent(1)">Nulla passus armis potens,</l>
+<l rend="indent(3)">Sensu potens,</l>
+<l rend="indent(3)">Vir perfectus,</l>
+<l rend="indent">Israelis fortis murus,</l>
+<l rend="indent">Unde mecum inimicus,</l>
+<l rend="indent">Et amicus eras summus!</l> 
+<l rend="indent">Tandem nostris cedens votis,</l>
+<l rend="indent">In his [ <hi>f.</hi> inis] foedus, et spe pacis</l>
+<l rend="indent">Arma ponis male tutus,</l>
+<l>Dum timendum tibi credidisti,</l>
+<l>Periculis cunctis providisti.</l> 
+<l>Fide nostra fidens corruisti,</l>
+<l>Qua de tua vir verax pensasti,</l>
+<l rend="indent">Armati qui horruit</l>
+<l rend="indent(2)">Nomen Abner,</l>
+<l rend="indent(1)">Inermi praevaluit</l>
+<l rend="indent(2)">Tibi Abner.</l> 
+<l>Nec in via congredi tecum ausus,</l>
+<l>Portas urbis polluit per hoc scelus</l>
+<l rend="indent(1)">Milites militiae,</l>
+<l rend="indent(2)">Ducem tantum</l>
+<l rend="indent(1)">Lacrymantes plangite</l>
+<l rend="indent(2)">Sic prostratum!</l> 
+<l rend="indent(1)">Principes justitiae</l>
+<l rend="indent(2)">Sumant zelum</l>
+<l rend="indent(1)">In tam execrabilem</l>
+<l rend="indent(2)">Vindicandum.</l> 
+</div1>
+
+<div1>
+        <head>VI. PLANCTUS DAVID SUPER SAUL ET JONATHAN.</head>
+<p>
+          <l>Dolorum solatium,</l>
+<l>Laborum remedium,</l>
+<l>Mihi mea cithara,</l>
+<l>Nunc quo major dolor est,</l>
+<l>Justiorque moeror est</l>
+<l>Plus est necessaria.</l>
+        </p>
+<p>
+          <l>Strages magna populi,</l>
+<l>Regis mors et filii,</l>
+<l>Hostium victoria,</l>
+<l>Ducum desolatio,</l>
+<l>Vulgi desperatio,</l>
+<l>Luctu replent omnia.</l>
+        </p>
+<p>
+          <l>
+<pb n="1822"/>Amalech invaluit</l>
+<l>Israel dum corruit,</l>
+<l>Infidelis jubilat Philistaea</l>
+<l>Dum lamentis macerat se Judaea.</l>
+        </p>
+<p>
+          <l>Insultat fidelibus</l>
+<l>Infidelis populus;</l>
+<l>In honorem maximum</l>
+<l rend="indent">Plebs adversa,</l>
+<l>In derisum omnium</l>
+<l rend="indent">Fit divisa.</l>
+        </p>
+<p>
+          <l>Quem primum his praebuit,</l>
+<l>Victus rex occubuit;</l>
+<l>Talis est electio derisui,</l>
+<l>Talis consecratio vatis magni.</l>
+        </p>
+<p>
+          <l>Insultantes inquiunt:</l>
+<l> « Ecce de quo garriunt,</l>
+<l>Qualiter hos perdidit</l>
+<l rend="indent">Deus summus,</l>
+<l>Dum a multis occidit</l>
+<l rend="indent">Dominus prostratus. » </l>
+        </p>
+<p>
+          <l>Saul regum fortissime</l>
+<l>Virtus invicta Jonathae,</l>
+<l>Qui vos nequit vincere,</l>
+<l>Permissus est occidere.</l>
+        </p>
+<p>
+          <l>Quasi non esset oleo</l>
+<l>Consecratus dominico,</l>
+<l>Scelestae manus gladio</l>
+<l>Jugulatur in praelio.</l>
+        </p>
+<p>
+          <l>Plus fratre mihi Jonatha,</l>
+<l>In una mecum anima,</l>
+<l>Quae peccata, quae scelera,</l>
+<l>Nostra sciderunt viscera!</l>
+        </p>
+<p>
+          <l>Expertes montes Gelboe,</l>
+<l>Roris sitis et pluviae,</l>
+<l>Nec agrorum primitiae</l>
+<l>Vestrae succurrunt incolae.</l>
+        </p>
+<p>
+          <l>Vae, vae tibi, madida</l>
+<l>Tellus caede regia!</l> 
+<l>Quare te, mi Jonatha,</l>
+<l>Manus stravit impia?</l>
+        </p>
+<p>
+          <l>Ubi Christus Domini,</l>
+<l>Israelque inclyti,</l>
+<l>Morte miserabili</l>
+<l>Sunt cum suis perditi?</l>
+        </p>
+<p>
+          <l>Tu mihi nunc, Jonatha,</l>
+<l>Flendus super omnia,</l>
+<l>Inter cuncta gaudia</l>
+<l>Perpes erit lacryma.</l>
+        </p>
+<p>
+          <l>Planctus, Sion filiae,</l>
+<l>Super Saul sumite,</l>
+<l>Largo cujus munere</l>
+<l>Vos ornabant purpurae.</l>
+        </p>
+<p>
+          <l>Heu! cur consilio</l>
+<l>Acquievi pessimo,</l>
+<l>Ut tibi praesidio</l>
+<l>Non essem in praelio?</l>
+        </p>
+<p>
+          <l>Vel confossus pariter</l>
+<l>Morirer feliciter,</l>
+<l>Quum, quod amor faciat,</l>
+<l>Majus hoc non habeat.</l>
+        </p>
+<p>
+          <l>Et me post te vivere</l>
+<l>Mori sit assidue,</l>
+<l>Nec ad vitam anima</l>
+<l>Satis est dimidia.</l>
+        </p>
+<p>
+          <l>
+<pb n="1823"/>Vicem amicitiae</l>
+<l>Vel unam me reddere,</l>
+<l>Oportebat tempore</l>
+<l>Summae tunc angustiae;</l>
+        </p>
+<p>
+          <l>Triumphi participem</l>
+<l>Vel ruinae comitem,</l>
+<l>Ut te vel eriperem</l>
+<l>Vel tecum occumberem,</l>
+        </p>
+<p>
+          <l>Vitam pro te finiens,</l>
+<l>Quam salvasti totiens,</l>
+<l>
+<pb n="1823"/>Ut et mors nos jungeret</l>
+<l>Magis quam disjungeret.</l>
+        </p>
+<p>
+          <l>Infausta victoria</l>
+<l>Potitus interea,</l>
+<l>Quam vana, quam brevia</l>
+<l>Hic percepi gaudia!</l>
+        </p>
+<p>
+          <l>Quam cito durissimus</l>
+<l>Est secutus nuntius,</l>
+<l>Quem in sua anima</l>
+<l>Locuta est superbia!</l>
+        </p>
+<p>
+          <l>
+<pb n="1824"/>Mortuos quos nuntiat</l>
+<l>Illata mors aggregat,</l>
+<l>Ut doloris nuntius</l>
+<l>Doloris sit socius.</l>
+        </p>
+<p>
+          <l>Do quietem fidibus:</l>
+<l>Vellem ut et planctibus</l>
+<l>Sic possem et fletibus!</l> 
+<l>Caesis pulsi manibus,</l>
+<l>Raucis planctu vocibus</l>
+<l>Deficit et spiritus.</l> 
+
+</p>
+      </div1>
+</body>
+  </text>
+</TEI>

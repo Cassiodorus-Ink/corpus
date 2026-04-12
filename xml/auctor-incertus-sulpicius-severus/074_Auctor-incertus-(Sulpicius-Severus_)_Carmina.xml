@@ -1,0 +1,322 @@
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+        schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+     <fileDesc>
+         <titleStmt>
+              <title>Carmina</title>
+              <author>Auctor incertus (Sulpicius Severus?)<date/> </author>
+         </titleStmt>
+         <editionStmt>
+              <edition>early modern edition, no apparatus</edition>
+              <editor>Jacques-Paul Migne</editor>
+         </editionStmt>
+         <publicationStmt>
+                 <publisher>J. P. Migne</publisher>
+                 <pubPlace>Parisiis</pubPlace>
+                 <date>1850</date>
+              </publicationStmt>
+          <seriesStmt>
+           <title>Patrologia Latina, vol. 74</title>
+           <idno>AuInSuS.Carmin8</idno>
+          </seriesStmt>
+          <notesStmt>
+  			<note/>
+ 		  </notesStmt>
+  		<sourceDesc>
+    		<p>Patrologia Latina</p>
+  		</sourceDesc>
+ 	</fileDesc>
+      <encodingDesc>
+         <projectDesc>
+        <p>this file was encoded in TEI xml for the University of Zurich's <emph>Corpus Corporum</emph> project (www.mlat.uzh.ch) by Ph. Roelli in 2019</p>
+      </projectDesc>
+          <editorialDecl>
+             <normalization>
+          <p>Classical Latin orthography</p>
+        </normalization>
+          </editorialDecl>
+      </encodingDesc>
+ 	  <profileDesc>
+		<creation>
+ 		<date/>
+  		</creation>
+  	  <langUsage>
+  		<language ident="lat">latin</language>
+  	  </langUsage>
+  	  <textClass>
+  		<keywords>
+ 		 <list>
+ 		  <item/>
+		  <item/>
+	  	 </list>
+  		</keywords>
+  		<keywords scheme="genre">
+  		 <list>
+   			<item/>
+  		</list>
+  		</keywords>
+  		<keywords scheme="period">
+ 		 <list>
+   			<item/>
+  		 </list>
+  		</keywords>
+ 	   </textClass>
+ 	</profileDesc>
+ </teiHeader>
+<text>
+ <body>	
+<div1>
+        <head>Carmina</head>
+
+<p> <hi>Honoratissimis dominis Miller et Aubenas, dum olim, in recensione</hi> Revue bibliographique <hi>inscripta, tomum
+Patrologiae nostrae vigesimum ad benevolam aequissimi examinis trutinam perpenderent, in versus panegyricos de
+S. Martino contigit incidere, quos antea ineditos non absurde Sulpicio Severo tribui posse opinati sunt, primique
+ex membranaceo codice bibliothecae regiae sancti Victoris, num. 480, folia 123 continente in lucem protulere. In
+illo autem codice exstant: 1º Vita S. Martini Turonensis, auctore Sulpicio Severo; 2 ejusdem epistolae tres:
+unam Eusebio, alteram Aurelio, tertiam Bassulae: 3º dialogi tres in S. Martinum; 4º demum supra memorati
+versus, qui folio 53 verso occurrunt, hic autem a nobis in supplementi vicem exscribuntur. Similem tomi tredecimi
+lacunam versibus S. Damasi ineditis jam superius explevimus, doctissimorum Miller et Aubenas supra
+laudatorum honoratissimis admonitionibus gratam simul et facilem aurem praebentes.</hi> [EDIT.]</p>
+</div1>
+
+<div1>
+        <head> <hi>In foribus primae Cellae.</hi> </head>
+
+<pb n="0671A"/>
+<l>Venimus en istuc, hic nec nunc personat eheu!</l> 
+<l rend="indent">Venimus en istuc, et crucis arma silent.</l> 
+<l>Vere bellator Domini dormite pius heu!</l> 
+<l rend="indent">Bellator dormit desiderandus homo.</l> 
+<l>Intremus tamen et fletu precibusque precemur</l>
+<l rend="indent">Sanctorum Dominum Martinique Deum,</l>
+<l>Sternamusque loco quem sanctus fluendo rigabat;</l>
+<l rend="indent"> Auxilium nobis spiritus ejus erit.</l> 
+<l>Bellator dormit, tu nos sed protege, Christe,</l>
+<l rend="indent">Qui non dormitas protege Israhelem.</l> 
+</div1>
+
+<div1>
+        <head> <hi>Item in Cella alia.</hi> </head>
+<l>Hic inhabitavit Domini vestigia lambens,</l>
+<l rend="indent">Hic inhabitavit vir crucis arma gerens;</l>
+<l>Hic inhabitavit sanctus purusque sacerdos,</l>
+<l rend="indent">
+<pb n="0671B"/>Hic inhabitavit corpore, corde probus;</l>
+<l>Hic inhabitavit scutum cui sancta fides et</l>
+<l rend="indent">Umbo crucis verbum splendidus atque micans.</l> 
+<l>Hic inhabitavit felix heremita sub antro,</l>
+<l rend="indent">Hic inhabitavit quem paradisus habet.</l> 
+</div1>
+
+<div1>
+        <head> <hi>Item in Cella interiore.</hi> </head>
+<l>Sancte Deus, miserere loci quem semper amasti,</l>
+<l rend="indent">Dilige, multiplica, protege, semper ama</l>
+<l>Completo quoniam pastorem tempore nostrum</l>
+<l rend="indent">Ad loca migrasti lucida, sancta, bona;</l>
+<l>Nos quoque vallatu alarum sancte tuarum</l>
+<l rend="indent">Prot ge, conserva, dilige, semper ama.</l> 
+<l>Suppliciter petimus, dones tribuasque benignus,</l>
+<l rend="indent">Ut nosmet sancti ac simul ille juvent.</l> 
+</div1>
+
+<div1>
+        <head> <hi>Item illic super locum lecti ejus.</hi> </head>
+<l>
+<pb n="0671C"/>Qualia o istic bellantis tela frequenter</l>
+<l rend="indent">Vidimus absentem cum fuit esse virum</l>
+<l>Carbones atros cineres horrentia quaeque</l>
+<l rend="indent">Pulveris et nebulas squalida cuncta nimis.</l> 
+<l>Cilitium subter capiti lapis et cinis altus</l>
+<l rend="indent">Exesis membris hic videbare torus;</l>
+<l>Sellula namque fuit requies in nocte silenti</l>
+<l rend="indent">Pro scamno aut cathedra haec quoque sella die.</l> 
+</div1>
+
+<div1>
+        <head> <hi>Incipiunt basilicae. Titulus primus in turre a parte orientis.</hi> </head>
+<l>Ingrediens templum refer ad sublimia vultum,</l>
+<l rend="indent">Excelsos aditus suspicit alta fides</l>
+<l>
+<pb n="0672A"/>Esto humilis sensu sed spe sectare vocante II;</l>
+<l rend="indent">Martinus reserat quas venerere fores.</l> 
+<l>Haec tuta est turris trepidis objecta superbis</l>
+<l rend="indent">Elata excludens, mitia corda tegens.</l> 
+<l>Celsior illa tamen quae coeli vexit ad arcem</l>
+<l rend="indent">Martinum astrigeris ambitiosa viis.</l> 
+<l>Inde vocat populos qui praevius ad bona Christi</l>
+<l rend="indent">Sidereum ingressus sanctificavit iter.</l> 
+</div1>
+
+<div1>
+        <head> <hi>Item alius.</hi> </head>
+<l>Intraturi aulam venerantes lumina Christi</l>
+<l>Pellite mundanas toto de pectore curas.</l> 
+<l>Et desideriis animum vacuate profanis.</l> 
+<l>Votorum compos remeat qui justa precatur.</l> 
+<l>Quisquis templa Dei petiturus mente serena</l>
+<l>Ingrederis veniam culpis deposcere seris.</l> 
+<l>
+<pb n="0672B"/>Non animo debes non vacillare fide.</l> 
+<l>Quae petis impetras, si puro pectore poscas;</l>
+<l rend="indent">Fide, ut ipse ait, sic quoque salvus eris.</l> 
+</div1>
+
+<div1>
+        <head> <hi>Item in introitu a parte occidentis super ostium Hstoria picta viduae.</hi> </head>
+<l>Discat evangelico Christum sermone fateri</l>
+<l rend="indent">Quisque venit summo vota offerre Deo.</l> 
+<l>Quamvis corde tremens, supplex genu cernuus ore</l>
+<l rend="indent">Si cessent operae nempe fides vacua est.</l> 
+<l>Lege sub hac pariter locuples pauperque tenentur;</l>
+<l rend="indent">Cui sensus desit mente probavit opus,</l>
+<l>Nec quemquam excusat tenuis atque arcta facultas.</l> 
+<l rend="indent">Affectu constat gloria non pretio;</l>
+<l>Qui tribuit quaecumque potest is plurima confert;</l>
+<l>Parva licet dederit maxima quaeque cupit.</l> 
+<l>
+<pb n="0672C"/>Inter opum cumulos scimus et dona potentum</l>
+<l rend="indent">Praelatam viduae pauperis esse fidem</l>
+<l>Mercantem nummis coelorum regna duobus</l>
+<l rend="indent">Sublimem vexit justus in astra pater,</l>
+<l>Non quae multa dedit sed quae sibi nulla reliquit,</l>
+<l rend="indent">Laudari meruit judicis ore Dei.</l> 
+</div1>
+
+<div1>
+        <head> <hi>Item versus super ostium a parte Ligeris.</hi> </head>
+<p>Discipulis praecipiente Domino in mari navigantibus
+ventis flantibus, fluctibus excitatis, Dominus super
+mare pedibus ambulat et sancto Petro mergenti manum
+porrigit et ipsum de periculo liberat. Sanctissima
+Christi Ecclesia quae est mater omnium Ecclesiarum
+<pb n="0673A"/>
+quam fundaverunt apostoli, in qua descendit
+Spiritus sanctus super apostolos in specie ignis linguarum,
+in ea positus est thronus Jacobi apostoli et
+columna in qua verberatus est Christus.
+<l>Quisque solo acclivis mersisti in pulvere vultum,</l>
+<l>Humidaque illisa ( <hi>sic</hi> ) pressisti lumina terrae,</l>
+<l>Attollens oculos trepido miracula visu</l>
+<l>Concipe et eximio causam committe patrono.</l> 
+<l>Nulla potest tantas complecti pagina vires;</l>
+<l>Quanquam his titulis cementa et Saxa notentur,</l>
+<l>Terrenum non claudit opus quod regia coeli</l>
+<l>Suscipit et rutulis inscribunt sidera gemmis.</l> 
+<l>Martini si quaeris opem, trans astra resurgens</l>
+<l>Tange polum scrotatus in aethere coetum.</l> 
+<l>Illic conjunctum Domino perquire patronum</l>
+<l>Sectantem aeterni semper vestigia regis.</l> 
+<l>
+<pb n="0673B"/>Si dubitas, ingesta oculis miracula cerne,</l>
+<l>Quis famuli meritum verus salvator honorat</l>
+<l>Accedis reliquis inter tot millia testis,</l>
+<l>Dum narranda vides sollers et visa retexis,</l>
+<l>In sanctis quicquid signavit pagina libris;</l>
+<l>Instaurante Deo cernis quo numere gaudent</l>
+<l>Caecu, claudus, inops, furiosus, anxius, aeger,</l>
+<l>Debilis, oppressus, captivus, moestus, egenus.</l> 
+<l>Omnis apostolicis gaudet curatio signis.</l> 
+<l>Qui flens affuerit laetus redit, omnia cedunt</l>
+<l>Nubila, quod meritum turbat medicina serenat</l>
+<l>Expete presidium, non frustra haec limina pulsas;</l>
+<l>In cunctum pergit pietas tam prodiga mundum.</l>
+        </p>
+</div1>
+
+<div1>
+        <head> <hi>Item super locum absidis in altare.</hi> </head>
+<p>
+          <pb n="0673C"/>Quam metuendus est locus iste vere templum Dei
+et porta coeli.</p>
+</div1>
+
+<div1>
+        <head> <hi>Item circa tumulum ab uno latere.</hi> </head>
+<p>Hic conditus est sanctae memoriae Martinus episcopus
+cujus anima in manu Dei est, sed hic totus est
+praesens manifestus omni gratia virtutum.</p>
+</div1>
+
+<div1>
+        <head> <hi>Item in alio latere.</hi> </head>
+<p>Certamen bonum certavit, cursum consummavit,
+fidem servavit, de caetero reposita est illi corona
+justitiae quam reddet illi Dominus in illa die justus
+judex.</p>
+</div1>
+
+<div1>
+        <head> <hi>Item desuper.</hi> </head>
+<l>Confessor meritis martyr cruce apostolus actu</l>
+<l rend="indent">Martinus coelo praeminet hic tumulo.</l> 
+<l>Sit memor et miserae purgans peccamina vitae</l>
+<l rend="indent">
+<pb n="0673D"/>Occultet meritis crimina nostra suis.</l> 
+</div1>
+
+<div1>
+        <head> <hi>Item in abside.</hi> </head>
+
+<pb n="0674A"/>
+<l>Martini corpus dotis venerabile terris</l>
+<l rend="indent">In quo post vitae tempora vivit honor.</l> 
+<l>Texerat hic primum plebeio machina cultu</l>
+<l rend="indent">Quae confessori non erat aequa suo.</l> 
+<l>Nec desistebat cives onerare pulore;</l>
+<l rend="indent">Gloria magna vini, gloria parva loci.</l> 
+<l>Antistes sed qui numeratur sextus ab ipso</l>
+<l rend="indent">Longam perpetuus sustulit invidiam,</l>
+<l>Internum removens modici penetrale sacelli,</l>
+<l rend="indent">Amplaque tecta levans exteriore domo.</l> 
+<l>Ceveruntque simul valido tribuente patrono.</l> 
+<l rend="indent">In spatiis aedis conditor immeritis</l>
+<l>Quae Salomoniaco potis est confligere templo</l>
+<l rend="indent">Septima quae mundo fabrica mira fuit.</l> 
+<l>
+<pb n="0674B"/>Nam gemmis, auro, argento si splenduit illud</l>
+<l rend="indent">Istud transgreditur cuncta metalla fide.</l> 
+<l>Livor abi mordax, absolvanturque priores.</l> 
+<l rend="indent">Nil novet aut addat garrula posteritas</l>
+<l>Cumque venit Christus populos qui suscitet omnes</l>
+<l rend="indent">Perpetuo durent culmina perpetui.</l> 
+</div1>
+
+<div1>
+        <head> <hi>Item incipit depositio sancti Martini.</hi> </head>
+<p>III id. novembris pausavit in pace Domini, nocte
+media.</p>
+</div1>
+
+<div1>
+        <head> <hi>Item incipit in memoria securi Remigii.</hi> </head>
+<l>Quinque beatorum retinet domus ista coronas,</l>
+<l>Quorum si titulos legas et nomina nosces</l>
+<l>In coelis quae scripta manent semperque manebunt.</l> 
+<l>
+<pb n="0674C"/>Hic ovat ex utero sanctus Baptista Johannes.</l> 
+<l>Hic Felix Victorque, piis Gervasius almus,</l>
+<l>Protasiusque sacer sunt hic per saecula testes,</l>
+<l>Qui veram decuere fidem cruce, sanguine, morte.</l> 
+<l>Juncti quinque simul digiti de corpore Christi</l>
+<l>Efficiunt celsam magno certamine palmam</l>
+<l>Perpetuis dignisque Deo quam floribus ornant.</l> 
+</div1>
+
+<div1>
+        <head> <hi>Titulus libri vitae sancti Martini episcopi.</hi> </head>
+<l>Si tibi sancta fides si Christo dedita mens est</l>
+<l>Pontificis sacri meritorum mole perennis,</l>
+<l>Hic studiose potes Martini discere lector</l>
+<l>Ortum, militium, natales, gesta, parentes,</l>
+<l>Doctrinam, mores, preconia, bella triumphos,</l>
+<l>Supplicia, patriam, discrimina, dicta, labores,</l>
+<l>
+<pb n="0674D"/>Premia, virtutes, aevum, praeconia sacra.</l> 
+
+</div1>
+</body>
+  </text>
+</TEI>

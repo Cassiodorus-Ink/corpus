@@ -1,0 +1,1972 @@
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+        schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+     <fileDesc>
+         <titleStmt>
+              <title>Chronicon S. Laurentii Leodiensis</title>
+              <author ref="http://viaf.org/viaf/200687519">Rupertus Tuitiensis<date>1070-1129</date>
+        </author>
+         </titleStmt>
+         <editionStmt>
+              <edition>early modern edition, no apparatus</edition>
+              <editor>Jacques-Paul Migne</editor>
+         </editionStmt>
+         <publicationStmt>
+                 <publisher>J. P. Migne</publisher>
+                 <pubPlace>Parisiis</pubPlace>
+                 <date>1854</date>
+              </publicationStmt>
+          <seriesStmt>
+           <title>Patrologia Latina, vol. 170</title>
+           <idno>RupTui.ChSLaLe</idno>
+          </seriesStmt>
+          <notesStmt>
+  			<note/>
+ 		  </notesStmt>
+  		<sourceDesc>
+    		<p>Patrologia Latina</p>
+  		</sourceDesc>
+ 	</fileDesc>
+      <encodingDesc>
+         <projectDesc>
+        <p>this file was encoded in TEI xml for the University of Zurich's <emph>Corpus Corporum</emph> project (www.mlat.uzh.ch) by Ph. Roelli in 2019</p>
+      </projectDesc>
+          <editorialDecl>
+             <normalization>
+          <p>Classical Latin orthography</p>
+        </normalization>
+          </editorialDecl>
+      </encodingDesc>
+ 	  <profileDesc>
+		<creation>
+ 		<date/>
+  		</creation>
+  	  <langUsage>
+  		<language ident="lat">latin</language>
+  	  </langUsage>
+  	  <textClass>
+  		<keywords>
+ 		 <list>
+ 		  <item/>
+		  <item/>
+	  	 </list>
+  		</keywords>
+  		<keywords scheme="genre">
+  		 <list>
+   			<item/>
+  		</list>
+  		</keywords>
+  		<keywords scheme="period">
+ 		 <list>
+   			<item/>
+  		 </list>
+  		</keywords>
+ 	   </textClass>
+ 	</profileDesc>
+ </teiHeader>
+<text>
+ <body>	
+
+<note>
+        <div1>
+          <head>ADMONITIO.</head>
+<p>Rupertus S. Heriberti Tuitiensis abbas, qui, ineunte saec. XII, litteras sacras magna scriptorum
+mole ditavit, prodiit e Leodiensi S. Laurentii monasterio, ex disciplina abbatis Berengeri. Ubi cum a
+puerulo educatus esset, ut refert Reinerus in Vita ejus,  « uno libello statum nostrae prosecutus est
+Ecclesiae, videlicet a quibus exstructa sit, quae bona vel quae mala de manu Domini ab Evraclo Leodiensium
+episcopo usque ad Obertum susceperit. »  Postea presbyter factus plurima scripsit, et Cunoni abbati
+Sigebergensi a Berengero commendatus, postremo per Fridericum archiepiscopum monasterio Tuitiensi
+praefectus est, ubi IV Non. Mart. an. 1135 obiit.</p>
+<p>Haec de vita viri sufficiant; opera ejus theologica hic non attingimus, de vita Heriberti quam post
+Lantbertum ornatius scripsit, vid. Mon. SS. IV, 740. Sed dum illorum operum plurimi codices inveniuntur,
+editiones non paucae, historiae S. Laurentii vestigia tantum manserunt in recentiori hujus loci historia,
+exeunte saeculo XV, scripta per Adrianum de Veteri busco S. Laurentii monachum, quam duumviri, optime
+de litteris nostris meriti, Edm. Martene et Urs. Durand, ediderunt in Coll. ampl. IV, 1034-1164. Codex
+quo usi sunt periit, neque satis accurate in praefatione descriptus est. Loquuntur enim de cod. saec. XII;
+de continuatione nihil dicunt, et ipse codex antiquior in fine mancus esse videtur, sed Adrianus statim
+pergit, atque etiam prioribus jam notas aliquas adjecit. Itaque Adrianus codicem illum vel descripsit,
+vel ipsum antiquum exemplar volumini suo praefixit, quod magis credo. In hoc continebatur opus
+cujusdam de gestis episcoporum Leodiensium, in quinque libros divisum, quorum tres priores erasi
+erant, locumque cesserant Bernardi operi in Cantica. Adrianus ipse cap. 4 observavit, ea quae ibi de
+fundatione monasterii Sancti Laurentii narrantur, ex scriptis Ruperti de verbo ad verbum sumpta esse,
+aliqua tamen abbreviata. Sed quae praeterea de gestis episcoporum ibi invenimus, neque a Ruperti opere
+ubique secerni poterant, nec pretio carent. Itaque ea hic servavi, eis tantum exceptis quae auctor ex
+Sigeberto exscripsit, passim adjiciens ea omnia vel tempore, vel consilio et auxilio episcoporum Leodiensium
+acta esse.</p>
+<p>Ea igitur notis tantum breviter indicavi, sed quae fusius narrata famam popularem referunt, ea sive
+Rupertus, seu alter quidam scripserit, servanda duxi, cum prima hic vestigia habeamus fabularum,
+quas postea adultas, ut ita dicam, Joannes Ultramosanus tradidit. Haec operis portio finitur cap. 36,
+pergit Adrianus qui, p. 1078, observat e Ruperti libro  « praescripta pro majori parte excerpta »  esse.
+Quae praeterea adjecit, facile noscuntur; sumpta sunt e Reineri Vita Reginardi et libro De gestis abbatum,
+ex Aegidio De Aurea valle, e Rodulfi Gestis abbatum Trudonensium, et libro Chartarum S. Laurentii.
+Itaque his omissis opus Ruperti restituere conatus sum, neque multa nobis periisse arbitror.
+Habemus historiam fundationis fabulis mistam, et post brevem casuum monasterii expositionem
+satis accuratam narrationem de persecutionibus quas per Wolbodonem et Obertum sustinuerunt,
+usque ad restitutionem Berengeri abbatis an. 1095. In priori parte Anselmi Gestis epp. Leod. et Sigeberti
+chronico usus est, ita tamen ut in Verbis multa, in rebus nonnulla mutaret, etiam Vitam S. Lamberti
+auctore Godescalco et Ludowici senioris relationem de adventu reliquiarum S. Laurentii habuit;
+postremorum ipse testis fuit. Eodem adhuc saeculo auctor chronici S. Huberti Ruperti opere usus est,
+deinde Reinerus ad Vitas Evracli, Wolbodonis, Reginardi scribendas saec. XIII. Aegidius
+Aureae vallis monachus in Gestis epp. Leodiensium quae Chapeavillius edidit. Et hic et fortasse
+<pb n="0671"/>
+Reinerus codice nostro usi esse videntur, cum ea quoque receperint, quae pro interpolatis habenda sunt,
+nisi omnia Ruperto tribuere volumus. Reinerum autem nostro usum esse, non ab interpolatore exscriptum,
+et. color orationis indicat, et cap. 17, 24, quae apud eum cum Anselmi verbis composita
+sunt. In verbis scribendis usum saeculi ab editoribus oblitteratum restitui; capitum distinctionem addidi.</p>
+</div1>
+      </note>
+
+<div1>
+        <head>CHRONICON S. LAURENTII LEODIENSIS.</head>
+
+<pb n="0671"/>
+<p>
+          <pb n="0671A"/> <emph>379</emph> 1. <note>(ANSELM. c. 24)</note>. Baldrico primo hujus
+nominis episcopo mortuo <note>(an. 959)</note>, Evraclus loci
+illius qui Bonna dicitur praepositus, ad episcopalem
+cathedram est assumptus. De quo, quia in hac
+Leodii civitate tantam sibi memoriam acquisivit, ea
+quae alibi scripta repperi, silentio praeterire nolui.
+Omnibus scholarum studiis ita perfecte eruditus
+extitit, ut suis temporibus par ei nullatenus inveniri
+potuerit. Unde Ottoni imperatori ac Brunoni archiepiscopo
+Coloniensi ita carus fuisse perhibetur, ut
+nulla rerum majorum exercerent negotia, nisi in
+illius praesentia, nisi ejus essent consilio astipulata.
+Totam Leodiensem ecclesiam, imo totam provinciam,
+nullis hactenus studiis illustratam, ad studium
+coaptavit, scholas constituit, peritos quaquaversum
+<pb n="0671B"/>
+clericos collegit, eosque magistros instituens sua
+ope liberaliter pavit. Ipse quoque frequenter illis
+intererat, ac perfectioribus <emph>380</emph> divinam facundissime
+paginam lectitabat. Si quando autem pro re
+communi longius iret, non deerant quibuscum in
+itinere de Scripturis tractaret.</p>
+<div3>
+          <head>2.</head>
+          <p>
+ <note>(ANSELM. c. 24.)</note> Quodam ergo tempore invitatus
+ab imperatore, pro regni negotiis Calabriam venit;
+ubi dum esset, mediante die meridie eclypsis solis
+subito facta est, cunctisque stupentibus ac nimio
+terrore solo cadentibus, timor et tremor erat omnibus <note>(an. 968 Dec. 22)</note>.
+Verum episcopus prae
+cunctis solus stabat imperterritus, utpote de naturali
+plenilunio soli subjecto id accidisse non ignarus;
+<pb n="0671C"/>
+accessit suis, ut surgerent imperavit, quidnam hoc
+esset edocuit, cum subito coeli facies, ut era ante,
+clarissima rediit.</p>
+        </div3>
+<div3>
+          <head>3.</head>
+          <p>
+ Porro de humilitate et patientia praesulis
+<pb n="0672A"/>
+Evracli supersedemus plurima narrare, cum nulli
+umquam malum pro malo, vel maledictum reddiderit
+pro maledicto. Nam cum multi sanctitati ejus inviderent
+atque detraherent, quia nichil caret invidia
+nisi miseria: ipse tamen per acceptam injuriam
+numquam talia fecit. Nam cum cives Leodienses
+multa cum injuria quadam die affecissent, promptuarium
+ejus vi irrupissent, vinumque omne effundissent,
+quamvis multorum adjutorio rem graviter
+ulcisci potuisset, maluit illis donare quam suam
+injuriam vindicare.</p>
+        </div3>
+<div3>
+          <head>4.</head>
+          <p>
+ Quia ergo hoc in loco ecclesia nostra,
+ecclesia beati Laurentii martyris, sub cujus patrocinio
+fideli ego indignus qui hoc edidi opusculum
+dego, coepta est aedificari; utile arbitror scribere,
+<pb n="0672B"/>
+quibus auctoribus exstructa <emph>381-2</emph> sit et hactenus
+steterit haec ecclesia sancti Laurentii, quae bona de
+manu Domini vel quae mala susceperit in torcularibus,
+quibus per totum premitur semper ecclesia
+Dei. Petimus autem omnes qui hoc in loco Deo
+militant, vel militaturi sunt, quatenus ad cavendas
+hostis insidias sint vigilantissimi: quia draco ille
+magnus et rufus, qui in Apocalypsi Johannis, quia
+mulierem quae peperit et filium ejus masculum devorare
+non potuit, adjecit bellum facere cum reliquis
+de semine ejus, ipse forsitan quia gloriosus martyr
+caput illius in die certaminis sui multis multo potentius
+conculcavit, adjecit semper et adjiciet bellum
+facere nobiscum, qui illi specialiter hoc in loco
+<pb n="0672C"/>
+deservimus. Nam a primis fundamentis hunc locum
+ne strueretur diu multumque impedivit, exstructumque
+magna semper ira impugnavit. Sed gratia Dei
+et beati Laurentii martyris meritis, quantulumcumque
+<pb n="0673A"/>
+flumen de ore suo emiserit, terra absorbebit, et
+mulier, id est ecclesia, quam insequitur, a flumine
+oris ejus non trahetur.
+</p>
+          <p>VICTORINUS. Vellem apertius et morosius exponeres
+quidnam sit quod dicitur, quia: <hi>Adjuvit terra
+mulierem, et aperuit terra os suum, et absorbuit
+flumen quod misit draco de ore suo <note>(Apoc. XII, 16)</note>
+            </hi>.</p>
+<p>JOHANNES. Tunc utique quando illud formosissimum
+in Nicaea concilium fervor christiani principis
+Constantini excitavit, et et publicis asinis atque
+mulis et curracibus equis episcopos et qui cum eis
+erant ad synodum venire praecipiens: tunc, inquam,
+adjuvit terra mulierem, quia paene de tota terra,
+de toto orbe terrarum convenientes viri illustres
+ex omnibus gentibus, viri religiosi, viri famosi,
+<pb n="0673B"/>
+disputare scientes, omni elocutionis arte exercitati,
+ad defendendam catholicae veritatis ecclesiam, in
+qua a facie serpentis, id est, ita ut non timeat
+serpentem, per tempus et tempora et dimidium
+temporis, id est tribus annis et dimidio, quanto
+tempore antichristus persecutione sua mundum
+vexabit: atque idcirco recte per hunc terminum
+intelligitur tempus quo persecutionem patitur ecclesia,
+pro eo quod in Christo pie vivit.</p>
+<p>VICTORINUS. Jam nunc ad id quod intermiseras
+redeundum est, quia plane quaestioni meae satisfactum
+est.</p>
+        </div3>
+<div3>
+          <head>5.</head>
+          <p>
+ JOHANNES. Postquam igitur memoratus
+episcopus Evraclus sancti Pauli sanctique Martini
+in hac civitate construxit et copiose ditavit monasteria,
+<pb n="0673C"/>
+jam emeritus senior, jam termino vitae suae
+proximo, iterum refloruit ut et beato Laurentio
+devotionem suam afferret, imo per ipsum Deo, cui
+Laurentius sacrificium mundum in odorem suavitatis
+oblatus est. Itaque in honore ipsius cultor
+Trinitatis tertii hoc in loco fundamenta jecit monasterii.
+Fuerat autem locus ipse infamis, scilicet
+latronum suspendio et malignorum hominum caede
+pollutus; sed forte sapienti viro tanto ad hoc opus
+fuit aptior, quanto Calvariae illi, in qua Dominus
+noster sanctus sanctorum crucifixus est, videbatur
+similior. Refert etiam non vana vetustas hunc locum
+illum fuisse, ubi interfectores sancti Lamberti,
+cum peracto scelere redirent, dignissima sibi
+<pb n="0673D"/>
+diviserunt spolia, mortem scilicet mutuis sibimet
+vulneribus inferentes, suasque tam animas quam
+corpora diabolo, cui militaverant, debita cum rabie
+sacrificantes. Sed quis nisi non sapiens,
+situ loci et opportunitate oblata, talia reformidaret;
+<pb n="0674A"/>
+cum Dominus Jesus, ut jam dictum est, in opprobrio
+Calvariae verum ipse templum et templi Deus pependerit
+; nosque omnes, quondam vasa irae, forti
+armato per fortiorem Christum direpta facti sumus
+templa Dei. Itaque quia secundum jus belli
+licet a victo tolli quicquid victori placuerit, hic
+quoque in abundantia peccati ut superabundaret
+gratia, ecclesia Dei fundata est et signa victoris
+sunt fixa. Coepto itaque opere, mox ut aliquantulum
+a fundamento surrexere parietes, memorabilis episcopus
+quasi sponsus voti festinus qui puellam
+necdum nubilem longe ante subarrat, quibusdam
+praediis, quae adhuc possidemus, nascentem ecclesiolam
+quasi prima dote ditavit; nondum majus
+altare, quod erat beati Laurentii, sed interim juxta
+<pb n="0674B"/>
+hoc minus dedicans in honorem beati Sixti papae
+et martyris. Nec multo post gaudium hujus
+desponsionis tristitia, proh dolor! operuit, per mortem
+venerandi episcopi, domino vineae vocante operarium
+suum ad recipiendum aeternae vitae denarium <note>(an. 971, Oct. 27)</note>.</p>
+        </div3>
+<div3>
+          <head>6.</head>
+          <p>
+ Relicta est ergo imperfecta ecclesia dotata
+quidem tenuiter, sed ut dictum est imperfecta, inornata,
+nullorum solatio filiorum. Dum ergo vir
+Domini Evraclus suum adesse exitum molestia
+corporis ingravescente cognosceret, monumentum
+sibi fieri praecepit in ecclesia beati Pauli apostoli:
+sed eo die quo defungi debuerat, beatus Paulus
+ei per visum astitit, nec suae esse voluntatis ut
+quisquam in sua ecclesia, quamlibet justus et sanctus,
+<pb n="0674C"/>
+jaceret indicavit. Juberet ergo sepulcrum
+claudi, et ipse illi aperiret coelestis januam regni.
+His visis amicos suos vocari jussit, et quod ei
+ostensum erat revelavit. Consentientibus illis, in
+ecclesia beati Martini sepeliri se jussit. Quod et
+factum est ad laudem et gloriam Christi Jesu.
+Amen.</p>
+        </div3>
+<div3>
+          <head>7.</head>
+          <p>
+ Illo itaque defuncto, vir sanctae memoriae
+Nothgerus in episcopatu successit. Hic in capite
+hujus civitatis, sicut hactenus cernitur, diadema
+splendide fabricavit, ecclesiam scilicet sancti Lamberti
+a fundamento renovans cum domo episcopali;
+urbem muro cinxit, et in insula domum sancti
+Johannis evangelistae et dilecti Domini, necnon et
+<pb n="0674D"/>
+sanctae Crucis devotissime construxit. O beatam
+rem publicam, si episcopi moderni in quantum illis
+pecunia affluit, studium haberent hujusmodi! At
+ipsi juxta illud dictum sapientis: <hi>Transi hospes et
+orna mensam <note>(Eccli. XXIX, 33)</note>
+          </hi>, nunc interim dum
+<pb n="0675A"/>
+vivunt ornant mensam, quia laudem altaris extendunt,
+postmodum vero, quasi de transitu hospitis,
+sic de eorum vita et morte silebitur.</p>
+        </div3>
+<div3>
+          <head>8.</head>
+          <p>
+ Curabat autem venerabilis sacerdos
+Nothgerus non solum de praesentibus, ut fieret pax
+tantum in diebus suis: verum etiam de futuris
+summa illi cura erat, ne sub se adolesceret, quod
+postmodum illis in laqueum esset. Enim vero Caput
+Mundi nobile castrum, sic nominatum eo quod ante
+Carolum Magnum sedes regni, quam ille Aquis transtulit,
+ibi esset; quod non tantum praesentibus
+quantum futuris nociturum praevidebat, ingenti
+calliditate et industria captum subvertit. Sanctorum
+reliquias, quae in tribus erant ecclesiis super ipsum
+montis verticem fundatis, intulit monasteriis a se
+<pb n="0675B"/>
+recenter constructis. Unde quantum nostrae civitati
+commodum intulerit, praesentes sentiunt et futuri,
+cum illo quotidie castello Legiae nimium contiguo
+militares ac praedones irrumperent, ac caede et rapina
+omnia turbarent. Erat autem adeo forte et
+inaccessibile, ut illo potiendi spem nullam haberet,
+omne prorsus humanae auxilium nisi subveniret.
+Vocatis ergo archidiaconibus et quibusdam in quibus
+maxime confidebat, consilium suum aperit,
+rogat ut armati sub cappis se sequerentur, utque
+parati essent animoque forti obtestatur. Erat autem
+ante dominicum pascha quinta feria, quando poenitentes
+suscipiuntur sacrumque benedicitur chrisma.
+Mandat ergo episcopus his qui in praedicto castello
+erant, ut sibi aperiant, eo quod sacrum diei officium
+<pb n="0675C"/>
+ibi eadem die celebrare vellet. Illi nichil suspecti
+tali die talique occasione, claustra aperiunt, pontificemque
+cum suis benigne suscipiunt. Qui introgressi
+cappas quibus obtecti erant projiciunt, omnesque
+quos ibi invenerant eliminant et extrudunt.
+Ita episcopus, quod diu multumque desideraverat,
+castello potitus, omnem munitionem destruxit, nec
+ab illo die hostibus ibi refugium esse vel munimen
+potuit.</p>
+        </div3>
+<div3>
+          <head>9.</head>
+          <p>
+ Aliud etiam quod egit referam exemplum, unde
+civitati suae, immo omnibus nobis, valde consuluit.
+Erat locus in medio civitatis altus et eminens,
+quem ita natura tunc temporis munierat,
+ut ex alterutra parte videretur inaccessibilis. Eum
+vir quidam nobilis et potens viribus, sed ingenio
+<pb n="0676A"/>
+malo pravoque, secus illum transiens concupivit,
+quia credebat se dominum fore civitatis, si illo potitus
+esset, et super eum munitionem praeparasset.
+Quid multa? versuta calliditate cum a rege obtinuisset,
+episcopum aggreditur, praedictum locum
+sibi ab imperatore concessum ut et ipse non contradiceret
+deprecatur, dicens se munimem civitatis et
+ecclesiarum fore, si aliquam ibi aptasset munitionem.
+Intellexit episcopus, utpote vir altioris ingenii
+et prudentiae, quos ille machinabatur dolos, sed
+qua illi obviaret ratione custos bonus de nocte
+sollicitus erat. Timebat utrimque periculum; si
+fieri concederet, <emph>383</emph> totius civitatis ruinam cogitabat;
+si contradiceret quod illi ab imperatore
+concessum erat, tanti viri offensam qua bonis
+<pb n="0676B"/>
+exterioribus nociturus erat, metuebat. Tractato
+igitur prudenti consilio, tamquam occupatus distulit,
+et diem longiorem qua petita illi concederet
+statuit. Recessit barbarus quasi jam securus. Episcopus
+autem vocato archidiacono atque praeposito
+majoris ecclesiae nomine Roberto, rem ut audierat
+exponit, monet atque hortatur, ut quasi se ignorante
+jaciat fundamentum ecclesiae, se praebiturum
+necessaria quaeque. Paruit ille libenter ac citius,
+quia et ipse jam mente conceperat aliquid Deo
+offerre, unde in memoria aeterna cum justis justus
+mereretur esse. Fundamenta jacit, ecclesiam constituit,
+altare componit in honorem sanctae et victoriosissimae
+Crucis. Cum interea die ab episcopo
+sibi concesso barbarus rediit, se fraudatum agnovit,
+<pb n="0676C"/>
+mille convicia in pontificem sanctum tamquam
+bellua frendens conjecit. Praesul vero quasi nescius
+unde sic increparetur, rem omnino dissimulat,
+quare tot ab illo conviciis afficeretur patientissime
+rogitat. Ille nimia succensus ira: <hi>Vere,</hi> inquit, <hi>de
+pessima gente Alemannorum, qui semper infidi et
+instabiles mente fuerunt, te esse manifestum est,
+degenerare non potes. Quare locum non solum a te,
+verum etiam a rege michi concessum, me absente
+aedificari fecisti? Injuriam meam ruina vindicabo</hi>.
+Ad haec episcopus, a quo id factum sit tamquam
+ignarus requirens, praepositum accersiri jubet.
+Quem, ut saevientis barbari insaniam mitigaret,
+graviter increpans, quare id praesumpsisset, cujusve
+jussu id concepisset, coram illo durius requirebat.
+<pb n="0677A"/>
+Ille contra nichil motus, humiliter respondit, non
+praesumptione sed devotione hoc egisse: ignorare
+se quod illi promiserat, opus esse coeptum in veneratione
+sanctae Crucis, esse in potestate illius, si
+destrui oporteret. Cui episcopus: <hi>Si,</hi> inquit, <hi>aliud
+quid ibidem construxisses, diruendum pro certo scires,
+et duci nostro fidem servandam; malo enim
+mihi successum quam fidem deesse. Sed quia redemptorem
+nostrum in sua cruce, quam pretioso sanguine
+suo sanctificavit, offendere non est consilii, perfice
+quod coepisti.</hi> Ita mitigata est saeva principis ira, et
+ecclesia, ut erat coepta, constructa et perfecta, multaque
+possessione dotata. <note>(ANS. c. 27.)</note> Alia quoque
+ecclesia a Nithardo praeposito ejus consilio et auxilio
+est aedificata, ad titulum sancti Dionysii martyris
+<pb n="0677B"/>
+dedicata. In qua 20 primum canonicos posuit,
+deinde 10 superaddidit.</p>
+        </div3>
+<div3>
+          <head>10.</head>
+          <p>
+ Cum ergo Nothgerus tanta fecerit, hunc
+locum quasi alienum fundamentum negligentius
+aspexit; nuditatem tamen ejus omnium oculis patentem,
+completis tantum et aequatis parietibus,
+tecto cooperuit. Post haec Leonem quemdam ex
+nobilissimis Graecorum episcopum venientem ad se
+profugum cum suis excepit; qui bello Calabrico,
+quod Otto secundus imperator contra Graecos gessit,
+expulsus fuerat a Graecis, asserentibus quod Romanis
+Calabriam prodiderit. Et quia necessitatem
+coacti exilii verterat in voluntatem sanctae peregrinationis,
+ut perveniret ad illam quam expectaverunt
+patres nostri veram terram repromissionis, hic
+<pb n="0677C"/>
+illum sancto in loco sanctoque proposito manere et
+de ecclesia vivere cum suis instituit, et sancte
+vivendo hic usque in finem perseveravit, tandemque
+migrans ad Dominum, in hoc eodem incolatus sui
+loco ante altare sancti Gereonis corpore quiescit.
+ <emph>384</emph> Vir ergo venerabilis Nothgerus 36 annis
+Leodiensi ecclesiae praefuit, ac demum in bona senectute
+defunctus migravit, et in ecclesia sancti
+Johannis dilecti Jesu, cui se totum corpore et
+anima impenderat, sepultus requiescit <note>(an. 1008,
+Apr. 10)</note>.</p>
+        </div3>
+<div3>
+          <head>11.</head>
+          <p>
+ <note>(ANS. c. 31.)</note> Quo defuncto, successit episcopus
+domnus Baldricus vir nobilissimus, omnique morum
+<pb n="0678A"/>
+honestate praeclarus, cujus ut cuncta breviter bona
+comprehendam, nulla in suo episcopio fuit basilica,
+quam non aliquo juverit commodo, sive ecclesiarum
+sive possessionum largitione multimoda. Pandnardum
+suae proprietatis allodium beato Lamberto tradidit
+et ecclesiam unam, unde pauperes 24 quotidiano
+aluntur stipendio. Tum temporis etiam Gerardus
+ecclesiae Cameracensis episcopus cum germano fratre
+Godefrido Florinense coenobium construxit,
+praediis ac possessionibus liberaliter dotavit, et
+sanctae Mariae sanctoque Lamberto illud contradidit.
+Cui coenobio duas Baldricus episcopus ecclesias
+addidit, ne quid illic Deo famulantibus deesse videretur.
+Ipse cum archiepiscopo Coloniensi Heriberto
+praedictam ecclesiam sanctae Mariae sanctique Lamberti
+<pb n="0678B"/>
+a praedecessore suo Nothgero nuper constructam,
+debita consecratione dedicavit. Ecclesiam
+quoque S. Bartholomaei apostoli a quodam vita
+venerabili viro Godescalco majoris ecclesiae praeposito
+constructam in suburbio cum praedicto archiepiscopo
+consecravit, et alia multa utilia fecit.</p>
+        </div3>
+<div3>
+          <head>12.</head>
+          <p>
+ Pollebat tunc temporis nobilissimus comes
+Hezelo, qui alio nomine Heinricus dicebatur,
+frater Gozelonis ducis, vir consilio et sapientia clarus,
+et quod magis praedicare et pie meminisse debemus,
+beato Laurentio singulariter et unice devotus.
+Quod qua occasione acciderit, qua necessitate
+se suaque beato Laurentio tradiderit, non immerito
+huic addiderim operi. Erant illi duo parvuli mirae
+<pb n="0678C"/>
+pulchritudinis et venustatis, quos tenerrime diligebat,
+ut heredes patrimonii magnaeque possessionis.
+Factum est ergo sacratissima nocte dominicae nativitatis,
+ut comes una cum uxore sua valde
+religiosa ecclesiam matutinus adiret, officiumque
+divinum more solito peraudiret, sacramque dominici
+corporis et sanguinis communionem perciperet.
+Pueruli mane surgentes, a ministro domus suae
+panem commessuri accipiunt, intrantesque culinam,
+nullumque reperientes--casu enim cocus exierat
+--carnem quae super ignem verubus circumposita
+assabatur, dominoque reversuro in escam parabatur,
+tollunt vescunturque. Interim puerili more altercantes,
+<pb n="0679A"/>
+sibique mutuo irascentes, verubus acutis se
+invicem cordetenus perfodiunt, et heu proh dolor!
+mortui decidunt. Princeps cocorum rediens, puerosque
+jacentes mortuos offendens, exhorruit, exclamavit,
+semianimisque cadens, vix demum animum
+recepit. Quid ageret miser nesciebat; rem tamen
+occultare volens, ne parentes mortuorum tali nuntio
+talique infortunio subito desperarent, parvulos ablatos
+occuluit, et quod actum erat omnino dissimulavit.
+Peractis officiis, comes cum uxore de ecclesia
+redeunt, ad escam discumbunt. Comitissa, ut solebat,
+parvulos praesentari jubet. Responsum est ab
+illo qui illos absconderat, cum aliis eos pueris spatiatum
+longius exisse. Credidit illa, comedit, sed
+inter edendum quodam naturali et praesago dolore
+<pb n="0679B"/>
+cordis tacta intrinsecus, jubet quantocius parvulos
+accersiri, non se comesuram donec adventaverint.
+Illi qui rem dissimulare et celare volebat, nescius
+quidnam ageret, comiti causam aperit et ostendit.
+Qui statim mensis remotis exilivit, super parvulos
+flevit, suarumque possessionum beatum Laurentium
+heredem conscripsit. Illius devotio hic operata est,
+illius consilium aliorum opus est, illius animae gratia
+habenda est. Ipse enim velut ille desiderantissimus
+templi Domini Nehemias, apud plures civitatis hujus
+episcopos, unum post alium, pro hoc loco interveniens,
+non ante destitit quin desiderium suum
+suimet oculi viderent.</p>
+        </div3>
+<div3>
+          <head>13.</head>
+          <p>
+ Primum enim domnum Baldricum frequenti
+et familiari colloquio repetens, nunc commiseratione
+<pb n="0679C"/>
+loci, nunc amplificatione meritorum beati Laurentii,
+persuadebat uti ad hanc solitudinem manum suae liberalitatis
+extenderet. Tandem obtinuit, et episcopus
+locum suo adventu laetificavit, ad altare accessit,
+vota vovit, praedia cum ecclesiis obtulit, et ad ordinandam
+in integrum ecclesiam animum intendit.
+Ecce autem Johannes quidam gente Longobardus
+ordine episcopus, et arte <emph>385</emph> pictor egregius,
+a Deo ut credimus missus, quia necdum venerat
+tempus miserendi loci hujus, beatum vero Jacobum
+fratrem suum jam pius Jesus honorare disposuerat,
+jam ei ecclesiam in qua a fidelibus suis familiariter
+et devote ministraretur illi fieri ordinaverat; episcopum
+familiari devotione adiit, et ab hac sententia
+sic ejus animum revocavit. Dixit enim non satis
+<pb n="0679D"/>
+illum agere prudenter, quia memoriam sibi non
+propriam strueret, non suum quippe, sed alienum
+esse fundamentum, cui superaedificare ipse disponeret.
+Et quia praedecessor ejus Nothgerus sancti Johannis
+dilecti Domini memoriam praefixerat, nunc
+ipse Jacobi fratris Domini ecclesiam adjungeret, ut
+eorum patrocinia sicut meritis, sic et vicinitate conjuncta
+forent. Ad haec dubitanti, eo quod parvulam
+hanc jam allocutus fuisset, quomodo quae semel jam
+<pb n="0680A"/>
+dederat, haec iterum auferret; subdidit ille nichil
+esse quod impediret, sic enim nec in Deum nec in
+homines delinqueret. In homines quidem, quia locus
+ipse tutorem hominem non haberet, qui pro ipso
+reclamaret; in Deum autem, quia illi vovisset, illi
+nichilominus ubicumque vota sua redderet. Quid
+multa? Tandem episcopus approbato consilio, se et
+sua hinc abstulit, et in insula coenobium sancti Jacobi
+fratris Domini, qui et minor Jacobus appellatur,
+fundavit, abbatem et monachos sanctaeque religionis
+normam, sicut hactenus cernitur, in eo disposuit,
+ubi et postmodum in corpore quiescit,
+factus particeps benedictionibus, quas illo filius
+accrescens Joseph promeruit, in quo solo Jacob,
+licet 12 haberet filios, suam generationem, id
+<pb n="0680B"/>
+est suae vel paternae similitudinis pulchritudinem,
+effudit.
+</p>
+          <p>SPECIOSUS. In quo?</p>
+<p>JOHANNES. In eo, etc. <note>( <hi>Longiorem dialogum utpote
+nihil ad rem facientem omisi.</hi> )</note>
+          </p>
+        </div3>
+<div3>
+          <head>14.</head>
+          <p>
+ <note>(ANS. c. 32)</note> Defuncto, ut diximus, episcopo
+Baldrico <note>(an. 1018, Jul. 29)</note>, vir pietate insignis
+Wolbodo, Sancti Martini Ultrajectensis praepositus,
+in episcopatum succedit, moribus implevit. Cui
+quantum debeatur a nobis, non me video idoneis
+posse consequi verbis. In renumerandis ejus beneficiis
+jejuna est verborum vicissitudo. Ipse enim pater
+et tutor noster est, ipse hujus ecclesiae sancti Laurentii
+pretiosus lapis est, ipse hujus domus columna
+et murus est; nec dubium de hac domo posse dici:
+<pb n="0680C"/> <hi>Fundamenta ejus in montibus sanctis,</hi> 
+ quae super
+hujus sancti praesulis venerandum corpus fundari
+meruerit. Sed haec sequentia dabunt intelligi. Nunc
+ordinem prosequamur.</p>
+        </div3>
+<div3>
+          <head>15.</head>
+          <p>
+ <note>(Ib. c. 33.)</note> Eum imperator Henricus
+miro diligens affectu, cum adhuc esset praepositus,
+secum assumpsit, sibique arctius astringens, in suo
+eum palatio retinuit. Sed, ut diximus, Leodiensi
+ecclesia pastore suo viduata, convenerunt <emph>386</emph> canonici
+ad imperatorem--adhuc enim non electione,
+sed dono regis episcopus fiebat--mortem sui pontificis
+nunciantes, aliumque petentes. Tum vero imperator
+praedictum Wolbodonem, licet diu multumque
+renitentem atque amarissime flentem seque indignum
+<pb n="0680D"/>
+vociferantem, eis tradidit; quem ut veluti patrem
+honorarent, benigne ammonuit; ab illo satagerent
+diligi, cujus gratiam scirent apud se pro magno aere
+censeri. Illi de tanto praesule hilares multumque
+laetificati, non enim ejus ignorabant sanctitatem,
+ingenti cum laetitia rediere Leodium. Civitas omnis
+applaudit venientibus, episcopo pro sua sanctitate,
+clericis pro bona legatione.</p>
+        </div3>
+<div3>
+          <head>16.</head>
+          <p>
+ <note>(Ibid.)</note> Erat autem idem vir Domini Wolbodo
+tantae proceritatis et corpulentiae, ut in multitudine
+<pb n="0681A"/>
+populi devote se circumdantis quisnam esset
+cunctis appareret, et super omnes scapulo tenus
+emineret. Verum cum multa ei pro consuetudine
+esset abstinentia, nichilominus tamen roseus in eo
+vultus renitebat, imo ut scriptum est: <hi>Lux vultus
+ejus non cadens in terram amplius radiabat <note>(Job 
+XXIX, 24)</note>
+          </hi>, amplius videri honestus erat; sanctis
+aequandus pueris, quibus regius ille cibus fastidium
+generabat: nam, cum ei quotidie lautiores cibi, ut
+tantum decebat pontificem, apponerentur, pauperes
+ille admitti censebat, quibus appositas praebens delicias
+officiosissime ministrabat, pane et aqua ipse
+contentus. Erat enim valde compatiens, et super
+afflictos adeo pia gestabat viscera, ut plerumque
+cum nichil aliud haberet, tapetia vel aliam ecclesiae
+<pb n="0681B"/>
+suppellectilem pauperibus largiretur, donec a camerario
+suo redimerentur. Vigiliarum quoque et
+algoris ita patiens exstitit, ut saepenumero dormientibus
+ceteris, discalceatis in ecclesia pedibus pernoctaret.
+Et sicut de sancto Jacobo juniore legimus,
+quod multis genuflexionibus nervi ejus in modum
+camelorum obduruerant, sic pedes ejus crebra
+nuditate et laboris usu callosi erant effecti. Solet 
+enim attestari quidam familiaris ejus, quod inter
+lavandum pedes illius frigore et glaciali viarum
+asperitate adustos viderit, quamvis hoc omnes summo
+conamine, exemplo Domini humani favoris instabilem
+auram devitans, diu celaverit. Referam
+unum adhuc sancti hujus exemplum, magnum constantiae
+illius indicium.
+<pb n="0681C"/>
+</p>
+        </div3>
+<div3>
+          <head>17. </head>
+          <p>
+ <note>(ANS. c. 34.)</note> Memoratus imperator Heinricus
+quibusdam sibi familiaribus male credulus, de
+illo aliquantulum erat suspectus, et ab eo falsa
+animi suspicione aversus. Quem episcopus placare
+saltem muneribus volens, quemadmodum Jacob
+fratrem suum Esau, aliquantulum pecuniae illi oblaturus
+venit ad curiam ejus. Nunciatum est imperatori
+ingentibus illum cum muneribus adventasse.
+Dies quo se illi praesentare debuisset indicitur; sed ea
+nocte supervenientibus omnia distribuit pauperibus,
+bono consilio malens inde superni regis acquirere
+gratiam, quam humanum sibi conciliare favorem: <hi>Melius est enim,</hi> 
+ ait Psalmista, <hi>sperare in Domino,
+quam sperare in principibus <note>(Psal. CXVII, 9)</note>
+          </hi>. Crastina
+die ad imperatorem jam securus sine munere introivit,
+<pb n="0681D"/>
+qui ante cum muneribus ingredi formidabat.
+Ubinam esset quod attulerat rogitatur. <hi>Supervenerunt,</hi> 
+inquit, <hi>regis et imperatoris nostri Dei legati, cui per
+illos omnia transmisi: non enim illum tibi praeponere
+dubitavi, nec spero quod te illi praeponendum aestimaveris:
+es enim in manu ejus, omneque regnum
+mundi, et cuicunque voluerit dabit illud.</hi> Imperator
+<pb n="0682A"/>
+brevi revocatus ratione, gratiam illi suam reconciliat,
+dicens illum vere sanctum, se vero peccatorem et
+reum: illum debere honorari, qui Deum altissimum
+imperiali neglecta majestate sic honoraverit; illum
+in regno suo plurimum valiturum affirmabat, qui
+regno Dei amicum se et familiarem ostendebat. Ita
+humanum imperium firmissimum esse, cum illud
+causa regni Dei minus valeret, cum existimatione
+illius vilesceret. <hi>Et impendio,</hi> inquit, <hi>postulo ut
+humanissimum inceptum religiosa cura non deserat:
+his enim maxime nutrimentis regnum meum stabilitum
+erit; non quod verear ne diligentia tua tali laude lentescat,
+quin potius spero benevolentiam tuam, si quid
+pleno potest adici, largiorem; quia bonis familiare est
+studia bona cumulare, quorum gratiam sentiunt non
+<pb n="0682B"/>
+perire.</hi> Ita vir Domini regiam magnificentiam placavit,
+et Dei omnipotentis gratiam non amisit.</p>
+        </div3>
+<div3>
+          <head>18.</head>
+          <p>
+ Arnulfus comes Grandevadensis contra
+Fresones dimicans, victus fuga salutem meditatus
+est; sed praeventus ab illis occisusque nequicquam
+attemptavit. Cujus mortem Theodoricus filius ejus
+ulcisci aggressus, totam paene Fresiam igni ferroque
+omnique nocendi arte populatur <note>(An. 1018)</note>. Ad
+quem debellandum Godefridus dux Lotharingiae ab
+imperatore missus est, et conserto praelio, vox repente,
+nescitur unde, ab omnibus audita est: <hi>Fugite,
+fugite, capite, capite.</hi> Cunctis actutum instar locustarum
+fugientibus, multisque adversariorum hinc
+inde peremptis, dux ipse Godefridus ab hostibus
+captivatur. Pro cujus liberatione venerabilis episcopus
+<pb n="0682C"/>
+Wolbodo, eo quod sibi notus esset et carus,
+transmissus est. Qui tanquam fluminis impetus, qui
+laetificat civitatem Dei, verba pacis et concordiae ubi
+de conscientia bona et fide non ficta eructuabat,
+et quasi quaedam coelestis virtus, ab omnibus omnino
+est reveritus. Quid multa? Praedonibus veniam ab
+imperatore obtinuit, ducem sanum recepit, pacatis
+omnibus, bellorum impetus conquievit <note>(An. 1019)</note>.</p>
+        </div3>
+<div3>
+          <head>19.</head>
+          <p>
+ Benedictus papa Romanus ab imperatore pro
+quibusdam regni et ecclesiae negotiis invitatus, in
+Gallias venit; multisque episcoporum ad synodum
+unde unde confluentibus, multa ibi utilia, multa honesta
+decreta sunt, quae omnia hujus nostri Wolbodonis
+astipulatione fuerunt subnixa. Imperator enim
+<pb n="0682D"/>
+quamvis archiepiscoporum suorum multa esset auctoritate
+et scientia suffultus, nichil tamen erat firmum,
+nichil stabile, nisi illius corroboratum fuisset consilio
+et sanctitate. Gratusque erat omnibus, non
+minus his qui venerant cum papa sanctissimo, quam
+eis qui erant cum rege memorato: fuit enim non
+solum regalibus peritus institutis, sed in ecclesiasticis
+quoque perfectus disciplinis. Ordinavit quippe
+<pb n="0683A"/>
+in die sancto paschae et in assumptione Domini dieque
+pentecostes de singulis ecclesiis clericos cum
+sollempni processione ad majorem ecclesiam convenire,
+dulcesque ex ipsis sollempuiis cantilenas in
+medio templi decantare. Multis praeterea utilitatibus
+et honestis ecclesiam consuetudinibus perornavit;
+nam clericos dominicis sacrisque diebus in lineis
+candidatos, quod signum constat esse innocentiae,
+ire instituit: in adventu autem et a septuagesima
+usque in pascha cappis nigris tamquam poenitentes
+circumamiciri perdocuit.</p>
+        </div3>
+<div3>
+          <head>20.</head>
+          <p>
+ Praedictus rex sanctum Coloniensem archiepiscopum
+Heribertum multis affecerat injuriis,
+eo quod lanceam et coronam ceteraque regalia
+nonnisi nobilium judicio tradidisset illi, diuque
+<pb n="0683B"/>
+magnae inter eos fuerunt simultates, diu ecclesia
+omnis in hoc scandalizata est, multumque attrita et
+commota. Qua de re vir Domini Wolbodo valde angustiatus <emph>387</emph> 
+ est, tum quia regi familiarissimus
+erat, ejusque salutem et honorem diligebat, tum
+quia archiepiscopus, quem ille offenderat, suus dominus
+sanctusque homo esse virtutibus etiam manifestis
+claruerat. Monet ergo secretius imperatorem,
+ne contra sanctum Domini ulterius iram suam protelaret;
+justum esse Deoque placitum, ut qui illum
+sine causa injuriatus fuisset, gratiam ejus cum satisfactione
+prior ipse repeteret. Memorem eum esse
+verbi dominici: <hi>Qui tangit vos, tangit pupillam oculi
+mei <note>(Zach. II, 8)</note>
+          </hi>. Melius esset si faciem Domini
+praeveniret, qui injurias servorum suorum graviter
+<pb n="0683C"/>
+vindicaret. Hac ille oratione flexus, Coloniam venit,
+in die natalis Domini coram omnibus archiepiscopo
+satisfecit <note>(an. 1020)</note>. Ita pravorum factio, quae occasione
+hujusmodi creverat ecclesiamque affligebat,
+cassata est.</p>
+        </div3>
+<div3>
+          <head>21.</head>
+          <p>
+ <note>(ANS. c. 34)</note>. Interea sacerdos Domini multo
+ante sui exitus diem gravissimo stomachi languore
+cruciatus est, ut si qua forte contraxisset delicta,
+infirmitas sanaret diuturna: flagellat enim Dominus
+omnem filium quem recipit. Cum autem in sollempuitate
+paschali missarum ex more sacramenta celebrasset,
+tanta se debilitate sensit confectum, ut
+suum propediem adesse non dubitaret exitum <note>(an.
+1021, Apr. 2, c. 35)</note>. Jam res clepera et anceps esse
+<pb n="0683D"/>
+non poterat, quia toto corpore defectum sui sentiebat.
+Itaque parari sibi stramenta vileque cilicium
+jubet; his cinere superaspersis, in eis se vere fortunatus
+senex composuit, cum ecce videt diabolum
+pone adsidentem. <hi>Quid hic,</hi> inquit, <hi>adstas, o inimice
+veritatis? Recede, recede, cruenta bestia; Dominus
+auxiliator meus, ideo non sum confusus. Nichil periculi
+est sperantibus in illum. Crede michi, non praevalebis
+adversum me, nichil in me funesti reperies;
+livet enim peccaverim, tamen faciem Domini in confessione
+praeoccupavi. Ille me recipiet, ille contra te
+<pb n="0684A"/>
+custos michi ac bellator fortissimus est.</hi> Haec eo dicente.
+recessit inimicus.</p>
+        </div3>
+<div3>
+          <head>22.</head>
+          <p>
+ Illi autem taliter aegrotanti apparuit beatus
+Laurentius, et familiariter alloquens: <hi>Quinta,</hi> 
+inquit, <hi>feria mecum eris.</hi> O terque quaterque beatum
+lilium, quod cum tali rosa plantari meretur in horto
+sanctorum; non quidem ipsum est rosa, quia non
+rubet passionis sanguine, sed ex vicinitate rosae
+melius complacet in sua confessione et pulchritudine.
+Accepta ergo tantae promissionis gratia, clericis et
+majoribus ecclesiae gratulabundus enuntiat, illis sibi
+congaudentibus pariter et moerentibus, quia pium
+erat gaudere, piumque flere pro tanti viri migratione.
+Ipse ad diem illum desiderantem praeparat
+animam. Cum ergo gravi dolore cruciaretur diutius
+<pb n="0684B"/>
+in cinere et cilicio recubans, accersito Johanne archidiacono
+postea praeposito ait: <hi>Neminem, carissime
+fili, ab ingressu isto arceri facias, sed ingrediantur
+omnes, ut videant miserum Wolbodonem, videant
+futurum mox vermem et cinerem. Aspiciat grex pastorem
+suum, sit memor illius extremae horae, in qua
+viderit suum pontificem ultimo agone deficere. Mea
+saltem poena sit ei ultimae diei memoria, facit exemplum,
+ipsa non facit eloquium. Plus est exemplo
+docere, quam voce.</hi> </p>
+        </div3>
+<div3>
+          <head>23.</head>
+          <p>
+ Interim vocat abbatem Sancti Remacli
+Poponem, eique ordinandi hujus monasterii curam
+committit. Ubi autem venit dies quintae feriae qui
+desiderabatur, expectantem illum jam dissolvi et
+esse cum Christo non laetificavit desiderii sui effectus.
+<pb n="0684C"/>
+Itaque cor suum tristis inspiciens, culpam in
+se deprehendit, videlicet quia visionem tantae dignationis
+dignis pariter et indignis plus justo laetus innotuit;
+accitoque Wielando clerico familiari suo et
+religioso, auctoritateque divini nominis illum astringens: <hi>Video,</hi> 
+ ait, <hi>quid justitia temporum, quid causae
+nostrae bonitas, quid cura tua, si tam tibi cordi sum,
+efficere possit: nam coronam meam perdidi, nisi propitius
+Jesus misertus fuerit michi. Feria quinta venire
+debuit, et non venit, quia illum credo exacerbavi,
+eo quod visionem ejus omnibus incaute prodiderim.
+Fac ergo vapulare me quod deliqui, ut merear veniam
+hujus delicti.</hi> Haec dicens, vinctusque ab illo, corpus
+languore depressum pius poenitens verberibus subjecit.
+<pb n="0684D"/>
+Itaque feria quinta subsequentis hebdomadae
+venit propitius Dominus Jesus; cujus ille imaginem
+jam in ultimo agone positus offerri sibi jussit, devotus
+accepit, osculis oris sui diutissime astrinxit,
+lacrymis rigavit, crine tersit, pio exemplo illius
+peccatricis de qua dixit Dominus discipulis suis: <hi>Amen, amen dico vobis, ubicunque praedicatum
+fuerit evangelium hoc in toto mundo, dicetur quod
+haec fecerit in memoriam ejus 
+ <note>(Matth. XXVI, 13)</note>
+          </hi>.
+Igitur dum his intentus omnino esset, inter ipsa
+dulcissima oscula eum vocante Domino, generosum
+<pb n="0685A"/>
+illum contemptoremque omnis potentiae spiritum
+non emisit, sed ejecit <note>(an. 1021, Apr. 21)</note>. Itaque
+anima sancta in gaudium Domini sui recepta, corpus
+sanctum omni veneratione dignum, in hac ecclesia
+sancti Laurentii honorifice conditum est. Abbas
+autem Poppo commissam sibi hujus ecclesiolae curam
+fideliter executus fuisset, sed Satan qui semper,
+ut dictum est, huic loco stetit ex adverso,
+invenit quomodo et per quos adversari posset.</p>
+        </div3>
+<div3>
+          <head>24.</head>
+          <p>
+ Nam Durandus factus episcopus, non
+secutus est praedecessorem suum, vel alios qui
+plantaverant vineas, id est ecclesias, devotione sua;
+sed e contrario tulit, et partim militibus dedit, partim
+ad mensam episcopii retinuit ea quae beato
+Laurentio sanctus antecessor suus Wolbodo obtulerat.
+<pb n="0685B"/>
+Nam quia necdum positi fuerant, qui in hoc
+loco Deo militarent, leve putavit si ea quae ante militiam
+praeparata fuerant, nemine sibi contradicente
+tolleret. Non est recordatus miserationum Domini,
+qui illum de paupere nido in quo natus est et altus
+est, eo usque ad summos provexit proceres, ut dominorum
+suorum dominum et episcopum constitueret.
+Non, inquam, recordatus est misericordiae
+quam fecerat secum venerabilis episcopus Wolbodo,
+qui imperatori quaerenti clericum scientem litterarum,
+omissis aliis eum pauperem commendaverat,
+rogans etiam ut super eum poneret oculos suos;
+quodque imperator episcopi commendationem tanta
+gratia dignam habuerat, ut eum hujus civitatis
+episcopum, et ut dictum est, dominum dominorum
+<pb n="0685C"/>
+suorum faceret. Itaque visio dura apparuit illi semel
+et iterum propter hoc.</p>
+        </div3>
+<div3>
+          <head>25.</head>
+          <p>
+ Erat autem hujusmodi visio: eumdem
+venerabilem episcopum contra se stantem et se acri
+vultu intuentem, elemosinam quam a se Deo et
+martyri <emph>388</emph> ejus oblatam ipse abstulisset repetere.
+Quod cum ille suis nonnichil sollicitus exponeret,
+aiebant, maxime hi quibus rapta largitus fuerat, non
+debere eum somnia attendere, hominem enim sapientem
+illum esse, multas quippe curas sequi
+somnia, ideo haec illum dormientem videre, quod
+vigilans similia tractaret. His et hujuscemodi verbis
+adulantium lingua facile omnem timorem de corde
+ejus elambuit. Ecce autem tertio apparens sanctus
+et illo potentior episcopus Wolbodo in virga furoris
+<pb n="0685D"/>
+venit, missus contra eum durus nuncius, et comminans
+terribiliter ait illum non posse diutius vivere,
+jam enim securim ad radices arboris positam esse,
+quia fructum malum in bonum noluisset convertere.
+Inter hujusmodi verba gravissime illum cecidit,
+quem et statim praevia mortis aegritudo corripuit.
+Expergefactus ille, clamoreque ejus familia turbata
+est; convocat archidiaconos et primos civitatis, et
+narrans quae viderit: <hi>En morior,</hi> inquit, <hi>ad misericordiam
+domini mei sancti Wolbodonis me proicite,
+<pb n="0686A"/>
+ex opposito illius extra ecclesiam beati Laurentii,
+extra parietem sepelite me.</hi> Tradensque sancto Laurentio
+praedium in Wasegga, quod nuper a Roberto
+archidiacono comparaverat, et quod solum residuum,
+quatuor marchas auri, unde postea factus est
+calix optimus, spondebat quod si spatium sibi daretur,
+universa quae tulerat in integrum restitueret.
+Sed non expectatus obiit, et hic, sicut petierat, extra
+ecclesiam sepultus est <note>(an. 1025 Jan.)</note>. Ibi tamdiu
+nudus et sine tecto jacuit, donec ecclesia nova fundaretur,
+et tunc ampliata domo muro inclusus et sub
+tectum admissus est, et hanc sepulturam quae hactenus
+cernitur, abbas Stephanus pro veneratione episcopii
+super illum composuit.</p>
+        </div3>
+<div3>
+          <head>26.</head>
+          <p>
+ Hic est abbas Stephanus matutinus et primus
+<pb n="0686B"/>
+hujus vineae quam Deus hic plantari voluit operarius,
+qui 33 annos et duos menses, longum videlicet
+diem propter spem denarii in hoc opere explevit.
+Sed et antequam ad hoc opus vocatus fuisset, prius
+etiam quam sanctum monachi propositum suscepisset,
+non otia foris sectatus est, sed ubicunque
+fuit semper in vinea Domini laboravit; nam et ideo
+cum esset Sancti Dionysii canonicus, sancto Wolbodoni
+episcopo adhuc viventi solo primum aspectu
+complacitus, cum ille de qualitate ejus a fratribus
+ipsius sollicite requisisset, et laudanda didicisset,
+familiaris ejus factus est et prae ceteris carissimus.
+Hoc eo die contigit, quo ille praedicti martyris dedicata
+ecclesia convictu quoque suo fratres laetificavit,
+hic ut cellerarius servivit. Invitatus est ergo, disponente
+<pb n="0686C"/>
+ut credimus Deo, quatinus cui semel viventi
+complacuisset, in ejus defuncti contubernio perenniter
+commaneret. Sed hic in initio dolores habuit
+ut parturientis, eo quod et episcopus locum penitus
+negligeret, et cum his qui secum venerant, videlicet
+sex fratribus, necessariis egeret. Cum igitur
+humilis servus Christi velut exulem se et egenum
+conspiceret, et pro hoc loco circa sepulchrum sancti
+pontificis totis noctibus fleret et oraret; quadam
+nocte, post uberes lacrymas, cum residens deflexo
+inter manus capite paululum obdormisset, hoc modo
+illum divina gratia ibidem consolata est. Vidit assistere
+sibi juvenem speciosum ac splendidum, qui a
+pio patre Wolbodone se esse missum assereret; isque
+consolans eum: <hi>Tu,</hi> inquit, <hi>nunc quidem tristitiam
+<pb n="0686D"/>
+habes, sed in proximo est ut haec tristitia tua convertatur
+in gaudium etenim sanctus Laurentius sanctusque
+Wolbodo locum hunc pariter ante Deum assumpserunt,
+et fundamenta ejus in illis sanctis montibus
+sunt, et quamdiu fuerint hic inquisitores regni Dei,
+omnia quae necessaria sunt corporis adjicientur eis, et
+hoc erit tibi signum. In proximo episcopus flante spiritu
+Dei huc animum suum applicabit, et de grandi
+periculo in quo nunc est enatans, hoc in loco suae spei
+figet anchoram. Ecce et is frater quem hodie mittis ut
+<pb n="0687A"/>
+ad vestimenta comparanda mutuum aliquid accipiat,
+cum venerit ad forum rerum venalium, praeparatum a
+sancto Wolbodone virum inveniet, qui quantum necesse
+est gratis tribuat.</hi> His ille acceptis evigilans, confestim
+fratrem Renuardum, quem ad Viseti forum ire praeceperat,
+jam egressum, jam vadentem revocari citius imperat.
+Exposita visio est, cunctisque gaudentibus,
+eumdem fratrem abire praecipiens, ex ejus eventu firmius
+didicit quid de ceteris oraculi deberet sperare
+promissis. Ille quippe stans in foro, et a quodam non
+sibi noto interrogatus quid quaereret, cum respondisset
+se a sancto Wolbodone missum, ut fratribus
+deferret aliquid vestimentorum, nec se habere pretium,
+sexaginta probatae monetae solidos ab illo satis
+hilariter tribuente laetabundus accepit.
+<pb n="0687B"/>
+</p>
+        </div3>
+<div3>
+          <head>27. </head>
+          <p>
+Interea quidam ecclesiae nostrae mansionarius,
+homo pauper et exiguus, sed forte apud Deum meritis
+magnus, mira se quaedam per visiones nocturnas
+audire et videre perhibebat. Vadensque per civitatem
+festis diebus simplicitate rustica, et quadam
+quae verorum pauperum est licentia, palam omnibus
+proclamabat, sanctum Laurentium sanctumque
+Wolbodonem in Publico monte commune habere
+hospitium, eos totis noctibus metiri suum habitaculum,
+et quia parvum eis videretur, condixisse eos
+vetus debere dirui novumque fabricari. Cumque
+multis ostenderet, dicens: <hi>Hucusque in longum, sic
+in latum, tantoque in altum suas lineas ipsi tetenderunt,</hi> 
+tamdiu stolidum et insaniae proximum cuncti
+crediderunt, donec universa effectus vera esse probavit..
+</p>
+        </div3>
+<div3>
+          <head>28. </head>
+<p>
+            <pb n="0687C"/>Anno dominicae incarnationis 1025. Reginardus
+post Durandum fit episcopus. Hic non
+attendens ostium--debemus enim ad gloriam Dei
+ore libero peccatum propalare poenitentis, sicut
+adulterium David et homicidium, sicut negationem
+Petri, sicut Mariae septem daemonia.--hic, inquam,
+non attendens ostium, aliunde ascendit in ovile
+ovium. Designatus enim ad episcopatum Virdunensem,
+ipse Leodiensem ecclesiam eodem tempore
+Durando mortuo praesule vacantem magis ambivit,
+aditoque Cunrado tunc temporis imperatore, pecunia
+obtinuit ut optato potiretur. Hoc igitur episcopatu
+adepto, abbas Poppo cura hujus loci, quam a
+sancto patre Wolbodone susceperat, quia jam de
+<pb n="0687D"/>
+illa desperare coeperat, se absolvit, et praedicto
+episcopo in manum remittit. Tunc agente enixius
+apud episcopum saepedicto comite Hezelone, ut
+abbatem loco praeficeret, et dicente scire se Virduni
+ quemdam probatae vitae monachum, nomine <emph>389</emph> 
+ Stephanum, quondam hujus civitatis canonicum;
+episcopus, si modo ille deducatur, facturum
+<pb n="0688A"/>
+se pollicetur. Quo audito idem comes celeriter dedit
+operam ut ille adesset.</p>
+        </div3>
+<div3>
+          <head>29.</head>
+          <p>
+ <note>(SIGEB. 1034.)</note> Hoc tempore, Frederico Mosellanorum
+duce mortuo, quia mares filios non habebat,
+quibus ducatus competeret, Gozelo dux, impetrato
+ab imperatore etiam Mosellanorum ducatu, in Lotharingia
+nobilius principabatur. <note>(SIGEB. 1035.)</note> 
+Burgundionibus vero non desistentibus a consueta
+contra regem suum insolentia, rex Rodulphus
+regnum Burgundiae Conrado imperatori tradidit,
+quod a tempore Arnulfi imperatoris per annos plus
+quam 130 gentis suae reges tenuerunt, sicque Durgundia
+iterum redacta est in provinciam. <note>(SIGEB.
+1036)</note>. Odo autem Campaniensis regnum Rodulfi
+regis avunculi sui a Conrado imperatore nepote suo
+<pb n="0688B"/>
+repetens, ut sub eo regat Burgundiam efflagitat.
+Quod cum ei rex negasset, ille contra eum bellans
+Lotharingiam incursat, castella oppugnat, urbem
+Leuchorum, quae Tullus dicitur, obsidet, et in nullo
+temperat furori suo. <note>(SIGEB. 1048)</note>. Erat tum temporis
+ejusdem civitatis episcopus domnus Bruno, qui
+postea factus papa ecclesiae Romanae, vocatus est
+nominis hujus nonus Leo. Hic tantae fuit sanctitatis,
+ut cum ad capessendam sedem apostolicam Romam
+tenderet, audivit voces angelorum canentium: <hi>Dicit
+Dominus, ego cogito cogitationes pacis et non afflictionis. <note>(SIGEB. 1037)</note>
+          </hi>.
+Ipse vero, cum in papatu pauperem
+leprosum ante fores offendisset, eum fotum
+diligenter in lecto suo collocavit, quem cum reserato
+ostio non invenisset, in paupere se Christum suscepisse
+<pb n="0688C"/>
+obstupuit. Ipse ergo, ut diximus, obsessa
+civitate sua ab illo tyranno, orabat Deum attentius,
+ut auxilium misericordiae suae mitteret sibi quantocius.
+Ille tamen nichilominus saeviit, castrumque
+Barum obsidet et capit. Tam ancipiti periculo permotus
+dux Gozelo Leodium venit, domnum Reginardum
+episcopum rogat plurimum et obtestatur, ut
+non solum sibi, verum etiam omni Lotharingiae,
+imo vero universo subveniret imperio, quod aeterno
+notaretur elogio, si praevaleret praedictus Odo;
+omnes Francigenas omnemque Burgundiam conjurasse
+cum illo, nichilque aliud meditari, nisi irruptionem
+in regno Romano. <hi>Hujus,</hi> inquit, <hi>nobis curae
+absolutionem diligentia vestra usu explorata promittit.
+Nichil moramini, michi satis subsidii est si venitis.
+<pb n="0688D"/>
+Sed vereor indulgere verbis praeconii vestri, ne proximus
+esse videar blandienti, quamquam dulce sit certamen
+familiaris officii. In defectu rerum nichil operae
+est indulgere dictis. Res ipsa vestram satis excitat
+experientiam.</hi> Episcopus habito cum suis consilio,
+suum pollicetur auxilium; praecederet ipse, ne absentia
+ejus hostibus audacia, suis vero cresceret
+<pb n="0689A"/>
+timor et desidia: subsecuturum se citius cum suus
+paratus fuerit exercitus. Dux laetificatus promissis
+ejus, quem sciebat multum valere in ejusmodi, tum
+et sapientia quae multum praestat in arte bellica, ac
+nobilium militum multitudine quae sub eo erat, propere
+recedit, suosque oppido laetificat, quos in magno
+moerore varioque curarum aestu reliquerat. Nec
+tamen congredi cum hoste ausus fuit, donec episcopus
+adventaret, donec sua exercitum praesentia
+laetificaret. Mox ut ille advenit, divisis in procinctu
+per turmas et cuneos militum alis, personantibusque
+hinc inde tubis, commissum est praelium, diuque
+incerta belli alea decoxit exercitum <note>(An. 1037 Nov. 
+15)</note>. Multitudo quae cum hostibus erat, victoriam
+illis promittebat, hos innocentia sola protegebat;
+<pb n="0689B"/>
+superbia illos armaverat, istos justitia. Odo princeps
+hostium, sinistro cornu protrito, milites suos convertit;
+totum belli negotium in episcopum agit, a
+cujus se militibus cernebat prae omnibus et sentiebat
+praegravari. Episcopus Dei auxilium in praesenti
+discrimine invocans, nobilium mentes juvenum
+hortatu paterno excitabat; senibus ut pristinae memores
+essent industriae, neve suprema virtus nutaret
+praedicabat; illius gesta nobiliter olim declarata
+memorabat, hunc ex nomine proprio compellans, ut
+fortiter hostem caederet exorabat. Gozelo dux recollectis
+suis, quos palantes revocaverat, legiones
+iterato restaurat, cum episcopo fortiter praelianti
+gradum firmat, ferrum denuo imbre lethali conseritur,
+plurima mortis imago vertitur <hi>(Aeneid. II,
+<pb n="0689C"/>
+369)</hi>; episcopus a latere lacessentes protudit, lectas
+retro legiones immisit. Albertus comes Namucencis,
+qui cum episcopo erat, dum prae nimio zelo hostem
+conterendi in confertissimos hostes incursat, unde
+unde telis obruitur, sed dum cedere censet esse
+pudori, cum multo hostium detrimento non inultus
+perimitur. Crevit in adversis virtus: nam episcopus
+cum duce, cernentes comitem interiisse, jam totis
+habenis in hostem irruunt, Odonem cum omnibus
+suis nobilioribus interimunt, ceteros ubi ubi palantes
+confodiunt. Nec apposuerunt ultra Francigenae fines
+Lotharingiorum incursare. Leuca civitas diutina
+obsidione attrita jamque, nisi divina affuisset misericordia,
+in deditionem futura, liberatur. Episcopus
+Bruno, qui illa obsessus tenebatur, gratias Deo agebat,
+<pb n="0689D"/>
+exauditum se fore subactis praedonibus. Episcopus
+Reginardus victoria plena potitus, et ab omnibus
+magnifice glorificatus, Leodium redit, et pro cunctis
+suorum, qui in expeditione oppetierant, obtulit Deo
+sacrificium laudis, factaque est ingens laetitia
+imperatori Conrado cunctisque primoribus aulae;
+domnus Reginardus ab universis praedicatur, qui
+tantum imperii hostem protrivisset, et quasi opprobrium
+abstulisset ab Israel.
+<pb n="0690A"/>
+</p>
+        </div3>
+<div3>
+          <head>30. </head>
+          <p>
+Interea jam episcopo Reginardo divinitus
+coeperat agi quod Dominus per prophetam dicit: <hi>Venies usque ad Babylonem, et ibi liberaberis 
+ <note>(Mich. 
+IV, 10)</note>
+          </hi>; venerat enim usque ad Babylonem, ingentis
+scilicet peccati confusionem, et ibi respectus ab illo
+qui respicit terram et facit eam tremere, quo respiciente
+Petrus flevit amare, tremuit ipse et flevit,
+territus periculi sui magnitudine. Igitur ut liberaretur
+Deum instanter coepit exquirere manibus suis,
+sentiensque quod esset vinctus manibus, et quod
+nisi detectis vinculorum nodis solutionem mereretur,
+vadit Romam ad pedes apostolorum principis,
+ut ferrum quo vinctus esset solvendi potestatem habenti
+suppliciter detegeret; et cum animo jam,
+exemplo regis Ninive, de solio suo descendisset, vadit
+<pb n="0690B"/>
+tamen cum tam ingenti pompa nobilium, ut non
+tam peregrinatio quam exercitus crederetur, aliis
+pro honore, aliis pro sua devotione secum proficiscentibus;
+tanto utique verius poenitens, quanto
+minus multitudinem notorum in eo quod facturus
+erat erubescens. Cum his itaque ingressus Romam
+et apostolorum principis ecclesiam, mox ut <emph>390</emph> 
+apostolicum Benedictum intuitus est, in conspectu
+ecclesiae suorumque comitum cum ingenti
+gemitu ad pedes ejus procidit. Moti omnes maximeque
+sui stupere miraculo. Praeoccupant verba lacrymae,
+vocemque ejulantis potius quam loquentis
+singultus intercipit. Itaque tanquam Lazarus ad
+magnam Domini vocem concussus, cum requireret
+apostolicus, et causam expectaret, tamquam de
+<pb n="0690C"/>
+sepulchro totus prodiit, qualitatem suae mortis fatetur
+et vinculi quo erat compeditus, scilicet quod
+episcopatum quem non meruisset per gratiam, obtinuisset
+per pecuniam. Idcirco se velle dimittere,
+ait, sic male acquisitum; non dubitare dexteram
+manum suam, quia se scandalizaret, abscidere et
+projicere a se; melius quippe esse cum una manu
+privatum ad vitam ingredi, quam duabus manibus
+potentem potenter tormenta pati in gehennam ignis.
+Itaque secundum suum ipsius judicium, apostolico
+quoque prosequente ita magis expedire, cum super
+altare beati Petri baculum pastoralem deposuisset,
+apostolica benedictione absolutus, privatus abire
+jubetur. Cum hi qui secum erant moererent, gaudebat
+ipse, sicut qui esset solutus a vinculis, abstractus
+<pb n="0690D"/>
+ab inferis, suscitatus a mortuis.</p>
+        </div3>
+<div3>
+          <head>31.</head>
+          <p>
+ Interea recogitans apostolicus misericordius
+cum illo esse agendum, neque enim cum ceperat
+in gladio et arcu suo, sed ille ultro prodiderat
+delictum suum--nam et Petrum, quia ultro flevit,
+resurgens Dominus ex nomine revocavit apostolum
+ad apostolatum--tertia die mittens, vocari ad se
+jubet eum Leodiensem exepiscopum, et alloquens
+eum: <hi>Quoniam,</hi> inquit, <hi>hactenus ut negotiator sedisti
+<pb n="0691A"/>
+in templo Dei, et hoc agnoscens, non expectato
+flagello Domini tuam ipse cathedram evertisti; nunc
+in nomine Christi et ex auctoritate Petri apostoli
+accipe curam et regimen sanctae ecclesiae, et permanens
+in ea, fac dignos fructus poenitentiae; secundum
+possibilitatem tuam pasce pauperes, et subleva in
+necessitatibus deficientes, et si potes, alicujus sancti
+ecclesiam aedifica, ut, cum defeceris, recipiat te in
+aeterna tabernacula.</hi> Hoc vero expertum in se quam
+bonum sit praeoccupare faciem Domini in confessione,
+auctum benedictione Domini ad propria remittit.
+Itaque revertebatur, illud in se habens simile
+David, quod sicut ille, cum fugisset a facie Absalon
+filii sui, iterum in regnum suum est reductus, ita
+ipse, postquam fugerat a facie peccati, mali videlicet
+<pb n="0691B"/>
+filii, rursus in regnum ecclesiae reverti merebatur.</p>
+        </div3>
+<div3>
+          <head>32.</head>
+          <p>
+ Cumque revertens jam per Publicum montem
+descenderet, jamque exiguum quod hic situm
+erat azylum conspiceret, comes Hezelo nonnichil
+ejus secreti conscius, appropians lateri ejus: <hi>Ecce,</hi> 
+inquit, <hi>domine, beatus Laurentius, qui te, si ab ipso
+promerueris, apud Christum potenter auxiliabitur.</hi> 
+Hoc dicto mirum in modum locus ipse et nomen
+sancti martyris animo ejus incidit. Itaque cum civitatem
+ingressus fuisset, et debito cum honore exceptus
+in pace resedisset, die quadam summo diluculo
+ascendens ad orationem visitavit locum, et consolatus
+est humilem et pauperculum abbatem Stephanum,
+omnia visioni suprascriptae convenientia
+<pb n="0691C"/>
+repromisit. Et quia jam hiems instabat, erat enim
+ille dies secundus mensis Novembris, propositum
+quod mente gerebat, tunc quidem implere distulit.
+At ubi jam paene hieme exacta verna temperies
+appropinquavit, ecce repente die tertia mensis Februarii
+summo diluculo ascendunt officiales episcopi,
+et ascendentes tectum ecclesiae dissipare murumque
+subvertere summa alacritate et ingenti gaudio
+atque clamore coeperunt. Ita sero in praeterita vespera
+fuerat in domo episcopi deliberatum, ut abbati
+Stephano adhuc quiescenti repentinus fragor
+pro nuncio fuerit. Diruto itaque veteri aedificio, locus
+in quo steterat positis fundamentis per medium
+divisus est. Fundamenta quippe novae ecclesiae a
+<pb n="0691D"/>
+medio ejus foris in occidentalem plagam deducta
+sunt, reliquum ejus ab orientali plaga cedens in
+habitationem sancto episcopo Wolbodoni, fundamenta
+cryptae accepit in honorem beatae semper virginis
+Mariae. Erant autem in hoc opere episcopi, imo
+Dei adjutores abbas Olbertus Sancti Jacobi Sanctique
+<pb n="0692A"/>
+Petri Gemblacensis, vir totus ex sapientia
+virtutibusque factus, et Huneco frater ipsius episcopi,
+et Meinerus tunc temporis judex civitatis.</p>
+        </div3>
+<div3>
+          <head>33.</head>
+          <p>
+ Nec illud inter praetereunda ponendum videtur
+quod accidit. Arbuscula quaedam, quam
+vulgo salandram nominant, extra fundamentorum
+ambitum relicta fuerat; hanc supramemoratus
+somniator omnino longitudine ecclesiae concludendam
+esse perhibebat. Jam parietes non modice
+surrexerant, et ille nichilominus ita futurum esse
+confidenter asserebat. Nec eum haec sua confidentia
+frustrata est. Venit quippe praedictus frater episcopi,
+et inspecto opere vituperare coepit et detestari
+multum sibi displicere mensiones longitudinis,
+dominum suum multo melius posse perficere quod
+<pb n="0692B"/>
+inchoaverit. Haec dicens potenter ac fiducialiter
+operariis imperat 40 pedes in longum augere parietes,
+asserens quod si episcopo non placeret, propriis
+ipse sumptibus augmentum illud suppleret. Sic
+inclusa est ea quam diximus arbuscula, et pauper
+ille his a quibus irrisus fuerat arridens, quasi victor
+insultabat.</p>
+        </div3>
+<div3>
+          <head>34.</head>
+          <p>
+ Itaque hoc opus licet homines adversi, quasi
+quidam Samaritae, diu multumque impedissent,
+tandem Domino jubente fieri permissum, et citius
+quam quis ratus erat posse fieri consummatum
+est. Deinde expetita auctoritate apostolica, et
+veniente Joanne Portuensi episcopo, ac Pilegrino
+Coloniensi archiepiscopo, anno dominicae incarnationis
+1034, indictione secunda, ipsius autem
+<pb n="0692C"/>
+Reginardi episcopatus anno 10, cum summo gaudio
+et honore ecclesia dedicata est <note>(an. 1031
+Nov. 3)</note>.</p>
+        </div3>
+<div3>
+          <head>35.</head>
+          <p>
+ Satis autem constitit merita sancti martyris
+Laurentii toti extunc subvenisse civitati; nam
+superioribus annis, quamdiu basilica <emph>391</emph> vetus hic
+in negligentia stetit, expectabatur semper et erat
+terribilis nox passionis beati Laurentii, gaudium
+utique victoriae ejus aeriis spiritibus qui ab ipso
+victi sunt horrore tempestatis obscurare nitentibus;
+nam densato nigram in nubem aere, depugnantibus
+ventis et effusis imbribus fiebant tonitrua, crebraque
+micabant ignium jacula, ut manifeste daretur
+intelligi ipsa propter odium ejus a malignis spiritibus
+<pb n="0692D"/>
+elementa vexari. At ubi eidem victori serpentis
+antiqui debitus hic honor coepit exhiberi, omnis
+illa tempestas et spiritus contrarius Domino increpante
+obmutuit. Unde et huic civitati mos inolevit,
+ut quotiens nimia vel imbrium vel siccitatis injuria,
+seu quaelibet alia tribulatio ingrueret, congregatus
+<pb n="0693A"/>
+clerus et populus cum letaniis postulet suffragia
+beati Laurentii. Qui, cum saepe subvenerit, ea praecipue
+die jocundam vultus Dei hilaritatem terris
+obtinuit, qua Godefridus canonicus sancti Lamberti
+pignora ejusdem sancti martyris, sicut apud
+nos scriptum habetur, ab urbe Roma detulit;
+sol quippe toto mensis unius spatio nascentes tunc
+fruges nullo juverat caloris beneficio, nimiaque
+pluviarum injuria spem omnem totius anni tam in
+agris quam in vineis paene consumpserat; nec exaudiebantur
+quaerentes miserationem a Domino, qui
+sibi opposuerat nubem ne transiret oratio. Sed ea
+die congregatus in hac ecclesia clerus et populus,
+cum pro serenitate missas celebrassent, mox ut
+clamatum est <hi>Kyrie eleyson,</hi> scissis eodem momento
+<pb n="0693B"/>
+nubibus sol serenus effulsit, terramque deinceps
+diutino ac sufficienti calore refecit.</p>
+        </div3>
+<div3>
+          <head>36.</head>
+          <p>
+ Hoc modo gaudentibus angelis super uno peccatore
+poenitentiam agente, hic quoque locus gaudii
+ipsorum particeps factus est; at ille, scilicet Reginardus
+episcopus, cum consolatus fuisset locum, et
+posuisset desertum ejus quasi delicias, qui adhuc
+augere voluisset gaudium et exultationem, nobis
+nimium cita morte praeventus est. Itaque moriens
+eo in loco sepulturam habere concupivit et meruit,
+ubi die ac nocte, quotiens ad deprecandam faciem
+Domini ingredimur, nostris, ut ejus memores simus,
+semper se ingerat aspectibus. Orat pro illo ad Dominum
+etiam elemosina magni pontis, quem
+super Mosam multis sumptibus exstruxit, pauperes
+<pb n="0693C"/>
+quoque 1200 quos magnae famae tempore famis pavit,
+300 Leodii, 300 Hoii, 300 Deonanti 300 Fossis,
+simulque eos quos verecundia mendicare prohibebat,
+in opera pretio conduxit.</p>
+        </div3>
+<div3>
+          <head>37.</head>
+          <p>
+ Itaque praesulatus sui anno 14 temporalis
+vitae subtractus est luci, et ducatu beati Laurentii
+a valle lacrymarum ascendens, intravit in gaudium
+Domini sui 1036 incarnationis Christi anno,
+Nonas Decembris <note>(an. 1057 Dec. 5)</note> <emph>392;</emph> corpusque
+ejus cum honore maximo in hac quam construxit
+ecclesia ante majus altare venerabiliter est
+reconditum, ubi tale super sepulchrum ejus sculptum
+fuit epitaphium:
+</p>
+          <l> <hi>Huic domus haec index, haec ejus tota supellex,</hi> </l>
+<l rend="indent">
+<pb n="0693D"/> <hi>Nec minor indicio cultus episcopio.</hi> </l>
+<l> <hi>Tollitur hic Nonis perfuncta sorte Decembris.</hi> </l>
+<l rend="indent"> <hi>Par et ei introitus, par erat et reditus.</hi> </l>
+<p>
+            <pb n="0694A"/> <hi>Anno Domini 1036, obiit dominus Reginardus
+venerabilis Leodiensis episcopus</hi>.</p>
+        </div3>
+<div3>
+          <head>38.</head>
+          <p>
+ Post obitum domni Reginardi, domnus
+abbas Stephanus, vir scientia clarus, sed conversatione
+clarior, dignum se patremfamilias exhibuit
+et quasi pupillus absque patre, soli Deo derelictus,
+aedificia claustri et officinas a Deo sustentatus consummavit,
+succisisque circumquaque silvis, quae
+propter latronum insidias noxiae fuerant omni transeunti,
+vineas plantavit, novalia excoluit et praedia
+conquirere, aedificia construere, quantum absque
+detrimento spiritualium poterat, totis viribus laborabat.
+Multa tamen hujus saeculi adversa, Satana
+procurante, sustinuit. Ac veluti uva dulcis ex vinea
+Soreth, id est electa vel optima, torculari tribulationum
+<pb n="0694B"/>
+saepenumero pressus est, quoniam Nithardus
+nepos domni Reginardi ex sorore, custos Sancti
+Lamberti, qui avunculo suo successerat in praesulatum,
+totam suppellectilem et auri plurimum et argenti,
+quod ille sancto Laurentio thezaurizaverat, ut in
+comparandis huic ecclesiae praediis pro illius anima
+expenderetur, retinuit et usurpavit, non recogitans
+quanta pius nutritor suus sibi fecisset bona.</p>
+        </div3>
+<div3>
+          <head>39.</head>
+          <p>
+ Quo defuncto <note>(An. 1041, Aug.)</note> Wazo episcopus
+successor ejus non minime domnum abbatem Stephanum
+afflixit, jura quaedam infringere volens
+circumjacentis terrae, quam venerabilis Reginardus
+liberam ab omni exactione huic ecclesiae delegaverat.
+[Hic Wazo fuit frater Wensonis abbatis de Florinis.
+<pb n="0694C"/>
+Hic primo, <hi>etc. Adriani excerpta ex Anselmo suppressi</hi> ]</p>
+        </div3>
+<div3>
+          <head>40.</head>
+          <p>
+ Post Wazonem Theoduinus successit <note>(An. 
+1048)</note>, piacidum Leodiensis ecclesiae sidus, qui
+basilicam sanctae Dei genitricis Mariae, ut magna
+devotione sic magna operositate in Hoyo extruxit,
+ <hi>[in qua et sepultus, etc. Excerpta ex Aegidii,
+cap. 5, 7, 8, 9, omisi.]</hi> Anno autem episcopatus
+ejus 13 <note>(An. 1060, Jan. 12)</note> Domnus abbas Stephanus
+cunctorum hujus ecclesiae monachorum pater
+primus qui usque in senectam et senium bene regi
+Christo militavit, tandem senex et plenus dierum
+de hujus vitae laboribus evocatus, ad nominis sui,
+quod coronatus vel normale interpretatur, coronam
+<pb n="0694D"/>
+transiit et togam aeternae pacis et quietis accepit,
+postquam praefuerat huic ecclesiae 33 annis et duobus
+mensibus. Sepultus est in crypta <emph>393</emph> ante
+<pb n="0695A"/>
+altare sanctae Dei genitricis Mariae, ad pedes sancti
+Wolbodonis episcopi, apud quem pro sua religiositate
+et honestis moribus multum habuerat gratiae et
+familiaritatis.</p>
+        </div3>
+<div3>
+          <head>41.</head>
+          <p>
+ Succedit Lambertus abbas noster secundus,
+qui et ipse tempore suo prospere processit, homo
+multimodae utilitatis. Hic vitam Heriberti Coloniensis
+archiepiscopi et miracula descripsit et quaedam
+musice de ipso composuit et in versibus faciendis
+claro viguit ingenio. Sed si licet parva comparare
+magnis <note>(cf. VIRG. G. IV, 176)</note>, aurea aetas sancti
+ordinis, quae ante ipsum sub domno abbate Stephano
+fuerat, sub ipso in argenteum saeculum degeneravit.
+Praefuit annis circiter decem, sepultusque est ad
+dextram domni abbatis Stephani <note>(An, 1070.)</note> 
+<pb n="0695B"/>
+</p>
+        </div3>
+<div3>
+          <head>42. </head>
+          <p>
+Tertium a domno abbate Stephano pastorem
+sortiti sumus Everardum ecclesiae Florinensis
+monachum, propter rerum exteriorum experientiam
+electum, qui parum huic ecclesiae profuit, quippe
+qui nec uno quidem anno integro supervixit, sed
+eodem die quo praedecessor suus obiit, anno tamen
+revoluto et ipse defunctus est <note>(An. 1071)</note>. Et quia
+exterioribus magis quam interioribus deditus erat,
+sub ipso status sanctae religionis quasi in aereum
+saeculum degeneravit. Sepultus est in crypta, ad
+sinistram scilicet domni abbatis Stephani. Post
+quem Wolbodo successit ferro potius ex duritia
+quam ex virtute comparabilis.</p>
+        </div3>
+<div3>
+          <head>43.</head>
+          <p>
+ Igitur anno dominicae incarnationis 1071
+<pb n="0695C"/>
+regimen pastorale ecclesiae nostrae Wolbodo suscepit,
+de quo arbitramur, quod princeps quidem exstiterit,
+sed Dominus non cognoverit; scilicet propter peccata
+inhabitantium hoc in loco praeesse permiserit;
+quippe qui nimium confisus gloriae et nobilitati suae,
+quia venerabilium episcoporum sancti Wolbodonis
+et Reginardi proximus esset et affinis, illum referens
+patris patruum, istum referens matris suae fuisse
+avunculum. Unde nimis se extollens, longe se
+habebat aliter quam conveniret monasticae professioni.
+<pb n="0696A"/>
+In omni enim habitu suo magis se gerebat ut
+principem, quam ut abbatem. Cum ergo sancti illi
+essent in conculcationem et bona ecclesiae in direptionem,
+contigit domnum Theoduinum ex hac luce
+discedere, anno Domini 1075 <note>(Jun. 23)</note>. Post cujus
+decessum orta est dissensio inter potentes agendae
+electionis et dum plures voluissent episcopi fieri,
+nulli eorum ut episcopus fieret contigit. Leodienses
+tamen Theoderico abbati Sancti Huberti, ut ad
+imperatorem domni Henrici dicti Pacifici ab eis
+electi electionem referret injunxerunt, quam imperator
+confirmavit.</p>
+        </div3>
+<div3>
+          <head>44.</head>
+          <p>
+ Henricus igitur ab archiepiscopo Coloniensi
+Annone, qui coenobium Sigebergense construxerat,
+54. Leodiensis episcopus sive Tungrensis est
+<pb n="0696B"/>
+consecratus. A quo etiam adjuratus est sub testimonio
+collatae sibi benedictionis, ut ejus quoque verbis
+utamur: <hi>Per benedictionem,</hi> inquit, <hi>patris tui Annonis
+obtestor te, ut destruas superbiam et insolentiam
+abbatis Sancti Laurentii Wolbodonis.</hi> Episcopus
+autem Henricus ipsum Wolbodonem in spiritu mansuetudinis
+corripiens, interventu nobilium quorum
+erat affinis et maxime Wilhelmi Trajectensis episcopi,
+aliquamdiu distulit et correctionem ejus expectavit.
+Cumque nihil sic proficeret episcopus, sed ille ex
+superbia et indignatione ad deteriora deficeret,
+constituit diem ad discussionem ejus publicam <note>(Oct.)</note>;
+congregataque ecclesia et abbatibus ad hanc dioecesim
+pertinentibus, consilio et judicio ipsorum <emph>394</emph> 
+jussus est Virduni in monasterio sancti Aggerici
+<pb n="0696C"/>
+subire exilium. Consensit ille primo judicio sapientium;
+sed locutus cum suis, quod prius promiserat
+exequi, publica contradictione excusavit. Episcopo
+exigente ut daretur sententia huic inobedientiae,
+decretum est ab omni conventu, ut in sua se recognosceret
+ et ipsam abbatiam libere ad placitum
+suum disponeret, cujus abbas convictus criminibus
+nollet ei ad emendationem obedire. Nec moratus
+Wolbodo ad imperatorem Henricum abiit, cujus
+<pb n="0697A"/>
+violentia adversus episcopum conatus est se tueri.
+Sed nec precibus regis potuit episcopus attrahi ut
+eum restitueret, obtestans malle se episcopatum ad
+tempus intermittere, quam hujusmodi insolentiam
+pati sine congrua satisfactione. Igitur adiit Romam
+apostolicae sedis expetens refugium. Apostolicus
+autem litteras episcopo mittit, ut aut illum restitueret,
+aut depositionem ejus legitimo judicii ordine
+definiret. Acceptis episcopus mandatis, diem statuit
+synodi generalis <note>(An. 1076.)</note>, ut ubicumque sit ille
+veniat, audiendus canonice, si quid justae querelae
+habuerit. Sed ille non venit in praesentiam, cum
+jussu episcopi convenisset ex omni episcopio abbatum,
+archidiaconorum, clericorum, laicorum congregatio
+valde magna. Petiit igitur episcopus sanctum
+<pb n="0697B"/>
+conventum propter Christum et secundum
+Christum sibi verum dari consilium. Tunc totus
+ille conventus Wolbodonem abjudicavit et ut episcopus
+alium qui dignus esset in locum ejus substitueret
+consuluit. Episcopus vero rogat virum sanctum
+abbatem Sancti Huberti Theodericum, ut Deo
+et sibi det unum de suo grege monachum ad hoc
+opus idoneum. At ille priorem monasterii sui nomine
+Beringerum in religione probatissimum, tradit
+episcopo in abbatem ordinandum. De quo praetereundum
+non est quod, cum pauper fuisset, Dominus
+illum de pulvere suscitaverat et quod magis praedicandum
+est, deposito potente de sede, loco illius
+humilem exaltavit. Igitur tunc Dominus oves suas
+post multam earum dissipationem visitavit, cum hic
+<pb n="0697C"/>
+abbas et pastor ordinatus curam earum suscepit <note>(Sept. 17.)</note>.
+Concordabat in eo vita cum nomine,
+et erat vir potens in opere et sermone, fuitque
+Deus cum eo, et in omni negotio, in omni consilio
+prospere agebat. Benedixitque Dominus domui
+huic per illum, et multiplicavit tam in decimis
+quam in agris cunctam ecclesiae substantiam.
+Dei quoque adjutores, qui saeculo renunciaverunt,
+illi accreverunt, videntes gratiam Dei esse in eo.
+[Tunc et venerabilis Robertus monachus est effectus.]
+Interea retribuebantur ei nonnumquam
+mala pro bonis ab aliquibus ei objcientibus opprobrium
+Salvatoris: <hi>Nonne hic est filius fabri, et
+nobili viro honorem suum supplantavit?</hi> Ad hoc accessit,
+<pb n="0697D"/>
+quod Henrico rege pascha celebrante Leodii,
+Wolbodo cum circuita terra redisset a Pulania
+et Anglia, ipso die sancto paschae inter missarum
+sollempnia coram rege procidit, conquirens et regiam
+auctoritatem implorans. Episcopus autem
+facti sui vitans invidiam, non abnuit cum illo reverti
+<pb n="0698A"/>
+ad judicium, diemque illi praefigit quo se
+praesentet in omni querela sua audiendum. Domnus
+abbas Beringerus hoc audiens, die praefixa, quia
+Wolbodo more suo non comparuit, coram omni frequentia
+quae convenerat, surgit in medium, expositaque
+ut optime noverat causa sua, pastoralem
+dimittens baculum, sedit privatus sub abbate suo
+in loco privatorum. Tunc omnes qui convenerant,
+in Wolbodonem renovaverunt judicium, hoc addito,
+quod nec hujus ecclesiae nec alicujus in hac
+dioecesi dignus esset praelatione. Berengerus autem
+rogatus est ab omnibus, et ab episcopo ratione et
+potestate compulsus, onus arcae Domini subjectis trahere
+cervicibus, qui duodecim postea prospere
+praefuit annis. Wolbodo vero cum rege recessit, et
+<pb n="0698B"/>
+usque ad mortem domni Henrici apud cum permansit.
+</p>
+          <p>Iste episcopus dedit sancto Laurentio ecclesiam
+de Aioncourt et mediam partem villae cum omnibus
+appenditiis suis et decimas vinearum in
+Frangeis.</p>
+        </div3>
+<div3>
+          <head>45.</head>
+          <p>
+ <emph>395</emph> Erat tunc temporis in ecclesia
+Leodiensi canonicus quidam, Obertus nomine, praepositus
+Sanctae Crucis, qui accepta licentia eundi
+Romam, cum invenisset regem in Italia, apud eum
+se in ejus curia cum ceteris cappellanis contulit, ubi
+Wolbodoni nostro familiaris effectus, et ab ipso et
+ceteris regi Henrico commendatus, tantam familiaritatem
+apud eum adeptus est, ut eum donum episcopatus
+<pb n="0698C"/>
+habentem Leodium, nunciata sibi morte
+episcopi Henrici <note>(an. 1091)</note> remitteret, sic tamen,
+ut data fide coram rege firmaret, quod tertio die
+post introitum suum Wolbodonem in hac ecclesia
+expulso venerabili viro domno Berengero relocaret.
+Wolbodo igitur trepudians a mercatoribus hujus
+patriae pecuniam multam mutuo accepit, quam de
+ecclesia ista persolveret; unde ipse rex 300 marcas
+habuit, Obertus autem non parvam inde partem accepit.
+Itaque fama facti hujus Leodium pervenit, scilicet
+Wolbodonem advenire, et multas secum divitias
+apportare, Quae fama mox ut monachorum attigit
+aures, moerebant hi in quibus erat lumen prudentiae;
+alii autem qui leves corde erant, cupiditate
+novarum rerum, nonnulli vero quibus disciplina
+<pb n="0698D"/>
+fuit onerosa, odio praesentis patris tripudiabant.
+Quid multa? tota civitas repleta est de nobilitate
+generis et divitiis Wolbodonis. At ille omnium
+egentissimus pecuniam mutuam acceperat, quam
+de carne et ossibus monachorum soluturus erat.</p>
+        </div3>
+<div3>
+          <head>46.</head>
+          <p>
+ Venit igitur Obertus Leodium cum eo in vigilia
+<pb n="0699A"/>
+nativitatis Domini <note>(Dec. 24)</note>; sed nichil agere
+attemptavit, priusquam in sede sua episcopali benedictione
+confirmaretur. Ordinatur ergo Coloniae
+pridie purificationis beatae Mariae, ibique firmata est
+sententia oportere perfici regis imperium. <note>(an. 1092,
+feb. 1)</note>. Cumque redisset, evocato domno Berengero
+coram omni clero et populo cunctisque paene
+principibus, non ex sua sed quasi ex regis sententia
+invitus, edicit oportere ut abeat. Nec erat in tanto
+conventu, quamquam multos adversarios haberet,
+quisquam tam audax, qui in eum umquam vel
+unum sermonis impetum ad extorquendum illi baculum
+pastoralem jacularet. At ille vir venerandus,
+exposita ut optime sciebat diligentia quam circa
+pastoralem curam habuerat, coram eis transiens,
+<pb n="0699B"/>
+per medium illorum ibat. Detestabantur hanc judicii
+subversionem paene cuncti tam clerici quam
+laici, et cum honore eum deducentes, dederunt ei
+equos ad subvectionem fratrum, qui cum patre
+suo magis exules esse elegerant, quam sub mercenario
+vivere vel audire vocem alienorum.</p>
+        </div3>
+<div3>
+          <head>47.</head>
+          <p>
+ Ejectus ergo vir Dei tam venerandus et huic
+ecclesiae tam necessarius, venit cum fratribus
+suis ad abbatem Sancti Huberti Theodericum, qui
+eum benigne suscipiens et consolans, dedit ei
+prioratum unum prope civitatem Remensem,
+ubi per tres annos et dimidium moratus est ingens
+exul, cunctis qui eum noverant valde gratiosus,
+Deoque devotus. Percusso igitur pastore, susceptus
+est infelix ille mercenarius cum infaustis canticis,
+<pb n="0699C"/>
+monachis illud responsorium canentibus: <hi>Deus
+domini mei Abraham, dirige viam meam,</hi> etc. O
+iufaustum diem illum quem tantae tenebrae sunt
+secutae! Sequenti etiam die exceptus est Lupo
+ille Hasbaniensis, qui de ecclesia sancti Trudonis
+fecerat speluncam latronum. O vere tempora infelicia!
+Nam cum Wolbodone veniens statim se
+ostendit armata egestas, ita eum debitis exagitantibus,
+ut feram rapidam fames valida exasperat.
+Et quidem primo in pauperem ecclesiae familiam
+durus exactor incubuit, nunc prece, nunc
+dura lege placiti praedam faciens ex eorum substantiis;
+deinde fundos ecclesiae, decimas quoque
+paulatim oppignerat, partim vendens in perpetuum
+<pb n="0699D"/>
+alienat, nonnulla sub conditione annui census
+emancipat, alia in beneficium alienis heredibus
+donat. Quod videntes monachi coeperunt se invicem
+rixando detestari, abbatem Beringerum haec
+omnia praedixisse referentes; ejusque beneficia recolentes,
+eorum ingratitudinem arguebant. Principes
+etiam hujus patriae simul cum Godefrido duce
+consilium inferunt, et Oberti animum vix obtinuerant,
+ut domnum Beringerum remandaret, et
+domum istam de manu tanti praedonis eriperet.
+At episcopus demandato Wolbodone coram facta
+ejus arguebat; sed ille improvisus, vix usque in
+<pb n="0700A"/>
+crastinum induciis impetratis, locutus est cum
+senioribus monachis qui partem ejus foverant, et
+conficta quia potuit purgatione, et dictorum seniorum
+armatus defensione, revertitur ut qui nocebat
+noceret adhuc. Ipsi enim trepidabant timore ubi
+non erat timor, scilicet ne si domnus Berengerus
+abbas reverteretur, in ipsos, quia quodammodo
+causa commotionis fuerant, tantum malum retorqueret.
+Quaproter potentibus exasperatis, crevit
+circa locum despectio, et facti sunt despicabiles
+monachi in oculis omnium timentium Dominum.</p>
+        </div3>
+<div3>
+          <head>48.</head>
+          <p>
+ Domnus vero Berongerus et qui cum eo
+erant, praedicabantur et laudabantur ab omnibus,
+et veniebant ad eum omnes qui illi detraxerant, in
+tantum quod etiam Girardus Trajectensis episcopus
+<pb n="0700B"/>
+ejus gratiam requirens, eum <emph>396</emph> dignis
+muneribus honoravit, suam operam ad sublevationem
+hujus ecclesiae repromisit, sicut et postmodum
+fecit. Sed cum omnibus esset gratiosus, soli Oberto
+factus est odiosus, quia illi imputabat quod nomen
+suum famosum ubique opprobriis coopertum esset.
+Interea Deo volente vexatio dedit intellectum auditui,
+et licet diversa intentione, uno tamen igne
+discordiae coeperunt omnes monachi simul contra
+Wolbodonem ardere. Crepitum incendii tota civitas
+audivit, et ipse episcopus ad extinguendum
+festinus occurrit. Quod semel et iterum atque
+tertio frustra temptatum est. Nam monachi coeperunt
+Wolbodonem tamquam simoniacum detestari,
+improperantes ei quod quondam abjudicatus, nunc
+<pb n="0700C"/>
+per pecuniam introductus in bonis Ecclesiae tyrannizaret.
+Tunc episcopus qui stulte se ipsum prodiderat,
+partem se pecuniae illius habuisse, totus
+contra monachos insurgit. Quod videntes monachi,
+communibus supplicationibus in communi statutis,
+prosternebantur singulis noctibus in crypta ante
+altare beatae Mariae Virginis, et ad tumulum sancti
+episcopi Wolbodonis; quod acceptum fuisse supernis
+revelationibus indicatum est. Nam vidit quisquam
+navim cum monachis in mari turbatam, a
+beata Maria ad littus perductam fuisse, sanctumque
+episcopum Wolbodonem ad altare sancti Laurentii
+sacrificium laudis obtulisse, et baculum pastoralem
+Wolbodonis in manu ejus fractum per innumeras
+<pb n="0700D"/>
+partes dissiluisse.</p>
+        </div3>
+<div3>
+          <head>49.</head>
+          <p>
+ Obertus episcopus monachis aversus, eo quod
+de simonia fecissent mentionem, in feria quarta
+dominicae passionis <note>(an. 1095. Mart. 21)</note>, cum nullo
+imperio, nullis clamoribus flecti possent ad subjectionem
+Wolbodonis, quia se a communione ejus
+abscindentes, et se invicem cohortantes, perseverantiam
+sibi mutuo firmatis animis devoverant, nec
+ipsis manibus temperavit, et quosdam de prioribus
+violenter laicis tradidit abducendos; quos cum his
+furiis vincere non posset, tradidit eos Stephano
+abbati Sancti Jacobi, ut apud illum exilio detinerentur.
+<pb n="0701A"/>
+At illi qui relicti fuerant, dispersi sunt in
+capite omnium platearum. Tandem navim ingressi,
+quidam ex ipsis ad episcopum Trajectensem pervenerunt;
+et paulo post jussit episcopus omnes de
+finibus suis exire, quia inobedientes sibi essent.
+Qui navim conscendentes, longo navigio ad abbatem
+Beringerum pervenerunt; quos ille in pacis osculo
+benigne suscepit, et consolatus est; et sic ecclesia
+ista per trium mensium spatium, dispersis filiis,
+desolata permansit.</p>
+        </div3>
+<div3>
+          <head>50.</head>
+          <p>
+ Tandem suscitavit Dominus spiritum Godefridi
+ducis [de Bulhon] et principum hujus patriae,
+ut Oberto episcopo quamdam vim rationabiliter inferrent.
+Nam cum obsessurus castrum Clarummontem
+eorum auxilium flagitasset, responderunt sibi
+<pb n="0701B"/>
+non esse tutum suas vel suorum animas pro eo
+mittere in periculum, timendumque esse ne pro eo
+morientes damnarentur, quia ipsis consentientibus
+destructis ecclesiis servos Dei suis effugasset sedibus.
+Tunc ille Wolbodonem ad se vocatum repente
+dejecit, detinens eum apud se, et sperans quod
+abbatem Beringerum callide repellere posset, quem
+cum fratribus suis revocavit. Revocatus autem Berengerus
+omnes fratres suos praemisit, et tam vigilanter
+et industrie eos dispersos conservavit, ut non
+perderet ex eis quemquam. Omnes igitur fratres qui
+<pb n="0702A"/>
+cum eo vel post eum ex hoc loco recesserant, una
+die simul iterum redierunt, quae erat vigilia beati
+Laurentii patroni nostri gloriosi <note>(Aug. 9)</note>. Unde divinum
+officium diu intermissum, a primis vesperis
+solempnitatis ipsius martyris inchoantes resumpserunt.
+Domnus autem abbas Beringerus post fratres
+veniens, se episcopo coram clero et populo praesentavit;
+qui jussus reverti in locum suum, non acquievit,
+donec cunctas donationes Wolbodonis exigeret
+irritas fieri. Quod statim factum ad magnum commodum
+huic ecclesiae provenit. Nam quae gratis
+data fuerant, quamvis non sine multorum odio,
+gratis recepit. Quae vero pretio distracta fuerant,
+pecuniis undecumque quaesitis magno labore redemit,
+et se ipsum suavissimo Christi jugo subiciens,
+<pb n="0702B"/>
+filios suos secum inter angustae illius viae, quae ducit
+ad vitam, semitas tam exemplis quam documentis
+coarctabat. Nullus alicui evagandi locus et a sanctae
+religionis tramite exorbitandi sub eo erat. Quapropter
+Dominus multorum se timentium corda tetigit,
+ut in redimendis praediis quae per Wolbodonem
+pretio distracta vel vendita fuerant, manus illi liberaliter
+porrigerent adjutrices. Unde in brevi temporis
+spatio quicquid per Wolbodonem perperam
+gestum fuerat, Deo juvante solerti pastoris diligentia
+restauravit.
+
+</p>
+        </div3>
+      </div1>
+</body>
+  </text>
+</TEI>

@@ -1,0 +1,101 @@
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+        schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+     <fileDesc>
+         <titleStmt>
+              <title>Hymnus</title>
+              <author>Auctor incertus (Hilarius Pictaviensis?)<date/> </author>
+         </titleStmt>
+         <editionStmt>
+              <edition>early modern edition, no apparatus</edition>
+              <editor>Jacques-Paul Migne</editor>
+         </editionStmt>
+         <publicationStmt>
+                 <publisher>J. P. Migne</publisher>
+                 <pubPlace>Parisiis</pubPlace>
+                 <date>1845</date>
+              </publicationStmt>
+          <seriesStmt>
+           <title>Patrologia Latina, vol. 10</title>
+           <idno>AuInHiP.Hymnus</idno>
+          </seriesStmt>
+          <notesStmt>
+  			<note/>
+ 		  </notesStmt>
+  		<sourceDesc>
+    		<p>Patrologia Latina</p>
+  		</sourceDesc>
+ 	</fileDesc>
+      <encodingDesc>
+         <projectDesc>
+        <p>this file was encoded in TEI xml for the University of Zurich's <emph>Corpus Corporum</emph> project (www.mlat.uzh.ch) by Ph. Roelli in 2019</p>
+      </projectDesc>
+          <editorialDecl>
+             <normalization>
+          <p>Classical Latin orthography</p>
+        </normalization>
+          </editorialDecl>
+      </encodingDesc>
+ 	  <profileDesc>
+		<creation>
+ 		<date/>
+  		</creation>
+  	  <langUsage>
+  		<language ident="lat">latin</language>
+  	  </langUsage>
+  	  <textClass>
+  		<keywords>
+ 		 <list>
+ 		  <item/>
+		  <item/>
+	  	 </list>
+  		</keywords>
+  		<keywords scheme="genre">
+  		 <list>
+   			<item/>
+  		</list>
+  		</keywords>
+  		<keywords scheme="period">
+ 		 <list>
+   			<item/>
+  		 </list>
+  		</keywords>
+ 	   </textClass>
+ 	</profileDesc>
+ </teiHeader>
+<text>
+ <body>	
+
+<div1>
+        <head>INITIUM.</head>
+
+<pb n="0553C"/>
+<l rend="indent">Ad coeli clara non sum dignus sidera</l>
+<l>Levare meos infelices oculos</l>
+<l>Gravi depressos peccatorum pondere:</l>
+<l rend="indent(1)"> Parce redemptis.</l> 
+<l rend="indent(1)">Bonum neglexi facere quod debui,</l>
+<l>Probrosa gessi sine fine crimina,</l>
+<l>Scelus patravi nullo clausum termino:</l>
+<l rend="indent">Subveni, Christe.</l> 
+</div1>
+
+<div1>
+        <head>FINIS.</head>
+
+<pb n="0554C"/>
+<l rend="indent">Hymnum fideli modulando gutture,</l>
+<l>Arium sperno, latrantem Sabellium:</l>
+<l>Assensi numquam grunnienti Simoni</l>
+<l rend="indent(1)">Aure susurra.</l> 
+<l rend="indent">Zeloque Christi sum zelatus nomine:</l>
+<l>Sancta nam mater lacte me catholico</l>
+<l>Tempus per omne Ecclesia nutrivit</l>
+<l rend="indent(1)">Ubere sacro.</l> 
+
+</div1>
+</body>
+  </text>
+</TEI>

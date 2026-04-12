@@ -1,0 +1,1912 @@
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+        schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+     <fileDesc>
+         <titleStmt>
+              <title>Vita S. Willibrodi</title>
+              <author ref="http://viaf.org/viaf/96533523">Alcuinus<date>730-804</date>
+        </author>
+         </titleStmt>
+         <editionStmt>
+              <edition>early modern edition, no apparatus</edition>
+              <editor>Jacques-Paul Migne</editor>
+         </editionStmt>
+         <publicationStmt>
+                 <publisher>J. P. Migne</publisher>
+                 <pubPlace>Parisiis</pubPlace>
+                 <date>1851</date>
+              </publicationStmt>
+          <seriesStmt>
+           <title>Patrologia Latina, vol. 101</title>
+           <idno>Alcuin.ViSWi</idno>
+          </seriesStmt>
+          <notesStmt>
+  			<note/>
+ 		  <note>XML corrections by Jan Ctibor in 2023: isolated heads moved to corresponding divs</note>
+      </notesStmt>
+  		<sourceDesc>
+    		<p>Patrologia Latina</p>
+  		</sourceDesc>
+ 	</fileDesc>
+      <encodingDesc>
+         <projectDesc>
+        <p>this file was encoded in TEI xml for the University of Zurich's <emph>Corpus Corporum</emph> project (www.mlat.uzh.ch) by Ph. Roelli in 2019</p>
+      </projectDesc>
+          <editorialDecl>
+             <normalization>
+          <p>Classical Latin orthography</p>
+        </normalization>
+          </editorialDecl>
+      </encodingDesc>
+ 	  <profileDesc>
+		<creation>
+ 		<date/>
+  		</creation>
+  	  <langUsage>
+  		<language ident="lat">latin</language>
+  	  </langUsage>
+  	  <textClass>
+  		<keywords>
+ 		 <list>
+ 		  <item/>
+		  <item/>
+	  	 </list>
+  		</keywords>
+  		<keywords scheme="genre">
+  		 <list>
+   			<item/>
+  		</list>
+  		</keywords>
+  		<keywords scheme="period">
+ 		 <list>
+   			<item/>
+  		 </list>
+  		</keywords>
+ 	   </textClass>
+ 	</profileDesc>
+ </teiHeader>
+<text>
+ <body>	
+
+<div1>
+        <head> <emph>183</emph> PROLOGUS.</head>
+
+<pb n="0693B"/>
+<p>Domino eximio, venerabili atque laudabili Beornrado
+ archiepiscopo, humilis levita Alcuinus salutem.</p>
+<p>Delatis ad nos vestrae excellentiae litteris in quibus
+vestrum agnoscens in Domino studium, et diuturnam
+in lege ejus meditationem, magno me gaudio
+affectum esse fateor: sed tamen longe imparem
+me petitioni vestrae consideravi, ut pote nullo praerogativae
+munere eloquentiae suffultus ad implendum
+quod jussistis [ <hi>Mab.,</hi> quod jussisti]: ac nisi me
+charitas urgeret, quae nulla [ <hi>Id.,</hi> nulli] negare solet,
+non auderem ultra meae paupertatis [ <hi>Id.,</hi> parvitatis]
+vires negotium attingere. Tamen vestris
+orationibus divina donante gratia, et sanctissimo
+<pb n="0693C"/>
+Patre Willibrordo intercedente, cujus me vitam,
+mores et miracula scribere sic studiose rogas [ <hi>Id.,</hi> 
+pio studio rogasti], tuis parui, Pater sancte, praeceptis,
+et duos digessi libellos, unum prosaico sermone
+gradientem, qui publice fratribus in ecclesia,
+si dignum tuae videatur sapientiae, legi potuisset:
+<pb n="0694B"/>
+alterum Pierio pede currentem, qui in secreto cubili
+inter scholasticos tuos tantummodo ruminari debuisset.
+Uterque tamen, propter occupationes diurnas,
+furtivis noctium lucubratiunculis dictatus est,
+et eo magis vestrae indigent defensionis, quo minus
+ab auctore proprio expoliti sunt. Meum [ <hi>Id.,</hi> meum
+vero] fuit, praecipientis non spernere auctoritatem:
+tuum est obedientis defendere imperitiam. Unam
+quoque priori libello superaddidi homiliam, quae utinam
+digna esset tuo venerando ore populo praedicari.
+Item secundo adjeci sermoni elegiacum carmen
+[ <hi>Id.,</hi> sermonem elegiaco carmine] de viro venerabili
+Wilgiso, patre scilicet sanctissimi pontificis
+Willibrordi, cujus corpus requiescit in cellula
+quadam maritima, cui ego, indignus licet, legitima,
+<pb n="0694C"/>
+Deo donante, successione deservio. Sed et omnia
+quae vel prosa gradiente, vel versu currente dictavi,
+tuae sanctitatis spectant judicium, utrum digna memoriae,
+an pumice radenda feroci [ <hi>Id. addit:</hi> sint]:
+nec nisi tuo roborata examine, procedent in publicum.
+</p>
+      </div1>
+
+<div1>
+        <head>LIBER PRIMUS.</head>
+
+<div2>
+          <head>INCIPIUNT CAPITULA.</head>
+          <pb n="0693"/>
+          <head>CAP. I. </head>
+          <p>
+<pb n="0693D"/> <hi>Wilgisus monasticam primo, postea solitariam
+vitam amplectitur. Miraculis claret. Ecclesiam
+ex donationibus regum et optimatum construit. Alcuinus
+ex legitima haereditate successor.</hi> --Fuit in
+Britannia insula, provincia Nordanhumbrana, quidam
+paterfamilias genere Saxo et nomine Wilgis,
+religiosam in Christo cum conjuge et omni domo
+sua, sicut post signis patefactum est, agens vitam.
+Nam relicto habitu <emph>184</emph> saeculari, monachicam conversationem
+<pb n="0694D"/>
+elegit, ac non multo post, crescente in
+eo fervore vitae spiritualis, arctiori animi studio solitaria
+seipsum mancipavit districtione [ <hi>Mab.,</hi> solitariae
+districtioni] in promontoriis quae mari Oceano
+et Humbri flumine cinguntur. Ibi etiam multo tempore
+in quodam parvo oratorio, sancti Andreae apostoli
+Christi nomine dicato, in jejuniis et orationibus
+atque vigiliis Deo serviens, etiam miraculorum signis
+claruit [ <hi>Mab.,</hi> ita ut . . . clareret], et nomen ejus celebre
+<pb n="0695A"/>
+factum est. Nec confluentes cessabat ad se turbas
+suavissima verbi Dei admonitione cohortari. Sed
+et illius gentis regi et optimatibus honorabilis effectus
+est, in tantum, ut ei aliquas terrarum possessiunculas,
+illis promontoriis adjacentes, ad aedificandam
+Deo ecclesiam, dono perpetuo contulerint;
+in qua pius pater modicam quidem, sed honestam
+Deo servientium adunavit congregationem, in qua
+et post multiplices sancti laboris agones, a Deo coronatus
+corpore requiescit, et posteri ejus usque hodie
+ex sanctitatis ejus traditione possident. Quorum ego
+meritis et ordine extremus, eamdem cellulam per
+successiones legitimas suscepi gubernandam, qui
+hanc historiam sanctissimi Patris et summi sacerdotis
+Willibrordi, te jubente, beatissime pontifex
+<pb n="0695B"/>
+Beornrade, conscripsi: qui tanto Patri, et summi
+sacerdotii dignitate, et generis posteritate, et sanctorum
+locorum observatione quae ab eo in Dei honorem
+constructa esse noscuntur, secundum datam
+tibi a Deo gratiam, haeres dignissimus exstitisti.
+</p>
+        </div2>
+<div2>
+          <head>CAP. II. </head>
+          <p>
+ <hi>S. Willibrordi mira conceptio. Visio matris
+ejus. Visionis interpretatio.</hi> --Et ut ejusdem sancti
+patris Willibrordi altius nativitatis originem, et mox
+in utero matris divinae electionis repetam praesagia,
+revertar unde egressus sum. Nam sicut sanctissimus
+praecursor Domini nostri Jesu Christi beatus Joannes
+Baptista, ex utero matris Deo sanctificatus, religiosis
+parentibus, ut evangelica narrat historia <note>(Luc. I)</note>,
+Christum ceu solem praecedens lucifer, multis in
+salutem profuturus, natus est: ita et sanctus Willibrordus
+<pb n="0695C"/>
+in plurimorum genitus salutem [ <hi>Mab.,</hi> in
+plurimarum gentium salutem], religiosis parentibus
+natus esse dignoscitur. Nam vir venerabilis Wilgis,
+de quo nobis paulo ante sermo fuit, ad hoc tantum,
+Deo praedestinante, matrimonio junctus est, ut talis
+ad profectum multorum populorum ex eo ederetur
+proles. Igitur uxor ejus, mater scilicet beati Willibrordi
+patris, intempesta noctis quiete, coeleste in
+somnis vidit orama ( <foreign xml:lang="greek">ὅραμα,</foreign> <hi>id est</hi> visum). Visum est
+ei quasi novam in coelo videret lunam, crescente
+illa, usque dum plena videbatur esse. Quam diligentius
+intuens, repentino cursu lapsa ruit in os ejus.
+Qua devorata, ejus intima splendore perfusa sunt.
+Evigilans vero, timore perterrita, cuidam hoc religioso
+presbytero retulit somnium; illoque interrogante
+<pb n="0695D"/>
+si ea nocte qua ei visio facta est, suo more
+solito jungeretur viro, acceptaque ab ea ejus rei
+confessione, ita respondit: Luna, quam ex modica
+vidisti in magnam [ <hi>Mab.,</hi> ex modico . . . in magnum]
+crevisse, filius est quem in ea nocte concepisti: qui
+luce veritatis caliginosos tenebrarum errores discutiet,
+et quocunque perrexerit, comitante superni luminis
+<pb n="0696A"/>
+splendore, plenum suae perfectionis ostendet
+globum: coruscanteque rumoris ejus candore et
+morum pulchritudine, multorum in se alliciet aspectum.
+Hujus ergo somnii interpretationem rerum
+veritas subsecuta est.
+</p>
+        </div2>
+<div2>
+          <head>CAP. III. </head>
+          <p>
+ <hi>Nativitas et baptismus sancti Willibrordi.
+Fit clericus et monachus.</hi> --Factum est post circulum
+dierum, et mulier peperit filium, sacroque fonte
+baptismatis regenerato imposuit ei mater nomen Willibrord,
+et statim ablactatum infantulum tradidit eum
+pater Ripensis ecclesiae fratribus, religiosis studiis et
+sacris litteris erudiendum: ut fragilior aetas validioribus
+invalesceret disciplinis, ubi nihil videret nisi
+honesta, nihil audiret nisi sancta. Quem divina mox
+gratia ab ineunte pueritia et sensu proficere, et moribus
+<pb n="0696B"/>
+pollere, quantum ad tales congruit annos, concessit:
+ita ut nostris temporibus novum Samuel nasci
+putares, de quo dictum est: <hi>Puer autem Samuel
+proficiebat atque crescebat, et placebat tam Deo quam
+hominibus <note>(I Reg. II, 26)</note>
+          </hi>. Ibique in praedicto monasterio
+multis profuturus puer, clericatus accepit tonsuram,
+et pia professione monachum se fecit esse, et
+inter caeteros ejusdem sanctissimi monasterii adolescentes
+enutritus est; sed nulli alacritate minor,
+nulli humilitatis officio secundus, nulli lectionis <emph>185</emph> 
+studio inferior: sed sic quotidie bonae indolis puer
+proficiebat, ut teneros pueritiae annos morum gravitate
+transcenderet: factusque est grandaevus sensu
+qui corpusculo modicus fuit et fragilis.
+</p>
+        </div2>
+<div2>
+          <head>CAP. IV. </head>
+          <p>
+ <hi>In Hiberniam proficiscitur.</hi> --Igitur in
+<pb n="0696C"/>
+sacris eruditionibus, et in omni sobrietate, morumque
+honestate, beatissimo usque ad vicesimum aetatis
+suae annum adolescente proficiente, arctioris
+vitae ardore succensus est, et peregrinationis amore
+instigatus. Et quia in Hibernia scholasticam eruditionem
+viguisse audivit, etiam quorumdam sanctorum
+virorum, fama narrante, conversatione incitatus,
+et praecipue beatissimi Patris et episcopi Egberti
+[ <hi>Mab.,</hi> Ecberti], qui cognomento Sanctus vocabatur;
+nec non et Wicberti venerabilis viri et sacerdotis
+Dei, quorum uterque ob coelestis patriae amorem,
+domo, patria, cognationeque relicta, Hiberniam
+secessit, ibique dulcissimos supernae contemplationis
+fructus, saeculo nudus, Deo plenus, solitaria quotidie
+hauriebat conversatione. Horum beatus adolescens
+<pb n="0696D"/>
+aemulari cupiens religionem, cum conniventia sui
+abbatis et fratrum, in Hiberniam veloci cursu conscendit
+[ <hi>Mab.,</hi> contendit], praedictorum Patrum se
+familiaritati conjungens; quatenus, ceu prudentissima
+apis, ex eorum propinquitate mellifluos pietatis
+carperet flores; et in sui pectoris alveario dulcissimos
+virtutum favos construeret; ibique duodecim
+<pb n="0697A"/>
+annis, inter eximios simul piae religionis et sacrae
+lectionis magistros, futurus multorum populorum
+praedicator erudiebatur, donec occurreret in virum
+perfectum et in aetatem plenitudinis Christi.
+</p>
+        </div2>
+<div2>
+          <head>CAP. V. </head>
+          <p>
+ <hi>Fervet desiderio paganos convertendi.</hi> --Tricesimo
+itaque et tertio aetatis suae anno, major
+egregio viro fidei flamma crescebat in pectore, ita
+ut parum ei videretur sibi soli tantummodo in religionis
+sanctitate sudasse, si non et aliis quoque in
+praedicationis veritate prodesset. Audivit [ <hi>Mab.,</hi> Audiens
+itaque] in borealibus mundi partibus messem
+quidem multam esse, sed operarios paucos. Sed ut
+somnii, Deo dispensante, impleretur veritas, quod
+mater olim de eo se vidisse testatur [ <hi>Mab.,</hi> testabatur],
+suae conscius voluntatis, licet adhuc divinae
+<pb n="0697B"/>
+dispensationis ignarus, illas in partes navigare cogitavit,
+et clarissima evangelicae praedicationis luce,
+torpentes longa infidelitate populos, si Dei esset
+voluntas, illustrare. Assumptisque secum duodecim
+[ <hi>Mab.,</hi> undecim] fratribus, eo fidei fervore armatis,
+quo et ipse, navim conscendit: quorum aliqui postea,
+ob praedicationis evangelicae instantiam, martyrio
+coronati sunt; aliqui vero episcopatus ordinem
+accipientes, post sanctae praedicationis labores,
+in pace quieverunt.
+</p>
+        </div2>
+<div2>
+          <head>CAP. VI. </head>
+          <p>
+ <hi>Cum duodecim sociis Trajectum venit.
+Inde abiens Franciam petit, et a Pippino honorifice
+excipitur. Suasu Pippini Romam petit in episcopum
+ordinandus.</hi> --Igitur vir Dei cum sociis, sicut praediximus,
+Fresiam navigavit, donec prospero cursu
+<pb n="0697C"/>
+ad ostia Rheni fluminis vela deposuit; ibique optata
+telluris statione refocillati sunt, et mox ad castellum
+Trajectum, quod in ipsa fluminis ripa situm est,
+pervenerunt; in quo etiam post aliquod tempus,
+Deo donante, et verbo fidei crescente, idem sanctus
+Willibrordus sedem episcopatus sui habuit. Sed
+quia eadem gens Frisonum, in quo idem aedificatum
+est castellum, cum rege suo Radbodo paganis adhuc
+ritibus sorduit [ <hi>Mab.,</hi> sordebat], visum est viro Dei
+Franciam contendere, ac ducem illorum adire Pippinum,
+virum strenuum, triumphis clarum et moribus
+probum: qui eum cum omni honore suscipiens,
+sed nolens tanto doctore se vel suam privare
+gentem, loca ei opportuna intra terminos regni sui
+<pb n="0697D"/>
+praevidit, quo potuisset idololatriae spinas exstirpare,
+et purissima verbi Dei semina per munda novalia
+abundantius spargere, ut impleret <emph>186</emph> propheticum
+praeceptum: <hi>Novate vobis novalia, et nolite
+<pb n="0698A"/>
+serere super spinas <note>(Jerem. IV, 3)</note>
+          </hi>. Cumque studiosissime
+vir Dei per loca singula discurrendo, optatum
+evangelizandi opus exercuisset, et semina vitae,
+supernae gratiae rore irrigante, longe lateque in
+agris multorum cordium ad ejus praedicationem
+uberrime pullulassent, congaudens praedictus Francorum
+dux ejus sanctissimae devotioni [ <hi>Mab.,</hi> ejus
+sanctissima devotione], et verbi Dei clarissimae multiplicationi,
+majoris profectus occasione, prudenti
+cogitabat consilio eum Romam mittere, ut a domno
+apostolico Sergio, viro sanctissimo tunc temporis,
+in summi sacerdoti honorem ordinaretur: quatenus
+apostolica benedictione et jussione suscepta, majori
+ab eo missus fiducia roboratus, in opus Evangelii
+reverteretur, juxta apostolicum illud: <hi>Quomodo
+<pb n="0698B"/>
+praedicabunt nisi mittantur <note>(Rom. X, 15)</note>
+          </hi>? Quod cum
+viro Dei persuadere tentaret, renuit primum, nec se
+tantae auctoritatis honore dignum esse referebat:
+enumeratisque apostolicae sanctionis praeceptis,
+longe se inferiorem huic virtutum catalogo asserebat,
+quem egregius mundi praedicator, filium suum
+Timotheum erudiens, oportere episcopum habere
+censuit <note>(I Tim. III)</note>. Dux vero contra religiose suasit,
+quod vir Dei verecunde negavit. Tandem omnium
+unanimitate victus, et quod majus est, Dei dispensatione
+coactus, consensit; magis volens plurimorum
+humiliter obedire consilio, quam suam pertinaciter
+defendere voluntatem. Et sic cum honorifica
+legatione, et muneribus, auctoritati apostolicae condignis,
+Romam directus est.
+</p>
+        </div2>
+<div2>
+          <head>CAP. VII. </head>
+          <p>
+<pb n="0698C"/> <hi>Visio angelica. Ordinatur archiepiscopus
+et Clemens appellatur.</hi> --Sed die quarta, priusquam
+illo veniret, beatissimus apostolicus angelica in
+somnis responsione admonitus est, ut illum cum
+summo honore susciperet [ <hi>Mab.,</hi> suscepisset], et
+quod multarum animarum esset illuminator futurus,
+a Deoque electus, et ad hoc venisset, ut summi ab eo
+sacerdotii honorem susciperet [ <hi>Mab.,</hi> suscepisset];
+nihilque ei negandum esse, quidquid petiisset. Qua
+factus apostolicus admonitione certus, cum magno
+gaudio et summo eum suscepit honore: et ut in eo
+fidei agnovit fervorem, religionis devotionem, sapientiae
+plenitudinem, die competenti populo adveniente,
+advocatis venerabilibus ad societatem ministerii
+<pb n="0698D"/>
+sacerdotibus, publice in ecclesia beatissimi
+Petri principis apostolorum cum magna dignitate,
+more apostolico, eum ordinavit archiepiscopum; ac
+ordinato nomen imposuit Clemens, vestimentisque
+<pb n="0699A"/>
+suis sacerdotalibus induit eum, et sancto, quasi superhumerali
+Aaron, pallio dignitatis, et indumenti
+confirmavit gloria [ <hi>Mab.,</hi> indumento gloriae]; et
+quidquid voluit vel potuit [ <hi>Mab.,</hi> petivit], aut in patrociniis
+sanctorum, aut in rebus ecclesiasticis, cum
+tota mentis alacritate tradidit illi, firmatumque benedictione,
+donis ditatum, cum salutaribus praeceptis
+iterum eum in opus Evangelii remisit.
+</p>
+        </div2>
+<div2>
+          <head>CAP. VIII. </head>
+          <p>
+ <hi>In Franciam rediit et cum plurimo fructu
+in opus Evangelii incumbit.</hi> --Accepta ergo apostolicae
+auctoritatis benedictione, cum majori fiducia
+devotus verbi Dei praedicator, ad praefatum Francorum
+ducem regressus est. Qui eum cum summa honoris
+magnificentia receptum, cum suae potestatis
+jussione in opus Evangelii direxit: maxime tamen
+<pb n="0699B"/>
+in borealibus regni sui partibus, quo eatenus ob
+raritatem doctorum vel duritiam habitatorum fidei
+flamma minus relucebat. Eo vir Dei instantius illis
+in regionibus semina vitae sparserat, quo plus necessarium,
+antiquam ignorantiae famem depellere,
+perspexerat. Qualem, divina gratia adjuvante, illis
+incolis fructum fecisset, testes sunt usque hodie
+populi per civitates, vicos et castella, quos ad veritatis
+agnitionem, et ad unius omnipotentis Dei
+cultum pia admonitione perduxerat. Testes quoque
+Ecclesiae, quas per loca singula construxerat; testes
+et Deo famulantium congregationes, quas aliquibus
+adunavit [ <hi>Mab.,</hi> congregavit] in locis.
+</p>
+          <p> <emph>187</emph> CAP. IX. <hi>Christum praedicat in Frisia. Item
+in Dania; inde triginta pueros in Franciam ducit.</hi> --Tentavit
+<pb n="0699C"/>
+quoque idem vir Dei ultra Francorum regni
+fines coelestis doctrinae flumina derivare. Nam tunc
+temporis regem Frisonum Radbodum cum gente
+sua paganum non timuit adire, et quocunque perrexerat,
+verbum Dei cum omni fiducia loquebatur.
+Sed praefatus Frisonum rex, licet virum Dei humilitatis
+gratia benigne susciperet, nullis tamen vitae
+fomentis saxeum ejus cor emolliri potuit. Cum ergo
+apud eum vir Dei fructificare se non posse sentiret
+[ <hi>Mab.,</hi> agnovit], ad ferocissimos Danorum populos
+iter evangelizandi convertit. Ibi tum, ut fertur, regnabat
+Ungendus [ <hi>Surius,</hi> Ongendus] homo omni
+fera crudelior et omni lapide durior: qui tamen,
+jubente Deo, veritatis praeconem honorifice tractabat.
+Quem dum obduratum moribus, et idololatriae
+<pb n="0699D"/>
+deditum, et nullam melioris vitae spem habentem
+offendit; acceptis tunc triginta ejusdem patriae pueris,
+ad electos a Deo populos regni Francorum reverti
+festinavit. Sed in eo ipso itinere catechizatos
+eosdem pueros vitae fonte [ <hi>Mab.,</hi> pueros fonte salubri]
+abluit, ne aliquod propter pericula longissimi
+<pb n="0700A"/>
+navigii [ <hi>Mab.,</hi> longioris viae], vel ex insidiis ferocissimorum
+terrae illius habitatorum damnum pateretur
+in illis, volens antiqui hostis praevenire astutias,
+et Domini sacramentis animas munire acquisitas.</p>
+</div2>
+<div2>
+          <head>CAP. X. </head>
+          <p>
+ <hi>Barbarae gentis superstitionem contemnit.
+Unus sociorum suorum perimitur, martyr effectus.
+Regi Christum magna fiducia adnuntiat. A rege ad
+Pippinum remittitur.</hi> --Et dum pius [ <hi>Mab.,</hi> cum ergo
+pius, <hi>etc.</hi> ] verbi Dei praedicator iter agebat, pervenit
+in confinio Frisonum et Danorum ad quamdam
+insulam, quae a quodam deo suo Fosite, ab accolis
+terrae Fositesland dicebatur: quia in ea ejusdem
+Dei fana fuere constructa. Qui locus a paganis in
+tanta veneratione habebatur, ut nihil in ea vel animalium
+<pb n="0700B"/>
+ibi pascentium, vel aliarum quarumlibet
+rerum, quisquam gentilium tangere auderet; nec
+etiam a fonte, qui ibi ebulliebat, aquam haurire,
+nisi tacens, praesumeret. Quo cum vir Dei tempestate
+jactatus est, mansit ibidem aliquot dies, quosque
+sepositis tempestatibus opportunum navigandi
+tempus adveniret. Sed parvipendens stultam
+loci illius religionem, vel ferocissimum regis animum,
+qui violatores sacrorum illius atrocissima
+morte damnare solebat, tres homines in eo fonte
+cum invocatione sanctae Trinitatis baptizavit: sed
+et animalia in ea terra pascentia, in cibaria suis
+mactare praecepit. Quod pagani intuentes, arbitrabantur
+eos vel in furorem verti, vel etiam veloci
+morte perire. Quos cum nihil mali cernebant pati,
+<pb n="0700C"/>
+furore perciti, regi tum [ <hi>Mab.,</hi> tamen] Radbodo,
+quod viderant factum, retulerunt. <note>(Apud Mab. cap.
+11.)</note> Qui nimio furore succensus, in sacerdotem
+Dei vivi, suorum injurias deorum ulcisci cogitabat:
+et per dies [ <hi>Mab.,</hi> per tres dies] semper tribus
+vicibus, suo more, mittebat sortes, et nunquam
+damnatorum sors, Deo vero defendente suos, super
+servum Dei vel aliquem ex suis cadere potuit: nec
+nisi unus tantum ex sociis sorte monstratus, et
+martyrio coronatus est. Vocabatur vero vir sanctus
+ad regem, et multum ab eo est increpatus, quare
+sua sacra violasset, et injuriam Deo suo fecisset.
+Cui praeco veritatis constanti animo respondit:
+ « Non est Deus, quem colis, sed diabolus, qui te
+pessimo errore deceptum habet, o rex, [ ut animam
+<pb n="0700D"/>
+tuam aeternis tradat flammis]. Non est enim
+Deus, nisi unus, qui creavit coelum et terram, et
+omnia quae in eis sunt; quem qui vera fide colit,
+vitam habebit sempiternam; cujus ego servus, hodie
+tibi testificor, ut ab antiqui erroris vanitate
+quam coluerunt patres tui, tandem aliquando resipiscas,
+<pb n="0701A"/>
+et credens in unum Deum omnipotentem
+[Dominum nostrum Jesum Christum], et vitae fonte
+baptizatus, abluas omnia peccata tua, et projecta
+omni iniquitate et injustitia, deinceps novus homo
+vivas in omni sobrietate, justitia et sanctitate.
+Hoc <emph>188</emph> faciens, cum Deo et sanctis ejus gloriam
+[ <hi>Mab.,</hi> vitam] possidebis sempiternam. Si vero me
+contemnis viam salutis tibi ostendentem, scito certissime
+quod aeterna supplicia et infernales flammas
+tu cum diabolo, cui obtemperas, sustinebis. »  Ad
+haec rex miratus respondit:  « Video te minas nostras
+non metuisse, et verba tua esse, sicut et
+opera. »  Etsi autem nollet veritatis praedicatori
+credere, tamen ad Pippinum ducem Francorum
+eum cum honore remisit.
+</p>
+        </div2>
+<div2>
+          <head>CAP. XI </head>
+          <p>
+<pb n="0701B"/> <hi>[Mab. XII]</hi>. <hi>In Francia Evangelium ardentius
+praedicat. Ex oblatis donis ecclesias, ubique
+ordinatis presbyteris, aedificat.</hi> --Qui in ejus laetatus
+adventu rogavit eum destinato verbi Dei operi insistere,
+eradicatisque idololatriae spinis, verbum
+Dei instanter per loca singula serere. Quod etiam
+pius praedicator haud segniter implere satagebat,
+circumiens omnes illius terrae regiones, per urbes,
+vicos, castella, ubi prius evangelizaverat [ <hi>Mab.,</hi> 
+evangelizabat], exhortans omnes quatenus bono
+animi proposito in verae fidei permanerent firmitate.
+Et dum per singulos dies numerus crescebat fidelium,
+et major credentium turba ad verbi Dei agnitionem
+confluebat, coeperunt plurimi, fidei fervore
+incitati, patrimonia sua viro Dei offerre. Quibus ille
+<pb n="0701C"/>
+acceptis, mox ecclesias in eis aedificare jussit, statuitque
+per eas singulos presbyteros, et verbi Dei
+sibi cooperatores, quatenus novus Dei populus haberet,
+quo se diebus festis congregaret, vel salutares
+audiret admonitiones, vel a quibus sacri baptismatis
+munera acciperet, et Christianae religionis
+litteras [ <hi>Surius et Mabill.,</hi> regulas] edisceret. Et ita
+vir Dei magis ac magis de die in diem, divina donante
+gratia, proficiebat.</p>
+        </div2>
+<div2>
+          <head>CAP. XII </head>
+          <p>
+ <hi>[Mab. XIII]</hi>. <hi>Carolus Martellus multas
+gentes devicit. S. Willibrordus fit episcopus Trajectensis.</hi> --Contigit
+autem Pippinum, ducem Francorum,
+diem obire, et filium ejus Carolum regno patris
+potiri; qui multas gentes sceptris adjecit Francorum:
+<pb n="0701D"/>
+inter quas etiam cum triumphi gloria Frisiam,
+devicto Radbodo, paterno superaddidit imperio.
+In qua tunc gente sanctus Willibrordus positus
+est praedicator, sedique episcopali in Trajecto castello
+delegatus est. Qui majori evangelizandi
+occasione accepta, nuper gladio acquisitam gentem
+sacro baptismate abluere conatus est. Nec quidquam
+in ea vetusti erroris, nec tenebris [ <hi>Surius,</hi> nec
+tenebras. <hi>Mab.,</hi> vetusti erroris tenebrarum et ignorantiae]
+<pb n="0702A"/>
+ignorantiae latere sinebat, sed totam evangelica
+luce sine dilatione perfundebat, ita ut in eo
+populo subito propheticum illud impleretur testimonium: <hi>Et erit, in loco, ubi dicetur eis: Non populus
+vos; dicetur eis: Filii Dei viventis 
+ (Oseae I, 10)</hi>.
+Plurima quoque divina virtus fecit per servum suum
+miracula. Licet omni miraculorum operationi et
+signorum ostensioni ministerium evangelicae praedicationis
+praeferendum sit; tamen quae gesta narrantur,
+ad gloriam donantis Dei non tacenda esse
+censeo, sed magis stylo alliganda, ne pereant posteris
+saeculis, quae priscis temporibus acta esse
+noscuntur.</p>
+        </div2>
+<div2>
+          <head>CAP. XIII </head>
+          <p>
+ <hi>[Mab. XIV]</hi>. <hi>Idolum confringit. Gladio
+percussus nil laeditur. Ultio divina in percussorem.</hi> --Quodam
+<pb n="0702B"/>
+igitur tempore, dum venerabilis vir iter
+evangelizandi more solito ageret, venit ad quamdam
+villam Walachrum nomine, in qua antiqui erroris
+idolum remansit: [ad quod statuto tempore omnis
+congregabatur populus, illud colens summa veneratione].
+Quod cum vir Dei zelo fervens confringere
+[niteretur, ac nomen delere de sub coelo], praesente
+ejusdem idoli custode, nimio furore succensus ille,
+quasi Dei sui injuriam vindicaret, in impetu animi
+insanientis, gladio caput sacerdotis Christi percussit:
+sed Deo defendente servum suum, nullam ex
+ictu ferientis laesuram sustinuit [ <hi>Mab.,</hi> incurrit].
+Socii vero illius hoc videntes, pessimam praesumptionem
+impii hominis [morte] vindicare concurrerunt.
+Sed a viro Dei pio animo de manibus illorum
+<pb n="0702C"/>
+liberatus est reus ac dimissus: qui tamen eodem
+die daemoniaco spiritu arreptus est, et die tertia
+infeliciter miseram vitam finivit. Et quia vir Dei,
+juxta praeceptum Domini, suas injurias ulcisci noluit,
+citius [tamen] a Domino vindicatus est, juxta illud: <hi>Mihi vindictam, et ego retribuam, dicit Dominus <note>(Rom. XII, 19)</note>
+          </hi>.
+</p>
+          <p> <emph>189</emph> CAP. XIV <hi>[Mab. XV]</hi>. <hi>Quod quidam qui servo
+Dei maledixerat, die postera periit.</hi> --Alio quoque
+tempore iter beato viro faciente ad quamdam suae
+ditionis cellulam, quae ex nomine praeterfluentis aquae
+Suestra dicitur, propter compendium propioris
+viae per segetes cujusdam divitis angustam subintravit
+semitam. Quod earumdem segetum custos cernens,
+<pb n="0702D"/>
+nimio inflatus furore, virum Dei blasphemare
+coepit. Quem convicia viro Dei inferentem cum socii,
+qui cum eo erant, vindicare vellent, miti animo
+Dei famulus eos compescuit, nolens [ <hi>Mab.,</hi> vindicare
+voluerunt. Quos prohibuit vir Dei, nolens, etc.]
+aliquem sua causa perire, qui salutem sitiebat omnium.
+Sed cum [ <hi>Mab.,</hi> et dum] insanientis animum
+nullo modo lenire posset, dans locum irae ejus, via
+qua venit, reversus est. Sed die postera idem infelix,
+<pb n="0703A"/>
+qui famulo Dei convicia dicere [ <hi>Mab.</hi> viro Dei convicia
+facere] non abhorruit, [multis cernentibus, in
+eodem loco] repentina morte periit.</p>
+        </div2>
+<div2>
+          <head>CAP. XV </head>
+          <p>
+ <hi>[Mab. XVI.] Aquam dulcem e petra elicit.</hi> --Cum
+vir Deo plenus propter evangelicae praedicationis
+instantiam loca circumiret maritima [in
+eisdem] aquae dulcis penuriam patiebatur. Quod
+dum cernebat suos commilitones propter ardorem
+sitis graviter sustinere, vocato uno ex illis, praecepit
+ei intra tentorium suum fossam aperire parvam, ubi
+secreto fixis genibus orabat Deum, ut qui populo
+suo aquam in deserto produxit de petra <note>(Exod. XVII,
+Num. XX)</note>, servis suis eadem misericordia de arenosa
+terra aquam produceret. Qui mox exauditus
+est, nam subito fons dulcissimi saporis fossam implebat.
+<pb n="0703B"/>
+Quod sui cernentes, gratias agebant [ <hi>Mab.,</hi> 
+egerunt] omnipotenti Deo, qui sanctum suum magnificavit,
+et eum exaudire dignatus est: bibebantque
+usque ad satietatem, secumque ad praedestinati
+itineris necessitatem, quantum sufficere videbatur,
+portare curabant.</p>
+        </div2>
+<div2>
+          <head>CAP. XVI </head>
+          <p>
+ <hi>[Mab. XVII]</hi>. <hi>Vinum multiplicat.</hi> --Iterum
+sanctus Dei sacerdos, in quodam loco iter agens,
+vidit mendicantes inopes duodecim, pariter postulantes
+sibi aliquid a praetereuntibus solatii [dari].
+Quos, ut erat mitissimus, benigno aspexit animo, unique
+ex suis mandavit specialem suum flasconem sumere,
+ac pauperibus miscere [Miscere <hi>pro</hi> fundere]
+Christi. Ex quo omnes illi duodecim usque ad satietatem
+bibebant: et mirum in modum, illis abeuntibus,
+<pb n="0703C"/>
+ex optimo vino flasco, de quo tanti biberant
+homines, [a ministro] inventus est plenus, ut ante.
+Hoc comperto, benedicebant omnes Dominum Deum
+nostrum [ <hi>Mab.,</hi> Dominum Jesum], dicentes: Vere
+impletum est in nobis, quod in Evangelio dicitur: <hi>Date, et dabitur vobis 
+ <note>(Luc. VI, 38)</note>
+          </hi>.</p>
+        </div2>
+<div2>
+          <head>CAP. XVII </head>
+          <p>
+ <hi>[Mab. XVIII]</hi>. <hi>Rursus vinum multiplicat.</hi> --Venit
+quoque vir sanctus ad suum visitandi gratia
+monasterium, et post orationes ad Deum, et salutationes
+fratrum, et admonitiones pacificas, circumiens
+singula fratrum habitacula, si quid in illis
+emendandum fuisset, pius pastor explorare voluit.
+Intravit quoque [ <hi>Mab.,</hi> tunc accidit, ut intraret] in
+cellarium, in quo modicum vini reperit in vase [ <hi>Id.,</hi> 
+<pb n="0703D"/>
+in uno dolio], in quod suum benedictionis gratia cum
+oratione immisit baculum, et exivit. Sed eadem
+nocte in eo ipso vasculo vinum crescere coepit, et
+supereffundi vasis margine [ <hi>Id.,</hi> ita ut superfunderet
+vasis marginem]. Hoc cellarius cernens, insperata
+abundantia obstupefactus est, nec celare audebat,
+quod divina misericordia per servi sui benedictionem
+geri cognoscebat. Crastino mane cucurrit,
+et ante pedes sancti Patris se prosternens confitebatur
+quid vidisset. Qui more solito Deo gratias agens,
+<pb n="0704A"/>
+memorque Dominicae jussionis, discipulis suis praecipientis,
+ne cui transfigurationis gloriam ante diem
+resurrectionis suae dicerent, praecepit eidem cellario,
+ne cui miraculum, quod viderat [ <hi>Mab.,</hi> quod
+cernebat], ante diem obitus sui ediceret.</p>
+        </div2>
+<div2>
+          <head>CAP. XVIII </head>
+          <p>
+ <hi>[Mab. XIX]</hi>. <hi>Simile miraculum.</hi> --Sed
+et aliud huic simile per ejus benedictionem Deus
+Christus operatus est miraculum. Perveniens servus
+Dei cum sociis ad domum cujusdam amici sui, et
+paulisper cupiens in domo dilecti longi laborem itineris
+refectione allevare, patremfamilias nihil vini
+habere comperit. Quatuor ergo modicos flascones,
+quos tantum in itineris solatium secum ejus socii ferebant,
+jussit afferri: eosque in ejus nomine benedixit,
+qui in convivio nuptiali aquas convertit <emph>190</emph> 
+<pb n="0704B"/>
+in vinum [ <hi>Mab.,</hi> qui in Cana Galileae aquas in vini
+saporem mutavit] <note>(Joan. II)</note>. Et mirum in modum
+post benedictionem [ <hi>Id.,</hi> post benedictionis gratiam]
+quasi quadraginta viri ex illis lagunculis usque
+ad satietatem bibebant, et cum magna gratiarum
+actione sibi laetis invicem animis dicebant: Vere
+Dominus Jesus hic implevit, quod in Evangelio promisit,
+dicens: <hi>Qui credit in me, opera, quae ego facio,
+et ipse faciet, et majora horum faciet <note>(Joan. XIV, 12)</note>
+          </hi>.</p>
+        </div2>
+<div2>
+          <head>CAP. XIX </head>
+          <p>
+ <hi>[Mab. XX]</hi>. <hi>Contumeliosus in virum Dei
+divinitus punitur, poenitens vero liberatur.</hi> --Perrexit
+idem sanctus praedicator quodam tempore
+more solito ob evangelizandi gratiam cum festinatione
+in Frisiam; et propter laborem viae in pratis
+cujusdam divitis paululum lassos refocillare equos
+<pb n="0704C"/>
+volebat. Quos dives ille in pratis suis pasci cernens,
+superbiae spiritu equos caedere coepit, et e pascuis
+abigere. Quem vir Dei placidissimis verbis alloquitur,
+dicens:  « Desine nobis [frater] injuriam facere:
+non enim propter laesionem tui, sed propter necessitatem
+nostri, ad horam in his pascuis quiescere voluimus.
+Instat nobis opus Dei peragendum, cujus tu
+quoque mercedem habere poteris, si nos, quantum
+ad te pertinet, [benigno] adjuveris animo: memor
+illius Domini nostri Jesu Christi dulcissimae promissionis: <hi>Qui vos recipit, me recipit: et qui me recipit.
+recipit eum qui me misit 
+ <note>(Matth. X, 40)</note>
+          </hi>. Sed magis
+mente pacifica nobiscum quasi amicus teipsum reficiens,
+aliquantulum bibe, nobisque coepto itinere
+<pb n="0704D"/>
+pergentibus, tu a Deo benedictus, revertere in domum
+tuam. »  Ille autem in malitia pertinax, nolens pacificis
+viri Dei verbis acquiescere, sed convicia ingeminans,
+opprobria jaculans:  « Tu me, inquit, hortaris
+bibere, et pacem tecum inire: scito certissime
+quod tecum bibere pro nihilo habeo. »  Rapiensque
+ex ejus ore verbum hoc vir Dei:  « Si non velis, ait,
+mecum bibere, non bibe. »  Et statim paratis sociis,
+perrexit viam suam. Ille quoque contumax, domum
+suam festinabat adire, sed totus subito siti ardebat;
+<pb n="0705A"/>
+cupiensque ardentem stomachum vino refrigerare,
+os, quod viro Dei convicia ingessit, vini potionem
+recipere non valebat [ <hi>Mab.,</hi> noluit]: [et qui pacem
+cum servo Dei voluntarie noluit], poenam in seipso
+necessarie sustinuit. Vocati sunt medici, qui sitim
+sedarent, aut facultatem aegroto bibendi praestarent.
+Anhelabant viscera, sed non fuit qui guttam
+vini fervescenti pulmoni infundere valuisset. Tandem
+aliquando [ <hi>Mab.,</hi> Sero tandem] poenitentia ductus
+ille, in seipsum reversus est, et agnoscebat sanctum
+Willibrordum esse quem offenderat; illiusque, anhelante
+spiritu, optabat reditum. Qui sequenti anno
+eadem reversus est via, praecognitoque adventu ejus,
+obvius ei homo aegrotus venire festinabat [ <hi>Mab.,</hi> 
+aegrotus pervenit], culpam confitens suam, et quam
+<pb n="0705B"/>
+patiebatur poenam aperiens, et pro amore Christi se
+solvi deprecabatur. Quem vir Dei misericordia motus
+absolvit, deditque illi cum benedictione de suo
+bibere calice. Qui mox absolutus bibebat, et sanus
+in suam reversus est domum.</p>
+        </div2>
+<div2>
+          <head>CAP. XX </head>
+          <p>
+ <hi>[Mab. XXI]</hi>. <hi>Moniales a peste liberat.</hi> --Est
+in Treverensi civitate monasterium puellarum,
+quod temporibus beati Willibrordi episcopi pestis
+acerrima invasit. Cujus acerbitate multae ex ancillis
+Dei moriebantur [ <hi>Mab.,</hi> mortuae sunt]: quaedam
+vero longo infirmitatis dolore jacebant in lectulo:
+caeterae vero nimio terrore turbatae, quasi praesentem
+mortem metuebant. Et quia prope est praedictae
+civitati sancti viri monasterium, quod appellatur
+Esternaco, in quo usque hodie sanctus ille requiescit
+<pb n="0705C"/>
+corpore, et ejus posteri ex legitima traditione
+Patris, et piissimorum pietate regum tenere noscuntur:
+ideo antedicti feminae monasterii, audientes
+sanctum virum illuc venire, statim miserunt legationes,
+postulantes eum non tardare venire. Qui beati
+Petri principis apostolorum mitissimo doctus exemplo,
+de Joppe ob viduarum Christi petitionem venientis
+Lyddam, ut sanctam suscitaret Tabitham <note>(Act. IX)</note>,
+festinus venit, audito desiderio ancillarum
+Christi, ad illas. [ <hi>Mab.,</hi> non piguit venire ad illas]
+Et veniens, mox <emph>191</emph> in eodem monasterio missa
+pro infirmis celebrata, aquam benedixit, qua et domos
+illarum aspergi jussit, et aegrotantibus potandam
+transmisit. Quae cito, divina donante misericordia,
+convaluere, nec ullae in eo monasterio praedicta
+<pb n="0705D"/>
+peste exinde moriebantur.</p>
+        </div2>
+<div2>
+          <head>CAP. XXI </head>
+          <p>
+ <hi>[Mab. XXII]</hi>. <hi>Malignus spiritus per aquam
+benedictam a domo pellitur.</hi> --Contigit cuidam patrifamilias
+et domui suae dira daemoniacae illusionis
+tentatio, ita ut aperte malignus in ejus domo spiritus
+ex horrore et maleficiis habitare agnosceretur.
+Nam subito cibos, vel vestimenta, vel alia domui
+<pb n="0706A"/>
+necessaria rapere solebat, et in ignem mittere. [ <hi>Mab.</hi> 
+mittebat]. Quin etiam parvulum, inter amplexus
+parentum pausantem, illis dormientibus, tulit et
+in ignem projecit. Sed vagitu infantis parentes excitati
+[ <hi>Mab.</hi> suscitati], vix parvulum de incendio eruerunt,
+et multa atrocia eadem familia a nefando spiritu
+perpessa est: nec a quolibet presbyterorum expelli
+[ <hi>Mab.,</hi> depelli] potuit, donec vir sanctus Willibrordus,
+a patrefamilias postulatus, aquam illis benedictam
+direxit, praecipiens omnem domus illius supellectilem
+foras efferre, et aqua illa aspergi, praevidens
+in spiritu domum flammis consumendam esse.
+Quibus ita gestis, vacuam domum a loco lectuli ignis
+invasit, totamque consumpsit. Altera vero in eo loco
+cum sanctificatione aquae benedictae aedificata, nihil
+<pb n="0706B"/>
+exinde pristinae tentationis passi sunt in ea: sed cum
+omni tranquillitate et quiete degentes, et Domino
+gratias agentes erant, qui illos per servum suum
+redimere dignatus est.</p>
+        </div2>
+<div2>
+          <head>CAP. XXII </head>
+          <p>
+ <hi>[Mab. XXIII]</hi>. <hi>Pippinum baptizat, et
+illius futuram sublimitatem praedicit.</hi> --Idem quoque
+vir Deo amabilis quaedam prophetico praedixerat
+spiritu, quae post rerum eventus vera probavit.
+Baptizavit enim Pippinum filium Francorum fortissimi
+ducis Caroli, patrem hujus nobilissimi Caroli,
+qui modo cum triumphis maximis et omni dignitate
+gloriosissime Francorum regit imperium. De quo
+Pippino Patre ejus idem sanctus vir praesaga voce
+coram discipulis suis praedixit hoc vaticinium:  « Scitote,
+inquiens, quod iste infans sublimis erit valde et
+<pb n="0706C"/>
+gloriosus, et omnium praecedentium Francorum ducibus
+major. »  Hujus itaque vaticinii veritas nostris probata
+est temporibus, nec opus est testimoniis assequi,
+quod totius regni agnoscit auctoritas. Sit namque
+omnis populus, quibus nobilissimus victor celebratur
+triumphis, vel quantum terminos nostri
+[ <hi>Mab.,</hi> termini nostri imperium] dilatavit imperii,
+vel quam devote Christianam in regno suo praeparavit
+religionem, vel quid pro defensione sanctae Ecclesiae
+Dei apud extraneas exercuit gentes. Quae omnia
+melius oculis probari quam verbis explicari queunt.</p>
+        </div2>
+<div2>
+          <head>CAP. XXIII </head>
+          <p>
+ <hi>[Mab. XXIV]</hi>. <hi>Dotes ejus et virtutes.
+Obiit. Sepultus Epternaci. Illustre miraculum.</hi> --Fuit
+vero iste vir sanctus, omni dignitate praeclarus,
+statura decens, vultu honorabilis, facie
+<pb n="0706D"/>
+venustus, corde laetus, consilio sapiens, ore jucundus,
+moribus compositus, et in omni opere Dei strenuus.
+Cujus autem patientiae esset, ex ante dictis
+ejus gestis ostenditur. Quantam vero habuerit ( <hi>Mab.,</hi> 
+vel quantam habuisset] industriam in Evangelio
+Christi praedicando, vel qualiter illum in opere praedicandi
+divina adjuverit gratia, non necesse est nostro
+<pb n="0707A"/>
+prosequi stylo, quod totius populi testimonio
+comprobatur. Porro ejus secreta conversatio in vigiliis
+et orationibus, in jejuniis et psalmodiis, ex
+vitae sanctitate et signorum ostensione intelligi datur.
+Charitatem scilicet assiduus labor ostendit,
+quem quotidie pro Christi nomine sustinuit. Denique
+vir sanctus omnibus diebus vitae suae in divino proficiens
+opere, Deo amabilis et omni populo gratus
+[ <hi>Mab.,</hi> placabilis], temporibus Caroli antiqui, fortissimi
+Francorum ducis, senex et plenus in omni
+perfectione dierum, appositus est ad patres suos,
+multiplicem laboris sui fructum accepturus a Deo,
+saeculum hoc relinquens [ <hi>Mab.,</hi> hominem exuit cum
+saeculo], ut coelum possideret, Christum <emph>192</emph> sine
+fine in aeterna gloria visurus: in cujus dilectione,
+<pb n="0707B"/>
+quandiu nobiscum vixerat, laborare non cessabat.
+Die septima mensis Novembris, id est, VII Idus [ <hi>Mab.,</hi> 
+die sexto Nov. id est VIII Idus], ex hac peregrinatione
+ad perpetuam migravit patriam, et sepultus est in
+monasterio Epternaco, quod ipse Deo, ut praefati sumus,
+construxerat. Ibi usque hodie, divina operante
+misericordia, signa et sanitates ad sancti Dei sacerdotis
+reliquias fieri non cessant. Ex quibus aliqua
+huic nostrae de eo historiae subjicienda esse
+aestimavimus, in gloriam et laudem Domini nostri
+Jesu Christi, qui haec per servi sui patrocinia
+saepius operari dignatus est. <note>(Mab. CAP. XXV.)</note> Conditum
+est venerabile corpus in sarcophago marmoreo,
+qui primum toti Dei famuli corpori quasi dimidio
+pedis brevior inventus est, fratribus ob hoc
+<pb n="0707C"/>
+valde contristatis, et saepius tractantibus [ <hi>Id.</hi> saepius
+suspensis] ubi aptum sancto corpori invenirent
+locellum. Sed miro modo, divina donante
+pietate, inventus est subito sarcophagus
+tanto viri Dei corpori longior, quanto brevior
+ante apparuit. Et in eo viri Dei corpus cum
+hymnis psalmodiis et omni honore condentes, sepelierunt
+illud in Ecclesia praefati monasterii, quod
+ille summus Dei sacerdos in honore sanctae Trinitatis
+<pb n="0708A"/>
+aedificavit et dedicavit. Sed et miri odoris fragrantia
+omnium perfuderat nares, ut perspicue intelligeretur,
+ad exsequias viri sancti angelicum
+venisse ministerium.</p>
+        </div2>
+<div2>
+          <head>CAP. XXIV </head>
+          <p>
+ <hi>[Mab. XXVI]</hi>. <hi>Anima ab angelis in coelum
+portatur. Miracula ad viri sancti corpus.</hi> --Sed et
+cuidam religioso sancti viri discipulo longius posito,
+in oratione vigilanti, obitus illius revelatus
+est. Nam vidisse se testabatur animam sanctissimi
+Patris sui cum magna luminis claritate, cum
+consona canentium laude, ab angelicis exercitibus
+ad coelorum regna portari. Multi quoque fratrum
+testati sunt, crebro se super lectulum, in quo beatam
+animam suo Creatori reddidit, mirabile vidisse
+lumen, suavissimamque odoris dulcissimi sensisse
+<pb n="0708B"/>
+fragrantiam: ut omnino his signis crederetur, coelestes
+locum frequentasse [ <hi>Mab.,</hi> frequentare] cives,
+in quo sancta anima migravit ad Dominum [ <hi>Mab.,</hi> 
+ad Christum]. <note>(Mab. CAP. XXVII.)</note> Per unctionem
+quoque olei, quod supra corpus sancti lucere solebat,
+multi infirmi, Deo donante et fidei illorum cooperante,
+curati sunt. Poenitentes quoque saepius ad eamdem
+venientes ecclesiam, circulis ferreis more solito
+circumdati, ruptis circulis subito vincula sua
+resoluta senserunt [ <hi>Mab.,</hi> Poenitentibus, etc., vincula
+resoluta sunt]. Cujus rei, adhuc in ecclesia circuli
+pendentes, testes sunt.
+</p>
+          <p> <emph>193</emph> CAP. XXV <hi>[Mab. XXVIII]</hi>. <hi>Paralytica sanatur.</hi> --Quaedam
+vero mulier paralytica, septem
+annis [ <hi>Mab.,</hi> pluribus annis] magnis cruciata doloribus,
+<pb n="0708C"/>
+in tantum grassante eadem quotidiana infirmitate
+afflicta est, ut omni membrorum officio destituta,
+alieno uteretur ministerio, et in solo tantummodo
+pectusculo vix anhelans spiritus suspiria fessa retraheret.
+Haec a propinquis ad ecclesiam, ubi sanctus
+Dei requiescit, ferebatur, prope locellum reliquiarum
+ejus posita. Quae [ <hi>Mab.,</hi> positaque] in eodem loco
+fusis lacrymis, deprecata est per intercessionem
+sancti sui famuli, divinam ei misereri clementiam
+<pb n="0709A"/>
+[ <hi>Mab.,</hi> ut divina ei suffragaretur clementia]: atque
+a Domino Deo exaudita, moxque ab omni infirmitate
+liberata, sospes cum gaudio gratias agens Deo,
+propriis pedibus, quae prius ab alienis portabatur,
+cucurrit ad domum.</p>
+        </div2>
+<div2>
+          <head>CAP. XXVI </head>
+          <p>
+ <hi>[Mab. XXIX]</hi>. <hi>Infirmus sanitati restituitur.</hi> --Item
+adolescens quidam infirmus ad corpus
+beati pontificis manibus deductus est amicorum, qui
+totis intremuit membris. Nec enim caput per se levare
+potuit, sed quasi collo fixum non esset, huc
+atque illuc cadens volvebatur. Nam aliquoties ita
+exanimis factus est, ut omnino mortuus videretur.
+Quem, ut praediximus, sui prope corpus sancti viri
+posuerunt. Sed misericordia Dei donante, omnibus
+qui aderant cernentibus, ita subito sanus effectus
+<pb n="0709B"/>
+est, ut nihil in eo pristinae infirmitatis vel doloris
+antiqui ultra remanserit.</p>
+        </div2>
+<div2>
+          <head>CAP. XXVII </head>
+          <p>
+ <hi>[Mab. XXX]</hi>. <hi>Fur sacrilegus detegitur.</hi> --Quidam
+etiam officio diaconus, et non merito, in
+ecclesia sancti viri crucem auream, quam vir sanctus
+secum in itinere portare solebat, cum aliis denariis
+ecclesiae, infelicissimo non horruit subtrahere
+[ <hi>Mab.,</hi> rapere] furto. Turbati sunt hac re fratres
+[ <hi>Mab.,</hi> turbatis hac de re fratribus], utpote factorem
+impii sceleris ignorantes, tunc precibus quidem sancti
+Dei confidentes, illud tam nefarium scelus occultari
+non posse; fraterna tamen pietate hominem ad
+poenitentiam revocare nisi sunt, non perdere cupientes.
+Ille vero qui hoc crimen commisit, obdurato
+corde, salutem suam contempsit, sicut impius, dicente
+<pb n="0709C"/>
+Salomone, <hi>cum in profunditatem malorum venerit,
+contemnit <note>(Prov. XVIII, 3)</note>
+          </hi>. Cogitavit infelix
+latere [posse, quod clam absque oculis aliorum se
+fecisse sciebat: sed Dei oculum, cui omnia aperta
+sunt, latere] non potuit, qui servorum suorum injurias
+saepius vindicare non tardat. Nam miser ille,
+qui hoc perpetrare crimen non abhorruit, misera subito
+morte arreptus interiit, et in ipso vitae exitu aliquibus
+fratrum reatus sui crimen ostendit; et ubi
+ostendisset, quod furto rapuit, indicavit. Videtis,
+fratres, quam terribili damnatus judicio est, qui
+sancti Dei Ecclesiam furto violare non timuit. Idcirco
+obsecro ut castam in hac habeatis conversationem,
+quatenus divina clementia per sancti Clementis viri
+apostolici preces in omni petitione honesta vos exaudire
+<pb n="0709D"/>
+dignetur, sicut ante diximus illam exaudire preces
+infirmantum in eadem [hac] ecclesia, eosque
+cum diu desiderata sanitate domum redire [concessit].
+Nec scilicet dubitandum est, quod veluti visibiliter
+corporeas illorum dignatus est Christus sanare
+infirmitates, ita et occultas animarum nostrarum
+aegrotationes, intercedente pro nobis sancto suo, qui
+hic corporaliter requiescit, et quem spiritaliter
+<pb n="0710A"/>
+praesentem esse credimus, quotidie sanare non cessat,
+si firma fide, et confessione vera cum lacrymis
+effundimus in loco isto ante conspectum pietatis
+illius corda nostra, qui pro sua divina clementia paratus
+est [ <hi>Mab.,</hi> praestabilis est] ad ignoscendum,
+si nos tardi non fuerimus ad deprecandum. Cui laus
+sit et gloria in sempiterna saecula.
+</p>
+        </div2>
+<div2>
+          <head>CAP. XXVIII. </head>
+          <p>
+ <hi>Miraculo vinum augetur inter bibendum.</hi> --Restat
+nunc de beato Wilgiso, qui fuit
+hujus sancti viri, ut ante diximus, pater, ut a quo
+hujus historiae primum capitulum incipit, de eo novissimum
+finiatur. Rediit igitur anniversarius ejusdem
+beati Wilgisi sanctae migrationis dies, in qua
+pius abba Albertus successor venerandi archiepiscopi,
+post sacratissima missarum solemnia, et honorem
+<pb n="0710B"/>
+Deo debitum, cum fratribus epulari et gaudere
+aggressus est. Sed in eo monasterio nil plus
+vini inventum est, <emph>194</emph> quam duo tantummodo
+flascones, quorum unus prandii hora exhaustus est
+[ <hi>Mab.,</hi> epotatus est], alter in horam coenae reservatus.
+Igitur post vespertinam melodiam, pro reverentia
+ejus diei, fratres ad refectorium reversi sunt, et
+post sacras lectiones praefatus abbas fratres allocutus
+est, dicens: Decet nos, o venerandi Patres, cum
+gaudio spiritali venerabilium Patrum nostrorum festivos
+dies celebrare, et aliquanto laxius, solito
+[ <hi>forte,</hi> soluto] rigore, nostris indulgere corporibus,
+non luxuriae, sed charitatis causa. Nequaquam vero
+vos [ <hi>Mab.,</hi> vobis] celassem, si aliquid plus habuissem
+in hoc monasterio, quam hunc solum flasconem,
+<pb n="0710C"/>
+qui nobis hora prandii restabat. Potens est tamen
+Deus per preces sanctorum suorum hunc eumdem
+nobis abundare facere, illos honorificare, et nos
+laetificare, et ostendere nobis, licet indignis, suae
+pietatis miracula; qui per benedictionem quondam
+sancti Willibrordi Patris nostri, ex quatuor flasconi
+bus quadraginta viros satiare dignatus est. Tantum
+cum gratiarum actione [ <hi>Mab.,</hi> cum gratulatione] in
+spe bibamus quod habemus. Primo et secundo de
+eodem flascone omnes biberunt fratres, et inventus
+est a ministro ita plenus ut ante. Hoc audito, abbas
+cum fratribus Deo agere gratias satagebat: biberuntque,
+laudantes divinam clementiam [ <hi>Mab.,</hi> congratulantes
+divinae clementiae] illa nocte cum sobrietate
+et laetitia, quantum voluerunt. O felicem Patrem,
+<pb n="0710D"/>
+qui talem generavit filium, qui tali haerede a Deo
+dignus habitus est. In quo benedictio illa impletur,
+quae in Deuteronomio legitur: <hi>Benedictus tu, et benedictus
+fructus ventris tui <note>(Deut. XVIII, 3, 4)</note>
+          </hi>. Amen.
+</p>
+        </div2>
+      </div1>
+
+<div1>
+        <head>EJUSDEM ALCUINI HOMILIA, DE NATALI SANCTI WILLIBRORDI ARCHIEPISCOPI.</head>
+<div3>
+          <head>I.</head>
+          <p>
+ <hi>Celebriora sanctorum patrocinia enumerantur.</hi> --Licet
+<pb n="0711A"/>
+per totius orbis Ecclesias conveniat omni populo
+Christiano sanctorum festa celebrare, victorias
+laudare [vitam imitari]: et quia in omnem terram
+exivit sonus eorum, et in fines orbis terrae verba
+eorum, in omni terra consona cunctorum viventium
+voce laudandi sunt; tamen locis in singulis propter
+familiaritatem cohabitationis cujuslibet illorum, et
+propter praesentiam sanctarum reliquiarum, quae in
+solatium illis vel illis condonatae sunt habitatoribus,
+speciali quadam veneratione apud cives suos familiarius
+honorantur. Igitur Roma urbs, orbis caput,
+beatorum apostolorum Petri et Pauli specialius quodammodo
+gloriosissimis laetatur triumphis. Unde ad
+eamdem et gentes et populi, cum devoto pectoris
+officio, quotidie concurrunt, ut majori quique apud
+<pb n="0711B"/>
+beatos apostolos fidei compunctione, vel sua defleant
+crimina, vel coelestis vitae abundantiori spe, sibi
+aditum aperiri deposcant. Mediolana olim civitas
+imperialis sancto Ambrosio gaudet defensore. Alpes
+Acunumiae [ <hi>Al.,</hi> Agauniae] sanctorum Thebaeorum
+felicius sanguine, quam [nivali] proceritate
+exaltantur. Beatius fecunda Pictavia beati Hilarii
+pontificis reliquiis exsultat, quam venditionum et
+emptionum alteratione, in quibus saepe versatur iniquitas.
+Quid te, Turonica civitas, loquar, muris
+quidem parvula et despectibilis, sed sancti Martini
+patrociniis magna et laudabilis? Quis propter te
+adierit te? Nonne propter illius certissima suffragia
+turbae ad te confluunt christianorum? Omnia Parisiacae
+civitatis suburbana, sancti Dionysii, vel
+<pb n="0711C"/>
+sancti Germani magnificis jucundantur auxiliis, et
+festivos illorum dies majori populorum celebrant
+frequentia. Tota Campania cum populis suis propter
+Remigium venerabilem praedicatorem, ad Rhemensem
+festinat urbem, apud eam quasi praesenti patrono
+sua vota ferentes. Sic divina clementia toti
+consuluit mundo, dans singulis provinciis vel populis,
+quo speciali gauderent patrono.</p>
+        </div3>
+<div3>
+          <head>II.</head>
+          <p>
+ <hi>Sancti Willibrordi labores apostolici.</hi> --Nobis
+vero sanctissimi Willibrordi non infima perdonavit
+auxilia, sed praeclara et gloriosa contulit suffragia.
+Gaudeamus, dilectissimi fratres, in Domino, et
+spirituali jucunditate laetemur, qui nobis talem vitae
+perdonavit doctorem, <emph>195</emph> justitiae praeceptorem,
+unanimitatis nostrae auctorem; qui nos in hoc sacratissimum
+<pb n="0711D"/>
+ovile congregavit et pietatis magisterio
+erudivit. Gaudeat et nobiscum omnis populus, qui
+ad natalitia sanctissimi Patris hodie concurrit, et
+vigiliis apostolici viri pia devotione interesse studuit,
+et in praesentia Domini nostri Jesu Christi,
+et sanctorum angelorum, et beatissimi pontificis
+stare satagebant. Nullus, obsecro, dubitet in fide,
+nec de veniae largitione haesitet, nec de piae petitionis
+fructu et effectu, qui nobis talem concessit patronum.
+Illius nos precibus concedit exaudiri, quia
+<pb n="0712A"/>
+quanto fiducialius deprecamur, tanto citius exaudiemur.
+Fide enim omnia impetrantur, sicuti hujus
+viri sanctissimi, cujus hodie festivum celebramus
+diem, certissima ante oculos habemus exempla, qui
+mox ab infantia sua, per fidem Deo placere contendit.
+Nam patriam, cognationem et amicos, fervente
+fide, pro amore Dei dereliquit, terrena contempsit,
+ut coelestia acquireret. Idcirco magnum laboris sui
+fructum invenit, et multas populorum turbas ad
+Christum convertit: et plurimos paganorum ab
+erroris iniquitate avertit, et divina cooperante gratia,
+filios irae, filios fecit esse misericordiae. Inferna conclusit,
+coelum aperit, plurimas peragravit gentes, ut
+omnes in viam veritatis adduceret: nec sibi ipsi pepercit;
+populos adivit feroces, si forte purpureas
+<pb n="0712B"/>
+martyrii coronas inveniret: quem Deus ob multorum
+servavit salutem, quatenus majori praedicationis
+gloria honoraretur, quam si solus martyrio
+coronaretur. In pace quievit, quia in spe laboravit.
+Vitam invenit aeternam, quia temporalem reliquit;
+nobis ablatus, angelis sociatus.</p>
+        </div3>
+<div3>
+          <head>III.</head>
+          <p>
+ <hi>Patrocinium sancti Willibrordi. Gloria.</hi> --O
+beatissime Christi sacerdos, ne nos derelinquas laborantes
+in terris, sed precibus tuis de coelis adjuvare
+non cesses. Vita tua apud homines semper probata
+fuit pro Deo: sint preces tuae apud Deum
+semper intentae pro hominibus. Meditatio tua fuit in
+lege Domini die ac nocte: ideo sicut palma floruisti
+in domo Domini. Sicut cedrus Libani multiplicasti
+filios tuos, qui ad te tota mentis intentione clamant:
+<pb n="0712C"/>
+tu illos pia intercessione adjuvare digneris. Sentiamus
+tuum nobis clementissime [adesse] auxilium,
+qui tuis devotissime instamus officiis. O felix anima,
+quae saeculi labores dereliquisti, et coelestem cum
+multiplicis sudoris tui fructu requiem intrasti; talenta
+tibi commissa multiplicasti, praemia promissa
+accepisti! In pauca fidelis fuisti in terris, supra
+multa constitutus gloriaris in coelis. Gaudia Domini
+Dei tui, quae semper optasti, semper habere coepisti.
+Te continuis, o Pater, prosequimur laudibus, tu
+nobis assiduis auxiliare precibus. Credimus te in
+praesentia Domini Dei tui omnia posse impetrare,
+quae poscis; dum tanta potuisti in praesentia nostra
+per ejus gratiam efficere miracula. Tu modo civis
+<pb n="0712D"/>
+angelorum, tu socius sanctorum, tu laetus cum illis
+canticum novum cantabis: <hi>Sicut audivimus, ita et
+vidimus <note>(Psal. XLVII, 9)</note>
+          </hi>. <hi>Beati qui habitant in
+domo tua, Domine, in saeculum saeculi laudabunt te <note>(Psal. LXXXIII, 5)</note>
+          </hi>.
+Et, <hi>Videbitur Deus deorum in
+Sion <note>(Ibid. 8)</note>
+          </hi>. Cujus beata visio plena est felicitas,
+sicut ipsa Veritas in Evangelio testatur dicens: <hi>Qui
+autem diligit me, diligetur a Patre meo, et ego diligam
+eum, et manifestabo ei meipsum <note>(Joan. XIV, 21)</note>
+          </hi>.
+In cujus dulcissima dilectione iste sanctus vixit in
+mundo, ideo in ejus aspectu laetatur in coelo.
+<pb n="0713A"/>
+</p>
+        </div3>
+<div3>
+          <head>IV. </head>
+          <p>
+ <hi>Imitandus a nobis.</hi> --Videte, fratres charissimi,
+quanta gloria est Deum sequi. Iste pro amore
+Christi patriam contempsit, peregrinationem elegit,
+divitias saeculi parvi pendebat, paupertatem voluntarie
+amavit. Et cognovimus, qualem honorem postea
+habuit inter homines, sed melior est gloria, quam
+aeternaliter possidet inter angelos. Hujus sanctissimi
+doctoris nos exempla de ignaviae torpore suscitent,
+ut quod in illo praedicamus, impleamus in nobis.
+Agones illius laboris laudamus, vias nostras in vestigia
+<pb n="0714A"/>
+ejus corrigamus: quatenus qui sanctitatis
+ejus sequimur exempla, beatitudinis sortiamur et
+praemia, per eum, qui illum coronavit, et nos adjuvabit,
+Jesum Christum Dominum nostrum, qui cum
+Patre et Spiritu sancto vivit et regnat in gloria sempiterna.
+Amen.
+</p>
+          <p>
+            <emph> <hi>Explicit liber primus, prosaico gradiens sermone, de
+vita, ac virtutibus, obituque sancti Willibrordi archiepiscopi.</hi> </emph>
+
+</p>
+        </div3>
+      </div1>
+
+<div1>
+        <head>LIBER SECUNDUS, QUEM ALCUINUS METRO STUDENS COMPOSUIT.</head>
+<div2>
+          <head> <emph>196-197</emph> PRAEFATIO.</head>
+<pb n="0713B"/>
+<l>Ecce tuis parvi votis, venerande sacerdos,</l>
+<l rend="indent">Cor quia de vero fervet amore mihi.</l> 
+<l>Pontificis magni Willibrordi et praesulis almi</l>
+<l rend="indent">[Percurrens titulis inclyta gesta citis.]</l>
+<l>Sit licet inferior, strepitans cum murmure rauco,</l>
+<l rend="indent">Illius egregiis sermo meus meritis:</l>
+<l>Protulit ad templum Christi, Willibrorde sacerdos,</l>
+<l rend="indent">Nostra fides vestrum parva minuta tamen.</l> 
+<l>Quae rogo suscipias clementer, mente benigna,</l>
+<l rend="indent">Criminibusque meis posce, precor, veniam.</l> 
+<l>Non sunt digna tuis meritis mea munera, praesul,</l>
+<l rend="indent">Qui regnas summi dives in arce poli:</l>
+<l>Ni pius in templo Deus aera minuta ferentem</l>
+<l rend="indent">Laudasset viduam, quae sua vota dedit.</l> 
+<l>
+<pb n="0713C"/>Aera minuta duo diversi ponderis ista,</l>
+<l rend="indent">Sancte Pater supplex in tua templa fero.</l> 
+<l>Sed prius haec [ <hi>Al.,</hi> aes] retinet planis numisma figuris,</l>
+<l rend="indent">Posterius sed jam Pierium rutilat.</l> 
+<l>Sunt qui in lege sacra pilos pellesque caprarum</l>
+<l rend="indent">Ad pia tecta Dei ferre jubentur onus.</l> 
+<l>Non tamen hos sperni jussit lex sancta Tonantis,</l>
+<l rend="indent">Sed grate accipere mens pia quae tulerit.</l> 
+<l>Sic non magniloquas quaeris Pater optime, gazas [ <hi>Al.,</hi> grates],</l>
+<l rend="indent">Sed vero calidum pectus amore meum.</l> 
+</div2>
+      </div1>
+
+<div1>
+        <head>INCIPIT NARRATIO.</head>
+
+<div2>
+          <head>CAPUT PRIMUM. <hi>Quod beatus Willibrordus de Britannia vel Hibernia Franciam venisset.</hi> </head>
+
+<pb n="0713D"/>
+<l rend="indent">Venerat occiduis quidam de finibus orbis,</l>
+<l>Vir virtute potens, divino plenus amore,</l>
+<l>Ore sagax, et mente vigil, et fervidus actu,</l>
+<l>Ad te, temporibus Pippini, Francia felix;</l>
+<l>Quem tibi jam genuit fecunda Britannia mater,</l>
+<l>Doctaque nutrivit studiis sed Hibernia sacris,</l>
+<l>Nomine Willbrordus, meritis vivacibus almus:</l>
+<l>Qui peregrina petens Domini deductus amore,</l>
+<l>Semina perpetuae cupiens coelestia vitae</l>
+<l>Spargere, qua rarus fuerat prius accola verbi.</l> 
+<l>
+<pb n="0714B"/>Quem mox Pippinus Francorum rector honestus</l>
+<l>Suscipit, atque illum sitientia rura rigare</l>
+<l>Per loca mandavit jam singula, rore superno,</l>
+<l>Auxiliisque Dei famulum firmavit honestis.</l> </div2>
+<div2>
+          <head>CAPUT II. <hi>Qualiter idem vir Dei in opere praedicandi profecisset.</hi> </head>
+<l rend="indent">Ille Deo plenus, lumen de lumine Christo,</l>
+<l>Jam quascunque piis peragravit gressibus urbes,</l>
+<l>Vel castella, casas, vel compita, semper ubique</l>
+<l>Sparsit evangelicae radios per pectora lucis.</l> 
+<l>Multorum donec fidei pia flamma reluxit,</l>
+<l>Ex nox caeca procul illa decessit ab urbe [ <hi>Mab.,</hi> illo . . . orbe],</l>
+<l>Quotidieque ruunt idolorum fana profana,</l>
+<l>Et populi Christus resonabat in ore fidelis.</l> </div2>
+<div2>
+          <head>CAPUT III. <hi>Quomodo Pippinus, dux Francorum, eumdem famulum Christi Romam direxisset, ut archiepiscopus ordinaretur.</hi> </head>
+
+<pb n="0714C"/>
+<l rend="indent">Crescere Pippinus dum viderat inclytus auctor</l>
+<l>Ecclesiam Christi, fidei et venerabile donum,</l>
+<l>Congaudens nimium tali doctore salutis,</l>
+<l>Ac melius ratus, citius se mittere Romam</l>
+<l>Praecipuum fidei praeconem, quatenus illum</l>
+<l>Pastor apostolicus firmaret in ordine primo,</l>
+<l>Esset ut Ecclesiae praesul, summusque sacerdos.</l> </div2>
+<div2>
+          <head>CAPUT IV. <hi>Quod beatissimo apostolico Sergio papae in visione ostendebatur, B. Willibrordum Romam venisse, et ut cum omni honore illum debuisset suscipere.</hi> </head>
+<l rend="indent">
+<pb n="0714D"/>Pontificalis apex, Petro dignissimus haeres,</l>
+<l>Sanctus apostolicam tenuit tunc Sergius aulam,</l>
+<l>Vir bonus et prudens, nulli pietate secundus,</l>
+<l>Ante diem quartam facta est cui visio nocte,</l>
+<l>Quam vir venisset Romam praeclarus ad illum.</l> 
+<l>Angelus e coelo veniens praedixerat illi:</l>
+<l>Ecce Deo charus, properat hanc hospes ad urbem</l>
+<l>A duce Francorum missus sub munere largo.</l> 
+<l>Hunc tu mente pia saltem tractare memento,</l>
+<l>Et mox pontificem summo sacrabis honore.</l> 
+<l>A te quae cupiet, capiat quoque dona sacerdos.</l> 
+<l>Iste Deo sociat populorum millia multa.</l> 
+<l>Angelus his dictis coeli remeavit ad aulam.</l> </div2>
+<div2>
+          <head>CAPUT V. <hi>Quomodo illum idem beatus papa honorifice tractavit, et ordinato nomen imposuit Clemens, et donis ditasset.</hi> </head>
+
+<pb n="0715A"/>
+<l rend="indent">Annuit angelicis monitis mox papa beatus,</l>
+<l>Atque Dei famulum tractavit mente benigna.</l> 
+<l>Ut fuerat jussus, compleverat omnia promptus,</l>
+<l>Pontificemque illum magno sacravit honore,</l>
+<l>Nomine Clementem patria [ <hi>Mab.,</hi> patrio] jussitque vocari,</l>
+<l>Et quaecunque petit sanctus sibi, tradidit illi,</l>
+<l>Plurima sanctorum praestans ei dona piorum.</l> </div2>
+<div2>
+          <head>CAPUT VI. <hi>Quod vir Dei remeavit in Franciam, et instanter cunctis Evangelium Christi praedicavit.</hi> </head>
+<l rend="indent">
+<pb n="0715B"/>His actis Domini famulus remeavit ad orbem</l>
+<l>Francorum, veniens firmatus munere summo</l>
+<l>Et totus gaudens, populus tunc accipit illum,</l>
+<l>Flumina melliflua cupiens haurire salutis:</l>
+<l>Quae Pater egregius cunctis impenderat ultro,</l>
+<l>Rore rigans supero cunctorum pectora Christi,</l>
+<l>Et quocunque pius veniebat forte sacerdos,</l>
+<l>Auxiliante Deo fructus carpebat amoenos.</l> 
+<l>[Catholicae fidei donec impleverat urbes</l>
+<l>Agnitione Dei, villas, atque oppida, rura.]</l>
+        </div2>
+<div2>
+          <head>CAPUT VII. <hi>Quod Fresonibus et Danis praedicare tentabat</hi> </head>
+<l rend="indent">Nec his contentus Francorum finibus, ultra</l>
+<l>Spargere sed tentans divini semina verbi,</l>
+<l>
+<pb n="0715C"/>Gentibus antiquo captis errore Fresonum,</l>
+<l>Vel Danis, multum populo per saecla feroci,</l>
+<l>Quos tunc haud potuit (reges quia forte scelestos</l>
+<l>Illi habuere quidem) ad fidei convertere donum.</l> </div2>
+<div2>
+          <head>CAPUT VIII. <hi>Quod aliquos baptizavit ex illis in via, et aliquid signorum faciens reversus est Franciam.</hi> </head>
+<l rend="indent">Sed Deus omnipotens animas donaverat illi.</l> 
+<l>Gentibus ex ipsis aliquas, et mira peregit</l>
+<l>Perque suum servum quaedam: qui in pace reversus</l>
+<l>Ad populum Domini spectans regionibus istis</l>
+<l>Janua perpetuae, Christo pandente, salutis</l>
+<l>Dum esset aperta piis monitis, sed semper ubique</l>
+<l>Firmabat cunctos; Pippinus tempora vitae</l>
+<l>Praesentis complens, Carolo sua regna relinquit.</l> </div2>
+<div2>
+          <head>CAPUT IX <hi>Quod Carolus, Francorum dux, gentem Fresonum sibi subjecit.</hi> </head>
+
+<pb n="0715D"/>
+<l rend="indent">Qui mox nobiliter regales rexit habenas,</l>
+<l>Amplificans fines, gentes superando triumphis</l>
+<l>Externas, etiam bello vicitque Fresones,</l>
+<l>Et ferrata super illos carpenta subegit,</l>
+<l>De manibus tulerat horum quoque frena tributi.</l> </div2>
+<div2>
+          <head>CAPUT X. <hi>Quod Willibrordus Fresonibus praedicare reversus est, eosque ad fidem Christi convertit.</hi> </head>
+
+<pb n="0716A"/>
+<l rend="indent">Tunc vir evangelicus remeans Willibrordus et illis</l>
+<l>Verba ferens vitae, sacro et baptismate tinxit,</l>
+<l>Quos fidei donis primo sacer imbuit almis,</l>
+<l>Et lux orta fuit residenti mortis in umbra</l>
+<l>Jamque diu populo; verus sol Christus ubique</l>
+<l>Eluxit, subito tenebris cedentibus atris.</l> </div2>
+<div2>
+          <head>CAPUT XI. <hi>Quod ei sedes episcopalis in Trajecto castello data est, et quod per loca presbyteros disposuit.</hi> </head>
+<l rend="indent">Tunc data pontifici est Trajecto sedes in urbe,</l>
+<l>Et gens tota simul Fresonum subditur illi,</l>
+<l>Disceret ut magno fidei documenta ministro.</l> 
+<l>
+<pb n="0716B"/>Mox constructa Deo viguerunt templa perenni,</l>
+<l>Per loca sunt positi et doctores multa fideles,</l>
+<l>Qui regerent populum, vitae qui verba docerent,</l>
+<l>Qui baptisma darent, coeli qui pane cibarent;</l>
+<l>Ne plebs esuriens a se jejuna rediret,</l>
+<l>Sed cunctis Christus potus, cibus esset abundans.</l> </div2>
+<div2>
+          <head> <emph>198</emph> CAPUT XII. <hi>Quod devotissime verbum Dei per omnia loca praedicare festinabat.</hi> </head>
+<l rend="indent">Hoc opus hoc fuerat praeclaro praesule semper,</l>
+<l>Plurima quod ferret animarum lucra Tonanti,</l>
+<l>Et Domino ad servos remeanti occurreret ultro,</l>
+<l>Multiplicata ferens manibus utrisque talenta.</l> 
+<l>Circuit idcirco vigil hoc tutamine mandras,</l>
+<l>Nominibus meritis ut Christi augeret ovile,</l>
+<l>
+<pb n="0716C"/>Et quocunque pius perrexit praeco salutis,</l>
+<l>Gratia celsithroni semper praevenit euntem,</l>
+<l>Effectum tribuens factis verbisque docentis.</l> </div2>
+<div2>
+          <head>CAPUT XIII. <hi>Quod non omnia quae idem pontifex fecit, versu enarranda essent.</hi> </head>
+<l rend="indent">Plurima perque suum fecit miracula servum,</l>
+<l>Quae nunc non libuit versu percurrere cuncta:</l>
+<l>Sed strictim quaedam properanti tangere plectro,</l>
+<l>Et gestis titulos paucis praefigere musis,</l>
+<l>Ad prosamque meum lectorem mittere primam,</l>
+<l>Illic inveniet jam plenius omnia gesta,</l>
+<l>Pontificis magni studium, documenta magistri,</l>
+<l>Progeniem, vitam, mores, mentesque benignas [ <hi>Mab.,</hi> mentemque benignam].</l> 
+<l>Devotumque Deo semper cor omnibus horis,</l>
+<l>
+<pb n="0716D"/>Legibus in sacris meditans noctesque diesque.</l> </div2>
+<div2>
+          <head>CAPUT XIV. <hi>Quod confringenti famulo Dei</hi> [Mab., <hi>Quod confringens famulus Dei] fanum quoddam, gladio a quodam (aedili) in caput percussus, sed Deo defendente nil laesurae ictu ferientis sensit.</hi> </head>
+<l rend="indent">Ecce Deo charus praesul jam tempore quodam</l>
+<l>Tentabat per se quoddam confringere fanum,</l>
+<l>Hoc cernens idoli custos, succensus in ira,</l>
+<l>
+<pb n="0717A"/>Pontificisque caput gladio percussit acuto.</l> 
+<l>Sed vir praecipuus nec sensit, nec leve vulnus.</l> 
+<l>Quem voluere sui comites occidere statim:</l>
+<l>Hunc tamen eripuit mitis de morte sacerdos.</l> 
+<l>Qui luit arreptus miseras mox tenuo poenas,</l>
+<l>Postque dies ternas vitam finivit amaram.</l> 
+<l>Sicque suos sanctos Christus ulciscitur ultro.</l> </div2>
+<div2>
+          <head>CAPUT XV. <hi>Qod quidam, qui servo Dei maledixerat, die postera periit.</hi> </head>
+<l rend="indent">Egit iter quondam venerandus forte viator.</l> 
+<l>Quia se per segetes propior jam semita duxit</l>
+<l>Cum sociis etiam, tenuit quas dives avarus:</l>
+<l>Cui segetum custos callem prohibere volebat,</l>
+<l>
+<pb n="0717B"/>Plurima conclamans sancto convitia verbis,</l>
+<l>Nec non augebat factis opprobria diris.</l> 
+<l>Qui divertit iter, qua se via publica monstrat:</l>
+<l>Mox perit infelix elusor luce secunda,</l>
+<l>Tam quia non timuit servo maledicere Christi.</l> </div2>
+<div2>
+          <head>CAPUT XVI. <hi>Qualiter fontem orando de arida tellure produxerit.</hi> </head>
+<l rend="indent">Dum divina pius coelestis semina vitae</l>
+<l>Spargere per multas properaverat accola terras,</l>
+<l>Pervenit qua nil steriles nisi gignit arenas.</l> 
+<l>Infecunda soli species prope littora ponti,</l>
+<l>Qua nec dulcis aquae inventa est sitientibus unda.</l> 
+<l>Vir cupiens sanctus sociis succurrere fessis,</l>
+<l>Jusserat ut facerent intra tectoria [ <hi>Mab.,</hi> tentoria] fossam.</l> 
+<l>
+<pb n="0717C"/>Quo facto, praesul solum se clauserat intus,</l>
+<l>Et genibus fixis lacrymas fundebat amaras</l>
+<l>Ante Deum, dulcem quo mox meruere sed undam,</l>
+<l>Produxit subito fontem prius arida tellus,</l>
+<l>De quo potabant socii secumque ferebant,</l>
+<l>Indiguit quantum steriles via coepta per agros.</l> </div2>
+<div2>
+          <head>CAPUT XVII. <hi>Quomodo ex ejus benedictione flascona vini in duodecim pauperes sufficeret.</hi> </head>
+<l rend="indent">Occurrere Dei famulo ter forte quaterni</l>
+<l>Panniculis miseri vestiti, et panis egeni,</l>
+<l>Quos pius ut vidit, motus pietate sacerdos;</l>
+<l>Ferte meam, dixit, flasconem, ferte ministri,</l>
+<l>
+<pb n="0717D"/>Et miscete viris illam: benedictio Christi</l>
+<l>Sufficere in totos faciat largissime [ <hi>Mab.,</hi> largissima] credo.</l> 
+<l>Turba bibebat ovans quantum sibi quisque volebat,</l>
+<l>Flasco tamen fuerat meliori plena falerno.</l> </div2>
+<div2>
+          <head>CAPUT XVIII. <hi>Item qualiter ex ejus benedictione vinum in cupa cresceret.</hi> </head>
+<l rend="indent">Venerat ad quamdam cellam venerabilis hospes.</l> 
+<l>Omnibus Ecclesiae rebus jam rite peractis</l>
+<l>Fratribus et solito mandata more salute,</l>
+<l>Omnia perspiciens sacrae sedilia cellae.</l> 
+<l>Ingrediens etiam sociis cellaria paucis,</l>
+<l>In qua sola parum vini vix tunna tenebat,</l>
+<l>
+<pb n="0718A"/>Quam Christi famulus baculo benedixit honesto,</l>
+<l>Quem manibus semper sanctus portare solebat.</l> 
+<l>Nocte sequente merum sed mox, mirabile dictu!</l> 
+<l>Solus in aede manens servator crescere vidit,</l>
+<l>Donec mellifluo completa est nectare tunna.</l> 
+<l>Hoc laetus retulit venerando Patre silente [ <hi>Mab.,</hi> silenter].</l> 
+<l>Cui pius antistes dederat praecepta tacendi,</l>
+<l>Usque diem mortis, nolens sibi quaerere laudem.</l> </div2>
+<div2>
+          <head>CAPUT XIX. <hi>Item qualiter ex benedictione ejusdem viri Dei quadraginta viri ex quatuor flasconibus modicis bibissent usque ad satietatem.</hi> </head>
+<l rend="indent">Vir fuit in populo largus pro gentibus hospes,</l>
+<l>
+<pb n="0718B"/>Saepius hospitium cujus intrare solebat</l>
+<l>Egregius praesul, partes dum venit in illas.</l> 
+<l>Ecce die quadam veniens, nil praescius ejus</l>
+<l>Vir fuit adventus; qua propter pocula vini</l>
+<l>Non habuit charo veniente repente magistro.</l> 
+<l>Hoc Pater agnoscens, jussit sibi ferre quaternas,</l>
+<l>Per loca quas pueri secum portare solebant,</l>
+<l>Flascones pariter modicas, benedixit et inquit:</l>
+<l>Nunc miscete quidem nobis, benedictio Christi</l>
+<l>Augebit vinum, credo, pietate benigna.</l> 
+<l>Sic fuit et factum, jam bis simul ecce viceni</l>
+<l>Namque fuere viri convivae, vina bibentes.</l> 
+<l>Sufficit his Christi per donum potio cunctis.</l> </div2>
+<div2>
+          <head>CAPUT XX. <hi>De quodam protervo divite, qui cum famulo Dei bibere renuit, et post volens, non potuit, donec ab eo absolutus esset.</hi> </head>
+
+<pb n="0718C"/>
+<l rend="indent">Lassus iter Domini famulus faciebat amatum,</l>
+<l>Imbribus aethereis cupiens sata lata rigare.</l> 
+<l>Prata pius praesul cujusdam divitis intrat</l>
+<l>Cum sociis modicum lassis requiescere tempus.</l> 
+<l>Caedere coepit equos virgis, et abigere pratis.</l> 
+<l>Quem pius alloquitur blando sermone sacerdos:</l>
+<l>Desine, quaeso, tuis nos nunc depellere pratis,</l>
+<l>Sed magis ad nostras epulas conviva venito,</l>
+<l>Et bibe nobiscum, simus quoque semper amici.</l> 
+<l>Respondit dives furiosa mente superbus:</l>
+<l>Nolo tuas epulas, tecum potare recuso.</l> 
+<l>Mox rapuit praesul verbum de voce loquentis:</l>
+<l>
+<pb n="0718D"/>Si potare negas mecum modo, non bibe, quaeso.</l> 
+<l>His dictis Domini famulus perrexerat ultro,</l>
+<l>Atque domum dives propriam repedavit iniquus:</l>
+<l>Quem sitis inflammat nimio fervore repente;</l>
+<l>Qui miscere furens famulos sibi vina rogabat,</l>
+<l>Accipiens calicem, sed nil sorbere valebat.</l> 
+<l>Ardebat sitiens stomachus, sed pocula Bacchi</l>
+<l>Respuit, et totus flammis ardebat anhelis.</l> 
+<l>Nec valuit quisquam medicus relevare laborem,</l>
+<l>Donec ipse miser culpam cognovit iniquam,</l>
+<l>Atque Dei famuli ex dicto tormenta luisset.</l> 
+<l>Optabat reditum quapropter praesulis almi.</l> 
+<l>Venerat ipse senex, alter dum venerat annus.</l> 
+<l>Cui miser occurrit, poenam confessus amaram,</l>
+<l>Cui pius indulsit quidquid commiserat in se,</l>
+<l>
+<pb n="0719A"/> <emph>199</emph> Atque manu propria potum porrexerat ipse.</l> 
+<l>Qui mox sanatus, fastidia longa relinquens,</l>
+<l>Accipiens calicem pleno se proluit ore.</l> </div2>
+<div2>
+          <head>CAPUT XXI. <hi>Quomodo in Treveris civitate orando pestem imminentem ab ancillis Christi amovisset.</hi> </head>
+<l rend="indent">Est antiqua, potens muris et turribus ampla</l>
+<l>Urbs Treveris, nec non sacris circumdata cellis,</l>
+<l>In quibus unatim populorum turba piorum</l>
+<l>Laudibus invigilant Domini, nocteque dieque.</l> 
+<l>Has inter fuerat sacrarum cella sororum,</l>
+<l>Quas subito nimium quassavit pestis acerba,</l>
+<l>Ex vita hac rapuit per quam mors ultima multas;</l>
+<l>Semineces quaedam longo jacuere dolore;</l>
+<l>Terror mortis erat nimius, sed et omnibus idem.</l> 
+<l>
+<pb n="0719B"/>Spes fuit in famulo Christi, vocatus et ille</l>
+<l>Cum lacrymis citius fessis succurrere rebus.</l> 
+<l>At pius ille Pater complevit vota sororum</l>
+<l>Adveniens, illas jam nec spes alma fefellit,</l>
+<l>Sed precibus sancti mox pestis acerba recessit,</l>
+<l>Et Domino laudem reddunt pro sospite vita.</l> </div2>
+<div2>
+          <head>CAPUT XXII. <hi>Quod totam domum ejusdem patrisfamilias a durissima daemonis tentatione liberaret</hi> [Mab., <hi>liberasset</hi> ].</head>
+<l rend="indent">Tecta domus patris cujusdam tempore multo</l>
+<l>Saepius incursu vexantur daemonis atri,</l>
+<l>Spiritus et variis dirus terroribus illam</l>
+<l>Torquebat, vano nec jam phantasmate tantum;</l>
+<l>
+<pb n="0719C"/>Sed nocuit multum manifestis publice gestis,</l>
+<l>Multoties manibus raptas vestesque, cibosque</l>
+<l>Injiciens flammis; infantem nocte jacentem</l>
+<l>Amplexus inter tulerat vis dira parentum,</l>
+<l>Visus in ardentem plorantem mittere pyram,</l>
+<l>Sed vix ereptus manibus de morte suorum.</l> 
+<l>Hanc pestem nullus potuit sanare sacerdos,</l>
+<l>Donec ipse Dei famulus a patre rogatus</l>
+<l>Hanc precibus pestem sanctis purgavit, et illi</l>
+<l>Nomine sub Christi benedictam miserat undam.</l> 
+<l>Praescius et rerum praesul praedixerat illi,</l>
+<l>Quod domus illa vetus flammis ab hoste fuisset</l>
+<l>Consumenda prius: ne te, rogo, terreat ignis,</l>
+<l>Construis optatae melius tibi tecta salutis,</l>
+<l>Quae munire cito benedicto fonte memento.</l> 
+<l>
+<pb n="0719D"/>Post donante Deo serpentis peste carebis,</l>
+<l>Et tua tota domus tecum gaudebit amata.</l> 
+<l>Omnia mox patris complentur in ordine dicta,</l>
+<l>Ex hinc nulla domum tetigit tentatio talis,</l>
+<l>Sed bene securus mansit habitator in illa.</l> </div2>
+<div2>
+          <head>CAPUT XXIII. <hi>Quod vir Dei Caroli ducis Francorum filium Pippinum baptizavit, et futurum ei praedixerat regnum.</hi> </head>
+<l rend="indent">Iste Dei sanctus praedixerat ante futura,</l>
+<l>Quae post eventus rerum modo vera probabat.</l> 
+<l>Namque ducis Caroli Pippinum nomine natum</l>
+<l>Ut Pater optavit sacro baptismate tinxit,</l>
+<l>De quo discipulis praedixit talia vates:</l>
+<l>Omnibus iste aliis fuerit sublimior infans</l>
+<l>
+<pb n="0720A"/>Francorum ducibus, quos saecula longa tulerunt.</l> 
+<l>Hic reget imperium felix feliciter istud,</l>
+<l>Dilatans fines magnis hinc inde triumphis.</l> 
+<l>Non opus est nostris illud monstrare Camoenis,</l>
+<l>Quod toto veris celebratur in orbe loquelis.</l> </div2>
+<div2>
+          <head>CAPUT XXIV. <hi>De moribus et de obitu sancti Patris.</hi> </head>
+<l rend="indent">Vir fuit iste Dei, patiens, moderatus, honestus,</l>
+<l>Moribus egregius, et in omni strenuus actu,</l>
+<l>Corde pius, humili mitis, rigidusque superbo,</l>
+<l>Solator miseris, et inops sibi, dives egenis.</l> 
+<l>Qui postquam vitae meritis perfectus in annis,</l>
+<l>Bis octena pius complevit lustra sacerdos,</l>
+<l>Ter quater et menses, mensis jam jamque Novembris.</l> 
+<l>
+<pb n="0720B"/>Idibus octenis, coeli migravit ad aulam,</l>
+<l>Coetibus angelicis junctus, coelestibus hymnis</l>
+<l>Collaudans Christum semper sine fine beatus.</l> </div2>
+<div2>
+          <head>CAPUT XXV. <hi>Quod fratres Patrem sepelientes in sarcophagum, quod brevius fuerat corpori ejus, subito ad aptam mensuram protelatur.</hi> </head>
+<l rend="indent">Quem fratres studio curarunt condere sancto</l>
+<l>Psalmodiis, hymnis, magno cum laudis honore.</l> 
+<l>Sarcophagum brevius fuerat sed corpore Patris,</l>
+<l>In quo tunc fratres voluerunt condere corpus.</l> 
+<l>Effecti nimium tristes, mirabile dictu!</l> 
+<l>Ecce repente lapis se protelare locelli</l>
+<l>Coepit, et ad formam se aptavit corporis almi.</l> </div2>
+<div2>
+          <head>CAPUT XXVI. <hi>Et quod miri odoris fragrantia totam asperserit ecclesiam.</hi> </head>
+
+<pb n="0720C"/>
+<l rend="indent">Inter et exsequias miri fragrantia odoris</l>
+<l>Ambrosio ecclesiam perfundit nectare totam,</l>
+<l>Perspicue angelicam monstrans venisse catervam</l>
+<l>Ad Patris officium laetis concentibus almi.</l> </div2>
+<div2>
+          <head>CAPUT XXVII. <hi>Quod Deo operante signa hucusque soleant fieri, ubi sanctus vir corpore requiescit.</hi> </head>
+<l rend="indent">Iste Pater sanctus, pastor, patriarcha, sacerdos,</l>
+<l>In propria pausat felix Asternaco cella,</l>
+<l>In laudem Domini, quam jam construxerat ipse</l>
+<l>In qua signa Deus faciet nunc usque salutis.</l> 
+<l>
+<pb n="0720D"/>Ex olei tactu multi sanantur aegroti,</l>
+<l>Quod solet ad corpus magni lucere patroni.</l> 
+<l>Vincula rumpuntur per se properantibus illuc,</l>
+<l>Qui sua cum lacrymis veniunt mala crimina flere</l>
+<l>Et laeti redeunt, Christo donante, soluti.</l> </div2>
+<div2>
+          <head>CAPUT XXVIII. <hi>Quod lumen saepe cernitur supra lectulum ubi sanctus Willibrordus obiit.</hi> </head>
+<l rend="indent">Inque loco sancti, quo stant sacra lectula, Patris,</l>
+<l>Saepius aetherium lumen venisse videtur,</l>
+<l>Hic quia pontificis linquens ergastula carnis</l>
+<l>Spiritus astra petit meritis vivacibus alta,</l>
+<l>Cum Christo et sanctis fruiturus luce perenni,</l>
+<l>Quod lux demonstrat, crebro quoque cernitur istic.</l> </div2>
+<div2>
+          <head>CAPUT XXIX. <hi>Quod ibi quoque miri odoris fragrantia per vices sentitur.</hi> </head>
+
+<pb n="0721A"/>
+<l rend="indent">In quo multoties coelesti nectare dulcis</l>
+<l>Fragrat odor, vere pigmento dulcior omni.</l> 
+<l>Testibus a multis fieri quae vera probantur,</l>
+<l>Quorum vita fidem certabat casta relatu.</l> 
+<l>Quam requiem speras animam habuisse beatam,</l>
+<l>Talia dum terris per sanctas signa geruntur</l>
+<l>Reliquias, tanti meritis dignissima patris?</l> 
+<l>Qui nostris poterit precibus relevare dolores,</l>
+<l>Si jam corde pio lacrymas effundimus illic,</l>
+<l>Quo Pater egregius sacrato corpore pausat.</l> </div2>
+<div2>
+          <head>CAPUT XXX. <hi>Quod quaedam mulier paralytica ad sancti viri corpus orans subito sanata est.</hi> </head>
+
+<pb n="0721B"/>
+<l rend="indent">Interea mulier totis paralytica membris,</l>
+<l>Continuis semper septenis languit annis,</l>
+<l>Talia nec valuit quidquam sibi membra movere.</l> 
+<l>Ultima vix moriens suspiria corde trahebat,</l>
+<l>Ante Dei sancti corpus portata jacebat,</l>
+<l>Effundens lacrymas fessa cum voce tepentes.</l> 
+<l>Sola fides viguit, posse sperare salutem</l>
+<l>Per famulum Christi: nec se spes ipsa fefellit.</l> 
+<l>Ecce repente salus leviter per membra cucurrit,</l>
+<l>Igneus atque color venas afflavit apertas,</l>
+<l>Ossibus et nervis virtus redit inclyta cunctis.</l> 
+<l>Surrexit mulier toto mox corpore sospes,</l>
+<l>
+<pb n="0721C"/>Atque domum propriis gaudens se currere plantis,</l>
+<l>Quae prius alterius languens portatur ab ulnis.</l> </div2>
+<div2>
+          <head>CAPUT XXXI. <hi>Quod quidam juvenis a pessimo languore sanatus est ad ejus corpus.</hi> </head>
+<l rend="indent">Et quidam juvenis valido languore per annos</l>
+<l>Heu! multos doluit: nervi vix ossibus haerent,</l>
+<l>Intremuere simul vexati corporis artus.</l> 
+<l>Ceu caput avulsum vidisses vertice summo,</l>
+<l>Sic huc, sic illuc dextra laevaque rotatum:</l>
+<l>Saepe etiam jacuit multam moriturus in horam.</l> 
+<l>Iste miser talis fidei cum pectore firmo</l>
+<l>Venit in ecclesiam, manibus deductus amicis,</l>
+<l>
+<pb n="0721D"/>In qua pontificis magni pia membra quiescunt,</l>
+<l>Proque salute sua lacrymas fundebat amaras.</l> 
+<l>Quem mox audivit miserantis gratia Christi,</l>
+<l>Et rediviva salus per membra recurrit ubique.</l> 
+<l>Convaluitque viro nervorum flexilis ordo,</l>
+<l> <emph>200</emph> Irrepit [ <hi>Al.,</hi> repit] ossa vigor totis virtusque medullis.</l> 
+<l>Astanti populo cunctis cernentibus ille est</l>
+<l>Incolumis subito factus, ac robore fortis</l>
+<l>Perrexit sanus, quo se sua vota ferebant:</l>
+<l>Omnipotenti Deo grates ob dona salutis</l>
+<l>Semper agens Christo, Christo laus, gloria semper.</l> </div2>
+<div2>
+          <head>CAPUT XXXII. <hi>De quodam diacono, qui misera morte periit propter furtum quod fecerat in ecclesia viri Dei.</hi> </head>
+
+<pb n="0722A"/>
+<l rend="indent">Altaris juvenis corrupta mente minister,</l>
+<l>Clam rapuit quaedam sancti donaria templi.</l> 
+<l>Tollitur ac saevo quaedam crux aurea furto,</l>
+<l>Quam Christi famulus secum portare solebat,</l>
+<l>Dum pius egit iter, Christo comitante, viator,</l>
+<l>Reliquias propter multas quas condit in illa.</l> 
+<l>Mox tormenta luit sceleris praesumptor iniquus:</l>
+<l>Ultio consequitur peccatum justa nefandum,</l>
+<l>Et perit infelix crudeli peste peremptus.</l> 
+<l>Mortis in articulo pandit tamen impia furta,</l>
+<l>Et quo, quae tulerat, latuissent omnia monstrat.</l> 
+<l>Quo pereunte tremor crevit cum laudibus ingens</l>
+<l>
+<pb n="0722B"/>Fratribus et populo, cernentes omnia, Christo,</l>
+<l>Quaeque sui servi fuerant, servante tueri.</l> </div2>
+<div2>
+          <head>EJUSDEM ALCUINI ELEGIA, DE S. WILGISO PARENTE S. WILLIBRORDI. CAPUT XXXIII. <hi>De Wilgiso patre Willibrordi episcopi, et ejus honesta vita in saeculari habitu.</hi> </head>
+<l>Nobilis iste fuit magna de gente sacerdos,</l>
+<l rend="indent">Sed magnis multo nobilior meritis.</l> 
+<l>Ut dudum cecini, fecunda Britannia mater,</l>
+<l rend="indent">Patria Scottorum, clara magistra fuit.</l> 
+<l>Francia sed felix rapuit, veneratur, habebat,</l>
+<l rend="indent">Illius atque hodie membra sepulta tenet.</l> 
+<l>Hunc Wilgils genuit proprio pater inclytus aevo:</l>
+<l rend="indent">
+<pb n="0722C"/>Vir sanctus, sapiens, ac pietate probus</l>
+<l>De quo versifico liceat me ludere plectro,</l>
+<l rend="indent">Lector, ut agnoscas qualis et ipse fuit;</l>
+<l>Et de qua sancta generis radice parentum</l>
+<l rend="indent">Iste Dei famulus progenitus fuerit.</l> 
+<l>Vir fuit in populo dignus cognomine Wilgils</l>
+<l rend="indent">In trans-Humbrana nobile gente degens</l>
+<l>Moribus egregiis populo peramabilis omni,</l>
+<l rend="indent">Vita fuit cui cum conjuge casta satis;</l>
+<l>Quae jam mente pia fuerat subjecta marito,</l>
+<l rend="indent">Ut quondam proprio Sara viro fuerat.</l> </div2>
+<div2>
+          <head>CAPUT XXXIV. <hi>Et quomodo uxor ejus somnia vidisset, et qualiter ille saeculum dimisisset, et quod in solitaria vita consonuisset, et ubi corpore requiescat.</hi> </head>
+<l>
+<pb n="0722D"/>Haec, revelante Deo, cernebat mente futura</l>
+<l rend="indent">In stratis recubans, somnia vera videns.</l> 
+<l>Namque novam sese lunam vidisse putabat,</l>
+<l rend="indent">Cornibus crectis, ut solet esse nova.</l> 
+<l>Crescere, paulatimque implere et cornua coepit,</l>
+<l rend="indent">Donec ei pleno lumen in orbe micat.</l> 
+<l>Illius haec subito sorbentis in ore ruebat,</l>
+<l rend="indent">Viscera perradians luce micante sibi</l>
+<l>Evigilans somno mulier haec mente retractat,</l>
+<l rend="indent">Quid sibi quod cernit significare queat:</l>
+<l>Atque sacerdoti cuidam haec omnia pandit,</l>
+<l rend="indent">Cujus in Ecclesia vita probata fuit.</l> 
+<l>
+<pb n="0723A"/>Haec ubi pensabat praedictus corde sacerdos,</l>
+<l rend="indent">Conjicit ex rebus visa superna novis.</l> 
+<l>Respondit tandem mulieri talia vates,</l>
+<l rend="indent">Inspirante Deo, famine veridico:</l>
+<l>Tu mulier lunam vidisti crescere parvam,</l>
+<l rend="indent">Et tota impleri cornua luce nova.</l> 
+<l>Illa nocte viro forsan commixta fuisti,</l>
+<l rend="indent">Quae generas toto lumen in orbe novum.</l> 
+<l>Parvulus ex utero, mulier, tibi nascitur infans,</l>
+<l rend="indent">Qui meritis magnus crescit honorificis.</l> 
+<l>Iste erit eximius doctor, praesulque futurus,</l>
+<l rend="indent">Splendescet nostro lucifer orbe novus.</l> 
+<l>Et quos caeca prius populos caligo tenebat,</l>
+<l rend="indent">Irradiat summi luce poli supera.</l> 
+<l>Omnia vatidici complentur in ordine dicta,</l>
+<l rend="indent">
+<pb n="0723B"/>Et rerum eventus somnia vera probat.</l> 
+<l>Nascitur atque puer matri, et baptismate loto</l>
+<l rend="indent">Imposuit Willbrord nomen habere pater.</l> 
+<l>Cujus vita, fides, mores, doctrina, Camoenis</l>
+<l rend="indent">Olim quippe fuit praetitulatus eis.</l> 
+<l>Mox pater egregius linquens mala gaudia mundi,</l>
+<l rend="indent">Et servire Deo, mente, manu, cupiens:</l>
+<l>Coelestem rapiens tota dulcedine vitam,</l>
+<l rend="indent">Et se coenobio tradidit ipse sacro.</l> 
+<l>Fratribus adjunctus vixit sine crimine frater,</l>
+<l rend="indent">Jam patiens, humilis, promptus in omne bonum</l>
+<l>Posthaec mente sacer famulus majora secutus,</l>
+<l rend="indent">Theoricam cupiens solus adire viam</l>
+<l>Incipit, undisoni inter promontoria ponti,</l>
+<l rend="indent">Qua loca reperiens congrua corde suo:</l>
+<l>
+<pb n="0723C"/>In quibus aetherios possit decerpere flores</l>
+<l rend="indent">Et mundi curis liber abesse malis:</l>
+<l>Totius hic solus transegit tempora vitae,</l>
+<l rend="indent">Nocte die magnis proficiens meritis.</l> 
+<l>Plurima perpessus serpentis bella nefandi,</l>
+<l rend="indent">Qui solet in sanctos arma movere sua.</l> 
+<l>
+<pb n="0724A"/>Sed Deus omnipotens sanctos qui jure triumphat,</l>
+<l rend="indent">Trophea concessit clara suo famulo.</l> 
+<l>Efficit et quaedam miserantis gratia Christi,</l>
+<l rend="indent">Per famulum vere signa stupenda suum</l>
+<l>Nec decuit modio abscondi tam clara lucerna,</l>
+<l rend="indent">Nec thalamos subter subjicienda fuit.</l> 
+<l>Sed ponenda magis super vestigia tecti,</l>
+<l rend="indent">Spargeret ut lucem altius illa piam.</l> 
+<l>Quae tamen haud libuit currenti tangere plectro,</l>
+<l rend="indent">Inclyta vel musis signa aperire meis.</l> 
+<l>Sufficit hocque tamen [vitam] cognoscere patris,</l>
+<l rend="indent">Quod placet altithrono semper ubique magis.</l> 
+<l>Vita Dei famuli multis exempla salutis</l>
+<l rend="indent">Praebuit, et testis pectoris omnis erat.</l> 
+<l>Huic famulo Christi reges famulantur, et illum</l>
+<l rend="indent">
+<pb n="0724B"/>Per patriam populus totus amore colit.</l> 
+<l>Vir fuit iste Dei patiens, moderatus, honestus,</l>
+<l rend="indent">Moribus egregius, mitis et ore pius.</l> 
+<l>Plurima qui postquam perfecto dona labore</l>
+<l rend="indent">Commeruit, Christo perficiente sibi:</l>
+<l>Mox meritis, annis, tota et pietate repletus,</l>
+<l rend="indent">Tranquilla tandem in pace quievit ovans.</l> 
+<l>Spiritus aetheriam laetus migravit ad aulam,</l>
+<l rend="indent">Gaudia cum sanctis jam sine fine tenens.</l> 
+<l>Corpus in ecclesia curarunt condere fratres,</l>
+<l rend="indent">Quae constructa maris stat prope littoribus;</l>
+<l>Atque sacrata Dei genitrix clarissima Christi</l>
+<l rend="indent">Nomine fulgescit, Virgo Maria, tuo:</l>
+<l>In quo te nostris bene credimus esse futuram</l>
+<l rend="indent">Auxilio precibus, semper honore potens.</l> 
+<l>
+<pb n="0724C"/>Tu mundi vitam, totis tu gaudia seclis,</l>
+<l rend="indent">Tu regem coeli, tu Dominum atque Deum</l>
+<l>Ventris in hospitio genuisti, virgo perennis:</l>
+<l rend="indent">Tu nobis precibus auxiliare tuis.</l> 
+<l>Carmiger indoctus cecinit hos Alcuine versus,</l>
+<l rend="indent">Cui, rogo, quisque legas, dic, miserere Deus.</l> 
+
+</div2>
+      </div1>
+</body>
+  </text>
+</TEI>

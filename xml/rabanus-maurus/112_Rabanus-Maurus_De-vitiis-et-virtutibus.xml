@@ -1,0 +1,4100 @@
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+        schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+     <fileDesc>
+         <titleStmt>
+              <title>De vitiis et virtutibus</title>
+              <author ref="http://viaf.org/viaf/95147534">Rabanus Maurus<date>780-856</date>
+        </author>
+         </titleStmt>
+         <editionStmt>
+              <edition>early modern edition, no apparatus</edition>
+              <editor>Jacques-Paul Migne</editor>
+         </editionStmt>
+         <publicationStmt>
+                 <publisher>J. P. Migne</publisher>
+                 <pubPlace>Parisiis</pubPlace>
+                 <date>1852</date>
+              </publicationStmt>
+          <seriesStmt>
+           <title>Patrologia Latina, vol. 112</title>
+           <idno>RabMau.DeViEtV3</idno>
+          </seriesStmt>
+          <notesStmt>
+  			<note/>
+ 		  <note>XML corrections by Jan Ctibor in 2023: isolated heads moved to corresponding divs</note>
+      </notesStmt>
+  		<sourceDesc>
+    		<p>Patrologia Latina</p>
+  		</sourceDesc>
+ 	</fileDesc>
+      <encodingDesc>
+         <projectDesc>
+        <p>this file was encoded in TEI xml for the University of Zurich's <emph>Corpus Corporum</emph> project (www.mlat.uzh.ch) by Ph. Roelli in 2019</p>
+      </projectDesc>
+          <editorialDecl>
+             <normalization>
+          <p>Classical Latin orthography</p>
+        </normalization>
+          </editorialDecl>
+      </encodingDesc>
+ 	  <profileDesc>
+		<creation>
+ 		<date/>
+  		</creation>
+  	  <langUsage>
+  		<language ident="lat">latin</language>
+  	  </langUsage>
+  	  <textClass>
+  		<keywords>
+ 		 <list>
+ 		  <item/>
+		  <item/>
+	  	 </list>
+  		</keywords>
+  		<keywords scheme="genre">
+  		 <list>
+   			<item/>
+  		</list>
+  		</keywords>
+  		<keywords scheme="period">
+ 		 <list>
+   			<item/>
+  		 </list>
+  		</keywords>
+ 	   </textClass>
+ 	</profileDesc>
+ </teiHeader>
+<text>
+ <body>	
+
+<div1>
+        <head>PRAEFATIO.</head>
+<p>
+          <pb n="1335D"/>Cogitans ergo mecum quomodo Christiano populo
+aliquod solatium praeberem, quo melius contra antiquum
+hostem confligere posset, et gratia Christi
+donante ad victoriam veram perveniret, excerpsi de
+sanctorum et catholicorum Patrum scriptis aliqua
+testimonia unde qui vellent opuscula nostra legere,
+et coram quibus labor noster despectus non est, aliquod
+adjutorium acciperent ad regendum semetipsos
+et alios ad meliorem vitam corrigendos. Primum
+de octo principalibus vitiis et remediis contra ea opponendis.
+Deinde virtutibus sacris et laude earum
+<pb n="1336D"/>
+scribere decernimus, et sic ad veram confessionis humilitatem,
+et ad poenitentiae remedium stylum vertere
+cogitamus. Quamvis enim originalia in baptismatis
+munere gratia Mediatoris cuncta apoleri veraciter
+credantur peccata, quia sufficit illa sola spiritalis
+generatio: attamen cum ventum fuerit ad aetatem
+quae praeceptum jam capit et subdi potest legis imperio,
+suscipiendum est bellum contra vitia, et gerendum
+acriter, ne iterum reducatur ad damnabilia peccata.
+Paucissimi autem sunt tantae felicitatis, ut ab
+ipsa ineunte adolescentia nulla damnabilia peccata
+<pb n="1337A"/>
+committant, vel in flagitiis, vel in facinoribus, vel
+in homicidiis, vel in nefario cujusquam impietatis
+errore, sed magna Spiritus largitate necessarium est
+opprimere quidquid in eis potest aut potuit carnalis
+delectatio dominari. Tunc itaque dicta vitia deputanda
+sunt, cum Dei amore vincuntur, quem nisi Deus
+ipse non donat, nec aliter nisi per mediatorem Dei
+et hominum Jesum Christum, qui factus est particeps
+mortalitatis nostrae, ut nos participes faceret divinitatis
+suae. Verumtamen in gravi jugo quod positum
+<pb n="1338A"/>
+est super filios Adam a die exitus de ventre matris
+eorum usque in diem sepulturae in matrem omnium,
+etiam hoc malum miserabiliter reperitur. Ideoque
+sobrii simus, atque intelligamus hanc vitam de
+peccato illo nimis nefario quod in paradiso perpetratum
+est, factam nobis esse poenalem; totumque
+quod nobiscum agitur non pertinere nisi ad novi
+saeculi haereditatem novam, ut hic pignore accepto illud
+cujus pignus est suo tempore consequamur.</p>
+</div1>
+
+<div1>
+        <head>LIBER PRIMUS</head>
+<p>
+          <note>( <hi>Vide inter Opera Halitgarii, Patrologiae tomo CV, col.</hi> 657.)</note> 
+<pb n="1337"/>
+        </p>
+</div1>
+
+<div1>
+        <head>LIBER SECUNDUS</head>
+<p>
+          <note>( <hi>Vide ibid., col.</hi> 669.)</note> 
+<pb n="1337"/>
+        </p>
+</div1>
+
+
+<div1>
+        <head>LIBER TERTIUS.</head>
+        <pb n="1337"/>
+        <head>PRAEFATIO</head>
+
+<pb n="1337B"/>
+<p>De mortalibus peccatis ac criminibus eorumque poenitudine
+et satisfactione, seu et de octo principalium
+vitiorum origine, vexatione, judiciis, objectionibus,
+remediisque, nec non et de pugna virtutum contra
+vitiorum impugnationem, vel quibus modis cogitatione,
+locutione et opere perpetrantur peccata, tertius
+hic, largiente Domino, ex dictis sanctorum Patrum
+defloratus, ut in prologo hujus opusculi praefati
+sumus, inchoat libellus. Tuis igitur meritis precibusque
+animatus, studiosissime Pater, etsi non ut
+debeo, tamen prout potero, Deo favente, praeceptis
+tuis satisfacere humiliter studebo.</p>
+</div1>
+
+<div2>
+        <head>CAPUT I.-- <hi>De gravibus mortalibusque peccatis ac criminibus eorumque poenitudine et satisfactione.</hi> </head>
+<p>
+          <pb n="1337C"/>Quae sunt autem gravia et mortalia peccata Paulus
+praedicator egregius in Epistola ad Romanos cum
+nefandissima notaret crimina subdendo manifestavit,
+dicens:  « Repletos omni iniquitate, malitia, fornicatione,
+avaritia, nequitia, plenos invidia, homicidio,
+contentione, dolo, malignitate, susurrones, detrectatores,
+Deo odibiles, contumeliosos, superbos,
+elatos, inventores malorum, parentibus non obedientes,
+insipientes, incompositos, sine affectione, absque
+foedere, sine misericordia, qui cum justitiam
+Dei cognovissent, non intellexerunt quoniam qui
+talia agunt digni sunt morte, non solum qui faciunt
+ea, sed etiam qui consentiunt facientibus <note>(Rom.
+I, 29)</note>. »  Considerate igitur cum omni timore quia
+<pb n="1337D"/>
+qui supra scripta et his similia perpetrant, vel consentiunt,
+crimina, nisi ante exitum vitae per poenitentiam
+et eleemosynas caeteraque opera bona redimerint
+ea secundum beati Pauli apostoli definitionem
+<pb n="1338B"/>
+dignissimos esse morte, id est, perpetua morte,
+sine remedio, morte sine fine. Nam et de mortalibus
+criminibus idem Apostolus in Epistola ad Galatas
+loquitur:  « Manifesta autem sunt opera carnis, quae
+sunt: fornicatio, immunditia, luxuria, idolorum servitus,
+veneficia, inimicitiae, contentiones, aemulationes,
+irae, rixae, dissensiones, sectae, invidiae, ebrietates,
+comessationes et his similia, quae praedico
+vobis, sicut praedixi, quoniam qui talia agunt regnum
+Dei non consequentur <note>(Gal. V, 19)</note>; »  non
+enim dixit, qui talia egerunt, regnum Dei non consecuti
+sunt, sed <hi>qui talia agunt,</hi> vel qui in his perseverant
+criminibus, <hi>regnum Dei non consequentur.</hi> 
+Multi denique supra scripta et similia perpetraverunt
+crimina, et ante mortem per poenitentiam et eleemosynas
+<pb n="1338C"/>
+et alia bona opera expurgaverunt ea, et
+postmodum ad regnum Dei pervenerunt, et quotidie
+pervenire merentur. Et in Epistola ad Ephesios
+idem Apostolus de peccatis criminalibus inter caetera
+ait:  « Fornicatio autem aut omnis immunditia,
+aut avaritia, nec nominetur in vobis, sicut decet
+sanctos <note>(Ephes. V, 3)</note>. »  Et paulo post:  « Haec enim
+scitote, quod omnis fornicator aut immundus, aut
+avarus, quod est idolorum servitus, non habet haereditatem
+in regno Christi et Dei <note>(Ibid. V)</note>. »  De hoc
+et in Epistola ad Colossenses praecepit dicens:
+ « Mortificate membra vestra, quae sunt super terram,
+fornicationem, immunditiam, libidinem, concupiscentiam
+malam et avaritiam, quae est simulacrorum
+servitus, propter quae venit ira Dei super filios
+<pb n="1338D"/>
+incredulitatis <note>(Coloss. III, 5)</note>. »  Is etenim apostolus
+dilecto discipulo suo Timotheo ab hominibus
+qui gravibus erant vitiis irretiti, in secunda ad
+eumdem discipulum Epistola praecepit declinare dicens:
+<pb n="1339A"/>
+ « Hoc autem scito, quod in novissimis diebus,
+instabunt tempora periculosa et erunt homines
+seipsos amantes, cupidi, elati, superbi, blasphemi,
+parentibus non obedientes, ingrati, scelesti, sine
+affectione, sine pace, criminatores, incontinentes,
+immites, sine benignitate, proditores, protervi, tumidi,
+voluptatum amatores magis quam Dei, habentes
+speciem quidem pietatis, virtutem ejus abnegantes,
+et hos devita <note>(II Tim. III, 2)</note>. »  Nam et secundum canonum definitionem, haec sunt capitalia
+crimina. Primo  « superbia »  quae est mater et regina
+omnium vitiorum, sive levium sive principalium, <note>(Prosp.)</note> 
+ testante sacra Scriptura:  « Initium omnis
+peccati superbia <note>(Eccli. X)</note>. »  Ipsa est enim peccatorum
+omnium causa, quoniam non solum peccatum
+<pb n="1339B"/>
+est ipsa, sed etiam nullum peccatum fieri potuit,
+potest aut poterit sine ipsa, siquidem nihil aliud
+omne peccatum nisi Dei contemptus, quo ejus praecepta
+calcantur, quem contemptum Dei nulla res
+alia persuadet hominibus nisi superbia. Deinde
+ « cupiditas mala, »  de qua Paulus apostolus ait:
+ « Radix omnium malorum est cupiditas <note>(I Tim. VI,
+10)</note>. »  Cum enim Spiritus sanctus per prophetam
+initium omnis peccati superbiam esse pronuntiet, et
+per Apostolum radicem omnium malorum cupiditatem
+affirmet, unum idemque esse significat, quia
+cupiditas et superbia in tantum est malum, ut nec
+superbus sine cupiditate, nec sine superbia possit
+inveniri cupidus, solerter considerare debent qui
+de peccatis et vitiis tractant, quia superbia initium
+<pb n="1339C"/>
+est omnis peccati, cupiditas vero omnium radix malorum;
+antea enim unaquaeque res initium habet,
+postea radicem emittit, et tamen sicut initium et
+radix una eademque res est et materia, ita superbia
+et cupiditas, licet unum prius, alterum posterius,
+unum tamen est malum. Ac deinde in numero principalium
+vitiorum ponitur invidia perniciosissima
+pestis, quae semper aliena torquetur felicitate. Postmodum
+ « ingluvies ventris, fornicatio, ira, tristitia
+saeculi, »  quae mortem operatur,  « inanis gloria,
+avaritia, sacrilegium,  « id est, »  furtum sacrarum rerum,
+adulterium, furtum, rapina, falsum testimonium,
+perjurium, idololatria, ebrietas, molles, masculorum
+concubitores, sodomitae, maledici, homicidae. » 
+Et inter caetera Paulus apostolus in Epistola
+<pb n="1339D"/>
+ad Corinthios prima capitalia crimina manifestat,
+dicens:  « Nolite, inquit, errare: neque fornicatores,
+neque idolis servientes, neque adulteri,
+neque molles, neque masculorum concubitores, neque
+fures, neque avari, neque ebriosi, neque maledici,
+neque rapaces regnum Dei possidebunt <note>(I Cor.
+I, 9)</note>, » 
+id est, si in istis perseveraverint criminibus.
+Caeterum qui ante ultimum hujus vitae diem
+deleverunt ea poenitendo, et eleemosynis redemerunt,
+et in bonis operibus perseveraverunt, regnum
+Dei possidere posse credimus, et affirmamus, dicente
+Domino <note>(Matth. X, 22)</note>:  « Qui autem perseveraverit
+usque in finem, hic salvus erit. »  <note>(Aug.)</note> Sane
+cavendum est ne quisquam existimet nefanda illa
+<pb n="1340A"/>
+crimina, qualia qui agunt regnum Dei non possidebunt,
+quotidie redimenda in melius, est quippe
+vita mutanda et per eleemosynas de peccatis praesentis
+est propitiandus Deus. Non ad hoc emendandus
+quodammodo, ut ea semper liceat impune
+committere. Nemini enim dedit laxamentum peccandi,
+quando miserando deleat jam facta peccata.
+Factio congrua negligatur: sane qui sceleratissime
+vivunt, nec curant talem vitam, moresque corrigere,
+et inter ipsa facinora et flagitia sua eleemosynas
+frequentare non cessant, sine causa de tali
+opere sibi blandiuntur. Qui enim vult ordinate dare
+eleemosynam, a seipso debet incipere, et eam sibi
+primum dare, est enim eleemosyna opus misericordiae,
+verissimeque dictum:  « Miserere animae tuae
+<pb n="1340B"/>
+placens Deo <note>(Eccli. XXX, 24)</note>. »  Non ergo se fallant
+qui per eleemosynas quamlibet largissimas fructuum
+suorum cujusque pecuniae impunitatem se emere
+existiment in facinorum immanitate ac flagitiorum
+nequitia permanendi. Non solum enim haec faciunt,
+sed ita diligunt ut in eis semper optent, tantum si
+possint impune, versari. Qui autem diligit iniquitatem,
+odit animam suam; et qui odit animam suam,
+non est misericors sed crudelis. Diligendo eam
+quippe secundum saeculum, odit eam secundum
+Deum; si ergo vellet ei dare eleemosynam, per quam
+illi essent munda omnia, odisset eam secundum saeculum,
+et diligeret secundum Deum. Nemo autem
+dat eleemosynam qualemlibet, nisi unde det, ab illo
+accipiat, qui non eget. <note>(Beda.)</note> Ideo dictum est:
+<pb n="1340C"/>
+ « Misericordia ejus praeveniet me <note>(Psal. LVIII, 11)</note>. » 
+Peccata enim mortalia, ut jam dictum est, tantum
+ab omni justitiae sorte discordant, tanta iniquitate
+patrantur, ut absque ulla contradictione factorem
+suum, nisi corrigantur, aeternam mergant in poenam:
+de qualibus scriptum est:  « Anima quae peccaverit,
+ipsa morietur <note>(Ezech. XXIII, 4, 20)</note>, »  et de
+qualibus apostolus dicit Paulus quoniam  « qui talia
+agunt regnum Dei non consequentur <note>(Gal. V, 21)</note>. » 
+Unde et Joannes apostolus:  « Omnis qui natus est
+ex Deo non peccat <note>(I Joan. V, 18)</note>. »  Hoc de omni
+crimine capitali possumus intelligere, sive qui natus
+est ex Deo non peccat, id est, peccatum ad
+mortem non perpetrat: peccatum ad mortem est
+peccatum usque ad tempora mortis protractum,
+<pb n="1340D"/>
+quod peccatum omnis, qui natus est ex Deo, non
+peccat. Denique David rex, mortale crimen admisit,
+id est adulterium et homicidium, sed tamen quia ex
+Deo natus erat, et ad filiorum Dei societatem pertinebat,
+non peccavit usque ad mortem, quia sui
+reatus veniam mox poenitendo promeruit. Sunt enim
+quaedam peccata quae levissima putarentur, nisi in
+Scripturis demonstrarentur opinione graviora. <note>(Aug.)</note> 
+Quis enim dicentem fratri suo, Fatue, reum gehennae
+putaret <note>(Matth. V, 22)</note>, nisi Veritas diceret?
+Aut quis aestimaret quam magnum peccatum sit dies
+observare et menses et tempora et annos, sicut observant,
+qui certis diebus sive mensibus, sive annis
+volunt vel nolunt aliquid inchoare, eo quod secundum
+<pb n="1341A"/>
+vanas doctrinas hominum fausta vel infausta
+aestiment tempora, nisi magnitudinem ex timore
+Apostoli pensaremus quando ait:  « Timeo vos, ne
+forte sine causa laboraverim in vobis <note>(Gal. IV, 11)</note>? » 
+Saepe enim quaedam peccata magna et horrenda cum
+in consuetudinem venerunt aut parva aut nulla esse
+creduntur, usque adeo non solum non occultanda,
+verum etiam praedicanda, diffamanda videantur,
+quando, sicut scriptum est,  « Laudatur peccator in
+desideriis animae suae, et qui iniqua gerit benedicetur <note>(Psal. X, 2)</note>.
+»  Talis in divinis Scripturis iniquitas
+clamor vocatur. Unde est illud in Genesi:
+ « Clamor Sodomorum et Gomorrhae multiplicatus
+est <note>(Gen. XVIII, 20)</note>, »  quia non solum jam apud eos
+non puniebantur illa flagitia, verum et publice veluti
+<pb n="1341B"/>
+lege frequentabantur, unde scriptum est:  « Et
+peccatum suum quasi Sodoma praedicaverunt, nec
+absconderunt illud <note>(Isa. III, 9)</note>. »  Est enim hoc
+peccatum gravissimum, quod non solum suos auctores,
+verum etiam et eos quos mortiferis sermonibus
+et actibus ad peccandum pertrahit, perpetuam
+perducit ad poenam. Cum enim hoc et huic
+simile quisque perpetrat, tot mortibus dignus est
+quot ad caeteros perditionis exempla transmittit.
+Nemo etenim tam magnum putaret concupiscentiam
+libidinis esse peccatum, nisi Dominus diceret:
+ « Qui viderit mulierem ad concupiscendum eam,
+jam moechatus est eam in corde suo <note>(Matth. V, 28)</note>. » 
+Quis etenim tam grande putaret esse peccatum inutiliter
+reservare divitias, nisi Jacobus diceret apostolus
+<pb n="1341C"/> <note>(Jac. V, 1)</note>:
+ « Agite nunc, divites, plorate
+ululantes in miseriis quae advenient vobis? Aurum
+et argentum vestrum aeruginavit, et aerugo eorum
+in testimonium vobis erit, et manducabit carnes
+vestras sicut ignis. »  <note>(Greg.)</note> Valde etenim peccant,
+qui verbum sacrae praedicationis utiliter proferre
+possunt, et tamen sub silentio abscondunt. Unde
+per Salomonem dicitur:  « Qui abscondit frumenta
+maledicitur in populis <note>(Prov. XI, 26)</note>: »  frumenta
+quippe abscondere est praedicationis sanctae apud
+se verba retinere. In populis autem talis quisque
+maledicitur, quia in solius culpa silentii permultorum,
+quos corrigere potuit, poena damnatur. Nemo
+enim sermonem maledictionis forsitan aliquis tam
+horrificum putaret esse peccatum, quamvis sectatores
+<pb n="1341D"/>
+suos a Dei separat regno, nisi Paulus diceret
+apostolus:  « Neque maledici regnum Dei possidebunt <note>(I Cor. VI)</note>.
+»  Est enim causa levitatis usitatissimum
+et gravissimum peccatum, et pene nullus
+est qui tanto immanissimo scelere linguam restringat
+suam, neque dives, neque pauper, neque nobilis,
+neque sapiens, neque insipiens, neque clericus,
+neque laicus, neque senex, neque juvenis, neque
+masculus, neque femina, neque liber, neque
+servus; et non solum est maledicus sermo qui dicitur:
+Maledicat illum Dominus, aut maledicte fac
+hoc aut illud, aut maledictus sit; sed etiam omnis
+sermo qui ab hoc profertur ut infamet aliquem, aut
+deroget aut male commendet. Quamvis non videatur
+<pb n="1342A"/>
+esse injuriosus, maledicus est, ut illud de caeco <note>(Joan. XI)</note>:
+ « Maledixerunt illum Judaei, et dixerunt
+ei: Tu discipulus illius sis. »  <note>(Basilius.)</note> Aut quis
+crederet tristitiam saeculi mortiferum esse peccatum,
+nisi Paulus apostolus diceret:  « Tristitia saeculi
+mortem operatur <note>(II Cor. 7, 10)</note>? »  Tristitia
+saeculi est cum aliquid de rebus humanis vel quae
+ad saeculum pertinent contristamur. Tristitia vero
+secundum Deum est, cum pro nostris proximorumque
+erratibus tristamur, de qua idem dicit Apostolus:
+ « Tristitia secundum Deum salutem stabilem
+operatur <note>(Ibid.)</note>. »  Sunt et alia gravia peccata
+plurima de quibus per diversas sanctarum Scripturarum
+paginas studiosus lector, licet sparsim, si
+cupit, inveniet multa, quae cum in consuetudinem
+<pb n="1342B"/>
+veniunt, ut supra scriptum est, aut parva aut nulla
+esse creduntur. Unde clarissimus doctor S. Augustinus
+episcopus in expositione Epistolae S. Pauli
+ad Galatas, cum dolore nimio exclamare compulsus
+est, dicens: Vae peccatis hominum, quae sola
+inusitata exhorrescimus, usitata vero pro quibus
+abluendis Filii Dei sanguis effusus est, quamvis
+tam magna sint ut omnino claudi contra se faciant
+regnum Dei, saepe vivendo omnia tolerare,
+saepe tolerando nonnulla etiam facere cogimur;
+atque utinam, o Domine, non omnia quae potuerimus
+prohibere faciamus! Nullatenus enim
+de ipsis criminibus, quamlibet magnis, in sancta
+Ecclesia remittendis Dei misericordia desperanda
+est agentibus poenitentiam secundum modum cujusque
+<pb n="1342C"/>
+peccati. In actione autem poenitentiae ubi
+tale commissum est ut is qui commisit a Christi
+etiam corpore separetur, non tam consideranda est
+mensura temporis quam doloris,  « Cor enim contritum
+et humiliatum Deus non spernit <note>(Psal. L, 19)</note>. » 
+Verum quod plerumque dolor alterius cordis occultus
+est alteri, nec in aliorum notitiam per verba vel
+quaecunque alia signa procedit, cum sit coram illo
+cui dicitur:  « Gemitus meus a te non est absconditus <note>(Psal. XXXVII, 10)</note>,
+»  recte constituuntur ab his qui
+Ecclesiis praesunt tempora poenitentiae, ut satisfiat
+etiam Ecclesiae, in qua remittuntur ipsa peccata, extra
+eam quippe non remittuntur: cui ergo tanta est
+lepra gravioris peccati, ut a saluberrimo corporis et
+sanguinis Domini medicamento non animo, sed corpore
+<pb n="1342D"/>
+separetur, consilio et auctoritate antistitis debet
+se ab altario et communione mensae Dominicae non
+desperatione sed humilitate removere ad agendam
+satisfactionis poenitentiam, et postmodum secundum
+canonicam institutionem auctoritate et oratione sacerdotis
+reconciliari. Prius enim agenda est poenitentia,
+ac sic deinde hoc salutiferum sacramentum
+suscipiendum:  « Qui enim manducaverit indigne,
+judicium sibi manducat et bibit <note>(I Cor. XI, 29)</note>, » 
+hoc est enim indigne accipere, si eo tempore quis
+accipiat, quo debet agere poenitentiam. <note>(Prosp.)</note> At
+si qui in aliquo gradu ecclesiastico constituti aliquod
+occulte crimen admittunt, ipsi se vana persuasione
+decipiunt, si eis videtur propterea communicare et
+<pb n="1343A"/>
+officium suum implere debere, quod homines occultatione
+sui criminis fallunt; qui autem ea commiseriat,
+et ideo prodere metuunt, ne sententiam justae
+excommunicationis accipiant, sine causa communicant,
+imo vero dupliciter contra se iram divinae indignationis
+exaggerant, quod et honoribus innocentiam
+fingunt, et contempto Dei judicio abstinere se
+ab altari propter homines erubescunt; quapropter
+facilius sibi Deum placabunt illi qui non humano
+convicti judicio, sed ultro crimen agnoscunt, quia
+aut propriis illud confessionibus produnt, aut nescientibus
+aliis quales occulti sunt, ipsi in se voluntariae
+excommunicationis sententiam ferunt, et ab
+altari cui ministrabant non animo, sed officio separati,
+vitam suam tanquam mortuam agentes poenitentiam
+<pb n="1343B"/>
+plangunt. <note>(August.)</note> Nam et ipsa poenitentia
+quando digna causa est, ut secundum morem Ecclesiae
+agatur, plerumque infirmitate non agitur, quia
+et pudor timor est displicendi, dum plus delectat
+hominum existimatio, quam justitia, qua se quisque
+humiliat poenitendo. Unde non solum cum agitur
+poenitentia, verum etiam, ut agatur, Dei misericordia
+necessaria est, alioquin non diceret Apostolus de
+quibusdam:  « Ne forte det illis Deus poenitentiam <note>(II Tim. II, 25)</note>,
+»  et ut Petrus amare fleret, praemisit
+evangelista et ait:  « Respexit eum Dominus <note>(Matth.
+XXVI, 75)</note>. »  <hi>[Prosp.]</hi> Porro illi quorum peccata humanam
+notitiam latent, nec ab ipsis confessa, nec
+ab aliis publicata, si ea confiteri vel emendare noluerint,
+Deum, quem habent testem, ipsum habituri
+<pb n="1343C"/>
+sunt et ultorem; et quid eis prodest humanum vitare
+judicium, cum si in malo suo permanserint
+ituri sunt in aeternum Deo retribuente supplicium?
+Quod si ipsi sibi judices fiant, et veluti suae iniquitatis
+ultores, hic in se voluntariam poenam severissimae
+animadversionis exerceant, temporalibus poenis
+mutabuntur aeterna supplicia, et lacrymis ex vera
+cordis compunctione fluentibus restringent aeterna
+ignis incendia. Quicumque autem mortali crimine,
+sive occulto sive publico, ita sunt irretiti, quibus differenda
+sunt saluberrima corporis et sanguinis Domini
+medicamenta, ideo praesumptive sine satisfactione
+et reconciliatione sui antistitis ad percipienda
+altaris sacramenta accedunt, quia multos forte vident
+ipsam Dominicam percipere communionem,
+<pb n="1343D"/>
+quorum talia crimina non ignorant, et non considerant
+quod multi corriguntur ut Petrus, multi tolerantur
+ut Judas, multi nesciuntur donec veniat
+Dominus, et illuminet abscondita tenebrarum et manifestet
+cogitationes cordis. Hi autem qui aliquo mortali
+crimine sponte confessi, aut aliquo sive saeculari
+sive ecclesiastico judicio accusati sunt atque convicti,
+et ob hoc medicinali prohibitione sequestrati sunt
+a Dominica communione, si necessitate mortis vigente
+viaticum petunt et reconciliationem, nullatenus
+eis talis petitio denegetur. <note>(Leo.)</note> Multum enim
+utile ac necessarium est ut peccatorum reatus ante
+ultimum diem sacerdotali supplicatione solvatur. His
+autem qui in tempore necessitatis et in periculi
+<pb n="1344A"/>
+urgentis instantia praesidium poenitentiae et mox reconciliationis implorant, nec satisfactio interdicenda
+est nec reconciliatio deneganda, quia misericordiae
+Dei nec mensuras possumus ponere nec tempora definire,
+apud quem nullas patitur venire moras conversio. <note>(Coelest.)</note> 
+ Clementia enim Dei ad subveniendum
+morienti sufficere vel momento posse certissime credimus.
+Perdidisset latro in cruce praemium ad Christi
+dexteram pendens, si illum unius horae poenitentia
+non juvisset: cum esset in poena poenituit, et per
+unius sermonis professionem, habitaculum paradisi,
+Deo promittente, promeruit. Vera ergo ad Deum
+conversio in ultimis positorum mente potius est
+aestimanda quam tempore, propheta hoc taliter asserente:
+ « Cum conversus ingemueris, tunc salvus
+<pb n="1344B"/>
+eris <note>(Ezech. XXXIII, 12)</note>; »  et illud:  « Peccator in
+quacumque die conversus fuerit, peccata ejus non
+reputabuntur ei <note>(Ibid. V, 11)</note>; »  et iterum:  « Nolo
+mortem peccatoris, sed ut convertatur et vivat; » 
+et illud:  « Dic tu iniquitates tuas prior, ut justificeris <note>(Isa. XLIII, 26)</note>.
+»  Item:  « quia apud Dominum
+misericordia est, et copiosa apud eum redemptio <note>(Ps. CXXIX, 7)</note>.
+»  In dispensandis itaque Dei donis non
+debemus esse difficiles, nec accusantium gemitus,
+lacrymasque negligere, cum ipsam poenitendi affectionem
+Dei credamus inspiratione conceptam, dicente
+Apostolo:  « Ne forte det illis Deus poenitentiam
+ut resipiscant a diaboli laqueis <note>(II Tim. II, 26)</note>, » 
+a quo capti tenentur ad ipsius voluntatem. Eorum
+autem, ut sanctissimus martyr Cyprianus in epistola
+<pb n="1344C"/>
+quam scripsit ad Romanos ait, quorum vitae suae
+fine urgens exitus dilationem non potest ferre acta
+poenitentia et professa, frequenter suorum de festinatione
+factorum, si lacrymis, si gemitibus, si fletibus
+dolentes ac vere poenitentes [dolentis ac vere
+poenitentis] animi signa proderint [prodiderint], cum
+spes vivendi secundum hominem nulla substiterit,
+ita demum caute et sollicite subvenitur, Deo ipso,
+quid de talibus faciat et qualiter judiciis suis examinet
+pondera; nobis tamen anxiis et curantibus ut
+nec pronam nostram improbi homines laudent facilitatem,
+nec vere poenitentes accusent nostram quasi
+duram crudelitatem: ipsi autem poenitentes, quorum
+vita incolumis esse constat, tam grandia defleat quam
+grandia commiserunt, et tam grande expetant consilium
+<pb n="1344D"/>
+quam late propagatum videtur esse delictum;
+non sit minor medicina quam vulnus est, non sint
+minora remedia quam funera; et ut prodictus martyr
+Cyprianus in libro de lapsis ait, Orare oportet
+poenitentes impensius et rogare, diem luctu transigere,
+vigiliis noctes ac fletibus ducere, tempus omne
+lacrymosis lamentationibus occupare, strato solo adhaerere
+cineri, in cilicio et sordibus volutari; post
+indumentum Christi perditum, nullum jam velle vestimentum;
+post diaboli cibum malle jejunium, justis
+operibus incumbere, quibus peccata purgantur; eleemosynis
+frequenter incumbere, quibus a morte animae
+liberantur. Sunt etenim, ut jam dictus doctor ait
+in epistola ad Cornelium Romanae urbis episcopum
+<pb n="1345A"/>
+tertia, qui propria non intelligunt delicta, quorum
+mens est percussa, animus amens et sensus alienus,
+quibus ira est Dei non intelligere delicta ne sequantur
+poenitentiam; sicut scriptum est:  « Et dedit illis
+Deus spiritum transpunctionis, ne revertantur scilicet, » 
+et curentur et deprecationibus ac satisfactionibus
+justis post peccata sanentur. Paulus apostolus
+in Epistola sua exponit et dicit:  « Delictum veritatis
+non habuerunt ut salvi fierent, ac propterea mittet
+illis Deus operationem erroris ut credant mendacio,
+ut judicentur omnes qui non crediderint veritati,
+sed sibi placent in injustitia <note>(II Thess. II, 10)</note>. » 
+Primus felicitatis gradus est non delinquere, secundus
+delicta cognoscere; illic currit innocentia integra
+et illibata, quae servet; hic succedit medela, quae sanet.
+<pb n="1345B"/>
+Porro sunt quidam qui magnitudinem et innumerositatem
+suorum considerant peccatorum, et ob hoc
+desperantes de ineffabili et incomprehensibili omnipotentis
+Dei misericordia diffidunt, et idcirco nolunt
+agere pro peccatis et sceleribus suis poenitentiam, sed
+impoenitentes corde in malis suis obdurati permanent,
+et rebelles contra Spiritus sancti gratiam infeliciter
+existunt, de quibus ait Apostolus:  « Nescis
+quia patientia Dei ad poenitentiam te adducit? tu autem 
+secundum duritiam tuam et cor impoenitens,
+thesaurizas tibi iram in die irae et revelationis justi
+judicii Dei <note>(Rom. II, 5)</note>. »  Haec autem duritia cordis
+impoenitentis blasphemia est in Spiritu sancto, quae
+non remittetur ulli homini. Unde Dominus in Evangelio
+ait:  « Qui dixerit blasphemiam in Spiritum
+<pb n="1345C"/>
+sanctum, non remittetur ei <note>(Marc. III, 29)</note>. »  De qua
+blasphemia cautissimus ac praeclarissimus doctor Augustinus,
+cum de irremissibili blasphemia in Spiritum
+sanctum sermonem faceret ad populum, inter caetera
+ait: Haec omnino impoenitentia non habet remissionem,
+neque in hoc saeculo, neque in futuro, quia
+poenitentia impetrat remissionem in hoc saeculo, quae
+valeat in futuro; sed ista impoenitentia vel cor impoenitens,
+quamdiu quisque in hac carne vivit, non
+potest judicari, de nullo enim desperandum est quandiu
+patientia Dei ad poenitentiam ducit. Item post
+pauca ait: Omne prorsus peccatum et blasphemia
+remittetur hominibus, ubi hoc peccatum non fuerit
+cordis impoenitentis contra Spiritum sanctum, quo
+in Ecclesia peccata solvuntur, cuncta alia dimittuntur:
+<pb n="1345D"/>
+quomodo autem hoc remittetur, quod etiam
+remissionem impedit aliorum. Omnia ergo dimittuntur
+eis in quibus hoc non est quod numquam dimittetur.
+In quibus autem est, quoniam hoc numquam
+dimittetur, nec alia dimittuntur quia omnium
+remissio vinculo istius impeditur. De qua blasphemia,
+id est, impoenitentia vel cor impoenitens, supradictus
+pater Augustinus enucleatissime valdeque prolixe in
+sermone ad populum more solito secundum sanctarum
+Scripturarum affirmationem disseruit. Nemo
+ergo pro multitudine et enormitate suorum desperet
+peccatorum, sed potius confidens de misericordia
+Dei agat pro peccatis, dum in hoc corpore vivit, poenitentiam,
+ne in futuro aeterni judicis examine pro
+<pb n="1346A"/>
+duritia cordis impoenitentis, quae est blasphemia in
+Spiritum sanctum, ut jam dictum est, secundum Domini
+Salvatoris sententiam damnatus, absque ulla
+remissione existat. <note>(Chrys.)</note> Nullum est enim scelus
+et nulla iniquitas, quae non medicamento poenitentiae
+sanetur, si tantummodo contrito et humiliato corde
+cum lacrymis, gemitibus, vigiliis, orationibus, jejuniis,
+eleemosynisque, secundum virium suarum possibilitatem
+ad Deum, a quo peccando discessit, redeat:
+scripsit enim praeclarissimus doctor Joannes,
+Constantinopolitanae Ecclesiae episcopus, optimum
+valde librum de reparatione lapsi per poenitentiam,
+quem quicumque peccator legerit, puto quod ultra,
+donante Deo, pro numerositate peccatorum suorum
+desperare non poterit. Sed et sanctissimus martyr
+<pb n="1346B"/>
+Cyprianus de lapsis elegantissimum scripsit librum;
+quorum duorum auctorum quisquis animarum medicus
+habuerit, et intellexerit libros congrue, in omnibus
+animarum vulneribus, juvante Deo, qui est
+medicus medicorum, salutiferam poterit apponere medicinam.
+Nec illud in praesenti excerptione puto esse
+reticendum, quod beatus Augustinus in libro de Civitate
+Dei quarto decimo de superbis vel occulte
+peccatibus, inquit: Utile est in aliquod apertum manifestumque
+peccatum cadere unde sibi displiceant
+qui jam sib, placendo ceciderant. Salubrius enim
+Petrus sibi displicuit quando flevit, quam sibi placuit
+quando praesumpsit: hoc dicit et sacer Psalmus:
+ « Imple facies eorum ignominia, et quaerent
+nomen tuum, Domine <note>(Psal. LXXXII, 17)</note>, »  id est, ut
+<pb n="1346C"/>
+tu eis placeas quaerentibus nomen tuum, quod sibi
+placuerant quaerendo suum. Sed est pejor damnabiliorque
+superbia quaerentium in peccatis manifestis
+suffragium excusationis, inquirentes sicut illi primi
+homines, quorum et illa dixit:  « Serpens seduxit
+me, et manducavi <note>(Gen. II, 12)</note>, »  et ille dixit:  « Mulier
+quam dedisti sociam, ipsa mihi dedit de ligno et
+comedi. »  Nusquam hic sonat petitio veniae, nusquam
+imploratio medicinae. Sed et illud non est praetereundum,
+quod idem sanctus Augustinus ait in libro
+de Fide et Operibus, de his qui homines male
+securos faciunt, ut propter rectam fidem etiamsi in
+criminibus permanserint non damnentur. Caveamus,
+inquit, diligenter in adjutorio Domini Dei nostri non
+facere homines male securos, dicentes eis quod si
+<pb n="1346D"/>
+fuerint in Christo baptizati, quomodolibet in ea fide
+vixerint eos ad salutem aeternam esse venturos. Jacobus
+enim apostolus ait:  « Si quis fidem dixerit se
+habere, opera autem non habeat, nunquid fides salvare
+poterit eum? Fides enim sine operibus mortua
+est <note>(Jac. II, 14)</note>. »  Sicut enim fides recta absque bonis
+operibus nihil cuiquam prodest, ita opera bona sine
+fide prodesse alicui non possunt, testante sancta
+Scriptura:  « Sine fide enim impossibile est placere
+Deo <note>(Heb. XI, 6)</note>. »  Ut enim fides recta sine operibus
+bonis salvare quemquam nequeat, idem clarissimus
+doctor Augustinus in libro de Baptismo quarto divinis
+ex testimoniis contestando affirmat dicens: Constituamus
+aliquem fornicatorem, immundum, luxuriosum,
+<pb n="1347A"/>
+avarum, veneficum, discordiosum, contentiosum,
+seditiosum, invidum, ebriosum, comessatorem,
+catholicum: nunquid propter hoc solum quod
+catholicus est, regnum Dei possidebit, agens talia de
+quibus sic concludit Apostolus:  « Quae praedico vobis,
+sicut praedixi, quoniam qui talia agunt, regnum
+Dei non consequentur <note>(Gal. V, 21)</note>; »  et alibi dicit:
+ « Hoc autem scitote cognoscentes quoniam omnis
+fornicator aut immundus aut avarus, quod est idolorum
+servitus, non habet haereditatem in regno
+Christi et Dei <note>(Eph. V, 5)</note>. »  Verax est enim sancti
+Jacobi apostoli sententia, qua dicit:  « Fides sine
+operibus otiosa est <note>(Jac. II, 20 et 26)</note>. »  Quaeritur a
+multis utrum parentes baptizatis parvulis noceant
+cum eos daemoniorum sacrificiis sociare conantur,
+<pb n="1347B"/>
+vel quantum in hoc ipsi parentes delinquant. Plenius
+de hac re sanctus Augustinus in Epistola ad Bonifacium
+episcopum de parvulis requirentem edocet nos
+dicens, qui semel generatus fuerit per aliorum spiritalem
+voluntatem, deinceps non posse vinculo alienae
+iniquitatis obstringi, cui nulla sua voluntate consentit.
+Parentes autem vel quicumque majores filios
+seu quoslibet parvulos baptizatos daemoniorum sacrilegio
+obligare conantur, spiritaliter homicidae sunt.
+Nam in illis quidem interfectionem non faciunt, sed
+quantum in ipsis est, interfectores fiunt. Multa alia
+et innumerabilia sunt testimonia in divinarum Scripturarum
+auctoritate de criminibus mortalibusque
+peccatis, quae in praesenti excerptione noster pauperculus
+non potuit colligere stylus. Nimis enim longum
+<pb n="1347C"/>
+et arduum est etiam sapientibus et apprime
+eruditissimis viris cuncta Veteris Novique Testamenti,
+catholicorumque universorum de hac materia
+colligere dicta: quanto magis mihi omni ex parte
+sermone et vita ineruditissimo. Sed quia sanctae charitati
+tuae inobediens, ut credo, apparere non debui,
+praesumpsi ultra vires meas facere quod peritia mihi
+non ministrat, nec facultas tribuit, nec infirmitas
+permittit. Huc usque de gravibus mortalibusque peccatis
+ex multis sanctarum Scripturarum auctoribus
+pauca excerpta, si placet, sufficiant. Nunc autem de
+octo principalium vitiorum origine eorumque remediis
+prout auctor lucis aeternae tuis pro meritis donare
+dignabitur, secundum modicam capacitis meae
+virtutem, ex sanctorum Patrum opusculis testimonia
+<pb n="1347D"/>
+huic operi adjungere procurabo.</p>
+</div2>
+
+<div2>
+        <head>CAP. II.-- <hi>De materia octo principalium vitiorum eorumque origine sobolum.</hi> </head>
+<p>Humani generis creator et conditor Deus, propter
+immensam pietatis suae misericordiam volens liberare
+populum suum a praesentibus perpetuisque malis
+et ad vitam feliciter perducere felicem, dat praecepta
+ac salutaria monita quae agere vel observare
+debeat, unde inter caetera praecepta Deuteronomii
+ait Israeli <note>(Deut. VI, 10)</note>:  « Cum introduxerit te Dominus
+Deus tuus in terram quam possessurus es
+ingredieris et deleverit gentes multas coram te et
+Iheum et Gergeseum et Amorrheum et Cananaeum et
+Ferrezeum et Eveum et Hebuzeum septemque gentes
+<pb n="1348A"/>
+multo majores numeri quam tu es et robustioris,
+tradideritque eos Dominus tibi percuti eos usque
+ad internecionem. »  <note>(Cass.)</note> Septem istae gentes septem
+sunt principalia vitia, quae per gratiam Dei
+unusquisque spiritalis miles exsuperans exterminare
+penitus admonetur; quod vero majores numeri
+esse dicuntur, haec ratio est, quia plura sunt vitia
+quam virtutes, et ideo in catalogo quidem dinumerantur
+septem nationes, in expugnatione vero
+earum sine numeri ascriptione ponuntur. Ita enim
+dicitur:  « Et deleverit gentes multas coram te. » 
+Numerosior est enim quam Israel carnalium passionum
+populus, qui de hoc septenario fomite vitiorum
+ac radice procedit. De gastrimargia namque nascuntur
+comessationes, ebrietates. De fornicatione, turpiloquia,
+<pb n="1348B"/>
+scurrilitas, ludicra atque stultiloquia. De
+philargyria, mendacium, fraudatio, furta, perjuria,
+turpis lucri appetitus, falsa testimonia, violentiae,
+inhumanitas, ac rapacitas. De ira, homicidia, clamor,
+et indignatio. De tristitia rancor, pusillanimitas,
+amaritudo, desperatio. De acedia, otiositas, somnolentia,
+importunitas, inquietudo, pervagatio, instabilitas
+mentis et corporis, verbositas et curiositas.
+De coenodoxia, contentiones, haereses, jactantia, ac
+praesumptio novitatum. De superbia contemptus,
+invidia, inobedientia, blasphemia, murmuratio, detractio,
+aliaque quamplura similia, quae cum sint,
+multo majoris numeri quam virtutes. Devictis tamen
+illis septem principalibus vitiis, ex quorum natura
+ista procedunt, omnes protinus conquiescunt ac
+<pb n="1348C"/>
+perpetua pariter cum his internecione delentur.
+Quod autem hae pestes etiam robustiores sint, manifeste
+naturae ipsius impugnatione sentimus; fortius
+enim militat in membris nostris oblectatio passionum
+carnalium quam studia virtutum, quae non nisi
+summa contritione cordis et corporis acquiruntur.
+Quod vero istarum perniciosarum gentium regiones
+salubriter possidere praecipimur, ita intelligitur:
+habet enim unumquodque vitium in corde nostro
+propriam stationem; sed si cum Israelis populo, id
+est, virtutibus contra se dimicantibus fuerint vitia
+superata, locum quem sibi in corde nostro concupiscentiae
+vel fornicationis spiritus retentabat,
+deinceps castitas obtinebit; quem furor ceperat
+patientia vindicabit; quem tristitia morte operante
+<pb n="1348D"/>
+occupaverat, salutaris et plena gaudio laetitia possidebit;
+quem acedia vastabat, incipit excolere fortitudo;
+quem superbia conculcabat, incipit excolere
+humilitas, et ita singulis vitiis expulsis eorum loca,
+id est, affectus contrarios possidebunt filii Israel, id
+est, animae videntes Deum. Illud vero quod cum
+Abraham de futuris Dominus loqueretur, non septem
+gentes legitur dinumerasse sed decem, quarum
+terra semini ejus danda promittitur: qui numerus
+adjecta idololatria gentium, blasphemia Judaeorum,
+errore haereticorum, evidentissime adimpletur, quibus
+ante notitiam Dei et gratiam baptismi, vel impia
+gentilium, vel blasphema Judaeorum multitudo
+subjecta est, donec intellectuali Aegypto commoratur.
+<pb n="1349A"/>
+Si autem abrenuntians quis et egressus inde
+per Dei gratiam ad eremum pervenerit spiritalem,
+de impugnatione trium gentium liberatur, contra
+septem tantum quae per Moysen dinumerantur bella
+suscipiet. Hactenus haec pauca de octo principalibus
+vitiis Cassiani facundissimi doctoris sunt dicta,
+quaeritur autem cur Cassianus et Gregorius in Catalogo
+eorumdem principalium vitiorum inter se
+dissentiant, ita ut Cassianus in eorum numero philargyriam
+et acediam adnumeret: econtra Gregorius
+non haec duo vitia, philargyriam scilicet et acediam
+in eorum ponit numero, sed invidiam et avaritiam
+inter eadem adnumerat vitia, quod Cassianus
+nullatenus facit; ait enim Cassianus quod adversus
+octo principalia vitia, adjuvante Domino, colluctationem
+<pb n="1349B"/>
+debemus arripere. Sunt autem haec: primum
+gastrimargiae vitium, quod interpretatur gulae concupiscentia
+vel ingluvies ventris; secundum fornicationis;
+tertium philargyriae, quod intelligitur avaritia,
+vel, ut proprius exprimatur, amor pecuniae. Quartum
+irae, quintum tristitiae, sextum acediae, quod est
+anxietas sive taedium cordis; septimum coenodoxiae,
+quod interpretatur vana gloria; octavum superbiae.
+Beatus autem Papa Gregorius ita principalia vitia
+dinumerat et describit in ordine: Primum superbia,
+secundum inanis gloria, tertium invidia, quartum ira,
+quintum tristitia, sextum avaritia, septimum ventris
+ingluvies, octavum luxuria. Soluta est autem veraciter
+ab eruditis doctoribus ita haec quaestio: Avaritia, inquiunt,
+quae in Graeco dicitur philargyria. Unde et
+<pb n="1349C"/>
+Cassianus: Non solum eam Apostolus radicem esse
+omnium malorum. verum etiam idolorum servitutem
+pronuntiavit, dicens: Et <hi>avaritia,</hi> quod in Graeco dicitur
+philargyria,  « quae est simulacrorum servitus <note>(Col. III, 5)</note>.
+»  Claret autem quia hi duo doctores,
+Gregorius et Cassianus, quamvis unus diceret philargyriam,
+alter avaritiam, nullatenus inter se in
+hoc nomine discrepaverunt, quia unum est avaritia
+et philargyria. Invidiam autem quam Cassianus inter
+caetera vitia non dinumeravit, dicunt sub titulo
+superbiae eam intellexisse, ideo quia diabolus per
+superbiam de coelo decidisset, invidendo autem de
+sedibus paradisi, primos homines expulisset, ob hoc
+unum volunt esse morbum; unde Prosper ait: In
+tantum unum est malum ut nec superbus sine invidia,
+<pb n="1349D"/>
+nec invidus sine superbia possit inveniri:
+Acediam autem unde Gregorius in supra dicta
+principalium vitiorum dinumeratione nil dixit, aiunt
+eam sub tristitiae nomine intelligere voluisse, unde
+et Cassianus: Acedia, quam nos, inquit, taedium
+sive anxietatem cordis possumus nuncupare affinis
+est tristitiae. His autem sententiis manifeste probatur
+quia Gregorius et Cassianus de octo principalibus
+vitiis uniformiter senserunt. Quaeritur et illud
+cur Gregorius in ipsa vitiorum adnumeratione primum
+vitium superbiam ponit, et Cassianus ultimum,
+ipse enim dicit: Licet morbus superbiae octavus et
+ultimus sit, in conflictu vitiorum atque in ordine
+ponatur extremus, origine tamen et tempore primus
+<pb n="1350A"/>
+est; item alio loco, cum sit superbia posterior in
+ordine conflictuum, origine tamen anteriorem esse
+omnium peccatorum et criminum principium, et
+cunctarum interfectricem virtutum. Abhinc quemadmodum
+ipsa octo principalia vitia eorumque soboles
+a beato Papa Gregorio in expositione beati Job, posita
+sunt et ordinatim praefixa, juvante Domino, persequamur.
+Ait enim: Vitia quippe tentantia quae invisibili
+contra nos praelio repugnant super se superbiae
+militant, alia more ducum praeeunt, alia more
+exercitus, subsequuntur, ipsa namque vitiorum regina
+superbia, cum devictum pleae cor coeperit,
+mox illud septem principalibus vitiis quasi quibusdam
+suis ducibus devastandum tradit, quos videlicet
+duces exercitus sequitur, quia ex iis procul
+<pb n="1350B"/>
+dubio importunae vitiorum multitudines oriuntur,
+quod melius ostendimus, si ipsos duces, atque exercitus
+ut possumus enumerando proferamus. Radix
+quippe cuncti mali superbia est, de qua Scriptura
+attestante dicitur:  « Initium omnis peccati superbia <note>(Eccl. X, 15)</note>.
+»  De hac quoque virulenta radice
+septem principalia vitia proferuntur, scilicet inanis
+gloria, invidia, ira, tristitia, avaritia, ventris ingluvies,
+luxuria. Nam quia his septem superbiae vitiis
+nos captos doluit, idcirco Redemptor noster ad spiritalis
+liberationis praelium Spiritu septiformis gratiae
+plenus venit. Sed habent contra haec singula
+exercitum suum. Nam de inani gloria haec oriuntur:
+inobedientia, jactantia, hypocrisis, contentiones,
+pertinaciae, discordiae et nominatim praesumptiones.
+<pb n="1350C"/>
+De invidia, odium, susurratio, detractio, exsultatio
+in adversis proximi, afflictio autem in prosperis
+nascitur; de ira rixae, tumor mentis, contumeliae,
+clamor, indignatio, blasphemiae, proferuntur; de
+tristitia, malitia, rancor, pusillanimitas, desperatio,
+torpor circa praecepta, vagatio mentis erga illicita
+nascitur. De avaritia, proditio, fraus, fallacia, perjuria,
+inquietudo, violentiae, et contra misericordiam
+obdurationes cordis oriuntur; de ventris ingluvie,
+inepta laetitia, scurrilitas, immunditia, multiloquium,
+hebetudo sensus circa intelligentiam propagatur;
+de luxuria, caecitas mentis, inconsiderantia,
+inconstantia, praecipitatio, amor sui, odium Dei, affectus
+praesentis saeculi, horror vel desperatio futuri generatur.
+Quia ergo septem principalia tantam de se
+<pb n="1350D"/>
+vitiorum multitudinem proferunt, cum ad cor veniunt,
+quasi subsequentis exercitus catervas trahunt,
+ex quibus videlicet septem quinque spiritalia,
+duoque carnalia sunt, sed unumquodque eorum
+tanta sibi cognatione jungitur ut non nisi unum de
+altero proferatur; prima namque superbiae soboles
+inanis est gloria, quae dum oppressam mentem corruperit,
+mox invidiam gignit, quia nimirum dum
+vani nominis potentiam appetit, ne quis hanc alius
+adipisci valeat tabescit. <hi>Invidia</hi> quoque iram generat,
+quia quanto interno livoris vulnere animus
+sauciatur, tanto etiam mansuetudo, tranquillitas
+amittitur, et quia quasi dolens membrum tangitur,
+idcirco oppositae actionis manus velut gravius pressa
+<pb n="1351A"/>
+sentitur; ex ira quoque tristitia oritur, quia turbata
+mens, quo inordinate se concutit, eo addicendo
+confundit, et cum dulcedinem tranquillitatis amiserit,
+nihil hanc nisi ex perturbatione subsequens
+moeror pascit; tristitia quoque ab avaritia derivatur,
+quia dum confusum cor bonum laetitiae intus amiserit,
+unde consolari debeat, foras quaerit, et tanto
+magis exteriora bona adipisci desiderat, quanto non
+habet ad quid intrinsecus recurrit. Posthaec vero,
+duo carnalia vitia, id est, ventris ingluvies et luxuria
+supersunt: sed cunctis liquet quod de ventris ingluvie
+luxuria nascitur, dum in ipsa distributione
+membrorum ventri genitalia subnixa videantur,
+unde dum unum inordinate reficitur, aliud procul
+dubio ad contumelias excitatur. Bene autem duces
+<pb n="1351B"/>
+exhortari dicti sunt, exercitus ululare, quia prima
+vitia deceptae menti quasi sub quadam ratione se inserunt,
+sed innumera quae sequuntur, dum hanc ad
+omnem insaniam pertrahunt, quasi bestiali clamore
+confundunt. Sed quia huc usque de octo principalibus
+vitiis pauca carpendo deprompsimus, deinceps
+necessarium valde reor ut ex multis sanctorum
+patrum opusculis latius secundum quid Dominus
+dare dignabitur, primum origines et naturas eorumdem,
+tam minutas, tam obscuras investigemus.
+Deinde causas et vexationes eorum, ac demum idoneas
+curationes eorum ac remedia, ut coepimus
+carpendo indagemus</p>
+</div2>
+
+<div2>
+        <head>CAP. III.-- <hi>De natura et origine superbiae.</hi> </head>
+<p>
+          <pb n="1351C"/> <note>(Cass.)</note> Quemadmodum vero hujus morbi virus
+perniciosissimum devitemus instrui poterimus, si
+ruinae ipsius causas atque originem persequamur.
+Nunquam enim curari languor, nec remedia poterunt
+malis valetudinibus exhiberi, nisi prius inquisitione
+sagaci origines earum investigentur et causae.
+Archangelus namque ille qui pro nimietate splendoris
+ac decoris sui lucifer nuncupatus est, nullo alio
+quam superbiae vitio dejectus est de illa beata angelorum
+statione, et ad inferna collapsus. Hic namque
+indutus divina claritate, et inter caeteras supernas
+virtutes conditoris largitate praefulgens, splendorem
+sapientiae et virtutum pulchritudinem, qua
+ornabatur gratia creatoris, naturae suae potentiae,
+non munificentiae illius beneficio, se credidit obtinere,
+<pb n="1351D"/>
+et ob hoc elatus tanquam qui ad perseverantiam
+puritatis hujus divino non egeret auxilio Deo se similem
+judicavit, haec enim sola cogitatio facta ruina
+est. Ob quam desertus a Deo beatitudinem qua Dei
+munere fruebatur amisit. Haec est primae ruinae
+causa et origo principalis morbi, omnium etenim
+vitiorum fomites de superbia pullularunt testante
+sacra Scriptura:  « Initium omnis peccati superbia <note>(Eccl. X, 15)</note>.
+»  Non alicujus, sed omnis peccati.
+quoniam non solum peccatum est ipsa, ut Prosper
+ait, sed etiam nullum peccatum fieri potest aut potuit
+vel poterit sine ipsa. Haec enim est natura et
+origo superbiae per quam inventor superbiae de coelestibus
+corruit, et postmodum primos homines corrupit
+<pb n="1352A"/>
+et omne genus humanum de immortalitate ad
+mortalitatem adduxit, de quo dicit Apostolus:  « Per
+unum hominem peccatum intravit in mundum, et
+per peccatum mors, et ita in omnes homines pertransiit. » </p>
+</div2>
+
+<div2>
+        <head>CAP. IV.-- <hi>Quod superbiae duo sint genera.</hi> </head>
+<p> <note>(Cass.)</note> Duo sunt genera superbiae; unum, quod
+spiritales summosque pulsat, aliud quod incipientes
+carnalesque complectitur: et licet utrumque superbiae
+genus tam in Deum quam in homines noxia
+inflet elatio, tamen illud primum specialiter refertur
+ad Deum; secundum ad homines proprie pertinet,
+quia enim, ut dictum est, duo sunt superbiae genera:
+una videlicet superbia dicitur spiritalis, eo quod
+spiritales sanctosque homines pulsat; altera carnalis,
+<pb n="1352B"/>
+quae carnales impugnat. Sed primum de spiritali
+superbia dicendum est: illos enim solummodo pulsare
+solet spiritalis superbia, qui devictis superioribus
+vitiis jam propemodum sunt in virtutum culmine
+collocati, quos quia lapsu carnali subtilissimus
+hostis superare non quivit, spiritali ruina dejicere
+ac supplantare conatur, per hanc illos universis veterum
+stipendiorum meritis multo labore quaesitis
+spoliare contendens. Carnalis autem superbia carnales
+inobedientes facit et asperos, mites atque affabiles
+esse non patitur. Vitam eis facit longaevam, et
+ne confessionem de peccatis faciant confusionem
+incutit, ac pudorem, pro suis negligentiis objurgati
+rebellant et murmurant; et quid amplius? cum miserabilem
+possederit mentem, ad veram Christi humilitatem
+<pb n="1352C"/>
+descendere non permittit, de cujus miserrimo
+lapsu plura dicere curabimus cum de ejus
+indiciis tractare coeperimus.</p>
+</div2>
+
+<div2>
+        <head>CAP. V.-- <hi>Quod tantum sit malum superbiae ut ipsum Deum adversarium habere mereatur.</hi> </head>
+<p> <note>(Cass.)</note> Tantum malum est superbia, ut non angelum,
+non alias virtutes sibi contrarias, sed ipsum
+Dominum adversarium habere mereatur, testante
+Scriptura,  « Deus superbis adversatur » ; et iterum:
+ « Immundus est apud Deum omnis qui exaltat cor
+suum; »  notandum siquidem est, quod nequaquam
+dixerit super his qui caeteris sunt vitiis involuti,
+quod habeant sibi Dominum resistentem, sed solis
+superbis.</p>
+</div2>
+
+<div2>
+        <head>CAP. VI.-- <hi>Qualiter superbia superbos vexat.</hi> </head>
+
+<pb n="1352D"/>
+<p> <note>(Cass.)</note> Illis enim quos vexat superbia non opportunus
+est sermo, sed risus levis ac fatuus, effrenata
+atque indisciplinata cordis elatio, discipulos contra
+sanctos Ecclesiarum Dei rectores incautos reddit
+et elatos, sequaces suos in prosperitate facit elatos,
+in adversitate desperantes et tristes, in oratione
+tardos, in vigiliis pigros, in eleemosynarum largitate
+tenaces, in jejuniis avidos, in obedientia desides,
+in hospitalitate inhumanos, et quid amplius? in
+omnibus bonis inhonestos et immisericordes reddit.</p>
+</div2>
+
+<div2>
+        <head>CAP. VII.-- <hi>Quibus indiciis possit superbia cognosci.</hi> </head>
+<p> <note>(Cass.)</note> His igitur indiciis superbia declaratur,
+<pb n="1353A"/>
+inest primitus in loquela vis clamoris, in taciturni
+tate, amaritudo, excelsus et effusus in laetitia risus
+irrationabilis, in serietate tristitia, in responsione
+rancor, facilitas in sermone, verba passim sine ulla
+cordis gravitate erumpentia, exspers patientia est,
+charitas aliena, audax ad contumelias irrogandas,
+ad tolerandas pusillanimis, ad obediendum difficilis,
+ad recipiendam exhortationem implacabilis, ad
+resecandas voluntates suas infirma, ad succumbendum
+alienis dirissima, semperque suas definitiones
+statuere contendens, ipsa vero nequaquam cedere,
+locumque dare alteri acquiescens; et ita fit ut etiam
+capax consilii salubris effecta, in omnibus suo potius
+credat quam seniorum judicio, unde et Prosper
+ait: Hi quos superbiae mentis tabes virulente corruperit
+<pb n="1353B"/>
+seniorum suorum non obtemperant imperatis,
+sed judicant, de suis negligentiis objurgati, aut rebellant,
+aut murmurant, de loco superiori decertant,
+praeferri se melioribus affectant, suas sententias
+procaciter jactant, non servant in obsequio reverentiam,
+haec sunt superbiae tumoris indicia, quibus
+Deus offenditur et his malis diabolus pastus
+exsultat.</p>
+</div2>
+
+<div2>
+        <head>CAP. VIII.-- <hi>Quod nullum vitium tam declinat a mandatis Dei quam superbia et ipsa magis iram Domini provocat.</hi> </head>
+<p> <note>(Hilar.)</note> In expositione cujusdam psalmi excellentissimus
+valde doctor Hilarius Pictaviensis episcopus cum
+dolore proclamavit dicens: o infelix superbia, quae dedignatur
+sub praeceptis coelestibus vivere, quae mandata
+<pb n="1353C"/>
+divina animi infidelis tumore fastidit. Plurima sunt
+humanorum vitiorum crimina, et diversae atque
+innumerabiles peccatorum operationes, sed nulla
+magis provocandae in nos Dei irae quam superbiae
+causa est. Per superbiam enim plures humana
+contemnunt, et Deo obsequi spernunt, sed licet sint
+praeclara caetera fidei opera, et in omni divinorum
+praeceptorum custodia devotio immoretur, tamen
+subrepente superbia, memoria eorum, quae recte
+operamur, abolebitur, per hanc Pharisaeus ille evangelicus
+dicendo:  « Non sum peccator sicut hic publicanus <note>(Luc. XVIII, 11)</note>,
+»  ex ingentibus operibus
+cecidit in crimen. Apostolus enim Paulus angelum
+Satanae qui se colaphizaret accepit <note>(I Cor. XII, 7)</note>:
+<pb n="1353D"/>
+ne magnitudine revelationum extolleretur. <note>(Cass.)</note> 
+Est enim superbia gravissimum vitium, per quam
+humana despicimus et divina negligimus, ipsa pariter
+omnes exhaurit virtutes, ipsa hominem justitia et
+sanctitate exspoliat, ipsa est interfectrix cunctarum
+virtutum, ipsa est saevissima et superioribus cunctis
+immanior bestia, sine qua nullum fuit aut est aut
+esse poterit peccatum:  « Initium, inquit, omnis
+peccati superbia <note>(Eccli. X, 15)</note>. <hi>[Prosp.]</hi> Nil est enim
+aliud omne peccatum nisi Dei contemptus, quo ejus
+praecepta calcantur. Denique ipse diabolus inventor
+superbiae per ipsam de coelestibus corruit, quem
+Deus fecerat sine ullo peccato, et haec est omnium
+malorum causa, per hanc versutus serpens diabolus
+primum parentem interemit, per hanc mortem intulit
+<pb n="1354A"/>
+mundo. Est enim superbia mater et regina
+vitiorum, cujus rex est diabolus, dicente Scriptura:
+ « Ipse est rex super universos filios superbia <hi>(Job
+XLI, 25)</hi>. » </p>
+</div2>
+
+<div2>
+        <head>CAP. IX.-- <hi>Objectio vel increpatio adversus superbos diversa super hoc testimonia.</hi> </head>
+<p>Dicendum itaque est superbis:  « Ut quid superbit
+terra et cinis <note>(Eccli. X, 9)</note>; et illud: Deus superbis
+resisti <note>(I Petr. V, 5)</note>; et illud: Immundus est apud
+Deum omnis qui exaltat cor suum; et illud: Omnis
+qui se exaltat humiliabitur <note>(Luc. XIV, 11)</note>; et illud:
+Ante ruinam exaltatur spiritus <note>(Prov. XVI, 18)</note>; et
+illud: Dominus alta a longe cognoscit <note>(Psal. CXXXVI,
+7)</note>; et illud: Initium omnis peccati superbia
+<pb n="1354B"/> <note>(Eccli. X, 15)</note>.
+»  Deus humilis factus est, eruhescat
+homo esse superbus. Occasio igitur perditionis nostrae
+facta est superbia diaboli, et argumentum redemptionis
+nostrae inventa est humilitas Dei, hostis
+enim noster inter omnia conditus videri supra omnia
+voluit elatus: Redemptor autem noster magnus
+manens super omnia, fieri inter omnia dignatus est
+parvus. Ergo dicatur humilibus, quia dum se dejiciunt
+ad Dei similitudinem ascendunt. Dicatur elatis,
+quia dum se erigunt in apostatae angeli imitationem
+cadunt.</p>
+</div2>
+
+<div1>
+        <head>CAP X.-- <hi>Quemadmodum superbiam superare possumus.</hi> </head>
+<p>Itaque hunc nequissimi spiritus laqueum taliter
+<pb n="1354C"/>
+poterimus evadere, si in singulis quibus senserimus
+nos virtutibus profecisse, illud apostolicum dixerimus:
+ « Non ego, sed gratia Dei mecum, et gratia
+Dei sum quod sum, et Deum esse qui operatur in
+nobis et velle et perficere pro bona voluntate <note>(I Cor.
+XV, 10)</note>; »  dicente etiam ipso auctore salutis nostrae:
+ « Qui manet in me et ego in illo, hic fert fructum
+multum, quia sine me nihil potestis facere <note>(Philip.
+II, 13; Joan. XV, 5)</note>, et caetera talia. Superbia enim
+omnium depopulatrix virtutum per veram potest
+exstingui humilitatem, ideoque universitatis creator
+et medicus Deus causam principiumque morborum
+superbiam esse cognoscens, contrariis sanare contraria 
+procuravit, ut ea scilicet, quae per superbiam
+<pb n="1354D"/>
+corruerant, per humilitatem resurgerent. Diabolus
+namque dicit:  « In coelum conscendam <note>(Isa. XIV,
+13)</note>: »  Dominus dicit:  « Humiliata est in terra anima
+mea <note>(Psal. XLIII, 25)</note>; »  ille dicit:  « Ero similis Altissimo <note>(Isa. XIV, 14)</note>;
+»  Dominus,  « cum esset in
+forma Dei exinanivit semetipsum, formam servi accipiens,
+humiliavitque se factus obediens usque ad
+mortem <note>(Phil. II, 7)</note>; ille dicit:  « Super astra Dei
+exaltabo solium meum <note>(Isa. XIV, 13)</note>; iste dicit:
+ « Discite a me quia mitis sum et humilis corde <note>(Matth.
+XI, 29)</note>. »  Si principalis ruinae causam et salutis
+nostrae fundamenta perspeximus, a quo et qualiter
+vel ista jacta sint, vel illa emerserint, quemadmodum
+devitare tam atrocem mortem superbiae debeamus,
+vel illius ruina vel illius doceamur exemplo.</p>
+
+
+<div2>
+          <head>CAP. XI.-- <hi>Remedia adversus morbum superbiae.</hi> </head>
+
+<pb n="1355A"/>
+<p> <note>(Cass.)</note> Si superbiam ferocissimam bestiam et devoratricem
+cunctarum virtutum omnimodis festinamus
+exstinguere, nosmetipsos omnibus hominibus
+inferiores judicemus, et viliores et universa, quae
+nobis fuerint irrogata, et si sint injuriosa vel tristia,
+vel damnosa, tanquam a superioribus nostris illata
+patientissime toleremus, et mente jugiter recolamus
+vel Domini nostri vel sanctorum ejus passiones,
+considerantes tanto levioribus nos injuriis attentari,
+quanto longius a meritis eorum et conversatione
+distamus. Pariter etiam cogitantes cito nos de hoc
+saeculo migraturos. Deinde posthaec hanc eamdem
+humilitatem erga Dominum firmissime retentemus,
+quod a nobis ita complebitur ut nihil nosmetipsos
+<pb n="1355B"/>
+absque illius opitulatione vel gratia quod ad virtutum
+consummationem pertinet posse perficere cognoscamus,
+sed et hoc ipsum quod intelligere meruimus
+ejus esse muneris in veritate credamus. Nam
+et sanctus pater Basilius de curatione et remedio superbiae
+sic ait, impossibile est curari hoc vitium nisi
+abstrahat se et recedat ab omnibus occasionibus
+elationis, sicut impossibile est exstingui linguae alicujus
+vel gentis loquelam vel artificium aliquod, nisi
+quis omni genere se abstrahat non solum ab agendo
+vel loquendo vel movendo, sed etiam ab audiendo
+eos, qui agunt id, quod oblivisci cupit, et hoc observandum
+de omnibus vitiis.</p>
+</div2>
+
+<div2>
+          <head>CAP. XII.-- <hi>De natura et origine inanis gloriae.</hi> </head>
+<p>
+            <pb n="1355C"/> <note>(Cass.)</note> Coenodoxia, quam nos vanam sive inanem
+gloriam appellamus, multiformis et varia atque subtilis
+est passio, ita ut quibuslibet perspicacissimis
+oculis non dicam caveri, sed provideri et deprehendi
+vix possit. Nascitur enim, ut dictum est, ex superbia,
+per hoc enim vanitatis vitium diabolus de angelica
+est ejectus beatitudine cum diceret:  « Ero
+similis Altissimo <note>(Isa. XIV, 14)</note>, »  et per hunc inanis
+gloriae morbum primos homines decepit cum eis diceret:
+ « Eritis sicut dii, scientes bonum et malum <note>(Gen. III, 5)</note>.
+»  Est enim inanis gloria multiplex et
+multiformis, ac varia, ut dictum est, passio, undique
+bellatore ex omni parte victori occurrens. Nam et in
+habitu et in forma et in incessu, in voce, in opere,
+in vigiliis, in oratione, in remotione, in lectione, in
+<pb n="1355D"/>
+scientia, in taciturnitate, in obedientia, in humilitate,
+in longanimitate, Christianum vulnerare conatur,
+per hoc vanitatis vitium decipitur, quisquis
+in bonis suis laudari desiderat, et non Domino Deo
+honorem et laudem et gratiarum actiones refert.
+Nec divinae imputat gratiae, quidquid boni cogitavit
+aut dixit vel fecit, sed quasi ex se habeat, quod
+recte cogitavit, vel dixit, vel opere implevit, seu et
+dignitatem et sublimitatem terreni honoris vel spiritalis
+decorem sapientiae, vel ex suo merito, vel ex
+suo studio, acquisisse se gloriatur, dum nemo hominum
+potuit, potest aut poterit boni quidquam absque
+Dei gratia vel adjutorio vel inspiratione cogitare,
+vel dicere, vel facere, vel habere, sicut Dominus in
+<pb n="1356A"/>
+Evangelio discipulis suis ait:  « Sine me nihil potestis
+facere <note>(Joan. XV, 5)</note>. » </p>
+</div2>
+      </div1>
+
+<div1>
+        <head>CAP XIII.-- <hi>Qua comparatione monstretur natura cenodoxiae, id est, inanis gloriae</hi> </head>
+<p> <note>(Cass.)</note> Pulchre seniores naturam morbi hujus in
+modum caepae pultorumque describunt, quae uno
+decorata tegmine, alio rursum inveniuntur induta,
+totiesque reperiuntur obtecta, quoties fuerint explicata.</p>
+
+
+<div2>
+          <head>CAP. XIV.-- <hi>Qualiter vel quibus modis inanis gloria sectatores suos pulset ac vexet.</hi> </head>
+<p> <note>(Cass.)</note> Non solum enim ut caetera vitia in parte
+carnali, sed etiam in spiritali hominem pulsat, subtiliore
+se nequitia ingerens menti, et quem non potest
+<pb n="1356B"/>
+carnalibus vitiis decipere, de spiritalibus bonis
+conatur sauciare, tantoque est perniciosior ad conflictum
+quanto obscurior ad cavendum. A dextris
+enim et a sinistris Christianum impugnare non cessat.
+Ait enim sapientissimus Salomon:  « Ne divertaris
+ad dextram vel ad sinistram <note>(Prov. IV, 27)</note>. » 
+Qui enim se de virtutibus et operibus bonis extollunt
+et inaniter blandiuntur, ad dextram divertuntur;
+qui vero de vitiis gloriam sibi in sua confusione
+conquirunt, ad sinistram per elationis et inanis gloriae
+vitium divertuntur. Quem de specie succinctae
+ac nitidae vestis coenodoxia non potuit generare, pro
+squalida et inculta ac viliore conatur inferre, quem
+non potuit per honorem dejicere, humilitate supplantat,
+quem scientiae et locutionis ornatu non
+<pb n="1356C"/>
+potest extollere, gravitate taciturnitatis elidit, si
+jejunet, palam gloria vanitatis pulsatur, si illud
+contemnendae gloriae causa contexerit, eodem vitio
+elationis obtunditur, ne vanae gloriae contagione maculetur,
+orationes occultas exercet, et quod nullum
+habeat hujus facti conscium non effugit aculeos
+vanitatis. Hic enim morbus nec eos, qui in solitudine
+cunctorum mortalium consortia gloriae causa
+fugerunt, persequi cessat, quantoque amplius universum
+quis dispexerit mundum, tantum alacrius
+persequitur et insectatur, alium quod patientissimus
+sit operum ac laboris, alium quod ad obediendum
+promptissimus, alium quod humilitate caeteros praeponderet,
+conatur extollere, alius scientiae, alius
+lectionis, alius vigiliarum prolixitate tentatur, solet
+<pb n="1356D"/>
+autem hic vanae gloriae morbus quosdam in clericali
+ordine constitutos propter sonum vocis extollere, eo
+quod latius psallant, aut quod sint forma corporis
+decori, aut quod parentes divites ac nobiles habeant,
+aut quod sint eruditi sapientia, aut quod eloquentes
+et facundissimi in sermone, aut quod sint diversis
+imbuti artibus et disciplinis, et quid amplius? semper
+haec vanitatis pestis ad hoc hominem tam clericum
+quam laicum, tam virum quam feminam, tam
+senem quam juvenem impugnat, ut de bonis, quae
+agit, laudem ab hominibus requirat.</p>
+</div2>
+      </div1>
+
+<div1>
+        <head>CAP XV.-- <hi>Quibus indiciis possit inanis gloria cognosci.</hi> </head>
+<p> <note>(Basil.)</note> His enim indiciis inanis gloria cognoscitur,
+<pb n="1357A"/>
+cum quis praesentibus illis qui laudare possunt, aliquid
+agit operis boni. Nullo autem tali praesente vel
+etiam his qui vituperare possunt segnis esse et pigrior
+in opere, si e im Domino placere vellet semper
+utique et in omni loco idem esset, eadem gereret,
+adimplens quod scriptum est, per arma justitiae
+a dextris et a sinistris per gloriam et ignobi itatem,
+per infamiam et bonam famam, ut seductores et
+veraces. Est enim vanitas inflata quaedam circa delectationes
+varias animi languentis affectio, potiendi
+honoris accida simul et nescia, morbo excellentiae
+inanis inflata, turbulenta, animorum levium domina,
+male fundatis omnibus blanda, repugnantibus fumea,
+capiendis seductoria, captivis invicta, simulatio
+quaedam virtutum, appetitio dignitatum, dulcis miseris,
+<pb n="1357B"/>
+amara perfectis. Cui serviunt timidi, sub qua
+jacent elati, qui se de operibus, quorum sibi conscii
+non sunt turpiter jactant, qui se praedicari ab
+hominibus per nefas affectant, qui sanctos viros sui
+comparatione depretiant, his et similibus delinitos
+vanitas premit, nec eos morbum suum sentire aut
+ad medicum venire permittit, et quid est ad medicum
+venire, nisi infirmum suas infirmitates cognoscere?
+tantamque eos ardor humanae laudis inflammat,
+ut laboriosa opera quae populus admiretur, et quibus
+fama diffunditur, sine labore suscipiant, et libenter
+exerceant, inde est quod jejunare, abstinere, vigilare,
+Ecclesiam frequentare, vel psallere, cum haec
+omnia sine labore non faciunt, etiam cum delectatione
+faciunt, ut ab hominibus, quibus placere,
+<pb n="1357C"/>
+non Deo, desiderant, videantur, unde veritas ait:
+ « Amen, dico vobis, receperunt mercedem suam. » <note>(Matth. VI, 2 et 5.)</note> </p>
+</div1>
+
+<div1>
+        <head>CAP XVI.-- <hi>Increpatio adversus eos qui inanis gloriae morbo vexantur, diversa super hoc testimonia.</hi> </head>
+<p> <note>(Cass. et Hieron.)</note> Egregius praedicator Paulus
+monet dicens:  « Nolite fieri inanis gloriae cupidi <note>(Gal. V, 26)</note>;
+»  et Dominus Pharisaeos castigans:
+ « Quomodo, »  inquit,  « potestis vos credere qui gloriam
+ab invicem accipitis, et gloriam quae a solo
+Deo est non quaeritis? »  <note>(Joan. V, 44.)</note> De his et
+beatus David cum interminatione dicit:  « Quoniam
+Deus dissipavit ossa hominum sibi placentium <note>(Psal. LII. 6)</note>.
+»  <note>(Hieron.)</note>. Idem propheta docet non
+<pb n="1357D"/>
+nostram sed Domini gloriam esse deprecandam cum
+orando dicit:  « Non nobis, Domine, non nobis, sed
+nomini tuo da gloriam <note>(Psal. CXIII, 1;)</note> »  Et Paulus apostolus:  « Qui gloriatur, in Domino glorietur <note>(I Cor. I, 31)</note>.
+»  Et illud:  « Gratia Dei sum
+id quod sum <note>(I Cor. XV, 10)</note>. »  His autem sententiis
+eruditus cave, o inanis gloriae cupide, ut de bonis,
+quae agis laudem ab hominibus non requiras;
+firmiter autem crede, quamvis eleemosynas multas
+facias aut longas orationes, aut jejunia multa, aut
+castitatem aut virginitatem custodias, aut qualicunque
+bona facias, si propter laudes hominum
+agis, a Deo mercedem pro his bonis nullatenus recipies.</p>
+
+
+<div2>
+          <head>CAP. XVII.-- <hi>Remedia quibus inanem gloriam superare possimus.</hi> </head>
+
+<pb n="1358A"/>
+<p> <note>(Cass.)</note> Tali autem remedio hanc multiformem
+variamque inanis gloriae bestiam poterimus evadere,
+si cogitemus illud Davidicum eloquium:  « Dominus
+dissipavit ossa eorum qui hominibus placent <note>(Psal. LII, 6)</note>,
+»  primitus nihil pro vanitatis et
+inanis gloriae capiendae gratia faciamus. Deinde ea
+quae bono initio fecerimus observatione simili custodire
+nitamur, ne omnes laborum nostrorum fructus
+post irrepens cenodoxiae morbus evacuet, etenim
+ea quae nos possunt inter caeteros notabiles reddere,
+ac velut solis facientibus laus apud homines sit conquirenda,
+vitemus. Nam et ad hunc evitandum morbum
+necesse est ut consideremus non solum fructus
+<pb n="1358B"/>
+laborum nostrorum nos amissuros quoscunque
+inanis gloriae proposito fecerimus, sed etiam reos
+magni criminis factos aeterna supplicia, veluti sacrilegos,
+soluturos, utpote qui ad injuriam Dei opus,
+quod ejus obtentu nos oportuit agere, hominum gratia
+maluimus exercere, ab eo, qui occultorum est
+conscius, homines Deo et gloriam mundi gloriae
+Domini praetulisse convicti. Est etenim hujus vitii
+medicina, prout sanctus Basilius episcopus ait, ut
+omnia propter Deum et ex mandato ejus faciamus
+bona, et in nullo sectemur hominum laudes, et item
+alio loco, si certus sit quis de praesentia Dei et fixam
+habeat sollicitudinem Deo placendi, et multo
+desiderio teneatur earum beatitudinum quae a Domino
+repromissae sunt, ab hoc vanitatis juvante Domino
+<pb n="1358C"/>
+poterit curari vitio.</p>
+</div2>
+
+<div2>
+          <head>CAP. XVIII.-- <hi>De natura et origine invidiae.</hi> </head>
+<p> <note>(Cypr.)</note> Nihil magis Christiano cavendum est, nihil
+cautius providendum, quam ne quis invidia et livore
+capiatur, ne quis fallentis inimici caecis laqueis implicatus,
+dum zelo frater in fratris odia convertitur,
+gladio suo nescius ipse perimatur. Quod ut colligere
+plenius et manifestius perspicere possimus, ad caput
+ejus atque ad originem recurrimus. Videamus unde
+invidia et zelus et quando et quomodo ceperit, facilius
+enim a nobis malum tam perniciosum vitabitur,
+si ejusdem mali et origo et magnitudo noscatur. Hinc
+diabolus inter initia stantis mundi et perit primus et
+perdidit, ille angelica majestate subnixus, ille Deo
+<pb n="1358D"/>
+acceptus et charus, per quam hominem ad imaginem
+Dei factum conspexit, in zelum malevolo livore prorupit,
+non prius alterum dejiciens instinctu zeli,
+quam ipse zelo ante dejectus. Captivus antequam
+capiens, perditus antequam perdens, dum stimulante
+livore homini gratiam immortalitatis eripit,
+ipse quoque id quod prius fuerat amisit: exinde
+invidia grassatur in terris, dum livore peritus magisterio
+perditionis obsequitur, dum diabolum, qui
+invidit, imitatur, sicut scriptum est:  « Invidia autem
+diaboli mors introivit in orbem terrarum <note>(Sap. II,
+24)</note>, »  imitantur ergo illum, qui sunt ex parte ejus,
+hinc parricidia nefanda coeperunt, dum Abel justum
+Cain invidit injustus, et Esau fratrem suum Jacob
+<pb n="1359A"/>
+invidendo inimicus exstitit. Et Joseph ab invidis
+fratribus est venditus, et Saul rex invidendo est persecutus
+David, et Judaei inde perierunt, dum Christo
+malunt invidere quam credere.</p>
+</div2>
+
+<div2>
+          <head>CAP. XIX.-- <hi>Qualiter invidos vexat invidia.</hi> </head>
+<p>Nemo existimet malum istud una specie contineri
+aut brevibus terminis et angusto concludi, late patet
+zeli multiplex et fecunda pernicies, radix est malorum
+omnium, fons grandium [ <hi>Al.,</hi> generalium], seminarium
+delictorum, materia culparum, inde odium
+surgit, animositas inde procedit, avaritiam zelus
+inflammat dum suo quis non potest esse contentus,
+videns alterum ditiorem, ambitionem zelus excitat,
+dum cernit quis alium in honoribus auctiorem, zelo
+excitante sensus nostros atque in ditionem suam
+<pb n="1359B"/>
+mentis arcana redigente, Dei timor spernitur, magisterium
+Christi negligitur, judicii dies non providetur,
+inflatur superbia, exacerbatur saevitia, perfidia
+praevaricatur, impatientia caecutit, furit discordia,
+ira fervescit, nec se iram potest cohibere vel regere,
+qui factus est potestatis alienae, hinc dominicae pacis
+vinculum rumpitur, hinc charitas fraterna violatur,
+hinc adulteratur veritas, unitas scinditur. Est enim
+invidia animae tinea, quae contagione tabescit pectoris,
+invidit autem in altero, vel virtutem ejus,
+vel felicitatem, id est, vel merita propria, vel beneficia
+divina, in malum proprium bona aliena convertunt
+invidi, illustrium prosperitate torquentur, aliorum
+gloriam suam faciunt poenam, quibus cibus
+<pb n="1359C"/>
+laetus non est nec potus jucundus, suspirat semper
+et ingemiscit et dolet, dumque ab invidis nunquam
+livor exponitur, diebus ac noctibus pectus obsessum
+sine intermissione laniatur, mala caetera habent terminum,
+et quodcunque delinquitur delicti consummatione
+finitur, invidia terminum non habet, permanens
+jugiter malum et sine fine peccatum, quantoque
+ille cui in videt successione meliore profecerit, tanto
+invidus et malevolus in majus incendium livoris
+ignibus inardescit: quis facile potest, quale sit hoc
+malum verbis exprimere, quod invidus odio hominis
+persequitur divinum munus in homine, cum potius
+amari homo debeat etiam pro sui meriti sanctitate?
+Tantos invidus habet justa poena tortores, quantos
+invidiosus habuerit laudatores, siquidem invidiosum
+<pb n="1359D"/>
+facit excellentia meriti, invidum poena peccati. <note>(Hieron.)</note> 
+ Inter invidum autem et invidiosum hoc
+interest quod invidus feliciori invidit, invidiosus autem
+is est qui ab alio patitur invidiam, invidia enim
+semper aliena felicitate torquetur et in duplicem
+scinditur passionem, cum aut ipse est in eo in quo
+alium esse non vult, aut alium videns esse meliorem
+dolet se ei non esse consimilem, pulchre quidam
+poeta de invidia lusit dicens:
+<l>Justius invidia nihil est, quae protinus ipsum</l>
+<l rend="indent">Auctorem rodit excruciatque animum.</l>
+          </p>
+</div2>
+
+<div2>
+          <head>CAP. XX.-- <hi>Quibus indiciis invidorum dianoscitur invidia.</hi> </head>
+<p> <note>(Cypr. et Prosp.)</note> Est enim invidorum vultus minax
+<pb n="1360A"/>
+et torvus aspectus, pallor in facie, in labiis tremor,
+stridor in dentibus, verba rabida et effrenata
+convicia, manus ad caedis violentiam prompta etiamsi
+gladio interim vacua, odio tamen furiatae mentis armata,
+odia intra se invidi abscondunt, in suos cruciatus
+enutriunt, proficientibus invident, peccantibus
+favent, de bonorum malis gaudent, de profectibus
+lugent, inimicitiis gratuitis ardent, deprehendi pectoris
+sui malitiam timent, semper amari nunquam
+certi, amici diaboli, inimici etiam sui, opinionem
+bonorum mundati decolorant, in spiritalibus carnalia
+laudant, ut spiritalia bona eisdem esse persuadeant.</p>
+</div2>
+
+<div2>
+          <head>CAP. XXI.-- <hi>Increpatio adversus invidos.</hi> </head>
+<p>
+            <pb n="1360B"/> <note>(Cypr.)</note> Quicunque es invidus et malignus videris,
+quam sis eis, quos odisti, insidiosus, perniciosus,
+infestus, nullius magis quam tuae salutis inimicus! et
+quisquis ille est, quem zelo persequeris, subterfugere
+et vitare te poterit, tu te non potes fugere, ubicunque
+fueris adversarius tuus tecum est, hostis semper
+in pectore est, pernicies intus inclusa est, ineluctabili
+catenarum nexu ligatus et vinctus es, invidia
+etiam dominante captivus es, nec solatia ulla tibi
+subveniunt, perseverans malum est hominem persequi
+ad Dei gratiam pertinentem. Calamitas sine
+remedio est odisse felicem. Si homo lucis esse cepisti,
+quae sunt Christi gere, quia lux et dies Christi
+es. Quid in zeh tenebras ruis? quid te nubilo livoris
+involvis, quid invidiae caecitate omne pacis et charitatis
+<pb n="1360C"/>
+lumen exstinguis? quid ad diabolum cui renuntiaveras
+redis? Quid Cain similis existis? quid sub
+vestitu ovium lupus latitas? quid gregem Christi, qui
+Christianum te mentiris infamas? Christi nomen
+induere et non per Christi viam pergere quid aliud
+quam praevaricatio est divini nominis, quam desertio
+itineris salutaris? Quapropter considera, o invide,
+in quanta caecitate es, qui alieno profectu deficis,
+qui aliena exsultatione contabescis, quantae infelicitatis
+es, qui melioratione proximi deterior existis,
+perpende, quaeso, quia dum te a livore minime custodis,
+in antiquam versuti hostis nequitiam cedis, si
+enim aliena bona diligere voluisses, ea quasi tua propria
+facere potuisses.</p>
+</div2>
+
+<div2>
+          <head>CAP. XXII.-- <hi>Remedia adversus morbum invidiae.</hi> </head>
+<p>
+            <pb n="1360D"/> <note>(Cypr.)</note> Hujus autem vitii haec esse poterit medicina,
+et istius curatio morbi, si divinis meditationibus
+et exercitationibus corroboretur animus contra
+omnia diaboli jacula firmandus, et si in manibus divina
+sit lectio, in sensibus dominica cogitatio, et si
+oratio jugis omnino non cesset, salutaris operatio
+perseveret, spiritalibus semper actibus animus occupetur,
+ut quotiescunque inimicus accesserit, quoties
+adire tentaverit, clausum adversum se pectus inveniat
+et armatum, et qui fueras invidia et livore possessus,
+omnem illam malitiam qua prius tenebaris
+abjice, ad viam vitae aeternae vestigiis salutaribus
+reformare, evelle de pectore tuo spinas et tribulos,
+venena fellis evome. discordiarum virus exclude
+<pb n="1361A"/>
+purgetur mens quam serpentinus livor infecerat,
+unde vulneratus fueras inde curare, ama eos quos
+ante oderas, dilige illos quibus injustis obtrectationibus
+invidebas, bonos imitare si sectari potes, si
+sectari non potes collaetare certe et gratulare melioribus,
+fac te illis adunata dilectione participem, fac
+te consortio charitatis et fraternitatis vinculo cohaeredem,
+cogita ea quae divina et justa sunt, habes
+autem multa quae cogites, paradisum cogita, quo
+Cain non rediit, qui invidia fratrem peremit, cogita
+coeleste regnum, [ <hi>Forte deest</hi> ad] quod non nisi concordes
+atque unanimes Dominus admittit; cogita
+quod filii Dei hi soli possint vocari, qui sint pacifici,
+qui nativitate et lege divina ad similitudinem Dei
+Patris et Christi respondeant adunati, cogita sub
+<pb n="1361B"/>
+oculis Dei nos stare, spectante ac judicante ipso conversationis
+ac vitae nostrae curricula decurrere, cogita
+cito nos ab hoc saeculo migraturos, si enim haec
+quae dicta sunt cogitaveris et opere impleveris, ab
+invidiae morbo Deo protegente curari poteris.</p>
+</div2>
+
+<div2>
+          <head>CAP. XXIII.-- <hi>De natura et origine irae ac furoris.</hi> </head>
+<p>Ira enim ex invidia generatur, cum in externo
+vulneris livore animus sauciatur, et tanto mansuetudo
+tranquillitatis amittitur, quanto plus invidia
+cujusque mentem obsederit. Postquam diabolus propter
+superbiam de coelesti ejectus est beatitudine,
+invidus et iracundus homini per deceptricem nequitiae
+suae artem de beatissimis paradisi sedibus expulit
+seducendo, et haec est natura et initium irae quae
+<pb n="1361C"/>
+species est furoris <note>(Basil.)</note>; inter furorem autem et
+iram haec est differentia, quia qui irascitur intra animos
+suos hoc voluit, sicut ex ipso indicatur quod
+dicitur:  « Irascimini et nolite peccare <note>(Psal. IV, 5)</note>,
+qui vero furit jam plus aliquid per motum gerit,
+ « furor enim, inquit, eis secundum similitudinem
+serpentis. »  Inter iracundiam autem et iram hoc interest,
+quod iracundus, semper irascitur, iratus pro
+tempore concitatur.</p>
+</div2>
+
+<div2>
+          <head>CAP. XXIV.-- <hi>Qualiter ira vexat iratos ac furibundos.</hi> </head>
+<p> <note>(Cass.)</note> Ira denique in nostris cordibus insidente,
+nec judicium recte discretionis acquirere, nec honestae
+contemplationis intuitum, nec maturitatem
+consilii possidere, nec vitae participes, nec justitiae
+<pb n="1361D"/>
+tenaces, sed ne spiritalis quidem ac veri luminis capaces
+poterimus existere,  « quia exacerbatus est,
+inquit, prae ira oculus meus <note>(Psal. VI, 8)</note>, »  nec sapientiae
+participes efficiam etsi sapientes omnium
+pronuntiari opinione videamur, quia ira in sinu insipientium
+requiescit. <note>(Hieron.)</note> Duplex autem non
+solum apud nos, verum etiam apud philosophos irae
+nomen accipitur, vel cum injuria lacessiti naturalibus
+stimulis concitamur, vel cum requiescente impetu
+et furore restricto potest mens habere judicium
+et nihilominus super eo qui putatur laesisse desiderat
+ultionem, hoc autem vitium irae humanitatem et clementiam
+et mansuetudinem aufert ab eo qui eam
+familiarius possidet.</p>
+</div2>
+
+<div2>
+          <head>CAP. XXV.-- <hi>Quibus indiciis dignoscitur iracundus.</hi> </head>
+
+<pb n="1362A"/>
+<p> <note>(Cass.)</note> Cum miserabilem hic irae morbus obsederit
+mentem adversus qui commotus fuerit rancorem
+animi reservat, negat quidem se verbis irasci, sed
+reipsa et opere indignari gravissime comprobatur,
+namque ei [neque eum] congruo sermone compellat,
+nec affabilitate ei solita colloquitur, sed est ei responsio
+amara, sermo durus, vultus torvus, aspectus
+aversus, mens turbida et adversa, quem ira retentat
+semper paratus ad irridendum, ad exasperandum,
+ad reprehendendum, et bona ejus non recte pronuntiandum,
+hoc enim vitium mentem turbat, rectum
+consilium dissipat, justitiam alienat.</p>
+</div2>
+
+<div2>
+          <head>CAP. XXVI.-- <hi>Increpatio adversus morbum irae.</hi> </head>
+<p> <note>(Cass.)</note> Si ad perfectionem tendis, et agonem spiritalem
+<pb n="1362B"/>
+legitime cupis decertare, ab omni ira, et
+furore alienus existe, audi quid Dominus noster praecepit
+dicens:  « Omnis qui irascitur fratri suo, reus
+erit judicio <note>(Matth. V, 22)</note>. »  Et Paulus apostolus:
+ « Omnis, inquit, ira et indignatio et clamor et blasphemia
+tollatur a vobis cum omni malitia <note>(Ephes. IV.
+51)</note>. »  Cum dicit,  « Omnis ira tollatur a vobis, »  nullam
+penitus velut necessariam et utilem nobis excepit.
+Quod autem dicit Psalmista:  « Irascimini et nolite
+peccare <note>(Psal. IV, 5)</note>, »  jubet, nobismetipsis vitiisque
+nostris ac suggestionibus pravis irasci, et non peccare,
+ad effectum scilicet eas noxium perducere, hoc
+autem irae vitium cave ne vel leviter in corde resideat
+tuo, adimit enim ubi fuerit sanctam multarum
+<pb n="1362C"/>
+virtutum catervam, ait enim Scriptura:  « Vir iracundus
+inhonestus est; »  et iterum:  « Ira in sinu
+insipientium requiescit; »  et:  « Iracundus agit sine
+consilio, et vir animosus parit rixas, vir autem iracundus
+effodit peccata <note>(Prov. XV, 18)</note>; »  et apostolus:
+ « Ira enim viri justitiam Dei non operatur <note>(Jac. I, 20)</note>. » </p>
+</div2>
+
+<div2>
+          <head>CAP. XXVII.-- <hi>Remedia quibus iram de cordibus nostris eradicare possimus.</hi> </head>
+<p> <note>(Cass.)</note> Haec est hujus morbi medicina perfecta, ut
+primitus credamus nullo modo sive injustis sive justis
+ex causis licere nobis irasci, secundo scientes
+nos templum Spiritus sancti effici omnino non posse
+iracundiae in nobis spiritu commorante, postremo ut
+cogitemus nequaquam licere nobis orare nec iratos
+<pb n="1362D"/>
+fundere preces ad Deum, et incertum humanae conditionis
+statum considerantes quotidie nos credamus
+e corpore migraturos, nihilque nobis continentia
+castitatis, nihil jejuniorum, orationum, eleemosynarum,
+vigiliarumque laboribus conferendum, quibus
+propter iracundiam solam et odium ab universitatis
+judice supplicia promittuntur aeterna.</p>
+</div2>
+
+<div2>
+          <head>CAP. XXVIII.-- <hi>De natura et origine tristitiae mortiferae.</hi> </head>
+<p>Ex ira quoque tristitia oritur, quia perturbata
+mens quo inordinate se concutit, eo addicendo confundit,
+et cum dulcedinem tranquillitatis amiserit,
+nihil hanc nisi ex turbatione subsequens moeror
+pascit. Nonnunquam tamen irae praecedentis vitio
+<pb n="1363A"/>
+subsequi seu concupiscentiae lucrive cujusdam minus
+indepti generari tristitia solet, cum se harum rerum
+quadam spe mente concepta quis viderit excidisse,
+interdum vero etiam nullis existentibus causis diabolico
+instinctu tanto repente moerore deprimimur,
+ut quidquid benigna affabilitate, quidquid competenti
+confabulatione a quoquam prolatum fuerit,
+importunum nobis ac superfluum judicetur, nullaque
+a nobis reddatur eis grata responsio universos cordis
+nostri recessus felle amaritudinis occupante.</p>
+</div2>
+
+<div2>
+          <head>CAP. XXIX.-- <hi>De natura et origine tristitiae salutiferae.</hi> </head>
+<p> <note>(Cass.)</note> Praedicator egregius de hac tristitia ait:
+quae secundum Deum est tristitia, poenitentiam ad
+<pb n="1363B"/>
+salutem stabilem operatur, haec enim aut alienum
+peccatum luget aut proprium, nec de hoc dolet, quod
+divina justitia agitur, sed de eo moeret, quod humana
+iniquitate committitur, haec namque tribus generatur
+modis, primo pro poenitudine delictorum, secundo
+pro desiderio perfectionis, tertio pro contemplatione
+futurae beatitudinis, his enim indiciis salutifera
+dignoscitur tristitia, est namque obediens, affabilis,
+humilis, mansueta, suavis ac patiens, habens
+in semetipsa omnes fructus Spiritus sancti quos
+enumerat idem Apostolus:  « Fructus autem Spiritus
+est charitas, gaudium, pax, longanimitas, bonitas,
+benignitas, fides, mansuetudo, continentia <note>(Gal. V,
+22)</note>. »  Haec est enim ut dictum est, salubris tristitia,
+secundum Deum, quae poenitentiam ad salutem stabilem
+<pb n="1363C"/>
+operatur, quae sectatores suos a mundanis et
+noxiis separat actibus, et ad coeli dirigit arcem. Absque
+ista enim omnis tristitia tanquam saeculi, et
+quae mortem inferat, aequaliter repellenda est, nunc
+ad propositum ordinem irae mortiferae revertendum
+est.</p>
+</div2>
+
+<div2>
+          <head>CAP. XXX.-- <hi>Qualiter tristitia mortifera sectatores suos vexat ac propulsat.</hi> </head>
+<p> <note>(Cass.)</note> Quem enim hic pestifer possidet morbus
+ab omni eum separat divinae contemplationis intuitu,
+mentemque ejus ab omni puritatis statu labefactat
+ac deprimit. Non orationes ei cum cordis alacritate
+permittit explere, non sacrarum lectionum
+sinit remediis incubare, tranquillum ac mitem esse
+<pb n="1363D"/>
+non patitur, et ad cuncta operationum vel religionis
+officia, impatientem et asperum reddit, omnique salubri
+consilio perdito et cordis constantia perturbata
+velut amentem facit et ebrium, sensum frangit, quem
+et obruit desperatione poenali.</p>
+</div2>
+
+<div2>
+          <head>CAP. XXXI.-- <hi>Quibus indiciis mortifera declaratur tristitia.</hi> </head>
+<p> <note>(Cass.)</note> Haec vero tristitia asperrima est, impatiens,
+dura, plena rancore et moerore infructuoso,
+ac desperatione poenali, quem vero possidet ab orationis
+segregat studio, a lectionis abstrahit exercitio,
+ad sacras meditationes negligentem reddit et
+desidem, ad sancta vigiliarum studia tardum facit,
+et pigrum, universos fructus spiritales evacuat,
+<pb n="1364A"/>
+quos novit illa conferre quae secundum Deum est
+tristitia</p>
+</div2>
+
+<div2>
+          <head>CAP. XXXII.-- <hi>Increpatio adversus morbum mortiferae tristitiae.</hi> </head>
+<p> <note>(Cass.)</note> Quisquis es huic pestifero irretitus morbo,
+memento quia sicut tinea vestimento et vermis
+ligno ita tristitia nocet cordi tuo. Evome igitur hoc
+amaritudinis venenum, ut quid enim pro amissione
+lucri praesentis tristaris? ut quid pro illato detrimento?
+ut quid pro irrogatis injuriis? ut quid mortifera
+desperatione, pro innumerositate peccatorum
+tuorum, sicut Cain post fratricidium, et Judas post
+proditionem tristando concuteris? Audi dicentem Dominum:
+ « Nolo mortem peccatoris, sed ut convertatur
+et vivat <note>(Ezech. XXXIII, 11)</note>, »  ubi et quando et
+<pb n="1364B"/>
+in quacunque re tristitia saeculi contra se erexit dic
+ore et opere:  « Gaudens gaudebo in Domino, et
+exsultabo in Deo salutari meo <note>(Isa. LXI, 10)</note>. » </p>
+</div2>
+
+<div2>
+          <head>CAP. XXXIII.-- <hi>Remedia quibus tristitiam mortiferam de cordibus nostris exterminare possimus.</hi> </head>
+<p> <note>(Cass.)</note> Hanc ergo perniciosissimam passionem ita
+de nobis expellere poterimus, si mentem nostram
+spiritali meditatione jugiter occupatam futura spe
+et contemplatione repromissae beatitudinis erigamus,
+pro aeternarum rerum intuitu semper laeti atque immobiles perdurantes, nec casibus dejecti praesentibus
+nec prosperis fuerimus elati, utraque velut caduca
+et mox transeuntia contemplantes, et apostolus Jacobus
+hujus vitii medicinam nobis congruenter insinuat
+<pb n="1364C"/>
+dicens:  « Tristatur aliquis vestrum, oret;
+aequo animo est, psallat <note>(Jac. V, 13)</note>, »  his enim
+modis universa malarum tristitiarum genera opitulante
+Domino possumus superare si volumus.</p>
+</div2>
+
+<div2>
+          <head>CAP. XXXIV.-- <hi>De natura et origine avaritiae.</hi> </head>
+<p> <note>(Cass.)</note> Avaritia, quae in Graeco dicitur philargyria,
+quae est simulacrorum servitus, Apostolo dicente,
+radix omnium malorum, sic enim ait:  « Radix
+omnium malorum est cupiditas, quam quidam appetentes
+erraverunt a fide et inseruerunt se doloribus
+multis <note>(I Tim. VI, 10)</note>. Oritur autem haec insaturabilis
+pestis ex superbia, quae est Dei contemptus.
+Nam angelicus ille ordo, qui de coelo infeliciter cecidit,
+propter superbiam et avaritiam corruit, ubi et
+<pb n="1364D"/>
+haec insaturabilis rabies avaritia, quae et cupiditas
+dicitur, principalem sumpsit originem, dum Domino
+concupivit esse similis, cum diceret:  « Ponam sedem
+meam ad aquilonem, et ero similis Altissimo <note>(Isa. XIV, 14)</note>,
+»  quia avaritia non solum pecuniae
+est, sed etiam altitudinis; per hanc diabolus primos
+homines de claustris ejecit paradisi, per hanc et
+Dominum ausu improbo tentavit, cum ei omnia
+regna mundi ostendit dicens:  « Haec omnia tibi dabo
+si procidens adoraveris me <note>(Matth. IV, 9)</note>, »  haec autem
+inexplebilis pernicies ut Prosper luculentissimus
+doctor ait sine superbia inveniri non potest, sic enim
+ait, sane cupiditas atque superbia in tantum unum
+est malum, ut nec superbus sine cupiditate, nec
+sine superbia possit inveniri cupidus. Denique si
+<pb n="1365A"/>
+quodlibet peccatum perpetrare non possum nisi meae
+delectationi consentiam, quod cupiditatis est proprium,
+et Dei praecepta contemnam, quod est superbiae
+malum, quomodo non ex cupiditate quae est
+radix malorum omnium et ex superbia, quae  « initium
+omnis peccati <note>(Eccli. X, 15)</note> »  dicitur, procedit
+omne peccatum?</p>
+</div2>
+
+<div2>
+          <head>CAP. XXXV.-- <hi>Qualiter avaritia vexat avaros.</hi> </head>
+<p> <note>(Cass.)</note> Avaritia enim quosdam sectatores suos
+vexat in acclamatione et laude boni nominis facta
+populari, quosdam de sublimitate honoris, quosdam
+de acquirendis rebus superfluis; nonnullos de rapiendis
+aliorum facultatibus, nonnullos ut proprias
+retineant inutiliter divitias propulsat. Solet namque
+<pb n="1365B"/>
+avarus cogitare vel dicere: si pecunias reconditas non
+habuero, quid filii mei post mortem facient, quid si
+infirmitas corporis mei evenerit, quid si longa senectus
+prolongaverit <note>(Jerem.?)</note> Haec et alia his similia
+tractantes avari pecunias utcunque conquirentes
+nummos per fas et nefas habere desiderant, et pleno
+sacello delectantur, currunt enim et discurrunt, nunc
+huc, nunc illuc, negotiando, rapiendo, mentiendo
+jurando, rixando, tunc enim putat bonum habuisse
+se diem, quando denarium reponit avarus in arca et
+ideo insatiabilis et inexplebilis per omnia turpitudinum
+genera lasciviaeque discurrit: ubi pecunias reponat,
+cui eas credat ambiguus, deinde quid ex iis
+coemere, qualeque commercium valeat duplicare
+cura graviori distenditur, cumque illi et ex hoc voto
+<pb n="1365C"/>
+[et hoc ex voto] cesserit, avidior famis accrescit avaritiae,
+tantoque vehementior suscitatur, quanto etiam
+summa lucri major apponitur. <note>(Cass.)</note> Cum pecuniae
+etenim incremento rabies cupiditatis augetur, sicut
+enim hydropicus quanto plus bibit, tanto plus sitit,
+ita avarus quanto magis habet, tanto magis habere
+desiderat, nihilque aliud respicit cordis intuitu, quam
+unde pecuniam parare valeat, procreatrix namque est
+omnium malorum avaritia, quae sequaces suos ubi
+spes nummi aliqua potuerit refulgere, nullam fidem
+exhibere permittit, pro hoc non mendacii, non perjurii,
+non furti facinus perhorrescit. Fitque per omnia
+ut aliis venter, ita avaro aurum et spes lucri pro
+Deo. Unde beatus Apostolus  « avaritiam simulacrorum
+servitutem <note>(Col. III, 5)</note> »  pronuntiavit, eo quod
+<pb n="1365D"/>
+figura Dei et imagine praetermissa, quam devote serviens
+Deo immaculatam in semetipso debuit custodire,
+hominum figuras impressas auro diligere pro
+Deo maluit et tueri. Cunctos igitur pene omnes agitat
+avaritia, nullum de his quietum esse permittit:
+qui nihil habent cupiditate torquentur, illi qui divitias
+possident sollicitudine cruciantur. Nec ipsis
+enim bene est, qui recondito auro incubant, imo ipsis
+est gravius, semper enim sunt anxii, moesti, solliciti,
+ne hoc servus auferat, ne fur effodiat, atque
+ideo retrudentes illud tenebris, ita abscondunt, ut
+omnium subterfugiat notionem, nihil ex eo proferentes
+aliquando ad usum, ne apertio tenebrarum sit
+causa perdendi, servant autem illud et non utuntur,
+<pb n="1366A"/>
+servant inquam, custodes ergo dixerim istos esse
+[ <hi>Forte interponendum</hi> non] dominos, et alienum attendere
+diligenter, non proprium convenienter expendere:
+avarus enim sollicitius servat quam acquirit,
+molestius custodit quam rapuit: suspirat enim vigilans
+acquirendo, suspirat dormiens reservando, nec
+vigiliae laetae, nec somnus securus, nec dies laetus,
+nec nox quieta est, discurrit, torquetur et gemit, et
+quasi illi [ <hi>F.</hi> nil] proficiat, quod acquirit. Qui possessionibus
+longe lateque diffusis in confinio alium possidere
+non patitur, dum terminos jungit, fines producit,
+calumniatur pauperi, mediocrem premit, vicinum
+excludit, et omnes circumcirca positos infestando ac
+persequendo depellit, qui non acquirit, nisi alius fleverit,
+lucra non condit, nisi alius gemuerit: cui
+<pb n="1366B"/>
+soli bonum est, quod publicum malum est, dum aut
+fructus servat, aut annonam captat, aut inflat pretia,
+aut fenus exaggerat, dum acquirendi lucra per
+nocendi exquirit ingenia, cui pupillorum dulcis est
+gemitus, et viduarum suavis est fletus, dum praeda,
+hujusmodi pascitur, et spoliis talium delectatur. Qui
+dives est arca, non merito, possessione non genere,
+nomine non dignitate, cujus avaritiae nec proprium
+sufficit, nec modum imponit alienum, solet namque
+avaritia devictum animum quasi ex ratione exhortari
+cum dicit: valde sine culpa est, quod quaedam habenda
+concupiscis, quia non multiplicari appetis,
+sed egere pertimescis, et quod male alius retinet ipse
+melius expendis.</p>
+</div2>
+
+<div2>
+          <head>CAP. XXXVI.-- <hi>Quibus indiciis cognoscitur avaritia.</hi> </head>
+<p>
+            <pb n="1366C"/> <note>(Cass.)</note> Quem enim avaritia possidet, magis ad forum
+quam ad Ecclesiam properari suadet, magis intentis
+oculis perspicit aurum quam coelum, magis
+auro textas et olosericas vestes considerat quam
+animae suae virtutes, magis denarium amat quam
+pauperem, magis hujus vitae lucrum, quam animae
+suae remedium, magis aurum quam Deum: nullam
+enim humilitatem, nullam obedientiam, nullam charitatem,
+nullam reverentiam, nullam virtutem exhibet,
+sed indignatur ad omnia, et ad singula opera
+murmurat atque suspirat, et velut equus durissimus
+ad praecipitium fertur infrenis.</p>
+</div2>
+
+<div2>
+          <head>CAP. XXXVII.-- <hi>Increpatio adversus avaros, diversa super hoc testimonia.</hi> </head>
+<p>
+            <pb n="1366D"/>O quisquis es, avare et cupide, audi Dominum in
+Evangelio suo dicentem:  « Cavete ab omni avaritia <note>(Luc. XII, 15)</note>,
+»  et Apostolum comminantem:
+ « Neque avari, neque rapaces, regnum Dei possidebunt <note>(I Cor. VI, 10)</note>.
+»  Audi et Salomonem dicentem:
+ « Fructum non capiet ex eis <note>(Eccli. V, 9)</note>; » 
+item:  « Avaro nihil est scelestius <note>(Eccli. X, 9)</note>; »  et
+item alio in loco dicit Scriptura:  « Avarus pecuniis
+non implebitur <note>(Eccli. V, 9)</note>. »  Pertimesce, o avare,
+has divinarum Scripturarum sententias, et noli in
+arca cubiculi terreni tuas reponere divitias, sed
+eas potius per manus pauperum orphanorum, viduarumque,
+in coelestibus transmitte thesauris. Audi, o
+avare, o cupide, Paulum dicentem apostolum  « Avaritia
+<pb n="1367A"/>
+nec nominetur in vobis <note>(Ephes. V, 3)</note>. »  Item:
+ « Avaritia, quae est simulacrorum servitus <note>(Col. III,
+5)</note>. »  Quam sit haec rabies humano generi noxia audi
+adhuc ipsum dicentem apostolum:  « Qui volunt divites
+fieri, incidunt in tentationem et in laqueum
+diaboli et desideria multa et nociva, quae mergunt
+homines in interitum et perditionem <note>(I Tim. VI, 9)</note>. » 
+Audi et Jacobum apostolum, ejus noxia vulnera aperientem:
+ « Agite nunc, divites, plorate ululantes in
+miseriis quae advenerint vobis: divitiae vestrae putrefactae
+sunt, vestimenta vestra a tineis comesta sunt,
+aurum et argentum vestrum aeruginavit, et aerugo
+eorum in testimonium vobis erit, et manducabit
+carnes vestras quasi ignis <note>(Jac. V, 1)</note>. »  His sacris
+perterritus sententiis, cave, o miser avare, ne aurum
+<pb n="1367B"/>
+retineas in arca, et peccatum in anima, ne vestes
+in camera, et scelus in conscientia, ne fruges et
+subsidia in cellaria, et miseram reserves animam in
+inferno cum diabolo sine fine miserabiliter cruciandam.
+Da pauperibus, o avare, quod habes in terra,
+ut invenias reservatum in coelo ab angelis, quod pro
+Christi amore distribuisti pauperibus in terra, si
+enim in hac vita pauperibus tuam non distribueris
+substantiam, post mortem autem scias te cum purpurato
+divite et avaro sine misericordia in inferno
+cruciandum. « Nihil enim prodest si universum mundum
+lucraveris, sic Dominus ait, et post mortem detrimentum
+animae tuae patiaris <note>(Matth. XVI, 26)</note>. » 
+Cave ne cuiquam molestus existas, ne injuste aliquem
+opprimas, ne potentibus, aut pauperibus, ne vicinis
+<pb n="1367C"/>
+aut extraneis, ne vidais aut pupillis, sua injuste
+abstrahas, voces enim eorum et lacrymae ad justum
+et districtum judicem Deum ascendunt.</p>
+</div2>
+
+<div2>
+          <head>CAP. XXXVIII.-- <hi>Remedium contra morbum avaritiae.</hi> </head>
+<p> <note>(Cass.)</note> Haec est enim medicina et curatio perfecta,
+hujus pestifirae cladis, si super omnia considerantes
+conditionem fragilitatis humanae, caveamus, ne dies
+Domini, sicut fur in nocte superveniens, audiamus
+illud quod in Evangelio diviti dictum est:  « Stulte,
+hac nocte animam tuam expetent a te; quae autem
+parasti, cujus erunt? »  <note>(Luc. XII, 20.)</note> qui enim ab
+hoc vitio sanari desiderat, sine cessatione diem mortis
+ante oculos praecogitet, et quod post hominem in
+sepulcro vermis, et post vermem pulvis futurus sit,
+<pb n="1367D"/>
+penset, et ubi tunc erunt ejus divitiae pertractet, haec
+et his similia pertractando sit eleemosynis largus,
+oratione compunctus, timore Domini ornatus, poenitentia
+fervens, charitate ardens. Hactenus divina opitulante
+gratia de quinque spiritalibus vitiis, ut exiguitas
+nostra potuit, ex orthodoxorum patrum opusculis
+succinctim huic excerptioni aeterna inseruit testimonia,
+nunc quoque restat, ut de duobus carnalibus,
+gula videlicet atque luxuria eo donante, qui abstinentes
+castasque diligit mentes, carpendo ut coepimus,
+pertractemus.</p>
+</div2>
+
+<div2>
+          <head>CAP. XXXIX.-- <hi>De natura et origine gastrimargiae, quae interpretatur ventris ingluvies.</hi> </head>
+<p>Excepta superbia, quae est principalis ruina et regina,
+<pb n="1368A"/>
+materque omnium vitiorum, septem sunt ejus
+soboles, quinque videlicet, spiritales, id est inanis
+gloria, invidia, ira, tristitia, avaritia, duoque carnales,
+ventris ingluvies scilicet, atque luxuria, sunt autem
+simul octo, principalia vitia, jam de quinque vitiis
+cum matre sexta pariter supra disputatum est,
+ab hinc de gastrimargia et luxuria ut octonarium
+expleant numerum, pertractandum est. Ventris autem
+ingluvies, quae et concupiscentia gulae dicitur,
+ubi vel quando, qualiterque sumpsit originem plenius
+Prosper insinuat dicens: Videamus qualiter illi
+homines primi commiserint tam grande peccatum
+quod et ipsos de paradiso projecit, in hoc vitae poenalis
+exitium, et in eis originaliter totum damnavit
+genus humanum, prohibitum siquidem a Domino
+<pb n="1368B"/>
+fuerat quod de ligno scientiae boni et mali ne comederent,
+sed gulae vitio decepti comederunt, nisi enim
+comedissent, perpetuo immortales essent, si sub Deo
+suo viventes, praeceptum quod acceperunt custodissent,
+nec desererentur a Deo nisi Deum prius ipsi
+desererent, et idcirco in hanc aerumnosam hujus
+vitae miseriam gulae delicto atque morti traditi sunt
+dejecti, ubi omnis homo per peccatum nascitur, per
+laborem vivit, per dolorem moritur.</p>
+</div2>
+
+<div2>
+          <head>CAP. XL.-- <hi>Qualiter ventris ingluvies vexat ac propulsat amatores suos.</hi> </head>
+<p> <note>(Cass.)</note> Tribus enim modis, ventris ingluvies suum
+quem possidet hominem vexat: primo ut ante horam
+canonicam et statutam gulae causa cibos potumque
+<pb n="1368C"/>
+degustet; secundo quod tantummodo ventris
+ingluvie et saturitate quarumlibet gaudet escarum;
+tertio quo accuratioribus et pretiosioribus cibis delectatur,
+quod nec corporis sui necessitas, nec suae
+qualitas personae congruit: sunt enim, ut Isidorus
+ait, quatuor genera districtionum in gulae appetitu,
+id est, quid, quando, quantum et quomodo appetatur.
+Quid ad rem ipsam pertinet quae appetitur,
+quando, si ante legitimum tempus quid appetatur.
+Quantum vero ad immoderationem refertur, quomodo
+ad impatientiam festinationis accipitur. Gastrimargia
+enim, id est, ventris ingluvies, quem possidet
+patienter vivere non permittit. Nam illum nocturnis
+horis frequenter de suo facit surgere lecto, et ut
+celeriter ad secessum festinet, certatim cum magno
+<pb n="1368D"/>
+impetu urget. <note>(Hieron.)</note> Digestio ventris et gutturis
+uno occupatur officio. Nimiae enim eo tempore illum
+circumdant luxuriosae cogitationes, quia ubi saturitas
+et ebrietas fuerint, ibi libido dominatur, nunquam
+ego ebrium castum putabo, qui etsi vino consopitus
+dormierit, tamen potuit peccare per vinum.
+Postquam enim a suo misero surrexerit somno discurrit
+huc illuc, anxiando, perquirendo, quomodo,
+qualiter, vel quibus cibis potibusque suum iterum
+possit onerare ventrem, quacunque enim hora a
+somno sarrexerit, sive media nocte, sive galli cantu,
+sive illucescente die, statim dolorem capitis sentit
+nimium, sitim ardentem, et statim ut voracissimus
+lupus avide potum cibumque cum omni anxietate
+<pb n="1369A"/>
+perquirit, et ubi invenerit, mox labia sicca, fauces
+amaras, pulmones inflatos, viscera collidentia, vorando
+ut gluto et gastrimargus refrigerat.</p>
+</div2>
+
+<div2>
+          <head>CAP. XLI.-- <hi>Quibus possit indiciis cognosci gastrimargus, id est, gulae deditus.</hi> </head>
+<p>Quem haec miserabilis lacerat bestia, his potest
+dignosci indiciis. Nam deliciosus semper et avidus
+est, cibos enim lautiores et pretiosos requirit. Quantacunque
+ciborum fercula ante se posita viderit, ut
+de omnibus sumere possit, pertractat, tempus et
+horam edendi sollicite per horologia anxius investigat,
+saepiusque egreditur et ingreditur cellam, ac
+solem velut ad occasum tardius properantem crebrius
+intuetur; si autem disputationem aliquam audierit
+de abstinentia et jejunio aurem avertit, aliunde
+<pb n="1369B"/>
+fabulas sumit, et ut citius potest illo de loco fugit
+et quibuscunque potest ingeniis huc illucque pervolat,
+inquirendo unde sibi diversos cibos poculaque
+conficiat, et ut solus hos percipiat horam exspectat
+secretam.</p>
+</div2>
+
+<div2>
+          <head>CAP. XLII.-- <hi>Increpatio adversus gulae deditos.</hi> </head>
+<p>Adversus vos, o gastrimargi et gulosi, divina per
+Evangelium intonat sententia dicens:  « Attendite
+ne graventur corda vestra in crapula et ebrietate <note>(Luc. XXI, 34)</note>;
+»  et Paulus adversus vos clamitat
+apostolus:  « Esca ventri et venter escis, Deus autem
+et hunc et hanc destruet <note>(I Cor. VI, 13)</note>. »  Nam et
+de vobis idem apostolus dicit:  « Quorum Deus venter
+est et gloria in confusione his qui terrena sapiunt
+<pb n="1369C"/> <note>(Phil. III, 9)</note>.
+»  <hi>[Cass.]</hi> Considerate quia Sodomitae
+non vini crapula, sed saturitate panis submersi
+sunt, audite Domini prophetam Hierusalem
+increpantem:  « Quid enim peccavit soror tua Sodoma,
+nisi quia panem suum in saturitate et abundantia
+comedebat? »  Pensate igitur si Sodomitae de
+sola nimietate panis corruerunt, quid facient illi qui
+sano corpore carnium ac vini perceptione immoderata
+libertate praesumunt, non quantum expetit imbecillitas,
+sed quantum animi libido suggesserit usurpantes. <note>(Isidor.)</note> 
+ Audite pariter, o gulae dediti, o
+ebriosi et vinolenti, quam vehementer arguantur comessatio
+et sumptuosa convivia per prophetam, ita
+ut comminetur Dominus se non dimissurum hanc
+<pb n="1369D"/>
+iniquitatem his qui eam libenter ambiunt; dicit enim
+per Isaiam:  « Ecce gaudium et laetitia, occidere vitulos
+et jugulare arietes, comedere carnes et bibere
+vinum, si dimittitur iniquitas haec vobis, donec moriamini <note>(Isa. XXII, 13)</note>.
+»  Sicut omnes carnales cupiditates
+abstientia resecantur, ita omnes animae
+virtutes edacitatis vitio destruuntur, inde est quod
+et idem Propheta dicit:  « Princeps coquorum destruxit
+muros Hierusalem, »  quia et venter cui servitur
+a coquis virtutes animae destruit. Quapropter
+audiant ebriosi:  « Nolite inebriari vino, in quo est
+luxuria <note>(Eph. V, 18)</note>, »  audiant et illud propheticum;
+ « Fornicatio et ebrietas auferent cor <note>(Ose. IV,
+II)</note>, »  ebrietas, sicut in Lot, sensus ratione captivat.
+Audiant qui multum bibunt et non inebriantur:
+<pb n="1370A"/>
+ « Vae qui potentes estis ad bibendum vinum, et viri
+fortes ad miscendam ebrietatem <note>(Isa. V, 22)</note>; »  audiant
+vino multo dediti et luxuriose viventes per
+Isaiam prophetam:  « Vae qui consurgitis mane ad
+ebrietatem sectandam usque ad vesperum, ut vino
+aestuetis <note>(Ibid., 11)</note>. »  Audiant gulosi, audiant
+ebriosi apostolum Paulum dicentem:  « Non in comessationibus
+et ebrietatibus <note>(Rom. XIII, 13)</note>; »  et
+iterum:  « Esca nos non commendat Deo <note>(I Cor.
+VI, 8)</note>. »  Quapropter admonendi sunt gulae dediti ne
+in eo quod escarum delectationi incumbunt luxuriae
+se mucrone transfigant. Quanta cibi per esum loquacitas,
+quanta mentis levitas insidietur aspiciant,
+ne dum ventri molliter serviunt, vitiorum laqueis
+crudeliter astringantur.</p>
+</div2>
+
+<div2>
+          <head>CAP. XLIII.-- <hi>Remedia contra morbum gastrimargiae id est ventris ingluviem</hi> </head>
+
+<pb n="1370B"/>
+<p>Qui autem hoc vitium plene superare desiderat,
+non solum in sumendis dapibus parcimoniam teneat,
+ut scilicet refectionem semper esuries temperet, verum
+etiam accuratiores simul et suaviores epulas,
+excepta corporis infirmitate et hospitum susceptione,
+contemnat, <note>(Cass.)</note> et non solum mentem et corpus
+suum constringat jejuniis, verum etiam vigiliis, lectione
+quoque et crebra compunctione cordis, ubertate
+quoque lacrymarum et oratione assidua, seu et
+eleemosynarum largitate, nec non et assiduitate cujuslibet
+boni operis, mentemque suam contemplationi
+divinae defigat amore virtutum potius et pulchritudine
+<pb n="1370C"/>
+coelestium delectetur, et ita velut caduca
+despiciet universa praesentia. Nam et contra triplicem
+impugnationem quae in hujus vitii vexatione superius
+descripta est, triplicem observantiam necesse
+est custodire, id est, ut primum legitimum tempus
+et horam absolutionis et refectionis exspectet; secundo
+ut absque summa necessitate corporis, ut supra
+dictum est, deliciosas sibi epulas praeparare non
+jubeat; tertio ut qualibuscunque escis vilioribusque
+contentus sit.</p>
+</div2>
+
+<div2>
+          <head>CAP. XLIV.-- <hi>De natura et origine luxuriae ac fornicationis.</hi> </head>
+<p> <note>(Cass.)</note> Ex quo etiam hic immundissimus spiritus
+luxuriae atque fornicationis oriatur voce dominica
+<pb n="1370D"/>
+declaratur. « De corde, inquit, exeunt cogitationes
+malae, homicidia, adulteria, fornicationes, furta,
+falsa testimonia, »  et caetera <note>(Matth. XV, 19)</note>, hic
+enim fornicationis infestissimus morbus, cum a primo
+tempore pubertatis impugnare incipiat hominum
+genus, non nisi prius caetera vitia superentur, exstinguitur. <note>(Isid.)</note> 
+ Oritur etenim luxuria ex vitio superbiae
+exemplo primi hominis, qui mox ut per superbiam
+tumuit contra Deum, statim carnis sensit libidinem,
+et pudenda operuit. Inter caetera septem
+vitia, quae mater vitiorum superbia generat, fornicatio
+maxima est scelerum, quia per carnis immunditiam
+templum Dei violat et tollens membra Christi
+facit membra meretricis. Diversa sunt autem fornicationis
+genera. Est autem fornicatio carnalis, in
+<pb n="1371A"/>
+qua fit corporis inquinatio, est et spiritalis, in qua
+non corpus polluitur, sed mens inquinatur, de qua
+Christus ait:  « Qui viderit mulierem ad concupiscendum
+eam, jam moechatus est eam in corde suo <note>(Matth. V, 28)</note>.
+»  Omnis enim immunda pollutio,
+fornicatio dicitur, quamvis quisque diversa turpitudinis
+voluptate prostituatur. <note>(Hier.)</note> Ex delectatione
+enim fornicandi varia gignuntur flagitia, quibus
+regnum Dei clauditur, et homo a Deo separatur, unde
+et in veteri lege de nefandis criminibus, quae in occulto
+fiunt, et ei nominare turpissimum est, ne et
+dicentis os et aures audientium polluerentur, generaliter
+Scriptura complexa est dicens:  « Verecundos
+vel reverentes facite filios Israel ab omni immunditia, » 
+de qua et Paulus apostolus loquitur:  « Fornicatio
+<pb n="1371B"/>
+autem et omnis immunditia aut avaritia nec
+nominetur in vobis sicut decet sanctos <note>(Ephes. V, 3)</note>. » 
+Nam et prophetatum in locis plurimis invenimus,
+idololatriam fornicationem appellatam, ut illud:
+ « Fornicabantur, inquit, post idola sua et spiritu
+fornicationis seducti sunt <note>(Ezech. VI, 9)</note>. » </p>
+</div2>
+
+<div2>
+          <head>CAP. XLV.-- <hi>Qualiter luxuria vexat luxuriosos.</hi> </head>
+<p>Plerumque hi, quos haec immundissima vexat
+passio, turpes et luxuriosos proferunt sermones et
+nimio libidinis ardore succensi ad speciosas mulierum
+formas petulantes ingerunt oculos, et anxii huc
+illucque sollicitando currentes, quomodo et ubi qualiterque
+etiam in nefandissimis criminibus, quod
+nimis turpe est dicere, suam immundissimam possint
+<pb n="1371C"/>
+explere libidinem. Nam et ideo saepe comptae
+pretiosis se induunt vestibus, ut amari possint ab
+his quos in sua miseria cupiunt participes habere,
+et qualicunque diabolico stibio et ornatu possunt,
+suas decolorant facies.</p>
+</div2>
+
+<div2>
+          <head>CAP. XLVI.-- <hi>Quibus possit indiciis cognosci luxuriosus.</hi> </head>
+<p> <note>(Cypr.)</note> Quibus est enim vita luxuriosa et impudica
+frequenter verba vana et falsa atque luxuriosa loquuntur,
+vagari oculos semper per formas illices et
+speciosas permittunt, pompatico et illecebroso gressu
+incedunt, lasciviam diligunt, libidinem amant, cupiditatem
+applaudunt, verba multiplicant, gulae concupiscentias
+sectantur, ebrietatem diligunt, lites et
+iras non devitant, avaritiam et philargyriam non refrenant,
+<pb n="1371D"/>
+otiositatem amant, bonis moribus non delectantur,
+inter eos qui de castitate et continentia
+loquuntur tacent, Scripturas divinas, de vita pudica,
+fastidiunt, habitum ordinatum propositumque convenientem
+tam capillorum quam vestium sicut decet
+non habent, omnem immunditiam non devitant,
+sed amant.</p>
+</div2>
+
+<div2>
+          <head>CAP. XLVII.-- <hi>Increpatio adversus luxuriosos et fornicatores.</hi> </head>
+<p>Audiant luxuriosi qui carnalem sectantur luxuriam
+Paulum apostolum terribiliter comminantem:
+ « Neque fornicatores, inquit, neque idolis servientes,
+neque molles, neque masculorum concubitores, neque
+fures, neque avari, neque ebriosi, neque maledici,
+<pb n="1372A"/>
+neque rapaces regnum Dei possidebunt <note>(I Cor.
+VI, 9)</note>. »  Et rursum:  « Fornicatores et adulteros
+judicabit Deus <note>(Hebr. XIII, 4)</note>. »  Et rursum idem apostolus
+ait:  « Fugite fornicationem, fratres: quodcunque
+enim peccatum fecerit homo extra corpus
+est; qui autem fornicatur, in corpus suum peccat <note>(I Cor. VI, 18)</note>.
+»  Audiant et hi qui spiritalem sectantur
+luxuriam, id est, qui in corde libidini consentiunt,
+et ad opus concupitae libidinis non pertranseunt:
+ « Qui viderit, »  inquit Dominus,  « mulierem
+ad concupiscendum eam, jam moechatus est eam in
+corde suo <note>(Matth. XXVIII)</note>. »  Et per beatum Job dicitur:
+ « Pepigi foedus cum oculis meis, ut ne cogitarem
+quidem de virgine. Quam enim partem haberet
+Deus in me desuper, et haereditatem Omnipotens
+<pb n="1372B"/>
+de excelsis <note>(Job XXXI, 1)</note>? »  Nisi enim actori [ <hi>Forte</hi> 
+auctori] nostro cogitatio pravi consensus displiceret,
+nequaquam per Isaiam diceret:  « Auferte malum
+cogitationum vestrarum ab oculis meis <note>(Isa. I,
+16)</note>. »  Et in Evangelio Pharisaeis:  « Quid cogitatis
+mala in cordibus vestris <note>(Matth. IX, 4)</note>. »  <hi>[Isid.]</hi> Ex
+corde enim primum fornicationes sunt auferendae ut
+non prorumpant in opera, hinc est, quod per prophetam
+dicitur:  « Accingite lumbos vestros super
+ubera vestra <note>(Isa. XXII, 11)</note>, »  hoc est, in corde libidines
+resecate, quae ad lumbos pertinent. Nam cor
+super ubera est, non in lumbis. Audiant et hi qui
+sectantur immunditiam, id est, qui non grande putant
+esse facinus, quod sine concubitu maris et feminae
+in diversis diabolicis prostitutionibus suam
+<pb n="1372C"/>
+provocant libidinem. Apostolum, inquit, Paulum audiant
+dicentem:  « Neque immundi regnum Dei possidebunt <note>(I Cor VI, 10)</note>;
+»  et rursum:  « Fornicatio
+et omnis immunditia nec nominetur in vobis <note>(Eph.
+V, 3)</note>. »  <hi>[Hier.]</hi> Non enim diceret,  « omnem immunditiam, » 
+nisi diversis ex modis influxus seminis fieret,
+fieret et sordidissima titillatio carnis. <note>(Cass.)</note> Audiant
+Paulum apostolum dicentem, omnes pariter adulteri,
+luxuriosi, fornicatores, immundi, molles masculorum
+concubitores. « Non enim, inquit, vocavit vos
+Deus in ignominiam sed in sanctimoniam, »  itaque qui
+haec spernit, non hominem spernit, sed Deum qui etiam
+dedit spiritum suum sanctum in nobis. Et illud:  « Haec
+est, inquit, voluntas Dei, sanctificatio vestra, ut
+abstineatis vos a fornicatione, ut sciat unusquisque
+<pb n="1372D"/>
+vestrum vas suum possidere in honore et santificatione,
+non in passione desiderii, sicut et gentes, quae
+ignorant Deum <note>(I Thess. IV, 3)</note>; »  et illud in Epistola
+ad Hebraeos:  « Pacem, inquit, sectamini et
+sanctimoniam, sine qua nemo videbit Deum <note>(Hebr.
+XII, 14)</note>. Hic quoque evidenter sine sanctimonia, quam
+solet integritatem mentis vel puritatem corporis appellare,
+pronuntiavit Deum penitus videri non posse,
+si quidem et hic similiter infert, eumdem sensum
+explanans, Ne quis fornicator, aut profanus, ut Esau.
+Audiant hi qui non carnis corruptione sed cordis delinquunt,
+sententiam sancti Basilii Caesariensis epi
+scopi. Mulierem inquit ignoro, et virgo non sum,
+ubi intelligitur non tam in mulieres esse abstinentiam,
+<pb n="1373A"/>
+quam integritatem cordis, unde et Augustinus
+episcopus: virginitas carnis, corpus intactum, virginitas
+animae fides incorrupta.</p>
+</div2>
+
+<div2>
+          <head>CAP. XLVIII.-- <hi>Remedia contra morbum luxuriae ac fornicationis, omniumque immundorum nefandorumque criminum.</hi> </head>
+<p> <note>(Cass.)</note> Duplex namque oppugnatio est fornicationis
+atque luxuriae, armata vitio consurgens ad praelium,
+et idcirco similiter ei gemina est acie resistendum,
+si quidem ut morbo carnis animaeque concretum
+virus acquirit, ita nisi utrisque pariter dimicantibus
+nequeat [nequit] debellari. Nec enim sufficit ei
+qui ab hoc immundissimo vitio desiderat sanari
+solum corporale jejunium, nisi praecedat contritio
+spiritus et oratio, et continua sanctarum Scripturarum
+<pb n="1373B"/>
+meditatio; sed et spiritalis intelligentia et scientia
+ad expurgationem hujus impurissimae passionis
+plurimum prodest, labor etiam opusque manuum ad
+hujus vitii refrenationem optime adjuvat, et ante
+omnia humilitas vera, sine qua nullius vitii penitus
+poterit unquam triumphus acquiri, summo etenim
+studio ad excoctionem istius morbi parcimonia jejuniorum
+sectanda est: ne escarum abundantia refecta
+caro rectorem suum spiritum dejiciat. Hic enim
+morbus cum corporis afflictione et contritione cordis
+solitudine quoque ac remotione indiget, ut possit
+ad integrum sanitatis statum perniciosa aestuum febri
+deposita pervenire. Valde enim noxium est, in oculorum
+fornicatorum obtutibus, speciosas habere
+formas, et non solum speciosas, verum etiam qualescunque
+<pb n="1373C"/>
+ubi fornicatio aut fornicationis suspicio
+esse potest. <note>(Hier.)</note> David enim sanctus, et secundum
+cor Domini electus, Bersabeae captus est nuditate,
+quapropter adulterio junxit homicidium.
+Salomon enim quod noluit recedere a mulieribus,
+recessit a Domino, et ne aliquis de sanguinis propinquitate
+confidat, in illicitum Thamar sororis
+Ammon frater exarsit incendium. <note>(Cass.)</note> Valde enim
+prodest ad exstinguendum fornicationis ardorem longe
+recedere ab his quorum aspectus nos pertrahere et
+provocare potest ad incitamentum libidinis: illud enim
+primitus expiandum est, unde fons vitae mortisque
+manare cognoscitur, dicente Salomone:  « Omni
+custodia serva cor tuum <note>(Prov. IV, 23)</note>; »  exinde
+enim procedunt cogitationes luxuriosae, dicente Domino:
+<pb n="1373D"/>
+ « De corde enim exeunt cogitationes malae,
+homicidia, adulteria, fornicationes, etc. <note>(Matth. XV,
+19)</note>, »  sed et qui pleniter vult suggestionem hujus
+diabolicae calliditatis exstinguere, primum recordationem
+omnium feminarum de corde suo expellere
+festinet, earumque consortium quibuscunque congruis
+modis potest effugiat. Unde et beatissimus
+antistes Ambrosius inter caetera ait, si intraveris in
+castellum ne appropinques mulieribus et non demoreris
+in sermonibus apud illam, quomodo enim si
+quis deglutiat hamum, sic attrahitur anima tua.
+Nam et optime juvat ad exstinguendam fornicationis
+flammam recordatio perpetuae damnationis ignisque
+aeterni et praeteritorum rememoratio scelerum seu
+<pb n="1374A"/>
+et praemeditatio mortis, diesque tremendus futuri
+judicii, sed et pro absolutione praeteritorum delictorum,
+et pro adipiscenda perpetua mentis et corporis
+puritate multum adjuvat eleemosynarum pia largitio,
+et quod majus est, hunc immundissimum fornicationis
+spiritum, omni mentis intentione non nostris
+viribus confidentes credamus nos expugnare posse,
+hoc enim perficere industria humana non praevalet,
+sed opitulatio et misericordia Domini, nec labore et
+studio proprio victoriam obtinere nos posse credamus,
+nisi fuerimus divino auxilio ac protectione
+suffulti, impossibile est enim hominem suis, ut ita
+dixerim, pennis ad tam praecelsum coelesteque praemium
+subvolare, nisi eum gratia Dei de terrae luto
+et coeno munere castitatis eduxerit. Quapropter, ut
+<pb n="1374B"/>
+cuncta hujus morbi remedia breviter replicem: oportet
+eum, qui ab hac pestifera valetudine vult curari,
+imprimis indesinenter nocturnis et diuturnis precibus
+a Domino se postulet purgari, vigiliisque, lectionibus
+sacris scripturarum, meditationibus, compunctione
+scilicet, contritione cordis et corporis remotione,
+manuum operatione, atque indefesso jejunio pervigilet.
+Huc usque eo quo sancti ecclesiarum Dei doctores
+octo principalia vitia descripserunt, prout
+exiguitas sensus nostri potuit, largiente Domino, ex
+diversorum patrum edictis de origine, vexatione,
+indiciis, increpationibus remediisque eorumdem vitiorum
+pauca excerpsimus testimonia, nunc quoque
+restat ut secundum traditionem sanctorum Patrum
+Aegyptiorum Orientaliumque eadem vitia, eorumque
+<pb n="1374C"/>
+ordinem, ut bonorum omnium auctor dare dignabitur,
+breviter carpendo prosequamur.</p>
+</div2>
+
+<div2>
+          <head>CAP. XLIX.-- <hi>De gastrimargia caeterorumque principalium vitiorum recapitulatio.</hi> </head>
+<p> <note>(Cass.)</note> Gastrimargia graece, latine concupiscentia
+gulae, sive ingluvies ventris dicitur. Est enim primum
+corporale peccatum, per quod primi homines ejecti
+sunt de Paradiso et per quod Esau primogenita sua
+vendidit concupiscendo lenticulam, hoc enim vitium
+tribus modis videtur regnare in homine, id est: dum
+homo non necessitate, sed gulae concupiscentia anticipare
+cupit statutam refectionis horam; secundo dum
+tantummodo ventris ingluvie et saturitate quibus
+qualibusque escis onerare desiderat ventrem; tertio
+<pb n="1374D"/>
+dum pretiosioribus accuratioribusque oblectatur epulis.
+Contra hanc triformem rabiem, triformis adhibenda
+est curatio, id est, ut primum exspectet tempus
+refectionis legitimum. Tempus enim Christiani hominis
+legitimum refectionis, nisi pro corporis infirmitate,
+ante horam diei tertiam auctoritate canonica
+non est statutum sed prohibitum, secundo ut etiam
+ipsis [de ipsis] vilioribus cibis, non pro desiderio,
+sed pro necessitate et sustentatione corporis sumat.
+Ipsa enim aqua cibique vilissimi si pro desiderio gulae,
+et non pro necessitate corporis assumantur, peccatum
+gastrimargiae ex divinis scripturarum testimoniis
+esse cognoscitur. Tertio ut qualibuscunque escis
+vilioribusque contentus sit, sed et per orationem,
+<pb n="1375A"/>
+jejunium, abstinentiam, assiduitatemque quorumlibet
+operum bonorum, hoc miserrimum superatur
+vitium.</p>
+</div2>
+
+<div2>
+          <head>CAP. L.-- <hi>De fornicatiore.</hi> </head>
+<p> <note>(Isid.)</note> Fornicatio est omnis immunda pollutio.
+Prima fornicationis oculorum tela sunt, secunda verborum.
+Sunt autem principalia genera fornicationis
+duo, primum in qua [ <hi>Forte leg.</hi> inquam] fit per commistionem
+carnis sive cum femina, vel etiam alia
+quacunque immunditia ad explendum libidinis ardorem.
+Haec autem carnalis dicitur fornicatio. Secunda
+autem spiritalis dicitur fornicatio quae sola
+concupiscentia et desiderio perpetratur: de qua
+Dominus dicit:  « Qui viderit mulierem ad concupiscendum
+<pb n="1375B"/>
+eam, jam moechatus est eam in corde suo <note>(Matth. V, 28)</note>.
+»  Haec autem est hujus impurissimae
+passionis perfecta curatio, ut subtrahat se modis omnibus
+ab eorum consortio et visu ubi haec latitat
+miserrima passio, et cum oratione assidua, lectione
+creberrima, vigiliisque continuis recordationem ignis
+aeterni ac timorem praesentiae Dei, diemque mortis
+absque ulla intermissione pertimescat, et jejunia,
+esuriemque diligat, et saturitatem ventris refugiat.
+Pulchre sanctus Ambrosius episcopus, ut peritissimus
+medicus cuidam tale dedit consilium: statue in
+pondere panem tuum, et bibe mensura aquam tuam,
+et spiritus fornicationis fugiet a te.</p>
+</div2>
+
+<div2>
+          <head>CAP. LI.-- <hi>De philargyria.</hi> </head>
+<p> <note>(Isid.)</note> Philargyria, quae interpretatur avaritia, sive
+<pb n="1375C"/>
+amor pecuniae, omnium criminum materia est, unde
+et Apostolus ait:  « Radix omnium malorum est
+cupiditas <note>(I Tim. VI, 10)</note>, »  omni peccato pejor est,
+avaritia et amor pecuniarum. Unde per Salomonem
+dicitur:  « Nihil est scelestius quam amare pecuniam <note>(Eccli. X, 9)</note>,
+»  haec enim animam suam venalem facit,
+quoniam in vita sua projecit intima sua. Est enim
+philargyria pestis insaturabilis, ut ait quidam. Semper,
+inquit, avarus eget, quia, quanto magis acquirit
+tanto amplius quaerit. Non solum desiderio augendi
+excruciatur, sed etiam amittendi metu afficitur,
+fit enim haec insatiabilis bestia, in acquirendo,
+habendo, tenendo, et sicut hydropicus quanto plus
+bibit, tanto plus sitit, sic et haec passio ut dictum
+<pb n="1375D"/>
+est, quanto plus habet, tanto plus desiderat. <note>(Cass.)</note> 
+Quamvis omni humano generi sit inimica haec passio,
+maxime autem monachis, omnibusque clericis
+divinis consecratis officiis perniciosissima est, impugnat
+enim eos tripliciter. Primo facit eos velle
+acquirere ea quae ne antea quidem possederant,
+sicut Giezi discipulus sancti Elisaei. Unde cum eo
+aeterna lepra sancti Elisaei maledictione perfunduntur.
+Secundo facit eos resumere pecunias, ut Judam
+proditorem Domini, quas antea, Christum secuti
+abjecerant. Tertio facit eos aliquam reservare partem,
+cum de divitiis saeculi ad paupertatem Christi
+transeunt, ut Ananiam et Sapphiram, pro quo una
+cum eis apostolico ore morte mulctantur. Haec est
+igitur hujus vitii perfecta curatio si illud apostolicum
+<pb n="1376A"/>
+recordetur dictum. « Habentes, inquit, victum et
+vestitum, his contenti simus <note>(I Tim. VI, 8)</note>; »  et
+illud quod in Evangelio diviti dictum est:  « Stulte,
+hac nocte animam tuam expetent a te, quae autem
+parasti, cujus erunt? <note>(Luc. XII, 20.)</note> »  sed et assiduus
+Dei timor et recordatio praeteritorum scelerum
+et fraterna charitas et opera misericordiae, eleemosynarumque
+pia largitio, spesque futurae beatudinis,
+et oratio cum cordis cognatione [ <hi>Forte</hi> contritione],
+assidua, hanc serpentinam et virulentam mortificant
+passionem.</p>
+</div2>
+
+<div2>
+          <head>CAP. LII.-- <hi>De ira.</hi> </head>
+<p> <note>(Cass.)</note> Irae duo sunt genera, unum salutiferum,
+alterum mortiferum. Ira salutaris est, quando homo
+<pb n="1376B"/>
+contra propria irascitur peccata et contra seipsum
+indignatur, dum male agit, et contra lascivientes
+cordis sui motus indignanter infremit, et ea quae
+agere turpe est coram bominibus, vel proloqui, in
+latebras ascendisse sui pectoris indignatur, angelorum
+scilicet ac Dei ipsius praesentiam, cui nulla
+latent secreta, pertimescens. Taliter nos irasci etiam
+ille propheta docet qui dicit:  « Irascimini et nolite
+peccare <note>(Psal. IV, 5)</note>, »  id est, irascimini vestris
+vitiis ac suggestionibus pravis, et nolite peccare,
+id est, pravas et malas cogitationes vestras ac suggestiones
+ad effectum et opus malum perducere,
+ille etenim cum aquam de cisterna Bethlemitica concupisset,
+ea sibi allata, iratus contra cupiditatis
+suae desideria, statim fudit eam in terra, dicens:
+<pb n="1376C"/>
+ « Propitius sit mihi Dominus, non faciam hoc, num
+sanguinem istorum hominum qui profecti sunt et
+animarum periculum bibam <note>(I Reg. XXIV, 7)</note>? »  Alia
+est autem ira mortifera, quae multa generat mala,
+haec enim si cordi insidet, oculum mentis noxiis
+tenebris obcaecat, nec judicium rectae discretionis
+acquirere, nec honestae comtemplationis intuitum,
+nec maturitatem consilii possidere permittit, nec
+vitae participes, nec justitiae tenaces, nec veri luminis
+capaces poterunt existere morbo huic irretiti, fit
+autem haec ira aliquando propria amaritudine; aliquando
+alterius provocatione diabolico instinctu, haec
+autem ira mentem turbat, rectum consilium perdit,
+quae si ratione non regitur, in furorem vertitur, ita
+<pb n="1376D"/>
+ut homo sui animi impotens sit, faciesque non
+conveniat. Cujus morbi haec erit medicina perfecta,
+ut primitus credamus; nullo modo sive injustis, sive
+justis ex causis licere nobis irasci, dicente Apostolo:
+ « Omnis ira et indignatio tollatur a vobis <note>(Ephes. IV,
+31)</note>. »  Nullam reliquit hujus generis iram. Sed et per
+patientiam et mansuetudinem ac longanimitatem, et
+per veram cordis compunctionem, et per rationem
+intellectualem quam Deus inserit mentibus humanis,
+et per timorem illud [illius] Evangelici dicti:  « Omnis
+qui irascitur fratri suo, reus erit judicio <note>(Matth.
+V, 22)</note>, »  et per recordationem orationis Dominicae
+ubi Deo dicitur:  « Dimitte nobis debita nostra, sicut
+et nos dimittimus debitoribus nostris <note>(Matth. VI, 12)</note>, » 
+optime vincitur</p>
+</div2>
+
+<div2>
+          <head>CAP. LIII.-- <hi>De tristitia.</hi> </head>
+
+<pb n="1377A"/>
+<p> <note>(Basil.)</note> Duo sunt enim genera tristitiae, unum
+secundum Deum, alterum secundum saeculum; illa
+quae secundum Deum tristitia est, salutifera est: illa
+quae secundum saeculum mortifera. Secundum Deum
+est tristitia, cum pro mandati negligentia vel pro
+praevaricatione tristamur, secundum quod scriptum
+est:  « Tristitia tenuit me pro peccatoribus derelinquentibus
+legem tuam. »  <note>(Cass.)</note> Fit vero haec tristitia
+modis tribus: primo, pro poenitudine delictorum;
+secundo, pro desiderio perfectionis; tertio, pro
+contemplatione futurae beatitudinis, de qua et beatus
+Paulus apostolus:  « Quae secundum Deum est, inquit,
+tristitia poenitentiam ad salutem stabilem operatur,
+saeculi autem tristitia est, quae mortem operatur
+<pb n="1377B"/> <note>(II Cor. VII, 10)</note>.
+»  Cum aliquis de rebus
+humanis, quae ad saeculum pertinent, contristatur,
+haec miserabilis passio in bono opere nihil perficere
+valet, haec animum turbat, et saepe perniciosissimam
+desperationem animae injicit delinquenti, et bonorum
+futurorum spem abstrahit, fit autem haec saeculi
+tristitia modis sex, aliquando ex praecedente ira
+descendit, aliquando pro amissione lucri, aliquando
+pro detrimento illato advenit, aliquando pro irrogatis
+generatur injuriis, aliquando de irrationabili
+mentis confusione procedit, aliquando mortali desperatione
+pro scelerum magnitudine nascitur. Quae
+omnia tristitiarum genera vincuntur per spiritalem
+laetitiam et meditationem, et per bonorum spem
+futurorum, et priscarum consolationem Scripturarum,
+<pb n="1377C"/>
+seu et per fraternum in spiritali jucunditate
+colloquium, sanctorumque operum exercitium.</p>
+</div2>
+
+<div2>
+          <head>CAP. LIV.-- <hi>De acedia.</hi> </head>
+<p> <note>(Cass.)</note> Acedia Graece, Latine taedium sive anxietas
+cordis, vel etiam otiositas dicitur: affinis haec tristitiae,
+excaecat enim mentem acedia, ab omni comtemplatione
+virtutum et ab universo intuitu spiritalium
+sensuum facit animam dormitare, sicut
+beatus [David] eleganter expressit:  « Dormitavit,
+inquiens, anima mea prae taedio <note>(Psal. CXVIII, 28)</note>, » 
+id est, prae acedia. Proprie satis non corpus dixit,
+sed animam dormitasse, fit enim aliquando in mente,
+aliquando corpore, aliquando mente simul et corpore,
+omnibus enim modis Deo famulantibus multum
+<pb n="1377D"/>
+nocere probatur, dum ab omni actu spiritali redduntur
+otiosi, ac vacui. Hoc autem vitium sancti Ecclesiarum
+Dei doctores inter octo vitia principalia non
+annuntiaverunt, sed sub tristitiae titulo eum posuerunt,
+et in catalogo praedictorum vitiorum, unde
+acediam subtraxerunt, ut eadem vitia octo fierent,
+invidiam posuerunt, sed e contra sancti Patres
+Aegyptii et Palaestini orientaliumque regionum, qui
+institutiones et correctiones monachorum maxime
+descripserunt, in annotatione principalium vitiorum
+invidiam recte sub superbiae titulo ordinaverunt,
+acediam vero unum ex octo principalibus vitiis esse
+affirmaverunt, ob hoc videlicet quod monachis ac
+solitariis magis experta est haec passio, et in eremo
+<pb n="1378A"/>
+conversantibus infestior hostis ac frequens. Sed quia
+in prima eorumdem principalium vitiorum descriptione
+de acedia nil tetigimus, restat quoque ut de
+origine ac vexatione indiciisque et increpationibus
+remediisque illius, sicut et de caeteris principalibus
+vitiis excerpsimus, adjuvante Domino, ex sanctorum
+Patrum opusculis breviter congrua capiamus testimonia.</p>
+</div2>
+
+<div2>
+          <head>CAP. LV.-- <hi>De natura et origine acediae</hi> </head>
+<p>Oritur autem acediae spiritus ex intermissione et
+negligentia boni operis, nec non et ex lectionis orationisque
+tarditate seu et ex hujus saeculi tristitia, ac
+ex aspernatione atque contemptu divinorum et principalium
+praeceptorum.</p>
+</div2>
+
+<div2>
+          <head>CAP. LVI.-- <hi>Qualiter acedia vexat acediosos.</hi> </head>
+
+<pb n="1378B"/>
+<p> <note>(Cass.)</note> Quem haec miserabilis possidet passio ad
+omne opus bonum facit desidem, pigrum et inertem,
+non eum in proprio residere loco permittit,
+lassitudinem corporis cibique esuriem quinta sextaque
+hora tantam suscitat, ut velut longo itinere,
+gravissimoque labore confectus sibimet lassus videatur,
+et tunc huc, illuc perambulat anxius, saepiusque
+ingreditur et egreditur cellam ac solem velut ad
+occasum tardius properantem crebrius intuetur, omnique
+actu spiritali redditur otiosus ac vacuus, nihilque
+aliud procurans, quam ubi quove colore
+occasionem refectionis futurae valeat praeparare,
+mens enim otiosi nihil aliud cogitare novit, quam de
+escis ac ventre:  « In desideriis enim est, ut sacra
+<pb n="1378C"/>
+testatur Scriptura, omnis otiosus <note>(Prov. XXI)</note>. » </p>
+</div2>
+
+<div2>
+          <head>CAP. LVII.-- <hi>Quibus indiciis cognoscitur acediosus.</hi> </head>
+<p> <note>(Cass.)</note> Beatus Paulus apostolus ut verus et peritissimus
+medicus acediae vulnera in Epistola ad Thessalonicenses
+pleniter aperit dicens:  « Rogamus vos,
+fratres, ut abundetis magis, et operam detis, ut
+quieti sitis, et ut vestra negotia agatis et operemini
+manibus vestris, et ut honeste ambuletis et nullius
+aliquid desideretis <note>(I Thess IV, 1, 10)</note>. »  His enim
+indiciis cognoscitur acediosus, primo quia inquietus
+est, secundo quia aliena curat negotia, quod curiositatis
+est malum, tertio quia dedignatur propriis
+operari manibus, quarto quod inhoneste ambulat,
+quinto quod aliena desiderat. Et in alio loco idem
+<pb n="1378D"/>
+apostolus notat acediosos:  « Audivimus, inquit,
+inter vos quosdam ambulare inquiete,  « et subjungit
+statim secundum languorem, qui inquietudinis
+hujus est radix <note>(II Thess. III, 11)</note>: »  nihil, inquit,
+operantes, »  tertium quoque morbum, qui ex isto velut
+quidam ramusculus oritur,  « sed curiose agentes. » 
+Ecce in hac sententia acediosos inquietos esse, et
+otiosos, ac curiosos confirmat, quem enim haec
+miserabilis nequissimaque cruciat passio, ad orationis
+studium facit pigrum, et desidem et somni telo elidit,
+ad lectionis vero exercitium fatigatum, inertem,
+dormitantem reddit et pigrum, et quasi toto corpore
+vermibus graviter scatentem, ad exercitationem
+quoque cujuslibet boni operis tardum facit et
+<pb n="1379A"/>
+pigrum, et ut ab oratione, a lectione, a praedicatione,
+ab honesta et sancta collocutione, necnon et ut ab
+exercitatione boni operis, se celeriter possit subtrahere,
+diversas ac multiplices cogitatione et opere
+inquirit occasiones et causas.</p>
+</div2>
+
+<div2>
+          <head>CAP. LVIII.-- <hi>Increpatio contra spiritum acediae; diversa super hoc testimonia.</hi> </head>
+<p> <note>(Cass.)</note> Ut quid, infelix anima, talibus inimicorum
+machinis impedita, acediae spiritu, velut ariete validissimo
+fatigata, somni telo elisus concidis, aut cellulae
+tuae ostiis abscidis. Non enim declinando acediae
+impugnationem fugies, sed resistendo superabis.
+Quisquis es, o monache, qui spiritu acediae vexaris,
+audi antiquissimam verissimamque a sanctis Patribus
+<pb n="1379B"/>
+prolatam sententiam, operantem monachum daemone
+uno pulsari, otiosum vero innumeris spiritibus
+devastari. Audi sanctam et verissimorum Patrum
+sententiam: Qui accidiam superare desiderat, nec
+somnum diligat, nec cellulam deserat, sed vigiliis et
+orationibus insistat, et cellulae suae claustris operibus
+manuum suarum intentus consistat. Audi et sanctum
+Ambrosium episcopum dicentem: Si spiritus acediae
+ascendit in te, domum tuam non derelinquas,
+et ne derelinquas in tempore luctum utilem, spiritum
+acediae abigunt lacrymae, spiritum autem tristitiae
+conturbat oratio; et ne des teipsum somno multo,
+quia somniculosus et acediosus monachus incedit in
+malis, qui autem vigilat, sicut passer erit; somnus
+multus adducit tentationes, qui autem vigilat effugiet
+<pb n="1379C"/>
+eas. <note>(Cass.)</note> Audiant pariter omnes, in sanctae matris
+Ecclesiae gremio constituti, qui acediae nequissimo
+spiritu pulsantur, audiant intente sanctarum testimonia
+Scripturarum, ait Salomon;  « In desideriis
+est omnis otiosus <note>(Prov. XXXI)</note>, »  in desideriis scilicet
+malis. De hoc inertiae morbo rursus idem Salomon
+ita commemorat:  « Viae nihil operantium stratae sunt
+spinis <note>(Eccli. XXXIII, 29)</note>, »  id est, vitiis. Item:
+ « Multa enim mala docuit otiositas <note>(Prov. XXVIII, 19)</note>, » 
+et iterum:  « Qui sectatur otium replebitur paupertate, » 
+vel visibili scilicet, vel invisibili. De hac autem
+otiosi paupertate alibi quoque ita describitur:
+ « Et [veste] vestietur conscissa et pannosa omnis somniculosus: » 
+id est, non merebitur illo vestimento
+ornari, de quo Apostolus praecepit:  « Induite vos
+<pb n="1379D"/>
+Dominum Jesum Christum <note>(Rom. XIII, 14)</note>; »  et iterum:
+ « Induti lorica justitiae et charitatis <note>(I Thess.
+V, 8)</note>, »  et de quo etiam Dominus ad Hierusalem loquitur
+per Prophetam:  « Exsurge, exsurge, Hierusalem,
+induere vestimentis gloriae tuae <note>(Isa. LII, 1)</note>. » 
+Audiant et Paulum apostolum omnes acediosi et
+otiosi:  « Si quis non vult operari, non manducet <note>(II Thess. III, 10)</note>;
+»  et iterum:  « Qui furabatur,
+jam non furetur, magis autem laboret operando manibus
+suis quod bonum est, ut habeat unde tribuat
+necessitatem patientibus <note>(Ephes. IV, 28)</note>. »  Non solum
+enim verbis damnat Apostolus otiositatem, sed
+et exemplis: nam cum venisset Corinthum, accessit
+ad Aquilam et Priscillam,  « eo quod ejusdem essent
+<pb n="1380A"/>
+artis et manebat cum eis, et operabatur, erat enim
+scenofactoriae artis; »  et alibi loquitur:  « Quae mihi
+necessaria erant, et his qui mecum fuerant, ministraverunt
+manus istae. »  Multa enim et infinita mala
+generat otiositas in mente Christiani, et econtra
+multa vitia amputat operatio manuum. Quapropter
+inertiae et otiositatis malum velut serpentem totis viribus
+fugiant Christiani, et manuum suarum operibus
+bonorumque omnium studiis occupati, in divinis
+laudibus, corde, ore, et opere, cum sancto David
+propheta persistant dicentes:  « Beati omnes qui timent
+Dominum, qui ambulant in viis ejus. Labores
+manuum tuarum, quia manducabis, beatus es, et
+bene tibi erit <note>(Psal. CXXVII, 1)</note>. » </p>
+</div2>
+
+<div2>
+          <head>CAP. LIX.-- <hi>Remedia quibus acediam superare possimus.</hi> </head>
+
+<pb n="1380B"/>
+<p>Vincitur autem hic nequissimus acediae morbus
+per orationis et vigiliarum instantiam, et per studium
+lectionis divinae, et per sacram bonorum hominum
+collocutionem, et admonitionem, necnon et per recordationem
+et confessionem peccatorum, seu et per
+desiderium futurae beatitudinis, ac per stabilitatem
+loci devotionisque suae, et per exercitium cujuslibet
+artis et laboris, sed et per infirmitatem corporis, et
+silentium oris et locutionis, seu et per timorem Domini,
+ita ut credat se praesentem esse Deum scrutantem
+corda et renes. Necnon et per refrenationem
+vanarum cogitationum, propter quod dictum est:
+ « Providebam Dominum in conspectu meo semper,
+quoniam a dextris est mihi ne commovear <hi>(Psal. XV,
+<pb n="1380C"/>
+18)</hi>, »  et per separationem eorum qui jactantiam et
+otiositatem sectantur et contemplationem divinae
+majestatis, ita ut semper se credat assistere ante
+oculos Dei.</p>
+</div2>
+
+<div2>
+          <head>CAP. LX.-- <hi>De cenodoxia, id est, vana gloria.</hi> </head>
+<p> <note>(Cass.)</note> Cenodoxia graece, latine inanis gloria, sive
+vana gloria dicitur, quae varia et multiformis atque
+subtilis est bestia omnibus quos superat nimis nociva,
+quae Christianum non solum ut caetera vitia, in
+parte carnali, sed etiam in spiritali pulsat; ita ut si
+non potest carnalibus vitiis decipi, spiritalibus successibus
+acrius sauciatur, et secundum definitionem
+antiquorum Patrum quindecim modis et eo amplius
+militem Christi vulnerare conatur, id est, in habitu,
+<pb n="1380D"/>
+in forma, in incessu, in voce, in opere, in vigiliis, in
+jejuniis, in oratione, in remotione, in lectione, in
+scientia, in taciturnitate, in obedientia, in humilitate,
+in longanimitate, tantoque hic morbus perniciosior
+ad conflictum quanto obscurior ad cavendum, <note>(Isid.)</note> 
+ fit enim tam in factis quam in dictis, dum sibi
+magis quam Deo placere, et laudem ab hominibus
+comparare studet, dum nihil sibi homo arrogare debeat
+propter peccatum. <note>(Cass.)</note> Quanto enim haec
+rabies dejecta fuerit, tanto acrius resurgit ad luctam,
+omnia vitia superata marcescunt, et devicta per singulos
+dies infirmiora redduntur, hoc vero dejectum
+potentius resurgit ad pugnam, et cum putatur exstinctum
+sua morte vivacius convalescit, nec aetate
+<pb n="1381A"/>
+enim, nec solitudine defervet, quod nec loco novit
+exandi [ <hi>Forte,</hi> excludi], nec aetate marcescere, sed
+de successibus virtutum animatur, et non solum parvos,
+verum etiam magnos et angelicos viros de culmine
+virtutum dejicit. <note>(Joannes.)</note> Grave est jactantiae
+et vanae gloriae vitium et periculosum nimis, et quod
+de ipso etiam perfectionis fastigio dejicit animas. <hi>(Jesus?)</hi> 
+ Est autem species mali hujus duplex quaedam,
+nonnullis enim accidit in ipsis statim initiis
+operum bonorum cum parum aliquid vel abstinentiae
+impenderint, vel pecuniae in pauperes praerogaverint,
+et cum de eo ita sentire debeant, qui quasi quod
+impenderint, adjecerint, ita agunt et ita sentiunt,
+quasi eminentiores sint illis, quibus aliquid largiti
+sunt. Alia vero est jactantiae et vanae gloriae species,
+<pb n="1381B"/>
+cum quis ad summam virtutem perveniens, non totum
+Deo sed suis laboribus ac studiis deputat, et
+dum ab hominibus gloriam quaerit, perdit eam quae
+a Deo est, propter quod omni genere fugiamus jactantiae
+vitium, ne forte incurramus eum lapsum quem
+diabolus incurrit. <note>(Prosp.)</note> Hi enim, quos haec vexat
+passio, laudem humanam de bonis quae agunt recipere
+desiderant, et de operibus quorum sibi conscii
+non sunt turpiter jactant, et se ab hominibus praedicari
+per nefas affectant, sanctosque viros sui comparatione
+depravant, et ideo bona faciunt aliquando
+cum magno labore, ut ab hominibus, quibus placere,
+non Deo, desiderant laudem recipiant. Unde et Veritas
+ait:  « Amen dico vobis, receperunt mercedem
+suam <note>(Matth. VI, 2, 5)</note>. »  Cum enim pro recto opere,
+<pb n="1381C"/>
+ut sanctus papa ait Gregorius, laus transitoria quaeritur,
+aeterna retributione res digna vili pretio venundatur.
+Cujus miserae passionis haec est perfecta et
+salubris medicina, recordatio divinae bonitatis assidua,
+per quam omnia bona humano generi collata
+fuerunt, sunt eruntque; necnon et oratio continua cum
+lacrymis cordisque compunctione, et divinarum Scripturarum
+intentissima lectio, seu et praeteritorum
+recordatio peccatorum, eorumque rememoratio bonorum
+qui vanae gloriae morbo dejecti sunt, sed et
+recordatio Domini sententiae:  « Quomodo, inquit,
+potestis vos credere qui gloriam ab invicem accepistis,
+et gloriam quae a solo Deo est non quaeritis <note>(Joan. V, 44)</note>;
+»  et apostoli Pauli:  « Si hominibus
+<pb n="1381D"/>
+placerem, Christi servus non essem <note>(Gal. I, 10)</note>; » 
+et:  « Nolite fieri inanis gloriae cupidi <note>(Gal. V, 26)</note>; » 
+et sancti David prophetae:  « Quoniam Deus dissipavit
+ossa eorum qui hominibus placent <note>(Psal. LII, 6)</note>, » 
+et super omnia si intentissima divinae bonitatis laus
+in corde, ore atque opere cum timore mortis, vitae
+praesentis semper ante oculos cum lacrymis versetur.</p>
+</div2>
+
+<div2>
+          <head>CAP. LXI.-- <hi>De superbia.</hi> </head>
+<p>Superbia est mater et origo ac regina omnium vitiorum
+per quam angeli ceciderunt de coelo; et sicut
+est origo omnium criminum, ita ruina cunctarum
+virtutum, ipsa est enim in peccato prima, ipsa in conflictu
+postrema, haec enim aut in exordio mentem per
+peccatum prosternit, aut novissime de virtutibus
+<pb n="1382A"/>
+dejicit, et inde omnium peccatorum est maxima, quia
+tam per virtutes quam per vitia humanam mentem
+exterminat, omnis peccans superbus est, eo quod
+faciendo vetita contemptui habeat divina praecepta.
+Recte ergo  « initium omnis peccati superbia <note>(Eccli.
+X, 15)</note>, »  quia nisi praecesserit mandatorum Dei inobedientia,
+transgressionis non sequitur culpa. Cujus
+duo sunt genera, unum quod spiritales summosque
+pulsat, aliud quod etiam incipientes carnalesque complectitur;
+et licet utrumque superbiae genus tam in
+Deum quam in homines noxia inflet elatio, tamen
+illud primum specialiter refertur ad Deum, secundum
+ad homines proprie pertinet, superbia enim, ut
+dictum est, omnes pariter virtutes evacuat, cunctaque
+justitia et sanctitate hominem exspoliat; <note>(Prosp.)</note> 
+<pb n="1382B"/>
+et quid amplius, non solum peccatum est ipsa, sed
+etiam nullum peccatum fieri potest aut potuit, vel
+poterit sine ipsa. <note>(Cass.)</note> Qui morbus licet ultimus
+sit in conflictu vitiorum atque in ordine ponatur postremus,
+origine tamen et tempore primus est, saevissima
+et superioribus cunctis immanior bestia, perfectos
+maxime tentans et propemodum jam positos in
+consummatione virtutum morsu diriore depascens. <note>(Basil.)</note> 
+ Cognoscitur quidem hic nequissimus morbus
+ex eo quod semper ea quae eminentiora sunt quaerit
+et exoptat cunctosque despicit, ut cunctis semetipsum
+superiorem efficiat. <note>(Cass.)</note> Curatur autem si
+credat sententiae ejus qui dixit:  « Deus superbis resistit <note>(Jac. IV, 6)</note> 
+ » , et si se abstrahat et recedat ab
+omnibus occasionibus elationis, et si vero et humili
+<pb n="1382C"/>
+corde omnibus se viliorem et inferiorem mente et
+voce credat ac pronuntiet, et si universa quae fuerint
+ei irrogata, tristia, vel damnosa, patientissime toleret,
+et si semper Domini et sanctorum ejus recolat
+passiones, et si se cogitet cito de hoc saeculo migraturum,
+et sic certissime credat absque Dei adjutorio
+nil boni posse cogitare, loqui vel facere, et si orationi,
+lectioni assidue cum compunctione cordis insistat.</p>
+</div2>
+
+<div2>
+          <head>CAP. LXII.-- <hi>De sex vitiorum concordia et duorum ab iis dissidentium cognatione.</hi> </head>
+<p> <note>(Serap.)</note> Haec igitur octo vitia licet diversos ortus
+ac dissimiles efficientias habeant, sex tamen priora,
+<pb n="1382D"/>
+id est, gastrimargia, fornicatio, philargyria, ira, tristitia,
+acedia, quadam inter se cognatione, et ut ita
+dixerim concatenatione, connexa sunt, ita ut prioris
+exuberantia sequentis efficiatur exordium. Nam de
+abundantia gastrimargiae fornicationem, de fornicatione
+philargyriam, de philargyria iram, de ira
+tristitiam, de tristitia acediam, necesse est pullulare,
+ideoque simili contra haec modo atque eadem ratione
+pugnandum est, et a praecedentibus semper adversus
+sequentes oportet nos inire certamina; facilius enim
+cujuslibet arboris noxia latitudo ac proceritas exarescit,
+si ante radices ejus, quibus innititur vel nudatae
+fuerint, vel succisae, et infestantes humores aquarum
+continuo siccabuntur, cum generator earum fons ac
+profluentes venae solerti industria fuerint obturatae,
+<pb n="1383A"/>
+quamobrem ut acedia vincatur, ante superanda tristitia
+est; ut tristitia propellatur, ira prius est extrudenda;
+ut exstinguatur ira, philargyria calcanda est;
+ut evellatur philargyria, fornicatio compescenda est;
+ut fornicatio subruatur, gastrimargiae est vitium castigandum.
+Residua vero duo, id est cenodoxia et
+superbia, sibi quidem similiter illa, qua de superioribus
+vitiis diximus ratione junguntur, ita ut incrementum
+prioris ortus efficiatur alterius. Cenodoxiae
+enim exuberantia superbiae fomitem parit, sed ab
+illis sex prioribus vitiis penitus dissident, nec simili
+cum eis societate foederantur, siquiden non solum
+nullam ex illis occasionem suae generationis accipiunt,
+sed etiam contrario modo atque ordine suscitantur.
+Nam illis evulsis haec eventius [ <hi>Forte,</hi> ferventius,
+<pb n="1383B"/> <hi>vel</hi> 
+ evidentius] fructificant, et illorum morte vivacius
+pullulant atque succrescunt. Unde etiam diverso modo
+ab his duobus vitiis impugnamur, in unumquodque
+illorum sex vitiorum tunc incidimus, cum a
+praecedentibus eorum fuerimus elisi, in haec vero duo
+victores et vel maxime post triumphos periclitamur
+incurrere. Omnia igitur vitia quemadmodum incremento
+praecedentium generantur, ita illorum diminutione
+purgantur, et hac ratione, ut superbia possit
+explodi, cenodoxia est praefocanda, et ita semper
+prioribus superatis, sequentia conquiescent, et exstinctione
+praecedentium residuae passiones atque labore
+marcescent, et licet haec quae praediximus octo
+vitia illa quam commemoravimus ratione sibi invicem
+connexa atque permista sint, specialius tamen in
+<pb n="1383C"/>
+quatuor conjugationes et copulas dividuntur. Gastrimargiae
+namque fornicatio peculiari consideratione
+foederatur, philargyriae ira, tristitiae acedia, cenodoxiae
+superbia familiariter conjugatur.</p>
+</div2>
+
+<div2>
+          <head>CAP. LXIII.-- <hi>De origine et qualitate uniuscujusque vitii.</hi> </head>
+<p> <note>(Serap.)</note> Et ut singillatim nunc de uniuscujusque
+vitii generibus disputemus, gastrimargiae genera sunt
+tria: primum quod ad refectionem perurget hominem,
+ante horam statutam ac legitimam festinare,
+secundum quod expletione ventris et quarumlibet
+escarum voracitate laetatur, tertium, quod accuratiores
+ac delicatissimos desiderat cibos. Quae tria
+non levi dispendio Christianum feriunt, nisi ab omnibus
+<pb n="1383D"/>
+istis pari studio atque observantia semetipsum
+expedire contenderit. Nam quemadmodum absolutio
+jejunii ante horam canonicam legitimamque nullatenus
+praesumenda est, ita et ventris ingluvies et
+escarum sumptuosa atque exquisita praeparatio similiter
+amputanda, ex his enim tribus causis diversae
+ac pessimae valetudines animae procreantur: nam
+de prima, congregationis odium gignitur, atque exinde
+horror et intolerantia ejusdem concrescit habitaculi,
+quam sine dubio mox discessio, ac fuga velocissima
+subsequetur. De secunda igniti luxuriae ac
+libidinis aculei suscitantur. Tertia etiam inextricabiles
+philargyriae laqueos nectit cervicibus captivorum,
+nec aliquando hominem sinit perfecta Christi
+<pb n="1384A"/>
+nuditate fundari. Cujus nobis passionis inesse vestigia,
+isto quoque deprehensus [ <hi>Forte,</hi> deprehendimus]
+indicio. Cum forte ad refectionem detenti ab aliquo
+fratrum, contenti non sumus eo sapore cibos sumere,
+quo ab exhibente conditi sunt, sed quiddam superfundi
+eis vel adjici importuna atque effrenata poscimus
+libertate: quod fieri penitus non oportet tribus
+de causis, primo quia mens Christiani semper
+debet in omni tolerantiae ac parcitatis exercitatione
+versari, et secundum Apostolum discere in quibus est
+sufficiens esse. Nullatenus enim poterit vel occulta vel
+majora corporis desideria refrenare, quisquis degustatione
+modicae insuavitatis offensus, ne ad momentum
+quidem delicias gutturis sui valuerit castigare;
+secundo quod nonnunquam evenit ut ad horam desit
+<pb n="1384B"/>
+illa species quae postulatur a nobis, et verecundiam
+necessitati vel frugalitati suscipientis incutimus,
+publicantes scilicet paupertatem ejus, quam soli Deo
+cognitam esse maluerat. Tertio quod interdum solet
+sapor ille, quem nos adipiscimur aliis displicere, et
+invenimur injuriam multis, dum nostrae gulae ac desiderio
+satisfacere cupimus, irrogare, propter quod
+omnimodis haec in nobis est castiganda libertas. Fornicationis
+genera sunt tria. Primum quod per commixtionem
+sexus utriusque perficitur, secundum
+absque femineo tactu, pro quo patriarchae Judae filius
+a Domino percussus legitur, quod in Scripturis
+sanctis immunditia nuncupatur, super quo Apostolus:
+ « Dico autem innuptis et viduis, bonum est illis
+si sic permanserint sicut et ego, quod si non continent,
+<pb n="1384C"/>
+nubant, melius est enim nubere quam uri <note>(I
+Cor. VII, 9)</note>. »  Tertium quod animo ac mente concipitur,
+de quo Dominus in Evangelio ait:  « Qui viderit
+mulierem ad concupiscendum eam, jam moechatus
+est eam in corde suo <note>(Matth. V, 28)</note>. »  Quae
+tria genera beatus Apostolus pari modo exstinguenda
+pronuntians:  « Mortificate, inquit, membra vestra,
+quae sunt super terram, fornicationem, immunditiam,
+libidinem, etc. <note>(Colos. III, 5)</note>. »  Et iterum de duobus
+ad Ephesios:  « Fornicatio et immunditia nec
+nominentur in vobis <note>(Ephes. V, 3)</note>. »  Et iterum:
+ « Illud autem scitote quod omnis fornicator, aut immundus,
+aut avarus, quod est idolorum servitus, non
+habet haereditatem in regno Christi et Dei <note>(Ephes.
+V, 5)</note>. »  Quae tria ut a nobis pari observatione caveantur
+<pb n="1384D"/>
+similis nos eorum a regno Christi atque una
+deterret exclusio. Philargyriae genera sunt tria, primum
+quod abrenuntiantes divitiis ac facultatibus
+suis spoliari non sinit, secundum quod ea quae a
+nobis dispersa sunt, vel indigentibus distributa, resumere
+nos majore cupiditate persuadet, tertium
+quod ea quae nec antea quidem possedimus desiderari
+adquiarive [acquirive] compellit. Irae genera
+sunt tria, unum quod exardescit intrinsecus, quod
+Graece <foreign xml:lang="greek">θυμὸς</foreign> dicitur, aliud quod in verbum et opus
+effectumque prorumpit quod <foreign xml:lang="greek">ὀργὴ</foreign> nuncupatur, de
+quibus et Apostolus:  « Nunc autem deponite, inquit,
+et vos omnem iram, indignationem <note>(Colos. III, 8)</note>. » 
+Tertium quod non ut illa effervens ad horam digeritur,
+<pb n="1385A"/>
+sed per dies et tempora reservatur, quae ILHNIC
+dicitur. Quae omnia aequali sunt a nobis horrore
+damnanda. Tristitiae genera sunt duo: unum quod
+vel iracundia desinente vel de illato damno ac desiderio
+praepedito cassatoque generatur; aliud quod de
+irrationabili mentis anxietate, seu desperatione
+descendit. Acediae genera sunt duo: unum quod
+ad somnum praecipitat aestuantes, aliud quod cellam
+deserere ac fugere cohortatur. Coenodoxia licet
+multiformis ac multiplex sit, et in diversas
+species dividatur, genera tamen ejus sunt duo:
+primum quo pro carnalibus rebus ac manifestis extollimur.
+Secundum quo pro spiritualibus et occultis
+desiderio vanae laudis inflamur.</p>
+</div2>
+
+<div2>
+          <head>CAP. LXIV.-- <hi>De varia oppugnatione omnium vitiorum.</hi> </head>
+
+<pb n="1385B"/>
+<p> <note>(Cass.)</note> Haec octo vitia cum omne hominum genus
+pulsent, non tamen uno modo impetunt cunctos: in
+alio namque spiritus fornicationis locum obtinet
+principalem, in alio superequitat furor, in alio coenodoxia
+vindicat tyrannidem, in alio arcem superbia
+tenet, et cum constet omnes ab omnibus impugnari,
+diverso tamen modo et ordine singuli laboramus.</p>
+</div2>
+
+<div2>
+          <head>CAP. LXV.-- <hi>De instituendo adversus vitia certamine secundum ipsorum infestationem.</hi> </head>
+<p> <note>(Serap.)</note> Quamobrem ita nobis adversus haec arripienda
+sunt praelia, ut unusquisque vitium quo maxime
+infestatur explorans, adversus illud arripiat
+principale certamen, omnem curam mentis ac sollicitudinem
+erga illius impugnationem observationemque
+<pb n="1385C"/>
+defigens, adversus illud quotidiana jejuniorum
+dirigens spicula, contra illud cunctis momentis
+cordis suspiria crebraque gemituum tela contorquens,
+adversus illud vigiliarum labores ac meditationes
+sui cordis impendens, indesinentes quoque orationum
+fletus ad Deum fundens et impugnationis suae
+exstinctionem, ab illo specialiter ac jugiter poscens:
+impossibile namque est de qualibet passione triumphum
+quempiam promereri, priusquam intellexerit
+industria vel labore proprio victoriam certaminis
+semet obtinere non posse; cum tamen, ut valeat
+emundari, necesse sit eum die noctuque se in omni
+cura et sollicitudine permanere, cumque se ab ea
+senserit absolutum, rursus latebras sui cordis simili
+<pb n="1385D"/>
+intentione perlustret, et excipiat sibi quam inter reliquas
+perspexerit diriorem, atque adversus eam specialius
+omnia spiritus arma commoveat; et ita semper
+validioribus superatis celerem de residuis habebit
+facilemque victoriam, quia et mens triumphorum
+processu reddetur fortior et infirmior pugna succedens
+promptiorem ei proventum faciet praeliorum;
+et fieri solet ab his qui coram regibus mundi hujus
+omnigenis congredi bestiis praemiorum contemplatione
+consuerunt, quod spectaculi genus vulgo pancarpum
+nuncupatur, hi, inquam, feras quascunque
+fortiores robore vel feritatis rabie conspexerunt diriores,
+adversus eas primae congressionis certamen
+arripiunt, quibus exstinctis reliquas quae minus terribiles
+minusque vehementes sunt exitu faciliore
+<pb n="1386A"/>
+prosternunt: ita et vitiis semper robustioribus superatis
+atque infirmioribus succedentibus, parabitur
+nobis absque ullo discrimine perfecta victoria. Nec
+tamen putandum quod principaliter quis contra
+unum dimicans vitium, et velut incautius aliorum
+tela prospiciens, inopinato ictu facilius valeat sauciari,
+quod nequaquam fiet; impossibile namque est eum
+qui pro cordis sui emundatione sollicitus erga impugnationem
+vitii cujuslibet intentionem suae mentis
+armaverit, adversus caetera quoque vitia generalem
+quemdam horrorem, et custodiam similem non habere.
+Quo enim modo vel de illa qua absolvi desiderat
+passione merebitur obtinere victoriam, qui se indignum
+purgationis praemio aliorum facit contagio vitiorum?
+Sed cum principalis nostri cordis intentio velut
+<pb n="1386B"/>
+specialem sibi pugnam adversus unam exceperit
+passionem, pro ipsa orabit attentius peculiari sollicitudine
+ac studio supplicans, ut eam diligentius observare,
+et per haec celerem mereatur obtinere victoriam:
+hunc namque nos ordinem praeliorum exercere
+debere, nec tamen de nostra virtute confidere
+etiam legislator his docet verbis: Non timebis eos,
+quia Dominus Deus tuus in medio tui est. Deus magnus
+et terribilis, ipse consumet nationes has in conspectu
+tuo paulatim, atque per partes. Non poteris
+delere eas pariter; ne forte multiplicentur contra te
+bestiae terrae, dabitque eos Dominus Deus tuus in
+conspectu tuo, et interficiet illos, donec penitus deleantur.</p>
+</div2>
+
+<div2>
+          <head>CAP. LXVI.-- <hi>De duobus vitiorum generibus et efficientia eorum quadripartita.</hi> </head>
+
+<pb n="1386C"/>
+<p> <note>(Cass.)</note> Horum igitur vitiorum genera sunt duo;
+aut enim naturalia sunt, ut gastrimargia; aut extra
+naturam, ut philargyria; efficientia vero quadripartita
+est: quaedam enim sine actione carnali consummari
+non possunt, ut est gastrimargia et fornicatio;
+quaedam vero etiam sine ulla corporis actione complentur,
+ut est superbia et coenodoxia. Nonnulla
+commotionis suae causa extrinsecus capiunt, ut est
+philargyria et ira; alia vero intestinis motibus excitantur,
+ut est acedia atque tristitia.</p>
+</div2>
+
+<div2>
+          <head>CAP. LXVII.-- <hi>Recapitulatio de gastrimargiae et fornicationis passione et curatione earum.</hi> </head>
+<p>Gastrimargia et fornicatio cum naturaliter nobis
+<pb n="1386D"/>
+insint, nam nonnunquam etiam sine ullo animi incitamento
+solius instigatione ac pruritu carnis oriuntur,
+materia tamen ut consummentur egent extrinsecus,
+et ita in effectum corporali actione perveniunt.
+Haec duo specialiter vitia quae ministerio carnis explentur
+extra illam spiritalem animae curam egent
+peculiarius etiam continentia corporali, quae jejuniis,
+vigiliis et operis contritione perficitur, his quae
+[hisque] fuerit remotio localis adjuncta, quia sicut
+amborum vitio, id est, animae et corporis generantur,
+ita superari nisi utriusque labore non poterunt.</p>
+</div2>
+
+<div2>
+          <head>CAP. LXVIII.-- <hi>Quae carnalia vel quae spiritalia dicantur esse vitia.</hi> </head>
+<p> <note>(Cass.)</note> Quamvis beatus Paulus apostolus omnia
+<pb n="1387A"/>
+vitia generaliter pronuntiaverit esse carnalia, siquidem
+inimicitias et iras, atque haereses, inter caetera
+carnis opera numeraverit, nos tamen ad illorum
+curationes atque naturas diligentius colligendas duplici
+ea divisione distinguimus. Nam ex his quaedam
+dicimus esse carnalia, quaedam vero spiritalia, et
+illa quidem carnalia quae specialiter ad motum
+sensumque pertinent carnis, quibus illa ita delectatur
+ac pascitur, ut etiam quietas incitet mentes,
+invitasque eas nonnunquam pertrahat ad suae voluntatis
+assensum, de quibus beatus apostolus:  « In
+quibus, ait, et nos omnes aliquando conversati sumus
+in desideriis carnis nostrae, facientes voluptates carnis
+et cogitationum, et eramus natura filii irae sicut
+et caeteri <note>(Ephes. II, 3)</note>. »  Spiritalia vero dicimus
+<pb n="1387B"/>
+quae instinctu animae solius orta non solum nihil voluptatis
+conferunt carni, sed etiam gravissimis eam
+languoribus afficientia miserrimae jucunditatis pastu
+animam tantum nutriunt aegrotantem, et idcirco haec
+quidem simplici cordis indigent medicina. Quae autem
+carnalia sunt non nisi duplici, quemadmodum
+diximus, ad sanitatem curatione perveniunt, unde
+puritati studentibus plurimum confert ut harum
+carnalium passionum ipsas materias sibi primitus
+subtrahant, quibus potest vel occasio vel recordatio
+earumdem passionum aegrotanti adhuc animae generari.
+Necesse est enim ut morbo duplici duplex adhibeatur
+correctio, nam corporis, ne concupiscentia
+in effectum tentet prorumpere, necessario effigies et
+materia illiciens subtrahenda est, et animae nihilominus
+<pb n="1387C"/>
+ne eam vel cogitationem concipiat attentior
+meditatio scripturarum et sollicitudo pervigil ac
+remotio solitudinis utiliter apponenda. In caeteris
+autem vitiis humana consortio nihil obsunt, quinimo
+etiam plurimum conferunt his qui carere iis in veritate
+desiderant, quia frequentia hominum magis
+arguuntur, et dum lacessita crebrius manifestantur,
+celeri medicina perveniunt ad salutem.</p>
+</div2>
+
+<div2>
+          <head>CAP. LXIX.-- <hi>Testimonia diversa super significationem octo vitiorum.</hi> </head>
+<p>De his octo vitiis et in Evangelio ita significatur:
+ « Cum autem immundos spiritus exierit ab homine,
+ambulat per loca arida, quaerens requiem et non invenit,
+tunc dicit: Revertar in domum meam unde
+<pb n="1387D"/>
+exivi; et veniens invenit eam vacantem, scopis mundatam
+et ornatam. Tunc vadit et assumit alios spiritus
+septem nequiores se, et intrantes habitant ibi, et
+fiunt novissima hominis illius pejora prioribus <note>(Matth. XII, 43)</note>.
+»  Ecce ut ibi septem gentes legimus,
+excepta Aegyptiorum de qua egressi fuerant
+filii Israel, ita et hic septem reverti spiritus dicuntur
+immundi, excepto eo qui ab homine prius narratur
+egressus. De hoc septenario fonte vitiorum Salomon
+quoque in Proverbiis ita describit:  « Si te
+rogaverit inimicus tuus voce magna, nec consenseris
+ei, septem enim nequitiae sunt in anima ejus; »  id
+est, si superatus gastrimargiae spiritus coeperit tibi
+sua humiliatione blandiri, rogans quodammodo ut
+<pb n="1388A"/>
+aliquid relaxans a coepto fervore, impertias ei quod
+continentiae modum et mensuram justae districtionis
+excedat, ne resolvaris ejus subjectione, vel suggestione,
+ne arridente impugnationis securitate qua videris
+paulisper a carnalibus incentivis factus quietior,
+ad pristinam remissionem vel praeteritas gulae concupiscentias
+revertaris; per hoc enim dicit spiritus
+ille quem viceras,  « Revertar in domum meam, unde
+exivi »  et procedentes ex eo confestim septem spiritus
+vitiorum erunt ibi acriores quam illa passio
+quae in primordiis fuerat superata, qui te mox ad
+deteriora pertrahent genera peccatorum.</p>
+</div2>
+
+<div2>
+          <head>CAP. LXX.-- <hi>Quod, devicta passione gulae, impendendus sit labor ad virtutes caeteras obtinendas</hi> </head>
+<p>
+            <pb n="1388B"/>Quapropter et continentiae incubantibus nobis
+festinandum est ut, gulae passione superata, protinus
+animam nostram vacuam esse a necessariis virtutibus
+non sinamus, sed eis universos recussus cordis
+nostri studiosius occupemus, ne reversos concupiscentiae
+spiritus inanes nos ab ipsis vacantesque reperiat,
+et non sibi jam soli aditum parare contentus,
+introducat secum in animam nostram septenarium
+hunc fomitem vitiorum et faciat novissima nostra
+pejora prioribus. Turpior enim erit post haec et immundior
+anima ac supplicio graviore plectetur, quae
+se renuntiasse huic saeculo gloriatur dominantibus
+sibi octo vitiis, quam fuerat quondam in saeculo
+constituta, cum nec disciplinam monachi fuisset professa
+nec nomen. Nam et nequiores hi septem spiritus
+<pb n="1388C"/>
+illo priore qui egressus fuerat idcirco dicuntur
+quia desiderium id gulae, id est gastrimargia per se non
+esset noxia, nisi intromitteret graviores alias passiones,
+id est, fornicationis, philargyriae, irae, tristitiae,
+sive superbiae, quae per semet noxia animae ac peremptoria
+esse non dubium est, et idcirco perfectionis
+puritatem nunquam poterit obtinere quisquis
+eam de hac sola continentia, id est, jejunio corporali
+speraverit acquirendam, nisi noverit ob id se
+hanc exercere debere, ut humiliata carne jejuniis,
+facilius possit adversus alia vitia inire certamen,
+non insolescente carne saturitatis ingluvie.</p>
+</div2>
+
+<div2>
+          <head>CAP. LXXI.-- <hi>Quod non idem praeliorum ordo sit qui ponitur in catalogo vitiorum.</hi> </head>
+<p>
+            <pb n="1388D"/>Sciendum tamen non eumdem esse in omnibus
+nobis ordinem praeliorum, quia, sicut diximus, non
+uno modo impugnamur omnes, et oportet unumquemque
+nostrum secundum qualitatem belli quo
+principaliter infestatur, concertationum luctamina
+arripere, ita ut alium necesse sit adversus vitium,
+quod tertium ponitur, primum exercere conflictum,
+alium contra quartum, sive quintum, et ita, prout
+ipsa vitia in nobis obtinent principatum, utque impugnationis
+exigit modus nos quoque oportet ordinem
+instituere praeliorum, secundum quem proventus
+quoque victoriae, triumphique succedens, faciat nos
+ad puritatem cordis et perfectionis plenitudinem
+pervenire.</p>
+</div2>
+
+<div2>
+          <head>CAP. LXXII.-- <hi>Quomodo secundum octo vitia octo gentium numerus impleatur.</hi> </head>
+
+<pb n="1389A"/>
+<p>Octo sunt principalia vitia quae humanum impugnant
+genus, quae figuraliter sub gentium vocabulo
+nominata sunt. Egressis enim ex Aegypto filiis Israel
+daturum se Dominus repromittit eis septem gentium
+terras; ita enim dicitur:  « Cum introduxerit te Dominus
+Deus tuus in terram quam possessurus ingredieris,
+et deleverit gentes multas coram te, Cethaeum,
+et Gergezaeum, Amorrhaeum, et Chananaeum,
+Pherezaeum, et Hevaeum, et Jebusaeum septem gentes
+multo majoris numeri quam tu es, et robustiores te,
+tradideritque eas Dominus tibi, percuties eas usque
+ad internecionem <note>(Deut. VII, 1)</note>; »  idcirco hic septem
+dinumerantur gentes, eo quod egressis jam
+<pb n="1389B"/>
+de Aegypto et liberatis ab una gente validissima, id
+est Aegyptiorum, contra has residuas septem gentes
+quae supra commemoratae sunt, simili ratione habere
+conflictum. Prima scilicet, quae jam devicta, est minime
+computata, cujus etiam terra in possessionem
+Israel non datur, sed ut deserat eam perpetuo et
+egrediatur ab ea Domini praeceptione sancitur; una
+quidem gens Aegypti deseri, septem vero jubentur
+exstingui: gens enim Aegypti, quae jubetur deseri, vitium
+est gastrimargiae cui quotidiano commercio nequaquam
+ex toto carere possumus; debemus enim ex
+necessitate non ex desiderio alimenta percipere, sicut
+ait apostolus Paulus:  « Et curam carnis ne feceritis
+in desideriis <note>(Rom. XIII, 14)</note>. »  Cum enim carnis
+<pb n="1389C"/>
+desideria respuimus, gentem Aegyptiam deserimus.
+Reliquas vero septem, quae septem sunt vitia, id est,
+fornicatio, philargyria, ira, tristitia, acedia, coenodoxia,
+et superbia poenitus jubentur exstingui. Quia
+igitur ex sanctorum Patrum opusculis pauca, donante
+Deo, de octo vitiis principalibus excerpsimus testimonia,
+nunc de pugna virtutum vel qualiter cogitatione,
+locutione et opere perpetrantur peccata carpiamus.</p>
+</div2>
+
+<div2>
+          <head>CAP. LXXIII.-- <hi>Quod contra unumquodque vitium singulae virtutes sunt opponendae.</hi> </head>
+<p> <note>(Isid.)</note> Igitur contra singula vitia virtutes singulae
+opponendae sunt, et adversus impetus vitiorum contrariis
+virtutibus est pugnandum; contra ingluviem
+enim ventris parcitas et abstinentia est opponenda;
+contra luxuriam cordis, cordis est adhibenda munditia;
+<pb n="1389D"/>
+contra luxuriam carnis, cordis et corporis est
+castitas exhibenda; contra avaritiam largitas; contra
+philargyriam, id est, amorem pecuniae, nuditas et
+exspoliatio divitiarum; contra invidiam charitas et
+fraterna congratulatio; contra odium dilectio; contra
+irae incendia mansuetudo; contra tristitiam saeculi
+spiritale gaudium; contra acediam dissolutamque
+vagationem, stabilitas firma; contra vanam gloriam,
+Dei timor; contra superbiam diaboli, opponitur humilitas
+Christi: ita et contra caetera vitia unaquaeque
+propria boni operis virtus opponatur, principalium
+enim septem vitiorum regina et mater superbia est,
+eademque septem principalia multa de se parturiunt
+vitia, quia ita sibi et quadam cognatione junguntur,
+<pb n="1390A"/>
+ut ex altero alterum oriatur, sicut David, qui dum
+non evitavit adulterium perpetravit et homicidium,
+et qui non restringit nimiam ventris ingluviem cadit
+infeliciter in luxuriam.</p>
+</div2>
+
+<div2>
+          <head>CAP. LXXIV.-- <hi>Quibus modis committitur peccatum.</hi> </head>
+<p>Quatuor modis committitur peccatum in corde,
+quatuor perpetratur et opere. Admittitur in corde
+suggestione daemonum, delectatione carnis, consensione
+mentis, defensione elationis. Committitur
+opere, nunc latenter, nunc palam, nunc consuetudine,
+nunc desperatione, istis ergo gradibus et corde
+delinquitur et opere malitiae perpetratur. Tribus modis
+peccatum geritur, hoc est, ignorantia, infirmitate,
+<pb n="1390B"/>
+industria, periculo autem poenarum diverso.
+Ignorantiae namque modo peccavit in paradiso Eva,
+sicut Apostolus dicit:  « Vir non est seductus, mulier
+autem seducta in praevaricatione fuit <note>(I Tim. II, 14)</note>. » 
+Ergo Eva peccavit ignorantia. Adam vero industria,
+quia non est seductus, sed sciens prudensque peccavit.
+Qui vero seducitur, quid consentiat evidenter
+ignorat. De infirmitate autem Petrus deliquit, quando
+ad metum interrogantis ancillae Christum negavit,
+et post peccatum amarissime flevit. Gravius enim
+infirmitate est quam ignorantia quemquam delinquere,
+graviusque industria quam infirmitate peccare;
+industria namque peccat qui studium ac deliberationis
+[Forte <hi>cor.</hi> studio ac deliberatione] mentis
+malum agit, infirmitate autem qui casu vel praecipitatione
+<pb n="1390C"/>
+delinquit. Nequius autem et industria peccant,
+qui non solum non bene vivunt, sed adhuc bene viventes,
+si possunt, a veritate divertunt. Sunt enim
+qui ignoranter peccant, et sunt qui scienter, et sunt
+etiam et qui pro ignorantiae excusatione scire nolunt,
+ut minus culpabiles habeantur, qui tamen seipsos
+non minuunt, sed magis decipiunt. Nescire
+simpliciter ad ignorantiam pertinet. Noluisse vero
+scire ad contumacem superbiam. Voluntatem quippe
+proprii domini velle nescire quidem aliud quam velle
+dominum superbiendo contemnere: nemo ignorans
+Dei ignorantia se excuset, quia Deus non solum
+eos judicat qui a cognitione sua revertuntur, sed
+etiam illos qui nescierunt, testante eodem Domino
+per prophetam:  « Disperdam, inquit, homines a
+<pb n="1390D"/>
+facie terrae, et eos qui avertuntur post tergum Domini
+et qui non quaesierunt Dominum nec investigaverunt
+eum <note>(Soph. I, 3)</note>. »  Et Psalmus:  « Effunde,
+inquit, iram tuam in gentes quae te non noverunt <note>(Psal. LXXVIII, 6)</note>.
+»  Sunt enim qui levia et minima
+committunt peccata in cogitatione, locutione, atque
+opere; sunt et qui gravia perpetrant in cogitatione,
+locutione, et opere, scelera. Levia namque in cogitatione
+admittunt peccata, qui lubricas et ventosas cogitationes
+delectantur, unde et Dominus per Isaiam
+prophetam ait:  « Auferte malum cogitationum
+vestrarum ab oculis meis <note>(Isa. I, 16)</note>. »  Graviter
+enim in cogitatione delinquunt qui pravas et pestiferas
+cogitationes in tantum delectramur in eas ad
+<pb n="1391A"/>
+effectum perversi operis perducere cupiant, de quibus
+sacra testatur Scriptura:  « Perversae cogitationes
+separant a Deo <note>(Sap. I, 3)</note>. »  Leviter enim delinquit
+sermone qui otiosum verbum loquitur unde,
+Domino dicente,  « reddenda est ratio: »  graviter
+enim peccat in verbo qui falsitatis crimen incurrit,
+quia os quod mentitur occidit animam. Leviter
+enim peccat opere qui otiositatem sectatus fuerit,
+graviter qui furtum et rapinam fecerit, leviter qui
+pauperem exasperaverit, graviter qui eum exspoliaverit,
+leviter qui mortuum non sepelierit, graviter
+qui hominem occiderit, et multa his similia in locutione
+et opere invenies peccata.</p>
+</div2>
+
+<div2>
+          <head>CAP. LXXV.-- <hi>De his qui cogitatione delinquunt.</hi> </head>
+<p>
+            <pb n="1391B"/> <note>(Isid.)</note> Quamvis ab opere malo quisque vacet, pro
+solius tamen cogitationis pravae malitia non erit innocens,
+unde et Dominus per Isaiam:  « Auferte malum
+cogitationum vestrarum ab oculis meis <note>(Isa. I,
+16)</note>, »  non solum enim factis, sed et cogitationibus
+delinquimus, si eis illicite occurrentibus delectemur.
+Nam cogitationes illicitas occurrere daemonum est,
+cogitationibus oblectari perversis nostrum est. Sciendum
+autem quia triplex est modus cogitationum
+nequam: unus earum quae deliberatione et proposito
+peccandi mentem contaminant; alius earum quae
+delectatione quidem peccati mentem perturbant, nec
+tamen hanc ad peccandi consensum pertrahunt;
+tertius earum, quae naturali motu mentem percurrentes
+non tam hanc ad patranda vitia illiciunt,
+<pb n="1391C"/>
+quam a nobis, quae cogitare debuit, impediunt; veluti
+est cum phantasmata rerum, quae aliquando supervacue
+gesta vel dicta novimus, ad memoriam
+reducimus, quarum crebra retractatio, quasi importuna
+muscarum improbitas, oculos cordis circumvolare
+ac spiritalem ejus aciem inquietare magis quam
+excaecare consuevit. A cunctis autem his cogitationum
+nequam generibus castigari monuit Salomon,
+cum dicit:  « Omni custodia serva cor tuum, quoniam
+ex ipso vita procedit <note>(Prov. IV, 23)</note>, »  cujus monita
+sequentes agamus solliciti, ut si quid consensu perpetrandi
+facinoris in animo deliquimus, cita hoc
+confessione et dignis poenitentiae fructibus abstergamus;
+si delectatione peccandi nos tentari senserimus,
+noxiam delectationem crebris precibus ac lacrymis,
+<pb n="1391D"/>
+crebra amaritudinis perpetuae recordatione
+pellamus; et si nos solos ad hanc propulsandam
+sufficere non viderimus, fratrum quaeramus auxilia,
+ut quod nostris viribus nequimus, illorum consilio
+et intercessione sumamus. Multum enim valet deprecatio
+assidua, et sicut idem praemisit:  « Oratio fidei
+salvabit infirmum, et allevabit eum Dominus; et si
+in peccatis sit, dimittentur ei <note>(Jac. V, 15)</note>. »  Quia si
+supervacuis cogitationibus ad integrum carere non
+valemus, has in quantum possumus immissione bonarum
+cogitationum et maxime frequenti Scripturarum
+meditatione fugemus, juxta exemplum Psalmistae,
+qui dicit:  « Quomodo dilexi legem tuam, Domine,
+tota die meditatio mea est <note>(Psal. CXVIII, 97)</note>. » 
+<pb n="1392A"/>
+Magna itaque observantia circa cordis est custodiam
+adhibenda, quia aut bonae, aut malae rei ibi consistit
+origo. Nam sicut scriptum est:  « Ex corde exeunt
+cogitationes malae <note>(Matth. XV, 29)</note>, »  ideoque si prius
+pravae cogitationi resistimus, in lapsum operis non
+incurrimus.</p>
+<p> <hi>Quam periculosum sit cogitationibus malis delectari.</hi> </p>
+<p>Fuit quidam vir sanctus, Eologius nomine, qui in
+offerendis sacramentis tantum gratiae acceperat a
+Domino ut uniuscujusque accedentium merita culpasque
+cognosceret. Denique quosdam volentes accedere
+ad communionem retinebat, dicens: Quomodo
+ausi estis accedere ad sacramenta divina cum mens
+vestra et propositum sit in malo? Denique aiebat: Tu
+<pb n="1392B"/>
+habuisti cogitationes fornicandi. Tu vero dixisti in
+corde tuo: Nihil interest sive justus ad sacramenta
+sive peccator accedat; et alius dubitationem habuit
+in corde dicens: Quid enim me sanctificare communio
+potest? Hos ergo singulos removebat a communione
+sacramenti, et dicebat eis: Secedite paululum
+et agite poenitentiam, ut purificati per satisfactionem
+et lacrymas digni habeamini communione Christi.</p>
+</div2>
+
+<div2>
+          <head>CAP. LXXVI.-- <hi>Quod omnia cogitationum secreta divinis aspectibus sunt aperta.</hi> </head>
+<p>Apertum namque divinitatis indicium est cogitationum
+nosse secreta, Salomone affirmante, quidem
+supplicans ait:  « Tu enim solus nosti corda omnium
+filiorum hominum <note>(Prov. XV, 11)</note>; »  et apostolus
+Paulus:  « Vivus est enim sermo Dei et efficax et
+<pb n="1392C"/>
+penetrabilior omni gladio ancipiti et pertingens
+usque ad divisionem animae ac spiritus, compagum
+quoque et medullarum et discretor cogitationum et
+intentionum cordis, et non est ulla creatura invisibilis
+in conspectu ejus. Omnia autem nuda et aperta
+sunt oculis ejus <note>(Heb. IV, 12)</note>. »  Unde etiam Jeremias
+ait:  « Tu autem, Domine Sabaoth, qui judicas juste
+et probas renes et corda <note>(Jer. XI, 20)</note>. »  Neque haec
+transeunter aut negligenter commemoranda, sed
+solerter invigilandum est, fratres mei, ut non verba
+tantum et opera nostra, sed ipsa quoque cordium
+secreta divinis aspectibus digna reddamus. Non in
+templo nostri pectoris odiorum, non invidiae rubigo
+resideat, non inde turpis vel contumeliosi sermonis
+<pb n="1392D"/>
+radix oriatur, non ibi meditatio facti nocentis innascatur,
+memores Dominicae comminationis qua dicitur:
+ « Ego enim opera et cogitationes eorum venio
+ut congregem, et expulsis vitiorum ruderibus talem
+cordis nostri parem mansionem, »  cujus ipse dignetur
+inesse mansor qui ejus inevitabilis inspector et
+judex est.</p>
+</div2>
+
+<div2>
+          <head>CAP. LXXVII.-- <hi>De his qui sermone offendunt.</hi> </head>
+<p>Divina enim Scriptura dicit:  « Mors et vita in manibus
+linguae. »  Ideoque valde cavendum est ne ea
+loquamur unde mors animae nostrae acquiratur; fit
+enim multis modis peccatum in locutione, id est, in
+otiosis verbis, in vaniloquiis, in multiloquiis, in turpiloquiis,
+in scurrilitatibus risumque moventibus, et,
+<pb n="1393A"/>
+quod deterius est et gravius, in mendaciis, in falsitatibus,
+in derisionibus, in opprobriis, in detractionibus,
+in susurrationibus, in maledictionibus, in perjuriis,
+et in hoc quod ait propheta:  « Vae qui dicunt
+malum bonum, et bonum malum <note>(Isai. V, 20)</note>, » 
+et caetera his similia: sollicite enim cavendum est
+non solum a perversis et criminosis sermonibus pro
+quibus aeterna poena exsolvitur, sed etiam ab otiosis
+et caeteris superfluis verbis refrenanda est lingua:
+sicut enim falsitatis crimen a proficientibus pertimescitur,
+ita otiosa verba a perfectis viris vitantur.
+Nam sicut, ut ait quidam, pro otioso verbo ratio ponitur,
+pro sermone injusto poena exsolvitur. Aut enim
+malum male, aut bonum male proferendo peccamus:
+malum male loquimur quando quodlibet flagitium
+<pb n="1393B"/>
+persuadere conamur; bonum male loquimur, quando
+quodcunque rectum arroganter praedicamus: nam
+et corde male loquimur, quando interius cogitationes
+noxias meditamur et cogitamus; lingua male loquimur,
+quando pro eo quod male agimus flagellamur,
+et murmuramus; factis male loquimur, quando
+male vivendo exemplis nostris alios ad prave agendum
+informamus: omnibus enim modis cavendae
+sunt supra scriptae locutiones et similia, quia si contra
+Domini sanctorumque ejus praeceptum est, otiosa
+et scurrilia verba et his similia loqui unde dicente
+Domino reddenda est ratio, quanto magis perjuri
+falsitates, maledictiones et caetera talia, pro quibus
+aeterna plectenda damnatio, verbi gratia:  « De omni
+verbo otioso, »  ait mundi Salvator,  « quod locuti
+<pb n="1393C"/>
+fuerint homines reddent rationem in die judicii <note>(Matth. XII, 36)</note>:
+»  otiosum quippe verbum est quod
+nec dicentis nec audientis habet utilitatem. De mendaciis
+audi, inquit, gravius:  « Os quod mentitur occidit
+animam <note>(Sap. I, 11)</note>. »  De detractionibus:
+ « Qui detrahit, inquit, eradicabitur. »  De maledictionibus:
+ « Neque maledici regnum Dei possidebunt <note>(I Cor. VI, 10)</note>.
+»  Et caetera talia de similibus verbis.</p>
+</div2>
+
+<div2>
+          <head>CAP. LXXVIII.-- <hi>De mendacio</hi> </head>
+<p>Omne enim mendacium aut fit meditatione, aut
+praecipitatione, nonnunquam pejus est mendacium
+meditari quam loqui. Nam interdum quisque incautus
+solet ex praecipitatione loqui mendacium.
+Meditari autem non potest nisi per studium grave.
+<pb n="1393D"/>
+Pejus ergo ille ex studio mentiri perhibetur, quam
+is qui ex praecipitatione sola mentitur. Summopere
+cavendum est omne mendacium, quamvis aliquando
+sit aliquod mendacii genus culpae levioris, si quisquam
+pro salute hominum mentiatur, sed quia scriptum
+est:  « Os quod mentitur occidit animam <note>(Sap. I, 11)</note>;
+»  et:  « Perdes eos qui loquuntur mendacium <note>(Psal. V, 7)</note>.
+»  Hoc quoque mendacii genus
+perfecti viri summopere fugiunt, ut nec vita cujuslibet
+pro eorum fallacia defendatur, nec suae animae
+noceant dum praestare nituntur alienae carni, quamquam
+hoc ipsum peccati genus facillime credimus
+relaxari. Nam si quaelibet culpa sequenti mercede
+purgatur, quanto magis haec facile abstergitur, quam
+<pb n="1394A"/>
+merces comitatur. Cavendum namque est omnibus
+modis mendacium, sive pro malo, sive etiam pro
+bono proferri videatur, quia omne mendacium non
+est ex Deo, sed, sicut Salvator ait,  « a malo est. » </p>
+</div2>
+
+<div2>
+          <head>CAP. LXXIX.-- <hi>De diversis mendaciorum generibus.</hi> </head>
+<p>Octo enim genera sunt mendacii, ut sanctus Augustinus
+episcopus in libro de Mendacio dicit. Est,
+inquit, primum capitale mendacium longeque fugiendum,
+quod fit in doctrina religionis, ad quod
+mendacium nulla conditione quisquam debet adduci;
+secundum ut aliquem laedat injuste, quod tale est
+et ut nulli prosit et obsit alicui; tertium quod ita
+prodest alteri ut obsit alteri, quamvis non ad immunditiam
+obsit corporalem; quartum sola mentiendi
+<pb n="1394B"/>
+fallendique libidine, quod merum mendacium
+est; quintum quod fit placendi cupiditate; sequitur
+sextum genus, quod et nulli obest et prodest alicui,
+velut si quispiam pecuniam alicujus injuste tollendam
+sciens, ubi sit nescire se mentiatur; septimum
+quod et nulli obest et prodest alicui, velut si nolens
+hominem ad mortem quaesitum prodere mentiatur,
+non solum justum atque innocentem, sed et reum
+qui ex Christiana disciplina sit, ut neque de cujusquam
+correctione desperetur neque cuiquam poenitendi
+aditus intercludatur. De quibus duobus generibus,
+quae solent habere magnam controversiam,
+satis tractavimus, et quid nobis placeret ostendimus,
+ut suscipiendis incommoditatibus, quae honeste ac
+fortiter tolerantur, haec quoque genera devitentur a
+<pb n="1394C"/>
+fortibus et fidelibus et veracibus viris ac feminis.
+Non ergo mentiendum quaerenti ubi sit qui se fidei
+cujuspiam commiserit, sed fortius respondendum:
+Nec perdam, nec mentiar. Fecit hoc episcopus quondam
+Tagastensis ecclesiae, Firmus nomine, firmior
+voluntate: nam cum ab eo quaereretur homo jussu
+imperatoris per apparitores ab eo missos quem ad
+se confugientem diligentia quanta poterat occultabat,
+respondit quaerentibus nec mentiri se posse, nec
+hominem perdere; passusque tam multa tormenta
+corporis (nondum enim erant imperatores Christiani)
+permansit in sententia. Deinde ad imperatorem
+ductus usque adeo mirabilis apparuit, ut ipse
+hominem [ <hi>Forte</hi> homini] quem servabat indulgentia
+[ <hi>Forte</hi> indulgentiam] sine ulla difficultate impetraret.
+<pb n="1394D"/>
+Quid hoc fieri potest fortius atque constantius?
+Octavum est genus mendacii, quod et nulli obest
+et adhuc prodest ut ab immunditia corporali aliquem
+tueatur. In his autem octo generibus tanto quisque
+minus peccat cum mentitur, quanto emergit ad octavum,
+tanto amplius quanto mergit ad primum. Quisquis
+autem esse aliquod genus mendacii quod peccatum
+non sit putaverit, decipiet seipsum turpiter, cum
+honestum se deceptorem arbitratur aliorum; grave
+[gravius] est enim mendacium, et aliud quodlibet
+peccatum, quod animo nocentis quam quod animo
+subvenientis efficitur; tamen nullum mendacium sine
+peccato; scriptum est enim: <hi>Os quod mentitur occidit
+animam, et omne mendacium non est ex Deo, sed a malo
+<pb n="1395A"/>
+est <note>(Sap. I, 11)</note>
+            </hi>, et ideo pro omnibus mendaciis secundum
+qualitatem modumque mendacii satisfactio et
+poenitentia digna agenda est, ne a veritatis judice
+Deo, qui nec fallit nec fallitur, severiter judicemur.</p>
+</div2>
+
+<div2>
+          <head>CAP. LXXX.-- <hi>De diversis gravioribus mortalibusque peccatis ac sceleribus quae perpetrantur locutione.</hi> </head>
+<p>Egregius praedicator Paulus generaliter cunctos ab
+omnibus malis et pestiferis refrenare cupiens sermonibus
+ait: <hi>Omnis sermo malus de ore vestro non procedat,
+sed si quis bonus ad aedificationem fidei, ut det gratiam
+audientibus <note>(Ephes. IV, 29)</note>
+            </hi>; et super haec adjicit: <hi>Nolite contristare Spiritum sanctum Dei, in quo signati
+estis in die redemptionis, quo utique gravius malum
+nullum esse poterit 
+ <note>(Ibid. v. 30)</note>
+            </hi>. Patet igitur quia
+<pb n="1395B"/>
+omnis sermo prolatus qui non proficit ad aedificationem
+fidei audientium contristat Spiritum sanctum
+Dei. Et si sermo prolatus non aedificat, is ab Apostolo
+Christi est prohibitus, ne Spiritum sanctum contristet,
+quanto magis ille sermo qui destruit et
+polluit os dicentis et aures audientis, sicuti est falsitas,
+detractio, maledictio, et similia!</p>
+<p> <hi>De falsitate.</hi> </p>
+<p> <hi>Falsus testis,</hi> ait Salomon, <hi>non erit impunitus.
+Qui falsum testimonium profert contra proximum
+suum, exstinguetur lucerna ejus in die ultimo <note>(Prov.
+XIX, 9; XX, 20)</note>
+            </hi>.</p>
+<p> <hi>De detractione.</hi> </p>
+<p> <hi>Qui detrahit fratri,</hi> dicit Scriptura, <hi>detrahit legi</hi> 
+<pb n="1395C"/> <note>(Jac. IV, 11)</note>;
+et Psalmista: <hi>Detrahentem,</hi> inquit, <hi>occulte adversus proximum suum hunc persequebar <note>(Ps. CX, 5)</note>
+            </hi>;
+et alibi dictum est de eo qui libenter
+audit detrahentem: <hi>Noli,</hi> inquit Scriptura, <hi>audire
+detrahentem, ne forte eradiceris.</hi> </p>
+<p> <hi>De maledictione.</hi> </p>
+<p>Apostolus Paulus dicit: <hi>Neque maledici regnum
+Dei possidebunt <note>(I Cor. VI, 10)</note>
+            </hi>. Omnis sermo malus
+qui ob hoc profertur ut infamet aliquem, aut male
+commendet, maledicus est, etiamsi videatur non
+esse injuriosus; confirmat illa sententia: <hi>Maledixerunt,</hi> 
+inquit, <hi>et dixerunt ei: Tu discipulus illius es <note>(Joan. IX, 28)</note>
+            </hi>.</p>
+<p> <hi>De murmuratione.</hi> </p>
+<p>
+            <pb n="1395D"/>Dicit enim apostolus Paulus: <hi>Neque murmuraveritis
+sicut quidam eorum murmuraverunt in deserto
+et perierunt ab exterminalore <note>(I Cor. X, 10)</note>
+            </hi>. His
+enim divinarum Scripturarum testimoniis claret
+quia pro his et similibus vitiis quae fiunt locutione,
+perpetua imminet poena, nisi in hac vita per satisfactionem
+et poenitentiam fuerint deleta.</p>
+</div2>
+
+<div2>
+          <head>CAP. LXXXI.-- <hi>De his qui opere et actu modis diversis peccant.</hi> </head>
+<p>Plura sunt enim peccata levia quae perpetrantur opere,
+pro quibus in praesenti vita necesse est agere poenitentiam,
+ne post hujus vitae terminum ante oculos
+nostros adducantur causa accusationis. Nihil enim,
+ut ait Scriptura, <hi>impunitum derelinquit Dominus.</hi> 
+<pb n="1396A"/>
+Ideoque non solum gravia sed et levia sunt cavenda
+peccata: sancti enim viri sic levia quasi gravissima
+lugent peccata, multa enim levia unum grande
+efficiunt, sicut solent parvis et minimis guttis immensa
+flumina crescere. Numerositas enim in unum
+coacta exundantem efficit copiam. Sunt et plura
+gravia et mortalia peccata et crimina quae perpetrantur
+actu et opere, pro quibus regnum coelorum
+clauditur his qui ea commiserunt, et in hac vita per
+poenitentiam et lacrymas et eleemosynas et caetera
+bona opera non redemerunt: sunt autem haec, <hi>sacrilegium,
+homicidium, adulterium, furtum, rapina,
+atque ebrietas,</hi> et caetera similia, quae Paulus apostolus
+enumerat. Quicunque enim aliquid de istis peccatis
+in se dominare cognoverit, nisi digne se emendaverit,
+<pb n="1396B"/>
+et, si habuerit spatium, longo tempore poenitentiam
+egerit, et largas eleemosynas erogaverit aeterna illum
+flamma sine ullo remedio trucidabit. Sunt autem
+minima et levia peccata, quoties in cibo aliquis aut
+potu plus accipiat quam necesse est, quoties plus
+loquitur quam oportet, plus tacet quam expedit,
+quoties pauperem importune petentem exasperat,
+quoties cum sit corpore sanus, aliis jejunantibus,
+prandere voluerit, et somno deditus tardius ad ecclesiam
+surgit; quoties, excepto desiderio filiorum,
+uxorem suam cognoverit; quoties tardius in carcere
+requisierit, infirmos tardius visitaverit; si discordes
+ad concordiam revocare neglexerit, si plus aut
+proximum aut uxorem aut servum exasperaverit
+quam oportet, si amplius fuerit blanditus quam
+<pb n="1396C"/>
+oportet, si cuicunque majore possessione aut ex
+voluntate aut ex necessitate adulari voluerit, si pauperibus
+esurientibus nimium deliciosa vel sumptuosa
+cibi convivia paraverit, si aut in ecclesia aut extra ecclesiam
+fabulis otiosis locutus fuerit. Haec enim et his
+similia ad minuta peccata pertinere non dubium est,
+quae enumerari vix possunt. Quibus peccatis quamvis
+occidi animam non credamus, tamen ita eam velut
+quibusdam pustulis et quasi horrenda scabie replentes
+deformem faciunt. Quidquid enim de istis peccatis
+per orationes et jejunia et eleemosynas, et praecipue
+per indulgentiam eorum qui in nobis peccant,
+in hac vita redemptum non fuerit, igni purgandum
+est, de quo Apostolus dicit: <hi>Quia in igne revelabitur,
+et cujus opus arserit, detrimentum patietur (I
+<pb n="1396D"/>
+Cor. III, 13)</hi>.</p>
+</div2>
+
+<div2>
+          <head>CAP. LXXXII.-- <hi>Item de diversis ac multiformis modis peccantium.</hi> </head>
+<p> <note>(Isid.)</note> Sunt enim peccantes quidam qui scienter
+peccant; sunt et qui ignoranter et alii occulte, et alii
+necessitate, alii consuetudine et alii amore peccati;
+et alii non amore peccati, sed timore hominis delinquunt.</p>
+<p> <hi>De his qui scienter et ignoranter offendunt.</hi> </p>
+<p>Gravius namque ira Dei est quae praevocatur
+quam ea quae meretur. Nam meremur, quando
+ignorando peccavimus; provocamus, quando scimus
+bonum facere nec volumus.</p>
+<p>
+            <pb n="1397A"/> <hi>De manifestis occultisque peccatis.</hi> </p>
+<p>Major est culpa manifeste quam occulte peccare,
+dupliciter enim reus est, quia per se delinquit,
+quod et agit et docet. De talibus Isaias dicit: <hi>Et
+peccatum suum quasi Sodoma praedicaverunt nec
+absconderunt <note>(Isa. III, 9)</note>
+            </hi>. Peccatum enim perpetrare
+crimen est, peccatum enim praedicare clamor est. De
+quo dicit apostolus Paulus: <hi>Et clamor auferatur a vobis
+cum omni malitia.</hi> </p>
+<p> <hi>De his qui peccandi necessitate delinquunt.</hi> </p>
+<p>Plerique non voluntate, sed sola necessitate peccandi
+pertimescentes temporalem inopiam, et dum
+praesentis saeculi necessitatem refugiunt, a futuris
+bonis privantur.</p>
+<p>
+            <pb n="1397B"/> <hi>De his qui voluntate non necessitate peccant.</hi> </p>
+<p>Nonnulli peccatum voluntate non necessitate
+committunt, nullaque coacti inopia existunt iniqui,
+sed tantum grati cupiunt esse mali.</p>
+<p> <hi>De his qui consuetudine peccant.</hi> </p>
+<p>Nequissimum est peccare, pejus est peccatis
+consuetudinem facere; ad illud facile ab hoc cum
+labore resurgitur, dum mala consuetudine repugnatur.</p>
+<p> <hi>De his qui amore peccati delinquunt.</hi> </p>
+<p>Quidam et diligunt peccatum et faciunt, quidam
+diligunt tantum et non faciunt, nonnulli peccatum
+non faciunt et tamen justitiam odiunt; gravius autem
+peccat qui non solum peccatum diligit, sed et
+<pb n="1397C"/>
+facit, quam qui non facit et diligit; graviusque
+interdum, qui diligit et non facit, quam qui facit
+et odit; gravissimum est non solum facere, sed et
+diligere peccatum. Sunt qui peracto flagitio mox
+<pb n="1398A"/>
+confunduntur; sunt qui non solum non dolent
+gessisse malum, sed etiam de ipso malo opere gloriantur.</p>
+<p> <hi>De his qui timore hominum delinquunt.</hi> </p>
+<p>Sunt quidam miseri qui magis timentes hominem
+terrenum similem sui, quam Deum creatorem suum,
+perpetrant scelera, non cogitantes illud: <hi>Obedire
+oportet Deo magis quam hominibus <note>(Act. V, 29)</note>
+            </hi>;
+melius enim erat illis vitam temporalem perdere quam
+peccatum committere.</p>
+<p> <hi>Quod aliquando ex peccatis quaedam generantur
+peccata.</hi> </p>
+<p>Saepe peccatum alterius peccati causa est, quod
+cum committitur, aliud ex ipso quasi sua soboles
+<pb n="1398B"/>
+oritur, sicut fieri solet nasci libidinem ex nimia
+ventris ingluvie. Poena vero peccati peccatum admittitur,
+quando pro merito cujusque peccati Deo deserente,
+in aliud peccatum itur deterius, de quo amplius
+qui admiserit sordidetur. Ergo praecedens peccatum
+causa est sequentis peccati, sequens vero peccatum
+poena est praecedentis delicti. Praecedentia itaque
+peccata sequentium sunt criminum causa, ut illa quae
+sequuntur sint praecedentium poena. Praecedentium
+peccatorum poena ipsa vocatur induratio veniens de
+divina justitia; hinc est quod ait propheta: <hi>Indurasti
+cor nostrum, ne timeremus <note>(Isai. LXIII, 17)</note>
+            </hi>; neque
+enim dum quicunque justi sunt a Deo impelluntur
+ut mali fiant, sed dum mali jam sunt indurantur
+ut deteriores existant. Huc usque qualiter cogitatione,
+<pb n="1398C"/>
+locutione et opere peccata perpetrantur ex multis
+sanctorum Patrum edictis pauca, donante Domino,
+excerpsimus quae forsitan simplicioribus prodesse
+poterunt.
+</p>
+</div2>
+      </div1>
+</body>
+  </text>
+</TEI>

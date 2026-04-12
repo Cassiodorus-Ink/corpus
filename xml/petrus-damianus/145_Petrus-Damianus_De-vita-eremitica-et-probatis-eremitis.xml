@@ -1,0 +1,967 @@
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+        schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+     <fileDesc>
+         <titleStmt>
+              <title>De vita eremitica et probatis eremitis</title>
+              <author ref="http://viaf.org/viaf/50018008">Petrus Damianus<date>1007-1072</date>
+        </author>
+         </titleStmt>
+         <editionStmt>
+              <edition>early modern edition, no apparatus</edition>
+              <editor>Jacques-Paul Migne</editor>
+         </editionStmt>
+         <publicationStmt>
+                 <publisher>J. P. Migne</publisher>
+                 <pubPlace>Parisiis</pubPlace>
+                 <date>1853</date>
+              </publicationStmt>
+          <seriesStmt>
+           <title>Patrologia Latina, vol. 145</title>
+           <idno>PetDam.DeViErE</idno>
+          </seriesStmt>
+          <notesStmt>
+  			<note/>
+ 		  </notesStmt>
+  		<sourceDesc>
+    		<p>Patrologia Latina</p>
+  		</sourceDesc>
+ 	</fileDesc>
+      <encodingDesc>
+         <projectDesc>
+        <p>this file was encoded in TEI xml for the University of Zurich's <emph>Corpus Corporum</emph> project (www.mlat.uzh.ch) by Ph. Roelli in 2019</p>
+      </projectDesc>
+          <editorialDecl>
+             <normalization>
+          <p>Classical Latin orthography</p>
+        </normalization>
+          </editorialDecl>
+      </encodingDesc>
+ 	  <profileDesc>
+		<creation>
+ 		<date/>
+  		</creation>
+  	  <langUsage>
+  		<language ident="lat">latin</language>
+  	  </langUsage>
+  	  <textClass>
+  		<keywords>
+ 		 <list>
+ 		  <item/>
+		  <item/>
+	  	 </list>
+  		</keywords>
+  		<keywords scheme="genre">
+  		 <list>
+   			<item/>
+  		</list>
+  		</keywords>
+  		<keywords scheme="period">
+ 		 <list>
+   			<item/>
+  		 </list>
+  		</keywords>
+ 	   </textClass>
+ 	</profileDesc>
+ </teiHeader>
+<text>
+ <body>	
+
+<div1>
+        <head>ARGUMENTUM.</head>
+<p>Teuzonem monachum, mox sanctitate insignem, qui ab abbate dissentiens, e monasterio
+discesserat, et ipsum sanctum doctorem, qui una cum eodem abbate ut eos invicem reconciliaret, ad se
+venerat, post multas contumelias, tandem e cella expulit, mansuetudinem et modestiam traducere conatur;
+dum ei tantae superbiae causas et fontes exponit: nimirum, quod sub nullius disciplina, sed tanquam
+sibi ipsi praeceptor, monasticae vitae institutum sectatus; quodque, cum eremitam profiteretur, in
+media tamen urbe et saecularium multitudine vitam traduceret. Igitur, ne singulare vivendi genus sequatur,
+admonet: quod quam perniciosum sit, monachorum quorumdam tristi exitu probat. Discretionis
+quoque freno cohibendas esse monachorum actiones ostendit. Ac demum, ne de seipso tam praeclare
+sentiens, alios contemnat, virtutes ei quorumdam ante oculos ponit, qui tamen modestissimi erant, nec
+ut ille, se efferebant. Tandem ut ei humilitatis exemplum praebeat, veniam ab illo petit, si quid asperius
+fortasse a se dictum videatur.</p>
+<p>
+          <pb n="0749D"/>Domno TEUZONI eremitae PETRUS peccator monachus
+resumendae charitatis aculeum.</p>
+<p>Minus se proximum amare convincitur, qui perlatae
+laesionis injuriam sic in auctorem expostulare
+dissimulat, ut omnino se sub silentii censura constringat.
+<pb n="0750D"/>
+Nam dum sibimet quasi ex virtute patientiae
+consulit, lapso fratri salutiferae correptionis
+manum porrigere parvipendit; dumque patientiae
+immoderatae deservit, imminutae charitatis sententiam
+non evadit. Non enim dicit Dominus: Si peccaverit
+<pb n="0751A"/>
+in te quis, patere et tace; sed, si peccaverit in te,
+inquit, frater tuus, vade et corripe eum, ut videlicet
+correptus ad cor redeat, et corrigens quod erravit, ad
+ejus, unde pessundatus fuerat, rursus charitatis celsitudinem
+convalescat. Sunt siquidem duo, lapsus et
+laesus. Charitas ergo, quae inter utrumque dijudicat,
+sic debet justitiae lances appendere, sic inconcusso
+examine aequitatis inter eos jura servare, quatenus
+non modo enixius studeat, ne laesus, quod absit, per
+impatientiam corruat, quam ut per satisfactionis
+dignae commercium, et is quoque qui lapsus est,
+surgat.</p>
+</div1>
+
+<div1>
+        <head>DE VITA EREMETICA ET PROBATIS EREMITIS.</head>
+
+
+<div2>
+          <head>CAPUT PRIMUM. <hi>Albizo et B. Petrus Damianus cum quanta sunt difficultate intra limen admissi.</hi> </head>
+<p>
+            <pb n="0751B"/>Per longiora te ignotarum regionum loca, per
+praecipitia montium, per saxosa Alpium praerupta
+quaesivimus, tandem ad januam pertingentes post
+multa precum quidem nostrarum, tuarum autem volumina
+altercationum, cum jam lapsus pene deficeret
+spiritus, vix demum tanquam importuni capitis homines
+admissi sumus (dominus enim mihi tunc
+Albizo adhaerebat); intenti autem et non mediocriter
+avidi aedificationis documenta suscipere, protinus in
+ipso mutuae collocutionis exordio coacti sumus jurgiosis
+quibusdam contentionibus deservire; et qui
+gestiebamus de spirituali certamine subtilia quaedam
+et occulta discutere, vix tandem suffecimus
+perplexas quaestiones atque inutiles arroganter objectas,
+ineptae videlicet litis materiam propulsare:
+<pb n="0751C"/>
+quippe conveneramus Eliam, vel Paulum videre in
+eremo humiliter latitantem, citra spem reperimus
+quodammodo Xenocratem in gymnasio grandiloque <emph>789</emph> 
+ proponentem: imo quibus mens erat imitationis
+gratia agnum conspicere mitem, ferocem potius
+taurum incurrimus cornibus immaniter ventilantem.
+Inter ipsas tamen quaestionum contentionumque
+densissimas grandines, prout licuerat, mitis ille
+praedicator ad memoriam recurrebat, dicens:  « Stultas,
+inquit, et sine disciplina quaestiones devita,
+sciens quia generant lites; servum autem Domini
+non oportet litigare, sed mansuetum esse ad omnes <note>(II Tim. II)</note>.
+»  Et iterum:  « Noli verbis contendere:
+nihil enim utile est, nisi ad subversionem audientium <note>(Ibid.)</note>.
+»  Illud quoque non prorsus exciderat:
+<pb n="0751D"/>
+ « Profana autem et vana eloquia devita: multum
+enim proficiunt ad impietatem <note>(Ibid.)</note>. »  Haec, et
+hujusmodi nobis tacite conferentibus, illud etiam
+cum eodem Apostolo, clamoso quodam silentio, conscientia
+respondebat:  « Si quis, inquam, vult contentiosus
+esse, nos hujusmodi consuetudinem non
+habemus <note>(I Cor. XI)</note>. »  Quid plura? Tandem cum in
+arcto positi multiplicium objectionum vallaremur
+angustiis, ubi ratiocinandi copia suppetere desiit, ad
+sanctorum mox exempla confugimus, ut illis saltem
+fides habeatur quorum auctoritas ad probationem
+cujuscunque negotii incunctanter admittitur. Cumque
+super quodam disceptationis articulo sanctus
+Romualdus in testimonium duceretur, praesto quaesitum
+<pb n="0752A"/>
+est utrum ipse Romualdus aut tunc exstiterit
+sanctus, vel nunc sit in paradiso receptus. Et licet
+contra fidem totius Ecclesiae nostrarum provinciarum
+haec de sancto viro quaestio moveretur: ad
+astruendam tamen partis nostrae sententiam, illos in
+testimonium sanctos adscivimus, quorum celeberrima
+et vetus opinio etiam apud plebeios quoslibet et
+ignaros nutare non possit: Leonem videlicet, atque
+Gregorium, clarissimos olim Romanae sedis antistites,
+quorum quidem alter authentica canonum decreta
+promulgat; alter Ecclesiam perspicuis ac profundis
+coelestis eloquentiae fontibus irrigat. Sed his
+nominatis, tantumdem est. Nam et super his nihilominus
+quaestio geminatur: Quo pacto quis certum
+teneat, utrum et isti tales fuerint, quibus sine retractatione
+<pb n="0752B"/>
+debeat fides accommodari, sive etiam
+digni sint intra sanctorum catalogum percenseri.</p>
+</div2>
+
+<div2>
+          <head>CAPUT II. <hi>Rursus uterque quam inhoneste fuerint eliminati.</hi> </head>
+<p>Cumque haec et alia plura in sermocinationis decursu
+impudenter effluerent, quae non modo illum
+fructum aedificationis, ad quem gliscebamus, afferrent,
+sed supervacuam potius interminabilium quaestionum
+caliginem generarent; tandem recolentes illud
+quo dicitur:  « Verbum abbreviatum faciet Dominus <note>(Isai X)</note>,
+»  quasi de spumosi maris procellosis turbinibus
+emergentes, ad tuti portus sinum applicare
+studuimus, dum de charitate, in qua nulla quaestio
+videbatur, adorsi sumus. Erat quippe inter te et abbatem
+tui monasterii non ferenda simultas et
+<pb n="0752C"/>
+inveterata discordia. Ille igitur utpote vir mitis, ac
+simplicis animi, sponsionibus suis cuncta dignae satisfactionis
+et humilitatis jura transcendit, <emph>790</emph> 
+et nos sequestri foederis inter se et te exsecutores
+instituit. Verum nos dum alienis amicitiis inconsulte
+consulimus, in implacabile odium proprii capitis
+devoluti sumus: quin potius in oblatrantis Charybdis
+latus incidimus, qui nos Scyllaeae voraginis naufragium
+evasisse credebamus: dehinc paucis quasi
+rationibus irrationabiliter redditis, et cum jurgio et
+timore impatienter effusis, ad trabale scilicet odium
+non evellendum, sed enixius radicandum; tandem
+per semicinctia correpti, violenter excludimur, et
+prae damnatis foribus familiare colloquium ulterius
+non meremur. Digna nimirum ultione multati, ut
+<pb n="0752D"/>
+qui in commendandae charitatis crimen incidimus,
+et quod in homicidias durum est, perpetuo digni odio
+censeremur. Verumtamen ne de his leviter ridere
+videamur, quae piis mentibus fraterna sunt compassione
+legenda, inhonestae confusionis historiam
+hucusque contexuisse sufficiat.</p>
+</div2>
+
+<div2>
+          <head>CAPUT III. <hi>Quod monachis in urbe morantibus arrogantiae tumor obrepat.</hi> </head>
+<p>Nunc unde tibi hujus origo morbidae tabis obrepserit,
+tantummodo te si sit possibile audire patienter,
+ego non gravabor exponere. Nulla siquidem disciplina,
+ut dicitur, monasticae institutionis attritus,
+sub nulla majorum custodia maceratus, in ipso conversionis
+<pb n="0753A"/>
+novae tironicio adhuc durus et rigidus,
+hujus propositi iter arripiens, ante coepisti docere
+quam discere, prius depromere quam legum mandata
+servare. Huc aceedit quod eremiticam vitam
+non in eremo, sed intra populosae urbis moenia ducere
+decrevisti; ubi nimirum quidquid a tam magnifici
+nominis auctore praecipitur, sic arripiatur, tanquam
+si a sibyllino aditu vaticinii oraculum reportetur.
+Sed, quaeso, si monachus es, quid tibi cum urbibus?
+Si eremita, quid tibi cum civium cuneis? Quid enim
+cellae, vel fora strepentia, vel turrita conferunt propugnacula?
+Enim vero qui, tanquam deficientibus
+silvis, solitudinem in urbibus quaerunt, quid aliud
+credendum est, nisi quod solitariae vitae non perfectionem,
+sed favorem potius et gloriam aucupantur?
+<pb n="0753B"/>
+Illic igitur, captato vulgi favore, circumfluus,
+quid tibi mens vel improvisa dictaverit, proprio judicio
+lex habetur; quidquid praeceps lingua decurrerit,
+sententia deputatur. Nec te metiris juxta testimonium
+propriae conscientiae, sed secundum opinionem
+potius assentatricis turbae, apud quam videlicet
+venalis pallor in vultu, et auditum nomen jejunii
+stuporem mentibus ingerit. Vinum namque in urbe
+nescire, prodigium est; in eremo bibere, satis ignobile.
+Oleum in eremo magnae deliciae; in populo
+autem, qui saltem arvina non vescitur, abstinentiae
+palma donatur. Cilicium in eremo vestimentum, in
+urbe spectaculum. Cruribus pedibusque nudatis incedere
+in eremo quidem regula, in foro autem afflictio
+cernitur indiscreta. In eremo stratum molle juncus
+<pb n="0753C"/>
+est, vel papyrus, inter cives applauditur centone
+contentus. Quod enim illic conversatio rara mirabile
+reddit, hic societas <emph>791</emph> fraterna commune. Ac per
+hoc quod illic praeconio laudis attollitur, hic generaliter
+inditum gloriam non meretur.</p>
+</div2>
+
+<div2>
+          <head>CAPUT IV. <hi>De abstinentia quorumdam fratrum.</hi> </head>
+<p>Sed, o utinam praesens adesses, et quid in his silvis
+ab ignotis atque despectis agatur, oculo judicante,
+perpenderes! Tamen ut se, si fortassis inest tumor
+arrogantiae, deprimat, vel breviter aliquid te de
+illorum conversationibus erudire non pigeat. Nam,
+ut omittam de continua frugalitate, et penuria
+vestium, de rigore silentii, de jugi instantia remotionis,
+nonnulli apud nos sunt qui, inter caetera
+<pb n="0753D"/>
+districtionis impendia, tanta censura a vini perceptione
+se cohibent, ut jam pene per decennium, ne in
+paschalibus quidem festis, de praedicto liquore
+gustaverint; quorum videlicet alii sunt juvenili adhuc
+flore vernantes, alii jam ad venerandae senectutis
+maturiora vergentes, alii etiam uvis et aceto se
+nihilominus privant; plerique autem saginis, ovis,
+et caseo tanquam carnibus abstinent.</p>
+</div2>
+
+<div2>
+          <head>CAPUT V. <hi>De Martino Storaci.</hi> </head>
+<p>Quemdam habemus in cellula rusticum idiotam,
+vix quinquaginta psalmos utcunque balbutientem,
+eosdem tamen per dies singulos, subjectis semper
+litaniis, septies iterantem. Qui jam per tria ferme
+<pb n="0754A"/>
+lustra non prodiit, sed neque capillos totondit, neque
+barbam rasit. Hoc siquidem et ipsi crines evidenter
+asserunt, qui jamjam forte prolixiores illo
+talotenus fluunt. Quanquam nos hoc districtionis
+genus minime probemus. Hujus itaque continuo tenore
+talis est vita, ut tribus per hebdomadam diebus
+nil penitus comedat, tribus autem quamdam mensuram
+panis cum aqua percipiat; Dominicis autem et
+praecipuis festis non quidem pulmentum, sive liquamen
+aliquod, sed quamdam sibi frixuram quasi edulium
+praeparat. Quam sane vidisse, et non tetigisse,
+propemodum refectionem ducimus; gustasse autem,
+vel etiam olfecisse, partem poenitentiae deputamus.
+Porro autem duo in ejus cellula serpentes jam per
+plures annos, ut fertur, familiariter spatiantur. Qui
+<pb n="0754B"/>
+etiam, ut ipse fatetur, dum ille solo prostratus litaniarum
+votis insistit, circa caput ejus hinc inde
+blanda mites allusione discurrunt; et virosi morsus
+obliti, tanquam patrifamilias domus, clientelam devotae
+sedulitatis impendunt. Ecce, et venenatae bestiae
+inter se in exhibendo monachis obsequio concordant,
+cum videlicet ipsi monachi viperina invicem a
+se, proh dolor! immanitate resiliant. Mirum, quod
+tantum fetorem eo loci, nunquam querulus, tolerat:
+mirum, quod lutulentam ad bibendum aquam per tot
+dies in dolio velut sentinam servat, mutatoria numquam
+lavat, vestes nunquam mutat, nisi eucharistiam
+percepturus: quas tamen mox exuit, et ad id
+munus propter munditiam in <emph>792</emph> tuto reponit.
+Nisi post solis occasum nunquam accipit cibum,
+<pb n="0754C"/>
+servata tamen diebus Dominicis reverentia, in quibus
+videlicet circa sextam horam, unam ex his qua
+pro sacramentis fiunt, oblatiunculam percipit, et
+sic propter regulam jejunium solvit. <note>(S. BENED. Reg.
+c. 38 et 41.)</note> Quid autem de inopinatis ejus vigiliis
+dixerim? quandoquidem mihi ipse retulerit;
+die quidem, inquiens, nullo tempore quietem membris
+indulgeo; vespere autem psallens et orans, tunc
+demum sopori viscera fatigata concedo, cum jam
+jam nocturnae synaxis articulum propinquantem cognosco,
+quatenus mox, ut corpus sopor irruens totis
+viribus occupat, repente illum, quasi tintinnabulum
+feriens, ab audacis violentiae invasione depellat.
+Saepe rogatus ut pro necessitatibus ecclesiasticis,
+vel foederanda pace procederem, cum mihi detrimentum
+<pb n="0754D"/>
+esse pernoscerem, licet aliis proveniret,
+hunc fratrem ea fide consului, ut illi divina gratia
+dignaretur infundere quid mihi decerneret expedire.
+Protinus sancta simplicitas ad id quod propositum
+erat, compendiosae responsionis clausulam fixit.
+Quid, inquit, candelae prodest, si aliis luceat, dum
+se interim edax flamma consumat? Hoc responsum,
+fateor, laetus arripui, et tanquam divinitus datum,
+salva tantummodo charitate et obedientia servare
+decrevi.</p>
+</div2>
+
+<div2>
+          <head>CAPUT VI. <hi>De Leone Sitriae, et aliis tribus monachis.</hi> </head>
+<p>Sed dum in unius viri virtutibus enumerandis
+prolixius immoror, ab aliis vel summotenus perstringendis,
+<pb n="0755A"/>
+longa mora prodiente, retardor; veniam autem
+ad dominum meum Leonem, et vere Leonem,
+qui antiquum draconem, caput scilicet, auctoremque
+malitiae, continuis ad bellum concertationibus provocat;
+et ab ipso impuberis adolescentiae tirocinio
+usque ad provectam jam senectutem, tanquam consertis
+cominus armis, adversus illum infatigabiliter
+pugnat. Vere, inquam, Leo, qui et mundum pervigil
+dormit, et divinae contemplationis quodammodo soporatus
+intendit. Quid ultra de hoc viro dicendum
+est, quam quod videmus illum et mundo mortuum
+et cruci Christo confixum? Hic nempe perfectae mortificationis
+est norma, hic singularis vitae regula,
+hic ad perfectionis apicem festinantibus imitabilis
+disciplina. Quidquid fere districtionis, quidquid
+<pb n="0755B"/>
+continentiae superius dictum est, in hoc viro consequenter
+intellige; praecipue tamen in eo charitatem,
+humilitatem et mansuetudinem venerare. Sermo
+denique ejus dulcis ad instar mellis solatur moestos,
+docet inscios, concordat iratos. Quis enim correptionis
+illius austeritate deterritus non redire disposuit?
+Imo quis quantalibet ingruentium tentationum
+pressus caligine sine consolatione recessit? Bene
+siquidem currentibus blandum, delinquentibus
+se praebet austerum. Sed hoc modo, ut et blanditiam
+in auctoritatem austeritas erigat, et eamdem
+austeritatem blanda rursus mansuetudo compescat.
+Rigor autem abstinentiae in eo tantus est, ut in
+ejus facie imago potius quam viventis hominis <emph>793</emph> 
+ corpulentia videatur. Percunctanti olim
+<pb n="0755C"/>
+mihi, quod possem invenire solatium, quia tamen
+exiguae mensurae panis mihi inter ipsa jejunia videretur;
+tale dedit praesto consilium: Aliis, inquit,
+diebus medietatem tibi mensurae illius appone, die
+autem illa, qua relaxare aliquid de consuetae regulae
+censura volueris, totam tibi summam praefixae quantitatis
+indulge; et tunc sufficiens erit raro censum,
+quod nunc modicum videtur indifferenter oblatum.
+Hoc autem in tantae angustiae necessitate remedium,
+utcunque ex consulentis merito placuit; sed curiosa
+meae edacitatis intentio, fateor, non quod praestolabatur,
+audivit. Nuper etiam mihi inter familiaria
+mutuae collocutionis verba subintulit: Frater,
+inquit, mi, faciant alii magna quaedam, prout gratia
+illis divina praestiterit; infirmitati autem meae non
+<pb n="0755D"/>
+erubesco sufficere, si per dies singulos duos annos
+poenitentiae possit implere. Aliquando autem, dum
+me tentationibus resistere prudenter instrueret,
+quod suum erat, alii contigisse narravit. Novi,
+inquit, fratrem quem, dum fornicationis spiritus
+graviter fatigaret et ille crebris orationibus vehementer
+insisteret, tandem nocte quadam super
+stratum quiescenti angelus Dei cominus astitit, et
+arrepto ferro testiculos ejus abscidit. Cumque ille
+vigilare se crederet, sed numinis auctoritate pressus,
+quid ageretur inquirere non auderet, tantam doloris
+vim in genitalibus pertulit, ac si revera materiale
+chriurgium partem corporis secuisset. Ab eo itaque
+tempore frater ille non modo hujusmodi passionibus
+<pb n="0756A"/>
+non subjacuit, sed et tanquam carne praemortua,
+nullum ulterius in se libidinis stimulum sensit.
+Sciscitanti autem mihi quis ille fuerit frater,
+Nihil mea interesse respondit. Longe vero post,
+cum jam oblivio potuisset obrepere, inter caetera
+conveni hominem: Nunquid non, inquam, mi
+pater, tale aliquid tibi accidisse professus es? Tunc
+ille ex improviso conventus, quod dixisse se credidit,
+negandum esse non duxit. Sed cur ego in singulis
+immoror, qui tantam virorum illustrium densitatem
+mihi imminere contemplor? Praetereo igitur dominum
+meum Lupum, verae videlicet mansuetudinis
+agnum. Qui profecto et antequam se carceri, quem
+pro aeterna libertate nunc incolit, perpetim inclusisset,
+per trium circiter annorum continuata curricula
+<pb n="0756B"/>
+vinum non bibit, nullumque sibi pulmenti
+liquamen indulsit. Transeo Petrum, qui nullum
+cubilis in cella sua patitur superesse vestigium, sed
+nudum jugiter terit, sive hiberno, sive aestivo tempore,
+pavimentum. Leonem quoque non numero, qui
+lumbos suos super nudum ferrea semper catena
+circumdat, ne sobrietatis limitem supergressio immoderatae
+refectionis excedat.</p>
+</div2>
+
+<div2>
+          <head>CAPUT VII. <hi>De Leone eremita Praezensi.</hi> </head>
+<p>Sed ecce Leo rursus alius occurrit, qui, jam pene
+emensae senectutis oblitus, annosum diu vivendo
+senium gerit; et licet emeritus miles divini procinctus
+castra tirocinali, ut ita fatear, fervore custodit.
+Qui nimirum inter <emph>794</emph> caetera dona virtutum, sic
+<pb n="0756C"/>
+vigiliarum studio praeeminet, ut nulla totius anni,
+vel perexigua nocte, prius a fratribus ad nocturnale
+conveniatur officium, quam ille psalterium morose
+habeat, decantando cum suis litaniis, impletum;
+postmodum vero, juxta morem eremi, psalterium
+pro defunctis exsolvit. Porro autem cum jam, ut
+fert opinio, centum quadraginta aetatis annos excedat,
+postquam se constanter inclusit, hac etiam
+lege constrinxit, ut quotidie se scopis gravioribus
+atterrat; nullo etiam die nisi celebrioribus festis,
+circa vesperam tantum, comedendi consuetudinem
+solvat. In omni tamen vita sua nunquam sanguinem
+minuit, nunquam antidotum sumpsit. Illud quoque
+praetereundum non est, quia sic oleo laetitiae gratia
+illum divina perunxit, ut nec senilis gravitas tristia
+<pb n="0756D"/>
+sibi ora contrahere, nec vita remotior in ejus vultu
+potuerit rigidum quid vel asperum generare; sed
+semper hilaris, semper laetus, semper occurrit
+urbana quadam serenitate festivus.</p>
+</div2>
+
+<div2>
+          <head>CAPUT VIII. <hi>De Dominico Loricato.</hi> </head>
+<p>Sed cur ergo sanctos commemorando viros, diversa
+passim loca perlustro? quandoquidem intra
+limen, et prae manibus teneo, ad cujus digne efferenda
+praeconia impar viribus non assurgo. Certe
+cellulis altrinsecus constitutis, solo basilicae mediantis
+interstitio, ego illeque dividimur; cujus si
+virtutibus enumerandis invigilo, ante dies elabitur
+quam scribendi materia deficere posse videatur. Dominicum
+<pb n="0757A"/>
+dico, doctorem videlicet, et dominum
+meum; cujus quidem lingua rustica est, sed vita
+artificiosa satis et lepida, quae sane vita satis utilius
+ad aedificationem vivis operibus praedicat, quam
+sterilis quorumdam lingua, quae accurata phaleratae
+urbanitatis verba inania trutinat. Longo jam annorum
+elabente circulo, ferrea ad carnem lorica
+praecinctus, infoederabilem pugnam cum iniquis
+spiritibus conserit; semper paratus ad praelium,
+non solum corde, sed et corpore praemunitus,
+adversus hostiles acies fervidus bellator incedit.
+Hanc autem continuae vitae consuetudinem indifferenter
+habet, ut vix dies ulla praetereat, quin duo
+psalteria modulando utraque manu scopis armata,
+nudum corpus allidat, et hoc remissiori quidem
+<pb n="0757B"/>
+tempore. Nam quadragesimalibus circulis, sive
+cum poenitentiam peragendam habet (crebro enim
+centum annorum poenitentiam suscipit), tunc per
+dies singulos dum se scoparum tunsionibus afficit,
+ad minus tria psalteria meditando persolvit. Centum
+autem annorum poenitentia, sicut ipso auctore didicimus,
+sic expletur. Porro cum trium scoparum
+millia unum poenitentiae annum apud nos regulariter
+expleant, decem autem psalmorum modulatio, ut
+saepe probatum est, mille scopas admittat; dum
+centum quinquaginta psalmis constare psalterium
+non ambigitur, quinque annorum poenitentia in
+hujus psalterii disciplina recte supputantibus invenitur.
+Sed sive quinque vices ducas, sive viginti
+quinquies, centum fiunt. Consequitur ergo, <emph>795</emph> 
+<pb n="0757C"/>
+ut qui viginti psalteria cum disciplina decantat,
+centum annorum poenitentiam se peregisse confidat.
+Quanquam et in hoc plerosque noster Dominicus
+superet; quia cum nonnulli unam manum in disciplinis
+agendis exerceant, iste ut revera Benjamin
+filius [filius Gera filii Jemini] contra rebelles carnis
+illecebras utraque manu infatigabiliter pugnat <note>(Judic. III)</note>.
+Hanc autem centum annorum poenitentiam,
+ut mihi ipse professus est, facile sex diebus
+ex more consummat.</p>
+</div2>
+
+<div2>
+          <head>CAPUT IX. <hi>De ratione disciplinae.</hi> </head>
+<p>Memini quoque quia cujusdam Quadragesimae
+imminentis initio mille annos imponi sibi per nos ad
+poenitentiam petiit: quos certe omnes ferme antequam
+<pb n="0757D"/>
+jejunii tempus transigeretur explevit. Si cui
+autem hoc poenitentialis disciplinae genus, quia
+durum, videatur etiam fortasse superfluum, et quod
+ipse facere negligit, fieri etiam nolit: quid mihi
+peccatori super hac sententia videatur, paucis
+absolvam. Devotio sancta fidelium cum se pro
+peccatorum suorum memoria verberibus afficit,
+communicare se sui Redemptoris passionibus credit.
+Nam et ipse Salvator noster, Evangelio teste, flagellis
+caesus est <note>(Marc. I; Joan. XIX)</note>; et apostoli in
+conspectu concilii verberibus sunt affecti <note>(Act. I)</note>;
+et Paulus quinquies quadragenas una minus,
+<pb n="0758A"/>
+accepit <note>(II Cor. I)</note>. Quod etiam innumeri martyres
+duris subjacuere verberibus; cui vacat eorum historias
+legere, non poterit ignorare. Ab illis ergo et
+hunc poenitentiae modum nos suscepisse gandemus,
+a quibus nimirum omnium studiorum spiritualium
+instrumenta didicimus. Porro si jejunia, vigilias,
+nuditatem, cilicia, genuum flexiones, et caetera his
+similia, idcirco remedia poenitentiae constituimus,
+ut per haec vitiorum illecebras deprimamus, et delectationibus
+carniste diverso amaritudinem apponamus:
+quae inter haec congruentius dici poenitentia
+potest, quam cum se peccator nudum sui judicis
+conspectui repraesentat, et deprehensorum more
+latronum, ipsam quae peccaverat, carnem verberando
+castigat? Huc accedit quod nonnullos legimus
+<pb n="0758B"/>
+post culpam in exstasi ad judicium raptos, hanc
+exsolvisse vindictam <note>(HIERONYM. epist. 22 ad Eustoch.)</note>.
+Credendumne ergo est quin hunc poenitentiae
+modum, quem Deus ipse a nolentibus exigit, a
+devotis et ultro offerentibus suscipere contemnat?
+Haec per excessum commendandae disciplinae gratia
+diximus, ut teneris et delicatis monachis detrahendi
+audaciam tolleremus. Nunc ad Dominicum, de quo
+coeperat, sermo recurrat. Enim vero cum hunc jam
+et incurva senectus deprimat, et crebris insuper
+languoribus contabescat, mirum unde illi tantus
+fervor incendat, ut in spiritualibus exercitiis semper
+invictum, semper infatigabilem se reddat. Nam ut,
+ipso referente cognovi, saepe duo psalteria cum
+disciplinis stando continuat, ita ut neque interim
+<pb n="0758C"/>
+sedeat, neque vel ad momentum a percussionibus
+incredibili mentis fervore quiescat. Inquirenti
+mihi aliquando, utrum posset cum ferreae vestis
+pondere aliquantisper genuum flexibus insudare;
+sub hac mihi dedit obscuritate responsum: <emph>796</emph> 
+ Cum incolumitas mihi votiva respondet,
+quandoque per omnes totius psalterii quindenos
+psalmos centies genua flectere consuevi. Quod quidem
+tunc non diligenter attendi, postmodum vero
+quod dictum fuerat, mente revolvens, a depresso
+homine mille metanoeas in uno psalterio fieri admiratus
+expavi. Quadam die post vesperam, cellulam
+meam ingressus: Magister, inquit (hoc enim indigno
+vocabulo me ex humilitate compellat), hodie
+feci quod hactenus me fecisse non memini, octo
+<pb n="0758D"/>
+nempe psalteria. inter diem et noctem modulanter
+explevi. Videbatur autem tunc totus vultus ejus ita
+scopis attritus, ac sulcantibus quibusdam vibicibus
+livefactus, tanquam si pila fuerit, ptisanarum more,
+contusus. Psalmodia sane illi idcirco tam facile provenit,
+quia non tam verba, ut ipse asserit, lingua
+perstrepente revolvit, quam sensum mentis vivacitate
+percurrit. Aliquando a me remotus habitabat;
+cumque ad me ingressum quibus tunc se vitae legibus
+ageret inquisissem, respondit se carnaliter vivere,
+et quintis, semper feriis cum Dominicis diebus
+a solito se abstinentiae rigore laxare. Requisitus
+<pb n="0759A"/>
+utrum pulmento quolibet, ovis vel caseo vesceretur:
+negavit. Rursus si piscibus aut pomis? Pisces, ait,
+et poma, si qua sunt, aegrotantibus praebeo, quorum
+non minimam multitudinem jacere in nostris partibus
+ingemisco. Cumque illum durus exactor in
+angusto concluderem, dicens: Unde ergo illis diebus
+remissius vivis, si nihil corum comedis quae necesse
+sit vel ignibus decoqui, vel in arboribus inveniri?
+respondit: Feniculo, inquit, cum pane libenter
+vescor. Mox nimirum perite cognovi quam carnaliter
+homo viveret, qui suas delicias in feniculo constituisset.
+Habet plane uberem lacrymarum gratiam,
+sed alternam. Cum enim reclusus sub districto se
+silentio reprimit, mox, ut voluerit, affluenter plangit:
+at si colloquio frequentetur, fletum se amisisse
+<pb n="0759B"/>
+conqueritur. Nam et ego illi saepe penuriam meae
+tarditatis impropero, dicens: Heu! inquam, mi pater,
+istae tuae lacrymae infecundae sunt, quae alias
+orando lacrymas parere nequeunt. Optarem namque,
+quod consequens est, nimirum, ut sicut tu mihi
+pater es, ita nihilominus et tuae lacrymae mearum
+quoque lacrymarum fierent genitrices.</p>
+</div2>
+
+<div2>
+          <head>CAPUT X. <hi>Tenendae discretionis admonitio necessaria.</hi> </head>
+<p>Possem tibi adhuc multa quidem, et alia non ignobiliora
+de his, qui nobis noti sunt, fratribus scribere,
+si non magnopere luxuriantis styli fastidium devitarem.
+Vereor etiam ne pagina haec in manus eorum
+de quibus loquitur veniat; et eorum animos, qui laudari
+in hac vita laudabiliter exsecrantur, offendat.
+<pb n="0759C"/>
+Haec autem idcirco tibi exempla proposui, ut dum majora
+fortassis aliorum bona consideras, tua dijudices;
+et tumorem singularitatis objiciens, cum multis te
+aliis in sacrae militiae stadio currere non ignores. Mox
+ut dicuntur ea Job, quae proprias vires excedant, protinus
+ad poenitentiae patrocinium convolat <note>(Job XXXIII)</note>, <emph>797</emph> 
+ ita ut etiam ori suo digitum superponat, dicens:
+ « Leviter locutus sum <note>(I Reg. X)</note>. »  Postquam
+certe audivit Elias septem millia virorum ante
+Baal genua non flexisse, didicit jam non de singularitate
+tumescere, dum plures innocentiae suae consortes
+haberet. Et ii sane, quorum superius mentionem
+feci, non clari, non famosi, non certe vulgi
+opinione notabiles; sed despicabiles et pannosi ita
+se bonis omnibus inferiores judicant, ut etiam nobis
+<pb n="0759D"/>
+se, nostrisque similibus quolibet conversionis
+indicio non praeponant. Nobis autem scilicet convescentes
+non dedignantur communi mensa participare,
+imo tanquam suppares omne nobis charitatis
+officium familiariter exhibent. Tu quoque si recte,
+si discrete, si fructuose per viam vis vere religionis
+incedere, sic tibimetipsi sis austerus et rigidus,
+ut aliis videaris hilaris et remissus; sic intra temetipsum
+studeas in rectitudinis arce praecellere,
+ut noveris te et infirmis fratribus misericorditer
+inclinare; sic in tribunali mentis tuae justitiae frena
+dispone, ut tamen delinquentibus non obdurescas,
+venialiter indulgendo. Sit in corde moeror, in vultu
+laetitia; in fratris adventu caro tua sentiat refrigerium,
+<pb n="0760A"/>
+nec multum timeas, si solitae servitutis non
+impleas pensum. Pulsante cellulam tuam fratre protinus
+tristes rugae discedant, contracta se ora resolvant,
+serena facies occurrat, festina frons laetitiam
+praeferat. Peccatum in te mortis periculum
+deputa, in aliis fragilitatem conditionis appella. Decerne
+alium ferula dignum, unde te scorpionibus
+arbitraris obnoxium. Non sis justior justo; et
+qui times peccata committere, non dubites veniam
+peccantibus impertire. Non est illa recta justitia,
+quae in desperationis foveam mentes pertrahit alienas.
+Non est medicina laudabilis, quae sic putrida
+resecat, ut simul etiam sana corrumpat. Noxius
+ignis est, qui sic nititur vepres exurere, ut insiliat
+etiam domos globis furentibus conflagrare. Enim
+<pb n="0760B"/>
+vero, qui aliorum vitia ex more libenter carpit,
+peccati macula non evadet; quia licet zelo justitiae
+ferveat, aliquando necesse est ut in laqueos detractionis
+impingat. Plane, nisi multum nostra nobis
+vita splendesceret, non tantopere nostris oculis
+aliena conversatio displiceret. Si districti circa nos
+essemus, ut dignum est, judices, non tam rigidos
+experiretur aliena culpa censores; in alios scilicet
+disciplinae nostrae vigor extenditur, dum circa excessus
+proprios sola pietatis et mansuetudinis jura servantur.
+Sed quorsum ista? Quia diceris omnes fratres
+tuos tam austera, tam superciliosa dijudicare sententia,
+ut per totius anni circulum nonnisi semel,
+et tunc non a tui monasterii sacerdotibus, sed
+aliunde quaesitis, divina percipias sacramenta. Dico
+<pb n="0760C"/>
+quod dicis: Quis hunc presbyterum ordinavit?
+Respondetur, ille episcopus. Et ipsum, ais, ad
+episcopatus officium qualiter, aut quis promovit?
+Papa scilicet; qualiter autem, ipsi viderint; moxque
+subjungis: Esto tandem quod papa gratis
+episcopum consecravit; nunquid et papa ipse ad
+apostolicae sedis apicem gratis ascendit? Hac igitur
+inter mirabilium quaestionum perniciosa caligine,
+quantum in te est, saeculum omne confundis, et
+velut mare, de temetipso tempestatem <emph>798</emph> generans,
+nec ipse quiescis, nec alios vivere in tranquillitate
+permittis. His enim et hujusmodi ineptis
+haesitationibus haereses saepe et schismata pestilenter
+emergunt, quae incautas hominum animas a
+catholica unitate praecidunt. Ut enim verbis te
+<pb n="0760D"/>
+apostolicis alloquar:  « Tu quis es, qui judicas alienum
+servum? Suo enim domino stat, aut cadit,
+stabit autem: potens est enim Deus statuere illum <note>(Rom. XIV)</note>.
+»  Non omnes qui in praetorio sunt, promendi
+judiciales calculos archisterium sortiuntur;
+neque omnes qui sunt intra Ecclesiam, claves Ecclesiae
+susceperunt. Cum ad aliena judicanda quis
+arroganter extenditur, ad ea profecto consideranda
+quae sua sunt, obtusior invenitur. Tunc enim socialis
+vitae congruenter est ordo dispositus, si unusquisque
+proprii juris limite sit contentus: ubi autem
+alter alterius terminum supergreditur, omnis
+profecto recte vivendi linea necesse est confundatur.
+Sufficiat ergo nobis considerare quae nostra sunt,
+<pb n="0761A"/>
+ne dum aliena immoderate persequimur, a nostri
+laboris fructu et digna mercede vacuemur. « Qui
+enim totam legem servaverit, offendat autem in
+uno, factus est omnium reus <hi>
+              <note>(Jac. II)</note>.</hi> »  Et Paulus:
+ « Modicum, inquit, fermentum totam massam corrumpit <note>(II Cor. V)</note>.
+» </p>
+</div2>
+
+<div2>
+          <head>CAPUT XI. <hi>De monacho flumine enecato.</hi> </head>
+<p>Vidi nempe monachum eremitam vitam districte
+satis et rigide perferentem: qui nimirum et vultu
+pallidus, et corpore vehementer afflictus, fixis in
+terram oculis, mundo mortuus videbatur; vinum
+quoque per undecennium non gustaverat. Sed, o
+terribile Dei judicium, et profundum summae districtionis
+abyssum! Taedet dicere. Hic aliquando
+<pb n="0761B"/>
+in phrenesim decidens, atque in belluini furoris rabiem
+immaniter efferatus, ex manibus in diversa
+nitentium, et vinculis quibus nectebatur se repente
+proripuit; et ubi plurimus rotabatur vortex, in
+spumosi fluminis voraginem mersus interiit. Sed
+quanquam quovis mortis articulo meritum suum
+cuique perire non possit, ad hoc tamen ista praemisimus,
+ut in quibuslibet nostris bonis operibus
+nunquam pertinaciter confidamus; sed metuentes
+semper quid superna de nobis sententia statuat.
+De his qui nobiscum sunt, judicare mens nostra temere
+non praesumat; et si enim videmus in praesenti
+quo gradimur, ignoramus tamen quo cursus
+noster fine claudatur. Patet via quae teritur; sed
+occultum est quo pervenitur.</p>
+</div2>
+
+<div2>
+          <head>CAPUT XII. <hi>De monacho qui diaboli patrocinium quaesivit.</hi> </head>
+
+<pb n="0761C"/>
+<p>Et quia se occasio praebuit, terribilem nihilominus
+et alterius monachi casum praetereundum esse
+non ducimus, etsi non magnopere huic opusculo
+congruere videamus. In Perusino monasterio, sancti
+videlicet Salvatoris, cui nuper et ipse praefui, quidam
+monachus paulo ante fuerat, nomine Guinizo,
+astutus nimis <emph>799</emph> et callidus, saecularibus argumentis
+ac litigiosis contentionibus vehementer intentus.
+Hic itaque dum et in mutandis abbatibus
+et fratribus perturbandis aestuans non quiesceret,
+ad hoc usque pervenit, ut diaboli ad superandos
+aemulos patrocinium quaereret et ejus se dictioni
+etiam corporaliter manciparet: cui tamen seductor
+<pb n="0761D"/>
+spiritus exigenti ante promisit, quod tertio,
+priusquam moreretur, die, suum sibi exitum
+nuntiaret. Credidit infelix, et diu postmodum vivens,
+ita sub hac deceptoria securitate permansit:
+tandem in aegritudinem lapso adest fidejussor iniquus,
+et perendianum, sicut spoponderat, obitum
+innotescit. Protinus advocatis ille fratribus, cuncta
+haec quae cum nequissimo pepigerat, per ordinem
+narrat. Cumque illi instarent, dicentes: Esto confessus,
+age poenitentiam; repente ille obdormiebat,
+et sive pulsantibus, sive clamantibus, evigilare non
+poterat; si non illi obticescerent, vel aliud quid
+praeter poenitentiam loqui vellent, mox ille expergefactus,
+invicem loquebatur; sed rursus audito
+<pb n="0762A"/>
+nomine poenitentiae, obrigescebat in sensibus sopore
+correptus, donec horrendae morti traditus, ad eum
+cui deditionem fecerat est infeliciter devolutus.
+Postmodum vere per plures noctes nigra canum
+turba non cessabat sepulturae ejus assistere, et quasi
+depositum custodire, ita ut non minimo videntes
+horrore concuterent. Heu quam perniciosa res spiritus
+contumax et litigiosus in monacho! Hic enim,
+quia temporalem habere pacem cum suis fratribus
+noluit, aeternae pacis gaudium, in tartarum demersus,
+amisit. Hoc autem et si praesenti stylo usquequaque
+non congruat, idcirco tamen inter haec apicibus
+mandare curavimus, ut rem memorabilem, ne
+oblivio tolleret, quasi ad paxillum funiculo stringeremus;
+atque hic quisquis inquietus ediscat ad quem
+<pb n="0762B"/>
+finem lis animosa perducat.</p>
+</div2>
+
+<div2>
+          <head>CAPUT XIII. <hi>De patientia monachi excaecati.</hi> </head>
+<p>Inter omnia igitur quae divina nobis sunt lege
+mandata, nihil est monacho propensius enitendum,
+quam ut patientiam in omnibus habeat, qua videlicet
+alienae pravitatis injuriam aequanimiter ferat.
+Haec plane virtus ad perfectionis culmen monachum
+provehit, et terribilem in Dei hostibus dimicantem
+animum facit. Haec omnium vitiorum victoriam tribuit,
+et contra furentes mundi praecipites impetus
+humanam mentem insuperabilem reddit. Et quid
+amplius dicam? Quandoquidem quidquid de rigore
+abstinentiae, quidquid de quacunque corporis afflictione
+superius dictum est, vel dici potuit, pene
+<pb n="0762C"/>
+nihil sit, si ipsa virtutum nutrix patientia desit,
+Apostolo testante, qui ait:  « Corporalis, inquit,
+exercitatio ad modicum utilis est; patientia autem
+ad omnia utilis est <note>(I Tim. IV)</note>. »  Adolescentem me
+in Faventina urbe propter litterarum studia constitutum
+audire contigit quod enarro. Inter duos sibimet
+convicaneos obortis invicem simultatibus, alterius
+oculos alter effodit. Caecus itaque postquam se
+mundo nimium inutilem vidit, monasterium <emph>800</emph> 
+petiit. Postmodum vero cum et ipse illator injuriae
+languore correptus, conversionis habitum anxie
+quaereret, sed ad idem monasterium deferri, propter
+illum quem creduliter attrectaverat, incongruum
+judicaret, monachis super hac re secreto mussitantibus,
+tandem fama negotii ad acutiorem videlicet
+<pb n="0762D"/>
+non videntis pervenit auditum. Cumque ille, quod
+imminebat plenius didicisset, coepit mox obnixe
+deposcere, et quibus valebat precibus instantissime
+flagitare, ut illum fratres cum omni charitate susciperent,
+semetipsum insuper custodem scilicet, ac
+ministrum ejus obsequiis insudare juberent. Importunis
+sane insistens precibus, tandem obtinuit, et ei
+quem carnis lumine videre non poterat, perspicuo
+charitatis oculo ministrabat. Decumbenti itaque sedulus
+minister assistere, tegminibus confovere, necessaria
+quaeque porrigere, percipiendis etiam alimentis
+suasorie provocare. Nam et ad digestionis
+occultum, ut dicebatur, saepe se ferre et referre
+gaudebat aegrotum. Sic nimirum, sic qui geminum
+<pb n="0763A"/>
+lumen carnis amiserat, charitate simul et patientia,
+quasi duobus in animae facie oculis resplendebat.</p>
+</div2>
+
+<div2>
+          <head>CAPUT XIV. <hi>Ubi scriptor ea quae dicta sunt, humili satisfactione concludit.</hi> </head>
+<p>Superiora tibi, Teuzo pater, ex epistola proposui,
+ut desinas de singularitate tumescere; istud
+autem ideo, ut discas juniorum fratrum etiam offensas,
+si forte contigerint, aequanimiter tolerare;
+nimirum quod moribus tuis duxi maxime necessarium,
+hoc in disputativae narrationis ordine servavi
+consequenter extremum. Jam igitur ab illa rigida
+nimis et torosa mentis tuae animositate compesce,
+teque in patientia cum fratribus tuis et blanda charitate
+compone. Quisquis enim per feralitatem amicis
+<pb n="0763B"/>
+suis contubernalibus non concordat, ferarum
+more solus necesse est ut bestialiter vivat. Qui ergo
+Redemptoris sui discipulus non dedignatur existere,
+discat se mitem proximis suis et humilem exhibere:
+ « Discite a me, inquit, quia mitis sum et
+humilis corde <note>(Matth. XI)</note>. »  Qui denique sancti
+Spiritus templum esse desiderat, ut id ipsum repetam,
+ab humilitate simul et quiete mansuetudinis
+non recedat. Ait enim:  « Super quem requiescet
+Spiritus meus, nisi super humilem et quietum? »  <note>(Isa.
+LXVI.)</note> Non igitur eorum animos verbositatis quaestionibus
+pulses, non eos tanquam torvae cervicis
+taurus cornicibus ventiles; ne dum a te fugitur,
+illud in tui opprobrium jaculetur, quod de
+bove cornupeta antiquitus dicebatur:
+<l>
+<pb n="0763C"/>Fenum habet in cornu.</l> 
+Tranquillum ergo te et quietum cunctis videntibus
+exhibe; et praecipue his qui ex Deo sunt, omni te
+obedientia et humilitate substerne, ut qui in te
+Christum quaerunt, Christum consequenter inveniant;
+et in mansuetudine quam exterius viderint, ipsum
+auctorem mansuetudinis altius in mentis tuae solio
+praesidere deprehendant. Plane si pectus tuum arca
+<pb n="0764A"/>
+Dei est, sicut protecto dignum est, non in eo sola
+sit virga quae feriat, sed et manna, quod in fraternae <emph>801</emph> 
+ mentis palato dulcescat; nec in eo zelus
+sit amaritudinis, qui deterreat, sed zelus potius
+charitatis, qui salubriter corrigat. Sicque correptionis
+aculeus vulnus delinquentium pungat, ut et mansuetudinis
+oleum leniori quodam fomento demulceat.
+Verum nos dum aedificationis fraternae studio ardenter
+insistimus, modum epistolae supergressi sumus;
+ideoque etiam titulos contra morem epistolae singulis
+quibusque periochis congruenter affiximus, ne laciniosi
+styli satientatem lectoris animo gignere videretur.</p>
+<p>Nunc igitur, dilectissime mi pater et domine, pedibus
+tuis me protinus [ <hi>f.</hi> prostratus] advolvo, fusisque
+lacrymis veniam humiliter peto: videlicet ut
+<pb n="0764B"/>
+ori meo clementer indulgeas, et me, qui tibi audacter
+insuggillare praesumpsi a charitatis tuae dulcedine
+non repellas, dummodo nempe haec quae superius
+comprehensa sunt, salubriter admittantur.
+Ego non abnuo satisfactionis <emph>802</emph> gratia, et nudas
+ferulae vestrae scapulas subdere, et de caetero paternis
+sanctitatis vestrae legibus reverenter obtemperare.
+Spero autem quod et haec mea vobis non erit infructuosa
+correptio; quia dum menti vestrae tam
+scilicet gravi, tam maturae, tam certe sanctae amarum
+forte sapit, quod ausu junioris arguitur, in vobismetipsis
+liquido potestis addiscere, quid vobis
+dura loquentibus, de alieno debeatis corde sentire.
+Rogo autem, venerabilis pater, ut pro me peccatore
+semper orare digneris. Quia autem faciem vestram
+<pb n="0764C"/>
+ulterius in hac vita visurum me esse non spero, divinam
+deposco clementiam, ut, soluto militiae cingulo,
+sic nos in mutuos repraesentet aspectus, quatenus
+et unum supernae videlicet Hierusalem ascribatur
+emeritis municipium, et socialis in utrumque
+procedat recompensatio meritorum.</p>
+<p>
+            <emph> <hi>Sit nomen Domini benedictum.</hi> </emph>
+</p>
+</div2>
+      </div1>
+</body>
+  </text>
+</TEI>

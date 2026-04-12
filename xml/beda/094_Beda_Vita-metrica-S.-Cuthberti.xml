@@ -1,0 +1,1352 @@
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+        schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+     <fileDesc>
+         <titleStmt>
+              <title>Vita metrica S. Cuthberti</title>
+              <author ref="http://viaf.org/viaf/61539765">Beda<date>672-735</date>
+        </author>
+         </titleStmt>
+         <editionStmt>
+              <edition>early modern edition, no apparatus</edition>
+              <editor>Jacques-Paul Migne</editor>
+         </editionStmt>
+         <publicationStmt>
+                 <publisher>J. P. Migne</publisher>
+                 <pubPlace>Parisiis</pubPlace>
+                 <date>1850</date>
+              </publicationStmt>
+          <seriesStmt>
+           <title>Patrologia Latina, vol. 94</title>
+           <idno>Beda.ViMeSCu</idno>
+          </seriesStmt>
+          <notesStmt>
+  			<note/>
+ 		  </notesStmt>
+  		<sourceDesc>
+    		<p>Patrologia Latina</p>
+  		</sourceDesc>
+ 	</fileDesc>
+      <encodingDesc>
+         <projectDesc>
+        <p>this file was encoded in TEI xml for the University of Zurich's <emph>Corpus Corporum</emph> project (www.mlat.uzh.ch) by Ph. Roelli in 2019</p>
+      </projectDesc>
+          <editorialDecl>
+             <normalization>
+          <p>Classical Latin orthography</p>
+        </normalization>
+          </editorialDecl>
+      </encodingDesc>
+ 	  <profileDesc>
+		<creation>
+ 		<date/>
+  		</creation>
+  	  <langUsage>
+  		<language ident="lat">latin</language>
+  	  </langUsage>
+  	  <textClass>
+  		<keywords>
+ 		 <list>
+ 		  <item/>
+		  <item/>
+	  	 </list>
+  		</keywords>
+  		<keywords scheme="genre">
+  		 <list>
+   			<item/>
+  		</list>
+  		</keywords>
+  		<keywords scheme="period">
+ 		 <list>
+   			<item/>
+  		 </list>
+  		</keywords>
+ 	   </textClass>
+ 	</profileDesc>
+ </teiHeader>
+<text>
+ <body>	
+
+<div1>
+        <head>PROLOGUS AD JOANNEM PRESBYTERUM.</head>
+<p>
+          <pb n="0575"/>Domino in Domino dominorum dilectissimo Joanni presbytero Beda famulus Christi salutem.</p>
+<p>Dici non potest, dilectissime in Christo domine, in quantum tua charitate afficiar, tuaque (si fieri posset)
+praesentia semper delecter, tuae quoque sanctae dulcedinis, etiam inter longi itineris quod inire cupis angustias,
+perenni memoriae stimulo compungar. Unde tibi vel ad memoriam meae devotionis, vel ad tuae peregrinationis
+levamentum, beati Cuthberti episcopi, quae nuper versibus edidi, gesta obtuli. Absque ulla enim
+dubietate confido quod tanti viri comitatus multum felicitatis conferat. Nam illius et moerentem dulcedo consolatur
+affabilis, et desidem compunctio cordis fervens excitat, et periclitantem intercessio firma defendit.
+Scire autem debes, quod nequaquam omnia gesta illius exponere potui; quotidie namque et nova per reliquias
+ejus aguntur, et vetera noviter ab his qui scire poterant indicantur. E quibus unum est, quod in meipso,
+sicut jam tibi dixi, per linguae curationem, dum miracula ejus canerem, expertus sum. Si vero vita
+comes fuerit, et nostrae dispositioni superna voluntas favendo annuerit, spero me in alio opere nonnulla ex
+his quae praetermiseram memoriae redditurum. Obsecro cum ad limina beatorum apostolorum, Deo protegente,
+perveneris, pro me intercedere memineris.
+</p>
+
+<div2>
+          <head>CAPUT PRIMUM. <hi>Prooemium.</hi> </head>
+
+<pb n="0575C"/>
+<l rend="indent">Multa suis Dominus fulgescere lumina saeclis</l>
+<l>Donavit, tetricas humanae noctis ut umbras</l>
+<l>Lustraret divina poli de culmine flamma.</l> 
+<l>Et licet ipse Deo natus de lumine Christus</l>
+<l>Lux sit summa Deus, sanctos quoque jure lucernae</l>
+<l>Ecclesiae rutilare dedit, quibus igne magistro</l>
+<l>Sensibus instet amor, sermonibus aestuet ardor,</l>
+<l>Multifidos varium lychnos qui sparsit in orbem,</l>
+<l>Ut cunctum nova lux fidei face fusa sub axem</l>
+<l>Omnia sidereis virtutibus arva repleret.</l> 
+<l rend="indent">Roma Petri Paulique jubar mirata gemellum.</l> 
+<l>Gaudet apostolicis semper victura tropaeis.</l> 
+<l>
+<pb n="0576C"/>Ast Asiae lucem verbis serit ore Joannes,</l>
+<l>Hauserat e Domini quae pectore mystica ructat.</l> 
+<l>Bartholomaeus Eoa volat per regna triumphans,</l>
+<l>Indomitosque armis lingua domat inclytus Indos.</l> 
+<l>Tu quoque Niliacos componens, Marce, furores,</l>
+<l>Sicca evangelicis satias de nubibus arva.</l> 
+<l>Africa Cypriani dictis meritisque refulget,</l>
+<l>Spernere delicias fuso qui sanguine suasit.</l> 
+<l>Pictavis Hilario multum radiata magistro,</l>
+<l>Discutit annorum vera jam luce tenebras.</l> 
+<l>Constantinopolim Chrysostomus ille Joannes.</l> 
+<l>Aurato nitidae lustrat fulgore loquelae.</l> 
+<l>Nec iam orbis contenta sinu, trans aequora lampas</l>
+<l>
+<pb n="0577A"/>Spargitur effulgens, hujusque Britannia consors</l>
+<l>Temporibus genuit fulgur venerabile nostris,</l>
+<l>Aurea qua Cuthbertus agens per sidera vitam,</l>
+<l>Scandere celsa suis docuit jam passibus Anglos</l>
+<l>Hunc virtutis honor jam primo a limine vitae,</l>
+<l>Aetheriumque decus signis comitatur apertis.</l> 
+<l>Cujus cuncta licet nequeam, tamen ultima malim</l>
+<l>Commemorans operum vestigia tangere versu,</l>
+<l>Quis pateant interna sacrae fundamina mentis.</l> 
+<l>Tu, rogo, summe, juva, donorum Spiritus auctor:</l>
+<l>Te sine nam digne fari tua gratia nescit.</l> 
+<l>Flammivomisque soles dare qui nova famina linguis,</l>
+<l>Munera da linguae, verbi tua dona canentis.</l> 
+</div2>
+
+<div2>
+          <head>CAPUT II. <hi>Quomodo puer Dei Cuthbertus per infantem sit praedicto episcopatu admonitus.</hi> </head>
+<l rend="indent">
+<pb n="0577B"/>Alma Deo chari primo coelestis ab aevo</l>
+<l>Vita micat, famuli lator quem muneris alti</l>
+<l>Vera vocat Christus speciali ad gaudia dono,</l>
+<l>Aurivagasque feri pompas contemnere saecli,</l>
+<l>Corque polo stabilire docet, quem denique dulci</l>
+<l>Prima magisterio per tempora dirigit aevi,</l>
+<l>Quandoque provectum sublimibus inferat astris.</l> 
+<l>Forte vago gracilis dum gramine luderet aetas,</l>
+<l>Intererat vacuis simul indoles alma palaestris,</l>
+<l>Subque levi aetas sumpsit luctamine palmas.</l> 
+<l>Sed Dominus digno puerilia sensa magistro</l>
+<l>Correxit; tenero nam de grege parvulus infans</l>
+<l>Viribus admonuit dubiis ne fidere mallet,</l>
+<l>Et festina brevi consumere tempora luxu:</l>
+<l>Sed stabilem Domini mentem firmaret amore.</l> 
+<l rend="indent">
+<pb n="0577C"/>At puer infantis risit sacra famina nolens,</l>
+<l>Octennis trimum despectus habere magistrum.</l> 
+<l>Qui genuit, et luctu faciem perfundit amaro.</l> 
+<l>Solvitur in lacrymas luctus, cunctique vicissim</l>
+<l>Unius incertos satagunt abstergere fletus:</l>
+<l>Nec valuere tamen solatia rapta novari.</l> 
+<l>Hunc pia complexum Cuthbertus ad oscula mulcet,</l>
+<l>Obsecrans siccare genas, deponere luctus.</l> 
+<l>Excipit et moesto justas de corde querelas:</l>
+<l>Quid te, chare, levi subdis per inania ludo,</l>
+<l>Quem Deus aetherio sublimis honore sacravit,</l>
+<l>Praeficiens populis, coeli quibus atria pandas?</l> 
+<l>Ingenuum stadio nunquid concurrere servis</l>
+<l>Fas erit, aut vulgi antistes similabitur actis?</l> 
+<l>
+<pb n="0577D"/>Linque tuis ergo tam dissona frivola factis,</l>
+<l>Devotusque Deo sacrum conjungere pectus.</l> 
+<l rend="indent">Haec ait, et pueri grandaevum in pectore sensum</l>
+<l>Spiritus instituit cunctum comes almus in aevum.</l> 
+<l>Nec mirum, infantes mysteria pandere Christi,</l>
+<l>Lactentumque sacer repleat si viscera flatus,</l>
+<l>Qui facit humanas asinam reboare loquelas.</l> 
+</div2>
+
+<div2>
+          <head>CAPUT III. <hi>Quomodo genu dolente claudus effectus sit, et angelo medicante curatus.</hi> </head>
+<l rend="indent">Parvulus interea subiti discrimine morbi</l>
+<l>Plectitur, atque regit vestigia languida pino.</l> 
+<l>Cumque die quadam sub divo fessa locasset</l>
+<l>Membra dolens solus mitis puer, ecce repente</l>
+<l>
+<pb n="0578A"/>Venit eques niveo venerandus tegmine, necnon</l>
+<l>Gratia cornipedi similis, recubumque salutat,</l>
+<l>Obsequium sibi ferre rogans. Cui talia reddit:</l>
+<l>Obsequiis nunc ipse tuis assistere promptus</l>
+<l>Vellem, ni diro premeretur compede gressus.</l> 
+<l>Nam tumet ecce genu, nullis quod cura medentum</l>
+<l>Tempore jam multo valuit mollire lagonis.</l> 
+<l>Desilit hospes equo, palpat genu sedulus aegrum,</l>
+<l>Sic fatus similae nitidam cum lacte farinam</l>
+<l>Olla coquat pariter ferventi . . . . .</l> 
+<l>Hocque istum calido sanandus inungue tumorem.</l> 
+<l>Haec memorans conscendit equum quo venerat, illo</l>
+<l>Calle domum remeans. Monitus medicina secuta est,</l>
+<l>Agnovitque sacer medicum venisse superni</l>
+<l>Judicis a solio summo, qui munere clausos</l>
+<l>
+<pb n="0578B"/>Restituit visus piscis de felle Tobiae.</l> 
+</div2>
+
+<div2>
+          <head>CAPUT IV. <hi>Quomodo ventis oratione mutatis, rates in Oceanum delapsas revocaverit ad littus.</hi> </head>
+<l rend="indent">Hinc sacra majori firmatus robore corda,</l>
+<l>Celsithronum didicit precibus pulsare Tonantem.</l> 
+<l>Est locus insignis fluvii super ostia Tini,</l>
+<l>Eximio jam tunc monachorum examine pollens:</l>
+<l>Qui veherent dum ligna feri per terga fluenti,</l>
+<l>Fluminis et venti subito feriuntur ab ictu.</l> 
+<l>Quinque fuere rates, rapido quae gurgite cunctae</l>
+<l>Oceani cavum pronae labuntur in aequor.</l> 
+<l>Jamque oculis abstracta procul, velut aliger undis</l>
+<l>Mergulus innaret, paret per caerula puppis.</l> 
+<l rend="indent">Egreditur fraterna cohors, et poplite flexo</l>
+<l>Aethera suscipiunt, vitam, pacemque precantes.</l> 
+<l>
+<pb n="0578C"/>Servatur sed hoc [ <hi>F.</hi> haec] puero victoria lecto,</l>
+<l>Qui tum forte aliae jam stabat in obice ripae,</l>
+<l>Vulgus et innumerum grandisque caterva ridentum,</l>
+<l>Gaudia nam reprobis sunt tristia fata proborum.</l> 
+<l>Noxia, qui dixit, linquamus gaudia, fratres,</l>
+<l>Condoleamus et his quos verbera moesta fatigant;</l>
+<l>Vel Dominum potius, qui flabra creavit et undas,</l>
+<l>Oremus, dignetur iter donare salutis.</l> 
+<l>Rustica sed justis dissentit turba suadelis;</l>
+<l>Ille genu flexo vultu mox presserat arva:</l>
+<l>Mutantur venti, ratibusque in littora jactis</l>
+<l>Erubuit laetum viso pro numine vulgus,</l>
+<l>Glorificatque Deum, firmet qui vota suorum.</l> 
+</div2>
+
+<div2>
+          <head>CAPUT V. <hi>Quomodo cum pastoribus positus animam sancti Aedani episcopi ad coelum ferri ab angelis aspexerit.</hi> </head>
+
+<pb n="0578D"/>
+<l rend="indent">Haec inter, teneros laetis dum collibus agnos</l>
+<l>Pasceret, ecce vigil nocturnis cernit in hymnis,</l>
+<l>Ignea sidereis fulgescere castra maniplis,</l>
+<l>Atque polis sanctum rutilae per gaudia pompae</l>
+<l>Ferre animam, sociisque sopor quos presserat infit:</l>
+<l>Heu! miseri lento premimur qui pectora somno,</l>
+<l>Cernere nec vigilum coelestia facta meremur.</l> 
+<l>Pervigil en modico magnalia tempore crevi</l>
+<l>Tanta Dei, bifores portae reserantur olympi,</l>
+<l>Inditur aetheriae felix qua spiritus aulae</l>
+<l>Angelicis comitatus ovans, qui sidera flammis</l>
+<l>
+<pb n="0579A"/>Transit, et Altithronum gaudet modo visere Regem.</l> 
+<l>Antistes fuit iste reor, plebisve sacratae,</l>
+<l>Summus in arce nitens, comitum quem flammea tantis</l>
+<l>Excipit aethra choris, lucisque ad lumina vexit.</l> 
+<l rend="indent">Discite, pastores, vigili tutamine mandris</l>
+<l>Insidias noctis, furvosque cavere leones,</l>
+<l>Vobis ut angelicae pateant sacra carmina laudis,</l>
+<l>Bethleaque Deum cernatis in arce potentem.</l> 
+<l>Haec memorans trepidas socio sub pectore laudes</l>
+<l>Accendit, miranda fides rerum. Aedanus ille</l>
+<l>Tempore decessit Domini orans laetus ad aulam.</l> 
+</div2>
+
+<div2>
+          <head>CAPUT VI. <hi>Quomodo idem Aedanus tempestatem nautis praedicens, oleum quo mitigaretur dederit.</hi> </head>
+<l rend="indent">Gesta sacerdotis hujus veneranda per orbem,</l>
+<l>
+<pb n="0579B"/>Et doctrina nitet, memori narranda relatu.</l> 
+<l>Tangere sed breviter exemplis sufficit unum.</l> 
+<l rend="indent">Presbyter undisoni quidam vada caerula ponti</l>
+<l>Scandere jussus, adit supplex oracula vatis,</l>
+<l>Seque suosque rogans precibus tutarier almi.</l> 
+<l>Antestes cui celsus ait: Petis aequor ut altum,</l>
+<l>Obvius adverso insurget Septentrio flatu,</l>
+<l>Venti sed fremitus, tempestatesque sonoras</l>
+<l>Chrismate quod dederim promptim lenire memento.</l> 
+<l>Unguine tunc sumpto nautae praepinguis olivae,</l>
+<l>Aequora conscendunt, velique patentibus alis</l>
+<l>Sulcabat media puppis secura profundum.</l> 
+<l>Cum subito gravis instat hiems, furit undique pontus,</l>
+<l>Tardans abreptae vestigia coepta carinae</l>
+<l>Immisso tandem pinguis medicamine guttae,</l>
+<l>
+<pb n="0579C"/>Mansuefacta feros componens unda tumores</l>
+<l>Pandit iter laetum. Virtus sic una gemello</l>
+<l>Effulget radio; dictis qui tristibus ante</l>
+<l>Terruerat, prompto relevat solamine moestos:</l>
+<l>Quique prophetali praefatur mente futura,</l>
+<l>Ipse elementa suis refrenat turbida jussis.</l> 
+</div2>
+
+<div2>
+          <head>CAPUT VII. <hi>Quomodo Cuthbertus, iter faciens, cibum caballo indice repererit.</hi> </head>
+<l rend="indent">Rursus casta Deo Cuthbertus pectora plenus,</l>
+<l>Ingrediens itiner, pluvio concluditur Euro,</l>
+<l>Frigora quaque volans percurrit sidera nimbus,</l>
+<l>Divertitque rigens veteris sub tecta tabernae,</l>
+<l>Condiderat pecorum qua sola per avia custos,</l>
+<l>Parieti et adnectit quo venerat ipse caballum.</l> 
+<l>
+<pb n="0579D"/>Exspectansque udos Dominum componere flatus.</l> 
+<l>Divinis horam dum sacrat laudibus almus,</l>
+<l>Cernit equum subito ipsius decerpere morsu</l>
+<l>Tecta casae, fenique fluunt in fasce cadentis</l>
+<l>Mista pio juveni summo convivia dono:</l>
+<l>Qualia siccato meruisti gramine quondam</l>
+<l>Flammeus aetherias vates qui scandis ad auras.</l> 
+<l>Ergo sacer calidi panis, carnisque superna</l>
+<l>Jam dape pastus agit grates, positisque procellis</l>
+<l>Carpit iter gaudens Christo comitante serenum.</l> 
+</div2>
+
+<div2>
+          <head>CAPUT VIII. <hi>Quomodo angelum hospitio recipiens dum panem quaerit ministrare terrenum, coelesti ab eo remunerari meruerit.</hi> </head>
+
+<pb n="0580A"/>
+<l rend="indent">Hinc majora petens monachis Hrypensibus, almus</l>
+<l>Corpore, mente, habitu factisque adjungitur; et mox</l>
+<l>Ponitur hospitibus famulus, justoque libenter</l>
+<l>Subditus obsequio, celsae de moenibus aulae</l>
+<l>Cernere promeruit gaudens, et pascere civem.</l> 
+<l>Hospitis hic habitum mediae sub tempore brumae</l>
+<l>Advenit, Vatisque humili de more receptus,</l>
+<l> Aptos abluitur sacros, quique algida blando</l>
+<l>Palmarum acclinis mulcet vestigia fotu;</l>
+<l>Subnixusque rogat dignetur ut usque morari,</l>
+<l>Defessus laetis dapibus quo membra noventur,</l>
+<l>Ne frigusque famesque nivosaque flabra Decembri</l>
+<l>
+<pb n="0580B"/>Ingeminent itiner longo sub calle rigentis,</l>
+<l>Qui matutinis advenerit algidus auris.</l> 
+<l>Atque reluctantem, summi per regna Tonantis</l>
+<l>Adjurans, tandem sistitque famemque repellit,</l>
+<l>Digreditur cupiens panem deferre calentem,</l>
+<l> Hesternae quod tantum superessent fragmina coenae</l>
+<l>Convivam rediens quaerit, sed nulla viantis</l>
+<l>Signa pedum niveo quoquam conspexit in arvo.</l> 
+<l>Interiora petens roseo nidore referta</l>
+<l>Repperit haec, mirum dictu! pariterque tuetur</l>
+<l>Tres inibi e nitido fulgentes polline panes,</l>
+<l>Talia dum pavido Cuthbertus pectore fatur:</l>
+<l rend="indent">Cerno quidem, aetheria descenderat hospes ab aula,</l>
+<l>Cognatisque levis se reddidit aliger astris,</l>
+<l>Pascere, non pasci veniens, et fercula portans,</l>
+<l>
+<pb n="0580C"/>Qualia non surgunt nostrae de germine messis.</l> 
+<l>Lilia nec caudent, nec sic rosa fulgida fragrat,</l>
+<l>Nostraque mannifluo spernuntur mella sapore.</l> 
+<l>Non haec ergo meus tosto de viscere fornax,</l>
+<l>Sed, paradise, tuus gignit sacra munera fructus.</l> 
+<l>Nec mirum nostras dives quod respuit escas,</l>
+<l>Perpetuum vitae fruitur qui pane per aevum.</l> 
+<l rend="indent">Nam vir mente Deo devotus, et ore jocundus,</l>
+<l>Sanctificos Patrum Domini sub laudibus actus</l>
+<l>Commemorare solens, proprios quoque saepius infert,</l>
+<l>Egerit aetherio tantum quos teste triumphos.</l> 
+</div2>
+
+<div2>
+          <head>CAPUT IX. <hi>Quomodo animalia maris, in quo pernox oraverat, illi regresso praebuerint obsequium, et frater qui haec videbat, prae timore languescens, ejus sit oratione recreatus.</hi> </head>
+<l rend="indent">
+<pb n="0580D"/>Interea juvenis solitos nocturnus ad hymnos</l>
+<l>Digreditur, lento quidam quem calle secutus,</l>
+<l>Illius incertos studuit dignoscere gressus.</l> 
+<l>Ad mare deveniunt: collo tenus inditus undis</l>
+<l>Marmoreo Cuthbertus, agit sub carmine noctem,</l>
+<l>Egreditur ponto, genibusque in littore fixis,</l>
+<l>Expandit geminas supplex ad sidera palmas.</l> 
+<l>Tum maris ecce duo veniunt animalia fundo,</l>
+<l>Vatis et ante pedes fulva sternuntur arena:</l>
+<l>Hinc gelidas villu, flatuque foventia plantas,</l>
+<l>
+<pb n="0581A"/>Aequoreum tergunt sancto de corpore frigus:</l>
+<l>Supplice tum nutu sese benedicier orant.</l> 
+<l>Qui parens votis, verbo dextraque ministris</l>
+<l>Impendit grates, patriasque remittit ad undas,</l>
+<l>Ac matutino tectis se tempore reddit.</l> 
+<l rend="indent">Haec comes ut vidit, perculsus corde pavore,</l>
+<l>Semianimem curvo flatum trahit abditus antro.</l> 
+<l>At revoluta dies noctis cum pelleret umbras,</l>
+<l>Aeger adest vati supplex, genibusque volutus</l>
+<l>Se poscit Domino prece commendare profusa,</l>
+<l>Inciderit moestam subito quod pondere noctem.</l> 
+<l>Num nostrum e speculis, dixit, tentando latenter</l>
+<l>Lustrabas itiner? sed nunc donabitur error</l>
+<l>Jam tibi poscenti, retices si visa quousque</l>
+<l>Decedam mundo. Summique exempla magistri</l>
+<l>
+<pb n="0581B"/>Exsequitur, misso renovans qui lumine caeco</l>
+<l>Praecipit auctorem reducis celare salutis.</l> 
+<l>Tum prece languorem pellit, culpamque relaxat.</l> 
+<l>Inque dies meritis crescendi summa Tonantis</l>
+<l>Gratia testis adest: pandunt miracula mentem;</l>
+<l>Jamque prophetalis stellanti e culmine virtus</l>
+<l>Candida praerutilo irradiat praecordia flatu.</l> 
+</div2>
+
+<div2>
+          <head>CAPUT X. <hi>Quomodo nautis tempestate praeclusis serenum mare ad certum diem praedixerit, et orando cibos impetraverit.</hi> </head>
+<l rend="indent">Pictorum interea puppi defertur ad oras,</l>
+<l>Sed reducem rigido tardant freta clausa Decembre.</l> 
+<l>Cumque fames, frigusque, marisque pericla furentis,</l>
+<l>Nubila cum tonitrus, cum grando, polique micantes</l>
+<l>Externo trepidos quaterent sub littore nautas,</l>
+<l rend="indent">
+<pb n="0581C"/>Venerat alma dies, natus qua corpore signis</l>
+<l>Enituit Christus coelorum gloria terris.</l> 
+<l>Ille, ut erat placidus, blando sic pectore fatur:</l>
+<l rend="indent">Quid, rogo, tanta tenet nostras ignavia mentes,</l>
+<l>Tam fera quin ullo scindamus vincula nisu?</l> 
+<l>Cernitis aequoreo canescat ut aggere tellus,</l>
+<l>Aer aquas manat, glacies mare, nox tegit aethram;</l>
+<l>Corda fame tabent, hominumque juvamina desunt.</l> 
+<l>Ergo Deum restat precibus pulsare supinis,</l>
+<l>Rubra suis quondam pelagi qui limina pandit,</l>
+<l>Nube domum, nimbo panem dat, pocula saxo,</l>
+<l>Noctis et horriferas flamma duce discutit umbras.</l> 
+<l>Tanta dies praesens cujus de munere dono</l>
+<l>Promeruit, quaterna magi thesaura ferentes,</l>
+<l>Mortalem, Regemque, Deumque tuentur et orant;</l>
+<l>
+<pb n="0581D"/>Quo lavat ipse suo Dominus baptismate mundum,</l>
+<l>Clausa diu reserans credentibus aethera saeclis;</l>
+<l>Dulcia quo fontes flagrant de gurgite vina,</l>
+<l>Munere deque rubent Domini per pocula lymphae:</l>
+<l>Sic quoque nostra Deo remeant duce prospera, credo,</l>
+<l>Illum si rogitans firmet fiducia pectus.</l> 
+<l rend="indent">Haec ubi dicta, freti socios sub littore sistens,</l>
+<l>Suerat ubi vigiles supplex jam ducere noctes,</l>
+<l>Ceu decisa videt piscis tria viscera frusta,</l>
+<l>Et genibus Dominum positis veneratus adorat,</l>
+<l>Laudibus accumulans fidei venerabile donum.</l> 
+<l>Tot superant, vates, convivia solibus, inquit,</l>
+<l>Conditor aequavit; quibus actis, aequora placans</l>
+<l>
+<pb n="0582A"/>Navigero patrium nos calle reducet ad arvum.</l> 
+<l>Tum laribus torrent epulas, gratesque gerendo,</l>
+<l>Exhibita triduo recreant dape coelitus artus,</l>
+<l>Quae nova mellito testantur dona sapore.</l> 
+<l>Jamque die quarto laetis cessantibus austris</l>
+<l>Blanda salutiferum capiunt trans aequora portum.</l> 
+</div2>
+
+<div2>
+          <head>CAPUT XI. <hi>Quomodo, iter faciens, aquila ministra, viaticum et percepturum se esse praedixerit et perceperit.</hi> </head>
+<l rend="indent">Inde sacerdotis meritoque graduque potitus</l>
+<l>Tendebat populos vitae renovare fluentis.</l> 
+<l>Forte viae comiti, sed praescius ipse futuri,</l>
+<l>Fare sodalis, ait, quo fercula sumere mens sit?</l> 
+<l>Haec et ego, dixit, dubio sub pectore mecum;</l>
+<l>Prandia non tulimus vasis, domus hospita non est,</l>
+<l>
+<pb n="0582B"/>Jejuni fessique itiner complere nequimus.</l> 
+<l>Respondit senior: Domino si fidere discas,</l>
+<l>Providet ille dapes, vatem qui pascere corvos</l>
+<l>Jussit. Jam aspectas aquilam vaga flabra secantem?</l> 
+<l>Nos valet hac etiam Omnipotens satiare ministra.</l> 
+<l>Dumque iter inceptum peragunt, venere sub amnem,</l>
+<l>Et volucrem rubro quae celsa sub axe volarat</l>
+<l>Marmoris in ripa residere tuentur. At altus,</l>
+<l>Cernis, ait vatis, nostram super aequora servam?</l> 
+<l>Curre rogo, et Dominus misit quae munera defer.</l> 
+<l>Attulit at piscem; medium secat, atque ministrae</l>
+<l>Parte famem pellit, firmant sua pectora parte.</l> 
+<l>Utque viam superant jussis lymphisque salutis</l>
+<l>Pandit iter populis, coeli per regna vocandis.</l> 
+</div2>
+
+<div2>
+          <head>CAPUT XII. <hi>Quomodo praedicans populis phantasti, cum subito ignem diaboli et praeviderit venturum, et venientem exstinxerit.</hi> </head>
+
+<pb n="0582C"/>
+<l rend="indent">Tempore non alio pandens coelestia terris,</l>
+<l>Impia jam pulchre ludibria prodidit anguis.</l> 
+<l>Namque repente sacris immiscet talia dictis:</l>
+<l rend="indent">Panduntur quoties vobis mysteria regni,</l>
+<l>Cor decet attentum sensusque adhibere benignos,</l>
+<l>Ne vaga pestiferi laudat [laedat] vos aura chelydri,</l>
+<l>Qui sacra perversus conamina vertere nitens,</l>
+<l>Gaudet vel modica turbari nube fideles,</l>
+<l>Ut nos alloquio Regis visuque superni</l>
+<l>Abducat fallax vilis quasi servulus hostis.</l> 
+<l rend="indent">Hos inter monitus vacuo de fomite surgens</l>
+<l>Vicinas rapit ignis edax sine viribus aedes;</l>
+<l>Quaque faces volitant, ventus juvat, it fragor astris.</l> 
+<l>
+<pb n="0582D"/>Exsilit elusum trepido phantasmate vulgus</l>
+<l>Festinum, ignivomis unda succurrere tectis.</l> 
+<l>Nescia sed fusis fallacia cedere lymphis,</l>
+<l>Ipsa sui levitate perit, patriasque sub umbras</l>
+<l>Pompa redit, vanusque vagis dolus abditur antris.</l> 
+<l>Confusi rediere domum; veniamque precantes</l>
+<l>Exorant proni vatem, fragilesque superbi</l>
+<l>Se gaudent agnosse dolos; ac tela tyranni</l>
+<l>Spiritus exstinxit, sacri quae praescia virtus.</l> 
+</div2>
+
+<div2>
+          <head>CAPUT XIII. <hi>Quomodo flammas cujusdam domus ardentis oratione restinxerit.</hi> </head>
+<l rend="indent">Quin etiam veri flammis crepitantibus ignes</l>
+<l>
+<pb n="0583A"/>Arida diriperent tecti dum culmina quondam,</l>
+<l>Incubuit precibus ventosque laresque retorquens</l>
+<l>Voce pericla fugat, juvenum quae dextra nequibat.</l> 
+<l>Nec mirum vati fragilem cessisse caminum,</l>
+<l>Igniferis Satanae qui spicula torta pharetris</l>
+<l>Aetherio suerat umbone relidere Christi.</l> 
+</div2>
+
+<div2>
+          <head>CAPUT XIV. <hi>Qualiter daemonium ab uxore cujusdam necdum adveniens ejecerit.</hi> </head>
+<l rend="indent">Vir venit ad procerem, trepidisque precamina supplex</l>
+<l>Vocibus ingeminat. Lethi sub limine conjux</l>
+<l>Chara jacet, jam artus sensu fugiente rigescunt;</l>
+<l>Vita tremens tantum sub pectore fervet anhelo.</l> 
+<l>Mitte, precor, Christi modo qui mysteria portet,</l>
+<l>Spiritus ante fugat quam pallida membra relinquat.</l> 
+<l>
+<pb n="0583B"/>Dumque parat jam vatis iter quem mittat in istud</l>
+<l>(Tempore namque fuit Lindisfarnensis in illo</l>
+<l>Praepositus cellae), secreto numine discit</l>
+<l>Non lethi commune genus, sed daemonis atri</l>
+<l>Saevitiam misere diris incumbere poenis.</l> 
+<l>Se magis exhibuit, subeunt iter, ecce repente</l>
+<l>Solvitur in lacrymas ductor, et pectore tristi</l>
+<l>Sedulus horrescit veniens, ne vatis amatam</l>
+<l>Dilectamque diu vesano corda furore</l>
+<l>Pressam si cernat, priscae suspicio vitae,</l>
+<l>Surgat, et antiquam laedat nota improba famam.</l> 
+<l>Namque ministeriis assistere sedula vatis</l>
+<l>Consuerat, bibulasque aures praebere docenti.</l> 
+<l>Ille pio tetricas relevat solamine curas.</l> 
+<l>Quid gemis, et taciti liquefactus ab igne camini</l>
+<l>
+<pb n="0583C"/>Ablueris tristi jam pectoris indice lympha?</l> 
+<l>Anne putas adeam charae cum tecta sodalis,</l>
+<l>Illam posse capi nexu bacchante chelydri?</l> 
+<l>Vinci qui crebris solitus conflictibus, et nunc</l>
+<l>Victrici fidei gladio superabitur hostis.</l> 
+<l>Femina quin potius venientibus obvia nobis</l>
+<l>Istas excipiet sanae jam mentis habenas.</l> 
+<l>Dicta fiunt: venere domum, fugit efferus anguis,</l>
+<l>Occurrit mulier sospes, dextraque prehendens</l>
+<l>Frena, rogat vatem descendere adireque tecta</l>
+<l>Dignetur famulae, pandens nova dona salutis,</l>
+<l>Ejus ad adventum fugiens ut cesserit hydros.</l> 
+</div2>
+
+<div2>
+          <head>CAPUT XV. <hi>Qualiter anachorisim meditatus, apud Lindisfarnenses monachos vixerit.</hi> </head>
+<l rend="indent">
+<pb n="0583D"/>Talia mirantum fragili ne laude supernae</l>
+<l>Coelestisque exsors famae foret, abdita mavult</l>
+<l>Secreti lustrare Deo, quo teste valeret</l>
+<l>Laudis ab humanae liber munirier aura,</l>
+<l>Cumque sui primo jussis antistitis actus</l>
+<l>Fratribus exemplo virtutis pandere callem.</l> 
+<l>Fit monachis socius, quos Lindisfarnea glauci</l>
+<l>Insula clara maris refluis circumluit undis,</l>
+<l>Inque brevi qua plura nitens per signa coruscus</l>
+<l>Erigit innumeros pulsis languoribus aegros,</l>
+<l>Hostis et atra crucis rutilo fugat arma tropaeo.</l> 
+<l>
+<pb n="0584A"/>Quae facie quamvis absens, sed pectore praesens</l>
+<l>Conterit, et foedo Christi domum ab hospite mundat.</l> 
+<l>Internam quid enim coner describere vitam?</l> 
+<l>Quam dulcis sermone, gravisve actibus, et quam</l>
+<l>Accensam lacrymis acuarit ad aethera mentem,</l>
+<l>Cum decus externum puri sit pectoris index!</l> 
+</div2>
+
+<div2>
+          <head>CAPUT XVI. <hi>Qualem sibi in insula Farne pulsis daemonibus habitationem fecerit.</hi> </head>
+<l rend="indent">Tandem Farne petit senior, cupitisque potitus</l>
+<l>Sedibus, indigenas patria fugat impiger atros.</l> 
+<l>Illa prius nam horrens larvalibus insula flabris</l>
+<l>Arcebat humana minis consortia caecis.</l> 
+<l>Quam Domini mox servus adit; cruce territus atrox</l>
+<l>Turbo fugit per inane vagi quasi portio fumi.</l> 
+<l>Illa serena tenens pereunte tyrannide regna,</l>
+<l>
+<pb n="0584B"/>Terrestri aetheriam sacer aggere condidit urbem,</l>
+<l>Atque humiles celsis statuit sub moenibus aedes.</l> 
+<l>E quibus astriferum tantum aspectare cacumen</l>
+<l>Posset, et a celso secretus Rege tueri.</l> 
+<l>Haec et ut in cunctis divina patesceret almi</l>
+<l>Virtus, missilibus firmavit moenia saxis,</l>
+<l>Vix quae bis terni cervice subire potentes,</l>
+<l>Ille sed asportans muris imponere solus</l>
+<l>Sufficeret, summi dextra comitante Tonantis.</l> 
+</div2>
+
+<div2>
+          <head>CAPUT XVII. <hi>Qualiter precibus aquam de arida produxerit, qui etiam bibendo quondam aquas in vina converit.</hi> </head>
+<l rend="indent">Fontis inops fuerat locus hic, sed sanctus amoenam</l>
+<l>Excutit insolita precibus dulcedine lympham.</l> 
+<l>
+<pb n="0584C"/>Haec sacri media Cuthberti nata sub aula</l>
+<l>Praebet adhuc cunctis suavem potantibus haustum.</l> 
+<l>Nec mirum hoc Domini famulum potuisse mereri,</l>
+<l>Qui quondam saliente sitim dum pelleret unda,</l>
+<l>In meracum latices valuit convertere nectar.</l> 
+</div2>
+
+<div2>
+          <head>CAPUT XVIII. <hi>Qualiter a messe quam sua manu severat volucres abegerit.</hi> </head>
+<l rend="indent">Quique suis cupiens victum conquirere palmis,</l>
+<l>Incultam pertentat humum proscindere ferro,</l>
+<l>Et sator edomitis anni spem credere glebis.</l> 
+<l>Dumque seges modico de semine surgeret ampla,</l>
+<l>Tempus adest messis, rapidae sed forte volucres</l>
+<l>Flaventes praedare senis nituntur aristas.</l> 
+<l>Talia qui placidus saevis praedonibus infit:</l>
+<l rend="indent">
+<pb n="0584D"/>Quid, precor, illicito messem contigitis ausu,</l>
+<l>Quae vestro sulcis non est inserta labore?</l> 
+<l>Pauperies an vestra meam transcendit, ut istud</l>
+<l>Incurvam merito falcem mittatis in aequor?</l> 
+<l>Quod si forte Deus jubet his instare rapinis,</l>
+<l>Non veto; sin alias, vos finibus indite vestris.</l> 
+<l rend="indent">Dixerat, et cessit mox plumea turba, nec ultra</l>
+<l>Militis audebat Domini jam laedere jura,</l>
+<l>Quem potius dulci pacis quasi foedere nexu</l>
+<l>Unanimemque sui generis redamabat amicum.</l> 
+<l>Nam teneras ceu pastor oves hanc ipse gerebat.</l> 
+</div2>
+
+<div2>
+          <head>CAPUT XIX. <hi>Qualiter corvi noxam quam viro Dei intulerant, precibus et munere purgarint.</hi> </head>
+
+<pb n="0585A"/>
+<l rend="indent">Discindunt corvi nigro sub crimine pactum,</l>
+<l>Effringuntque domus, ruptoque e culmine culmos</l>
+<l>In propriae gaudent transferre cubilia prolis.</l> 
+<l>Hos vatis cessare monet; spretisque suadelis,</l>
+<l>Hospitium fratrum quid (ait) laceratis? abite,</l>
+<l>Hujus et extorres patriae durate per aevum.</l> 
+<l>Dixerat, et tristes abeunt, triduoque peracto</l>
+<l>Alter adest vati, pedibusque volutus et alis</l>
+<l>Lugubre sparsis veniam reditumque precatur.</l> 
+<l>Patrata qui pace redit, sociumque revisit.</l> 
+<l>Tandem ambo veniunt alacres, adipemque suillam</l>
+<l>Secum digna ferunt voti dona, unguine cujus</l>
+<l>Calciamenta pius mollire valeret, et exin</l>
+<l>
+<pb n="0585B"/>Innocuo condunt illic sua tecta paratu.</l> 
+<l rend="indent">Quid fera praetumido cervice superbia ferves?</l> 
+<l>Cerne viam corvi, et caecum depone furorem,</l>
+<l>Qui precibus noxam fletuque et munere purgat.</l> 
+<l>Nec pudeat vitae volucrum de pectore formam</l>
+<l>Sumere, cum moneat Sapientia: Respice calles</l>
+<l>Quos formica terat, sensumque addisce sagacem</l>
+</div2>
+
+<div2>
+          <head>CAPUT XX. <hi>Qualiter ejus necessitatibus etiam mare servierit.</hi> </head>
+<l rend="indent">Quid referam aequoreas justo famularier undas,</l>
+<l>Obsequiumque illis elementa impendere, qui se</l>
+<l>Imperiis subdunt devota mente supernis.</l> 
+<l>Namque suis casulam structurus ibi usibus aptam,</l>
+<l>Quam bases a ponti fulciret parte, rogabat</l>
+<l>
+<pb n="0585C"/>Conveniens operi fratres adducere lignum.</l> 
+<l>Qui obliti rediere, maris sed proximus aestus</l>
+<l>Attulit; et, mirum dictu! jam limine in ipso</l>
+<l>Quo fuerat corde illius, fundamina tecti</l>
+<l>Pandere deposuit, hominumque oblivia pontus</l>
+<l>Increpat, et nautas sua concutit unda pudore.</l> 
+</div2>
+
+<div2>
+          <head>CAPUT XXI. <hi>Quomodo multis ad se venientibus monita dans salutis, fragiles exposuerit antiqui hostis insidias.</hi> </head>
+<l rend="indent">Fama citat multos vatis pia quaerere dicta,</l>
+<l>Et bibulas adhibere sonis coelestibus aures,</l>
+<l>Quos varia cordis fessos a clade levaret.</l> 
+<l>Mitis at ille sacro renovans solamine moestos,</l>
+<l>Gaudia summa poli cunctis fluxosque caduci</l>
+<l>Commemorat luxus saecli, variasque malignum</l>
+<l>
+<pb n="0585D"/>Tendere decipulas, Domini qua nudus amore</l>
+<l>Labatur misere sensus; sed tela fidei</l>
+<l>Perrumpant vacuas nullo discrimine fraudes.</l> 
+<l rend="indent">Me quoties, inquit, celsa de rupe nefandi</l>
+<l>Praecipitem mittunt! quoties ad pectora saxa</l>
+<l>Acta rotant! nullo noceor sed hostis ab ictu,</l>
+<l>Credite, nec laesit summas offensio plantas,</l>
+<l>Nec modicus saltim tetigit praecordia terror.</l> 
+<l>Nec quasi summa meae stupeatis culmina vitae,</l>
+<l>Blanditias quod ego luxu fallente superbas</l>
+<l>Calce terens, Domino cupiam secretus adesse.</l> 
+<l>Arctior est monachi, quae semper subdita jussis</l>
+<l>Vita sub imperio servit devota parendi,</l>
+<l>
+<pb n="0586A"/>Excubiasque, famemque, preces, manuumque laborem,</l>
+<l>Ad votum gaudent proni frenare regentis.</l> 
+<l>Me quorum multos vitae per culmina novi,</l>
+<l>Perque prophetatis radios praeire sophiae,</l>
+<l>Boisilus e quibus est Mailrosi gloria coetus,</l>
+<l>Quem totam memini quondam mihi pandere vitam,</l>
+<l>Quae me venturi restabat in ordine saecli,</l>
+<l>Unius et solum superat sententia verbi,</l>
+<l>Quam cuperem nunquam, faciat Deus arbiter orbis.</l> 
+<l rend="indent">Haec sacer aiebat senior, quia praescius ipsum</l>
+<l>Pontificem altiloquo praedixerat ore futurum.</l> 
+</div2>
+
+<div2>
+          <head>CAPUT XXII. <hi>Prophetia ejusdem de vita Ecgfridi regis, et episcopatu suo.</hi> </head>
+<l rend="indent">Cumque pium cuncti gauderent visere vatem,</l>
+<l>Ejus et oratu cordis componere fluctus;</l>
+<l>
+<pb n="0586B"/>Ecce alios inter signis sublimibus acta</l>
+<l>Regia virgo venit, regis quae sponsa perennis</l>
+<l>Virgineos, paradise, tui sub gaudia regni</l>
+<l>Mater casta choros generat, vatemque precatur</l>
+<l>Dignetur famulam monitis firmare supernis.</l> 
+<l>Annuit, et, pelagi superato gurgite, puppi,</l>
+<l>Progreditur, dictisque illam dum affatur amicis</l>
+<l>Femineis subito rogitat sic anxia curis.</l> 
+<l rend="indent">Jam claret meriti te prae fulgore nitentis</l>
+<l>Praescia venturis intendere lumina saeclis.</l> 
+<l>Dic ergo, adjuro summi per regna Tonantis,</l>
+<l>Ecgfridus imperium quod sit recturus in aevum?</l> 
+<l>Vera cui dubio pandit sermone prophetes.</l> 
+<l rend="indent">Regna vocas longaeva virum, quae quamlibet annis</l>
+<l>
+<pb n="0586C"/>Centenis extenta, brevi claudentur in hora,</l>
+<l>Et nihili unius luxus reputabitur anni,</l>
+<l>Mors ubi languentes diffunditur atra per artus.</l> 
+<l rend="indent">Quae gemit, et lacrymis praesagia tristia deflens,</l>
+<l>Quem, rogo, linquet, ait, regni qui sceptra gubernet,</l>
+<l>Cum fratre et nato careat? Cui talia vatis:</l>
+<l>Cernis ut hoc pelagus late vaga regmina fundat?</l> 
+<l>Forsan et haec inter Dominus sibi servat, et hujus</l>
+<l>Qui regat imperii lectus moderator habenas,</l>
+<l>Ecgfridus utque tibi fratris nectatur amore.</l> 
+<l rend="indent">Audet adhuc supplex virgo pulsare prophetem:</l>
+<l>O variis hominum finduntur pectora curis!</l> 
+<l>Pars nancto gaudet mortalis culmine pompae.</l> 
+<l>Pars cupiens gazas luxu populante fugaces</l>
+<l>Pauperiem nullo deponit fine perennem.</l> 
+<l>
+<pb n="0586D"/>Tu licet oblatum mundi contemnis honorem,</l>
+<l>Vilibus et mavis secretus condier antris.</l> 
+<l>Pontificis summi quamvis potiundus honore,</l>
+<l>Quo nil nostra gerit merito sacratius aetas.</l> 
+<l>Non ego, respondit, dignum me tanta subire</l>
+<l>Culmina, jam fateor Domini sed dextera nullis</l>
+<l>Effugitur coeli terraeve marisve latebris.</l> 
+<l>Qui si tanta gradus jubeat me pondera ferre.</l> 
+<l>Credo brevi laxet, transacto et forte duorum</l>
+<l>Curriculo annorum absolvar, rursumque adunatis</l>
+<l>Gaudens secretis reddar. Sed tu quoque nostrum</l>
+<l>Aelfleda colloquium perpes reticere memento,</l>
+<l>Absolvar donec vinclis et carcere carnis.</l> 
+<l rend="indent">
+<pb n="0587A"/>Nec mora, veriloqui complentur in ordine dicta.</l> 
+<l>Ecclesiae jussis, precibus, lacrymisque coactus,</l>
+<l>Vatis et ipse genas luctu perfusus amaro,</l>
+<l>Dulcibus extrahitur latebris, populisque regendis</l>
+<l>Praeficitur, modio lateat ne tecta lucerna,</l>
+<l>Sed jubar alticomum Domini diffundat in aedem;</l>
+<l>Ecclesiam gemino qui rexit episcopus anno,</l>
+<l>Et priscis properavit ovans se reddere lustris.</l> 
+<l rend="indent">Utque satis fieret vatis per singula dictis,</l>
+<l>Sol magnum explevit solitis sub mensibus annum,</l>
+<l>Pictorum infesto dum concidit Ecgfridus ense,</l>
+<l>Et nothus in regni frater successit honorem,</l>
+<l>Scottorum qui cum versatus in incola terris</l>
+<l>Coelestem in tanto spirabat corde sophiam.</l> 
+<l>Nam patriae fines et dulcia liquerat arva,</l>
+<l>
+<pb n="0587B"/>Sedulus ut Domini mysteria disceret exsul.</l> 
+<l>Hujus nunc Tyrio venerabile pignus in ostro</l>
+<l>Jure datas patrio sceptri jam tractat habenas.</l> 
+<l>Utque novus Josia fideque animoque magis quam</l>
+<l>Annis maturus, nostrum regit inclytus orbem.</l> 
+</div2>
+
+<div2>
+          <head>CAPUT XXIII. <hi>Quomodo in episcopatu monasticam non deseruit vitam.</hi> </head>
+<l rend="indent">Ergo sacerdotis summi fastigia nactus,</l>
+<l>Mente manu fulget Cuthbertus et ore coruscus,</l>
+<l>Commissosque greges precibus monitisque tuetur.</l> 
+<l>Pauperibus qui dives, inops sibi, blandus amaris,</l>
+<l>In turbis monachus; neque enim vel tegmina sueta,</l>
+<l>Arida vel eremi mutari fercula curat.</l> 
+<l>Virtutum titulis auget miracula mentis,</l>
+<l>Quae lyrico liceat cursim contingere plectro,</l>
+<l>
+<pb n="0587C"/>Ne potior lassis generet fastidia versus.</l> 
+</div2>
+
+<div2>
+          <head>CAPUT XXIV. <hi>Quomodo uxorem comitis per presbyterum suum aqua benedicta sanavit.</hi> </head>
+<l rend="indent">Doctor ubique pius coelestia dona ministrans,</l>
+<l>Per comitis tulit arva gradus, quem languida conjux</l>
+<l>Tristabat perpessa luem lethoque propinquans.</l> 
+<l>Alma salutiferae cui vatis munera lymphae,</l>
+<l>Presbytero famulante, dedit, tabemque removit:</l>
+<l>Moxque illi obsequium praebebat femina sospes.</l> 
+</div2>
+
+<div2>
+          <head>CAPUT XXV. <hi>Quomodo puellam chrismate perunctam a dolore capitis laterisque curavit.</hi> </head>
+<l rend="indent">Tempore non alio laterali tacta dolore</l>
+<l>Virgo premebatur, capitisque gravedine fessa,</l>
+<l>Aegra diu gemuit: sacro quam chrismate tinctam</l>
+<l>Antistes rediviva novat per dona salutis.</l> 
+</div2>
+
+<div2>
+          <head>CAPUT XXVI. <hi>Pane a viro Dei benedicto sanatur infirmus.</hi> </head>
+
+<pb n="0587D"/>
+<l rend="indent">Vir pater ipse domus morbo depressus acerbo</l>
+<l>Cogit amicorum suprema ad fata cohortes.</l> 
+<l>Conveniunt plures: cui forte ibi protulit unus</l>
+<l>Quem sibi quondam almi doctoris dextra roganti</l>
+<l>Sacrarat dederatque pio pro munere panem.</l> 
+<l>Intingunt lymphis potandum, suscipit aeger,</l>
+<l>Moxque medelifero morbi cessere sub haustu,</l>
+<l>Laxatosque salus rediviva subintrat in artus.</l> 
+</div2>
+
+<div2>
+          <head>CAPUT XXVII. <hi>Oblatum in itinere juvenem moriturum oratione revocavit ad vitam.</hi> </head>
+
+<pb n="0588A"/>
+<l rend="indent">Nam commissa vigil dum lustrat ovilia pastor,</l>
+<l>Ecce iteris medio juvenis torpentia lecto</l>
+<l>Membra ferunt, aegre suspiria saeva trahentes,</l>
+<l>Utque juvet miserum rogitant. Qui protinus omnes</l>
+<l>Ejicit, et precibus languentes impiger artus</l>
+<l>Erigit et comitem sociis mirantibus addit.</l> 
+</div2>
+
+<div2>
+          <head>CAPUT XXVIII. <hi>Tempore mortalitatis morientem puerum matri sanum restituit.</hi> </head>
+<l rend="indent">Tempore quo pestis vastabat dira Britannos,</l>
+<l>Dona sacer coelestia spargit ubique salutis.</l> 
+<l>Ferre videt moestum nati moritura parentem:</l>
+<l>Funera seminecis compassus et ipse dolenti</l>
+<l>Basia dat puero, matremque affatur amaram:</l>
+<l>
+<pb n="0588B"/>Linque metum lacrymasque, puer sanabitur iste,</l>
+<l>Et tua tota domus mortis hac sorte carebit.</l> 
+<l>Cujus dicta salus puerique domusque secuta est.</l> 
+</div2>
+
+<div2>
+          <head>CAPUT XXIX. <hi>Quod omnia gesta illius enumerari non possint.</hi> </head>
+<l rend="indent">Dicere quid coner quae nullo edicere versu</l>
+<l>Sufficiam? Quoties languorum tabe peresos</l>
+<l>Invalidosque potens jam verbo erexerit artus,</l>
+<l>Quotque focos febris sacra represserit unda,</l>
+<l>Qualiter egestas fontano e gurgite lymphas</l>
+<l>Fecerit in laetum vini transire saporem!</l> 
+<l>Spirituum quoties per devia fugerit horror,</l>
+<l>Cuthberti consueta minis se linquere fassus</l>
+<l>
+<pb n="0588C"/>Pectora, et ignivomas barathri sub cogier umbras,</l>
+<l>Absentisque etiam poenis se plectier atris!</l> 
+<l>Virtutesque sacri numero quid prendere certem</l>
+<l>Tanta prophetalis quem gratia fulsit honoris</l>
+<l>Jam puroque poli qui pervolat aethera visu?</l> 
+</div2>
+
+<div2>
+          <head>CAPUT XXX. <hi>Interitum Ecgfridi et militis ipsius, quem praedixerat futurum, in spiritu videt absentem.</hi> </head>
+<l rend="indent">Pictorum interea premeret dum regna duello</l>
+<l>Ecgfridus, atroces misero jam fine furores</l>
+<l>Cedere mente vigil satis prospexit; et ora</l>
+<l>Perfusus lacrymis, suspiria fundere crebra</l>
+<l>Ingeminat, nunc arva tremens nunc aethera cernens.</l> 
+<l>Forsan, ait, noster confecto miles agone</l>
+<l>Sortitur Domino decretum judice finem.</l> 
+<l>
+<pb n="0588D"/>Planius hunc rogitant eventum dicere pugnae,</l>
+<l>Agnita qui dubia sic celat voce pericla.</l> 
+<l rend="indent">Cernite, filioli, novus ut stupor aera turbat</l>
+<l>Nam Domini secreta latent arcana, nec ullus</l>
+<l>Sufficit Altithroni vestigia prendere Regis.</l> 
+<l>Non multi fluxere dies, cum dira nefandam</l>
+<l>Fama necem caneret plebis procerisque, sub illa</l>
+<l>Confectam moerens qua vatis dixerat hora,</l>
+<l>Absentem cernens quam creverat ante futuram,</l>
+<l>Rectoris cum virgo rogans perquireret aevum.</l> 
+</div2>
+
+<div2>
+          <head>CAPUT XXXI. <hi>Quomodo vir Dei Hereberhto anachoretae obitum illius praedixerit, comitatumque illius a Domino precibus obtinuerit.</hi> </head>
+
+<pb n="0589A"/>
+<l rend="indent">Tunc venit Hereberhtus, erat qui nexus amore</l>
+<l>Praecipuo vati, illiusque per avia celsa</l>
+<l>Edoctus monitis vitam secretus agebat;</l>
+<l>Sed cupiens solitis sacri firmarier orsis.</l> 
+<l>Qui dum sidereis verbi devota vicissim</l>
+<l>Corda rigant dapibus, Cuthbertus talia jungit:</l>
+<l rend="indent">Nunc decet hunc epulis et linguae ducere festis,</l>
+<l>Frater amate, diem, semper quia pectore nexos</l>
+<l>Nos Genitor rerum facie conjunxit, et ante</l>
+<l>Visere nos tribuit lethi quam jure, resolvi.</l> 
+<l>Idcircoque poli callis nunc ore petendus.</l> 
+<l>Toto nunc animo pulsanda est janua vitae,</l>
+<l>
+<pb n="0589B"/>Dum licet aethereis succendere mutua flammis</l>
+<l>Pectora. Nam properans lethi me tempus adurget.</l> 
+<l rend="indent">Ille ubi percepit venerandi dicta prophetae,</l>
+<l>Corruit, obsecrat, moeret, lacrymatur, et infit:</l>
+<l>Me, rogo, ne linquas, charique memento sodalis,</l>
+<l>Aurea ne rutili penetres cum limina regni,</l>
+<l>Carnis ego tenear solus sub carcere clausus:</l>
+<l>Dignius alta poli famulo comitatus adibis</l>
+<l>Regna libens; ideo supplex deposce Tonantem,</l>
+<l>Ut parili terris premimur qui mortis in umbra,</l>
+<l>Aeternae pariter lucis migremus ad oras.</l> 
+<l>Incubuit precibus vatis, sociumque gementem</l>
+<l>Exorat siccare genas, deponere fletus,</l>
+<l>Se precis auditu, Domino miserante, potitum</l>
+<l>Quid morer? unius ambo sub lance diei</l>
+<l>
+<pb n="0589C"/>Decedunt mundo, Dominique feruntur ad aulam.</l> 
+<l>Longo sed torrens Hereberthus membra camino,</l>
+<l>Ignea decoctum tandem super aethera flatum</l>
+<l>Emisit, credo flammis ut mundior illis</l>
+<l>Aequaret socium, juncto qui sidera passu</l>
+<l>Scandentes, juncta mercede fruuntur in aevum.</l> 
+</div2>
+
+<div2>
+          <head>CAPUT XXXII. <hi>Animam cujusdam qui de arbore cadendo mortuus est, ad coelum ferri conspexit.</hi> </head>
+<l rend="indent">Sederat ad mensas, epulis sed pastus Olympi,</l>
+<l>Vatis ab humanis subito secernitur escis,</l>
+<l>Concutit ossa pavor, tremefactaque dextera cultrum</l>
+<l>Linquit, et attonito vibratur corde timore.</l> 
+<l>Aelfleda perquirit quae forte assederat illi,</l>
+<l>Forte recens veniat tanti quo causa tremoris.</l> 
+<l>Venerat angelicus, respondit, ab aethere coetus,</l>
+<l>
+<pb n="0589D"/>Deque tuis secum praelecto milite castris</l>
+<l>Aurea dulcisonis remeabat ad astra triumphis.</l> 
+<l>Inquirit nomen. Cras mystica, dixit, ad altar</l>
+<l>Obtulero cum sacra mihi, nomenque modusque</l>
+<l>Quo petit astra, tuis pandetur in ordine dictis.</l> 
+<l>Quo misso festina suos cursore per omnes</l>
+<l>Jam tandem mane ediscit, vatique sacrandis</l>
+<l>Intento votis precibusque, renarrat ad aras,</l>
+<l>Frondiferi quemdam nemoris dum scanderet alta,</l>
+<l>Caederet ut pecori arboreo de pabula cono,</l>
+<l>Deciduum membris animam posuisse solutis,</l>
+<l>Illoque humanis ablatum in tempore rebus,</l>
+<l>Quo sacer aetherias raptum cernebat ad auras.</l> 
+</div2>
+
+<div2>
+          <head>CAPUT XXXIII. <hi>Post duos annos episcopatus vitam repetit solitariam.</hi> </head>
+
+<pb n="0590A"/>
+<l rend="indent">Ecclesiam gemino qui postquam sedulus anno</l>
+<l>Pontificis de jure regit, verbique fluentis</l>
+<l>Vivida prata rigat, tanti venerandus honoris</l>
+<l>Linquere perstat onus, eremique reclusus arena</l>
+<l>Malebat Satanae tetricis pulsarier armis,</l>
+<l>Quam imperiti vacuos vulgi captare favores.</l> 
+<l>Desidiam generat quia laus blandita clientum,</l>
+<l>Perpetuis ac lucta beat perfecta coronis,</l>
+<l>Maxime praesagio admonitus cum spiritus orsis</l>
+<l>Mortis adesse sibi gauderet tempus, et almam</l>
+<l>Secretus cuperet mentem renovare, priusquam</l>
+<l>Fluctivagis saecli curis defessus obiret.</l> 
+</div2>
+
+<div2>
+          <head>CAPUT XXXIV. <hi>Languens in ipsa insula corpus suum poni praecepit, simul et de gloria posthuma commemorans illius.</hi> </head>
+
+<pb n="0590B"/>
+<l rend="indent">Quem dilecta sacris mox reddidit insula muris,</l>
+<l>Tangitur ingenti sensim pia membra dolore:</l>
+<l>Inque dies instans cum incresceret ossibus ardor,</l>
+<l>Dulcibus egreditur castris, sociamque catervam,</l>
+<l>Quae fesso gaudebat ovans servire parenti,</l>
+<l>Blandiloquis studuit creber firmare suadelis:</l>
+<l rend="indent">Discite, filioli, fragilis retinacula saecli</l>
+<l>Rumpere, et aeternas animo jam condere gazas.</l> 
+<l>In dubio pendet contemptus honorque caducus</l>
+<l>Stamine, quo discunt meritis pia pectora justis</l>
+<l>Haudquaquam volucri sub tempore quaerere laudem,</l>
+<l>Quo nemo latebras clausi vel noscere cordis</l>
+<l>Praevalet, inventis vel digna rependere gestis;</l>
+<l>
+<pb n="0590C"/>Puro sed visu portam speculantia regni</l>
+<l>Quod dabit aetheriae dignis Rex inclytus aulae,</l>
+<l>Condere oliviferis malunt sua lumina vasis.</l> 
+<l>En me sidereas animo spirasse supino</l>
+<l>Jam stupuistis opes, sed pectoris abdita soli</l>
+<l>Claustra patent Domino, carnis quae pondere rupto</l>
+<l>Incipient certis jam credo patescere signis.</l> 
+<l>Sed, precor, insistens pulsat quia limina lethum,</l>
+<l>Hos ut in his tumulo mandetis moenibus artus:</l>
+<l>Spero licet flabris gelidisve absumar in undis,</l>
+<l>Obvius in puncto Christo veniente resurgam.</l> 
+</div2>
+
+<div2>
+          <head>CAPUT XXXV. <hi>Graviora se dicit in extremis superasse certamina.</hi> </head>
+<l rend="indent">Talia dum senior socias iteraret in aures,</l>
+<l>
+<pb n="0590D"/>Praecipit ad tempus remeant. Qui caerula puppi</l>
+<l>Exsuperant, fratrumque trahentes agmina secum.</l> 
+<l>Quinque dies postquam clausi ferventibus undis</l>
+<l>Tardarant, tandem redeunt, ac supplice fletu</l>
+<l>Impetrant chari secum genitoris ut artus</l>
+<l>Condere jam liceat. Vatis quibus haec superaddit:</l>
+<l rend="indent">Qui cupit altithronum victor conscendere regnum</l>
+<l>Turpiter infecto devitet cedere bello,</l>
+<l>Et magis extremi nevi superatus agonis,</l>
+<l>Jam prope perceptis fraudetur ab hoste coronis;</l>
+<l>Qui longo nitens vacuare labore fideles,</l>
+<l>Ultima jam majore quatit sub tempora pulsu.</l> 
+<l>Denique me crebris primaevo a flore nefandus</l>
+<l>
+<pb n="0591A"/>Insidiis agitabat, et haec modo quinque dierum</l>
+<l>Pugna dolos superat transacti temporis omnes.</l> 
+<l>Sed facile infandi, Christo duce, tela repressi,</l>
+<l>Cum nec parva cibi potusve alimenta darentur,</l>
+<l>Tabenti licet ista loco nec membra moverem.</l> 
+<l>Vos quoque celsa, precor, servetis jura perennes,</l>
+<l>Coelestis Patrum vobis quae regula cavit,</l>
+<l>Ipse vel exiguis fueram quae promere dictis,</l>
+<l>Dum sata quae proceres summi seruere rigarem.</l> 
+<l>Quamlibet et rapidis assurgat turbo procellis,</l>
+<l>Omnia ferte fide, regni vi quaeritur aula.</l> 
+<l>Fundatique petra gravibus ne cedite nimbis:</l>
+<l>Torrentum furias, Aquilones temnite saevos,</l>
+<l>Ultima jamque Patris maneat sententia cordi.</l> 
+<l>Expedit istius patriae vos linquere fines,</l>
+<l>
+<pb n="0591B"/>Limite quam trepidos mentem deflectere ab illo,</l>
+<l>Quem sacra divinis depinxit littera chartis.</l> 
+<l>Nec quia multorum cineres locus iste sepultet,</l>
+<l>Aurea flagranti peterent qui sidera cursu,</l>
+<l>Vos favor aut vacuae tentet vaga gloria laudis.</l> 
+<l>Illi nam meritis gaudent super astra coronis.</l> 
+<l>Haud aliter nostris stadio nos currere plantis</l>
+<l>Convenit, et propriis bravium comprendere palmis.</l> 
+<l>Nec loca propter homo merito venerabilis exstat,</l>
+<l>Sed locus ob homines exstat venerabilis almus.</l> 
+<l>Meque meae rogito nunc indite moenibus urbis,</l>
+<l>Instat enim tempus carnis quod debita solvam,</l>
+</div2>
+
+<div2>
+          <head>CAPUT XXXVI. <hi>Quomodo ministrum suum a profluvio ventris sanaverit.</hi> </head>
+<l rend="indent">Talibus attoniti lacrymant rogitantque gementes,</l>
+<l>
+<pb n="0591C"/>Saucia secretis condat ne membra latebris:</l>
+<l>Sed lethi et vitae confinia summa tenentem</l>
+<l>Fraterno coram relevet solamine flammam.</l> 
+<l>Vel sacra suscipiat saltem sub tecta ministrum,</l>
+<l>Qui obsequio fragiles procuret sedulus artus.</l> 
+<l rend="indent">His motus vertit dum lumina blanda per omnes,</l>
+<l>Aspiciens fratrem longa cui clade gravato</l>
+<l>Tabida marcebant exhausto viscere membra:</l>
+<l>Hic, si vultis, ait, subeat mea tecta, mihique</l>
+<l>Labe sub hac fesso solamina praestet amoris.</l> 
+<l>Qui vatem comitatus adit mox limina sacra</l>
+<l>Occurrens, inopina salus complectitur aegrum,</l>
+<l>Depulso languore sinus, dignumque salutis</l>
+<l>Cedere non ausos penetrare sub edita morbos.</l> 
+<l>
+<pb n="0591D"/>Nec mora sospes abit qui intraverat aeger, et illic</l>
+<l>Presbyterum immittit digne Cuthbertus, ut illo</l>
+<l>Sidera teste petat, quo vitam teste regebat.</l> 
+</div2>
+
+<div2>
+          <head>CAPUT XXXVII. <hi>Percepto viatico, inter verba orationis spiritum reddidit.</hi> </head>
+<l rend="indent">Jamque soporata torpebant omnia nocte,</l>
+<l>Excubiis vigiles premeret dum Farne tenebras,</l>
+<l>Quaque preces resonant modulis, fremit insula psalmis;</l>
+<l>Vatis et ipse suae praegustans gaudia palmae,</l>
+<l>Aethereis expandit ovans sub laudibus umbras.</l> 
+<l>Ast ubi flammicomos ardescens lucifer ortus</l>
+<l>Attulit, ecce sacer residens antistes ad altar</l>
+<l>Pocula degustat vitae, Christique supinum</l>
+<l>
+<pb n="0592A"/>Sanguine munit iter, vultusque ad sidera et almas</l>
+<l>Sustollit gaudens palmas, animamque supernis</l>
+<l>Laudibus intentam laetantibus indidit astris.</l> 
+</div2>
+
+<div2>
+          <head>CAPUT XXXVIII. <hi>Quomodo juxta prophetiam psalmi quem eo moriente cantaverunt, Lindisfarnenses sint impugnati, sed Domino juvante protecti.</hi> </head>
+<l rend="indent">Presbyter egrediens vatis pia funera moestis</l>
+<l>Depromit sociis, tum forte canentibus hymnum</l>
+<l>Hunc querula sub laude: Deus nos alme repellens</l>
+<l>Destruis iratus, salvasque misertus ab hoste,</l>
+<l>Arva moves, turbasque potens, et territa sanas</l>
+<l>Propinasque tuis praetristia musta; sed hostis</l>
+<l>Te duce bella ruunt, tu noxia comprimis arma,</l>
+<l>Libera ut electi potiantur luce per aevum.</l> 
+<l>Indice tum flamma Lindisfarnensibus illam</l>
+<l>
+<pb n="0592B"/>Qua vigil e speculis pernox servaverat horam,</l>
+<l>Aetherias pandunt vatem penetrasse sub auras.</l> 
+<l>Qui jam nocturnae tum forte sub ordine laudis</l>
+<l>Ipsi etiam mirum ejusdem modulamine psalmi</l>
+<l>Verbera moesta sequi Domini pia dona canebant.</l> 
+<l>Nec suspecta diu tardant praesagia, nam mox</l>
+<l>Vatis honorifico mandantur ut alma sepulcro</l>
+<l>Altaris dextro sub condita marmore membra;</l>
+<l>Insistens Aquilo, niveis confisus in armis,</l>
+<l>Hinc atque hinc adeo Lindisfarnaea perosis</l>
+<l>Tecta quatit flabris, ut nobilis illa parentum</l>
+<l>Progenies fesso titubaret stamine rerum.</l> 
+<l>Cedere jamque loco quam extrema subire pericli</l>
+<l>Eligeret; nec jam longum manet ira, sed almam</l>
+<l>Eadberchtus renovat sedato turbine pacem,</l>
+<l>
+<pb n="0592C"/>Dispersosque sacrum revocat sub ovile bidentes:</l>
+<l>Praescius et lyrico resonabat ut ordine psalmus,</l>
+<l>Pontificale decus plebisque instaurat honorem.</l> 
+</div2>
+
+<div2>
+          <head>CAPUT XXXIX. <hi>Quomodo corpus ipsius post undecim sit annos sine corruptione repertum.</hi> </head>
+<l rend="indent">Conspicuique sacer solio Patris inditus haeres,</l>
+<l>Undecimi postquam cursum transcenderat anni,</l>
+<l>Complacuit cineres tumuli de sede beati</l>
+<l>Elatos coram gremio levis inderet arte.</l> 
+<l>Sed canit ut psalmus, quia mors pretiosa piorum</l>
+<l>Ante Deum, retinet calicem qui haurire salutis</l>
+<l>Contrepidant celsi tutati nomine Regis.</l> 
+<l>Rursus et ut summo resonat lyra mystica cantu</l>
+<l>Nec sanctum dabis, Alte, tuum corrupta videre</l>
+<l>
+<pb n="0592D"/>Aurea lucifluae pandis cui culmina vitae,</l>
+<l>Humanis divina nitent miracula membris</l>
+<l>Et Domini celso fulget quae jure potestas</l>
+<l>Paricipi fidis donatur munere servis.</l> 
+<l>Intemerata sacro promuntur membra sepulcro,</l>
+<l>Nescia quam noxae tam dirae immunia labis.</l> 
+<l>Nec durum ac rigidum saeva seu morte gravatum,</l>
+<l>Sed veluti placidum capiunt dum pectora somnum,</l>
+<l>Flexile jam tota corpus compage videtur.</l> 
+<l>Nec minor eximiae renitebat gratia vestis</l>
+<l>Incorrupta solo sancti quae texerat artus.</l> 
+<l>Hanc findi placuit medium pia membra receptant.</l> 
+<l>Servatur medium signi memorabilis index.</l> 
+</div2>
+
+<div2>
+          <head>CAPUT XL. <hi>Quomodo corpus Eadberti episcopi in tumulo viri Dei ponentes, sarcophagum illius desuper posuerunt.</hi> </head>
+
+<pb n="0593A"/>
+<l rend="indent">Eadberhtus postquam rerum miracula dignis</l>
+<l>Laudibus extulerat, versu memorabar ut olim</l>
+<l>Illius egregios referens antistitis actus,</l>
+<l>Febribus excoquitur, placidumque ad sidera flatum</l>
+<l>Emittens, patriam conscendit corpore sedem.</l> 
+<l>Desuper at celsae splendor componitur arcae</l>
+<l>Immortale decus, cohibens quae martyris almi</l>
+<l>Praefulget mirum coelestibus inclyta signis.</l> 
+<l>Morborum fugiunt labes, furor impius atri</l>
+<l>Daemonis; assistit vivensque solebat ut ante</l>
+<l>Signorum monstrare jubar, modo sic quoque passim</l>
+<l>Spargitur et functos virtus miranda per artus.</l> 
+</div2>
+
+<div2>
+          <head>CAPUT XLI. <hi>Puer daemoniacus humo cui lavacrum corporis ejus infusum erat in aqua missa sanatur.</hi> </head>
+
+<pb n="0593B"/>
+<l rend="indent">Vir quidam nati misere quem caeca furore</l>
+<l>Daemonis ira terens saevas effundere voces</l>
+<l>Compulit, et proprios consumere morsibus artus,</l>
+<l>Membra per almorum rogitans sacra busta ferebat,</l>
+<l>Pendere nec petitam sancti voluere salutem,</l>
+<l>Cuthberto potior virtus ut celsa micaret.</l> 
+<l>Tum pueri quidam fletus vagitumque perhorrens</l>
+<l>Ad Patris auxilium fidus concurrit amati,</l>
+<l>Noverat alma sacri functos quae laverat artus</l>
+<l>Patroni quondam, terris ubi reddita lympha est.</l> 
+<l>Inde rapit grandem modico de rure salutem,</l>
+<l>Immiscet latici, dictis sacraverat almis:</l>
+<l>Dat potum puero, stridor mox cedit amarus,</l>
+<l>
+<pb n="0593C"/>Nec mora plena salus redit. Ipse superna verenter</l>
+<l>Munera collaudat, laetoque per omnia passu</l>
+<l>Cuthberti cunctis donum venerabile pandit.</l> 
+</div2>
+
+<div2>
+          <head>CAPUT XLII. <hi>Aegrotus ad tumulum ejus orando sanatur.</hi> </head>
+<l rend="indent">Alter morbigeni consumptus ab igne camini</l>
+<l>Vix famulis manibus sanctam deducitur alti</l>
+<l>Martyris ad tumbam, genu ponens obsecrat illis</l>
+<l>Eripiat vinclis tanti vox alma patroni.</l> 
+<l>Surgit et, aetherii firmatus munere doni,</l>
+<l>Libera sospitibus ponit vestigia plantis,</l>
+<l>Perque dies priscae recipit jam dona salutis.</l> 
+</div2>
+
+<div2>
+          <head>CAPUT XLIII. <hi>Oculos quidam languentes orario illius attactus sanavit.</hi> </head>
+<l rend="indent">
+<pb n="0593D"/>Tegmina quin etiam consortia corporis almi</l>
+<l>Munere participi medica virtute redundant.</l> 
+<l>Lumina nam cuidam dolor et caligo pererrans</l>
+<l>Dum premeret, sancti accipiens oraria vatis</l>
+<l>His orbes tangit geminos, reducemque saluti</l>
+<l>Mox aperit callem venerandae gratia vestis.</l> 
+</div2>
+
+<div2>
+          <head>CAPUT XLIV. <hi>Paralyticus calceamentis ejus sanatur.</hi> </head>
+<l rend="indent">Ast alius resoluta gravi cui pondere membra</l>
+<l>Officiis jacuere suis deserta, cuique</l>
+<l>Irrita longaevos auxit medicina dolores,</l>
+<l>Calceamenta sacras tandem quae Martyris almi</l>
+<l>Vestierant plantas plantis circumdedit aegris.</l> 
+<l>Mox primas suavis tenebras mitescere somnus.</l> 
+<l>
+<pb n="0594A"/>Servus enim celsae induerat sacra dona medelae;</l>
+<l>Fecit, et interno firmatis robore nervis</l>
+<l>Palpitat alterno laeta inter somnia gressu,</l>
+<l>Aequore deserti ludunt ceu littore pisces.</l> 
+<l>Evigilans baculo redivivos erigit artus,</l>
+<l>Ac matutinas stando persolvere laudes</l>
+<l>Incipit, et prisco solidatus membra vigore</l>
+<l>Divinam collaudat opem, justasque Tonanti</l>
+<l>Offert sidereo sanus pro munere grates.</l> 
+</div2>
+
+<div2>
+          <head>CAPUT XLV. <hi>Quod tegmine parietis ejus infirmi curentur.</hi> </head>
+<l rend="indent">Nec sanctum aetherio vacuatur munere tectum,</l>
+<l>Quo sacer astra petens corpus exsangue reliquit.</l> 
+<l>Nunc quoque sed solitam partitur ubique medelam,</l>
+<l>Altaque mirentur proles Davidica templi.</l> 
+<l>
+<pb n="0594B"/>Tecta sui, gemmis quoniam stellantibus aethram</l>
+<l>Equiparent, fulvisque micent redimita figuris.</l> 
+<l>Plus sed ego vatis humili sub domate mirer</l>
+<l>Pelliculam, sanctus fragilem qua texerat anglum,</l>
+<l>Ne pluvia aut Boreae penetrabile frigus adurens</l>
+<l>Inrueret passim, precibusque ardentia castis</l>
+<l>Corda fatigaret; nec me sententia fallit.</l> 
+<l>Namque opus hoc Salomon fulvo quod fecerat auro,</l>
+<l>Chaldea petrarum obtexit, heu! flamma ruinis.</l> 
+<l>At sacra Cuthberti appendit quae dextera vela,</l>
+<l>Munera Felgeldi patulum divisa per orbem</l>
+<l>Latius ingeniti fundunt medicamina doni;</l>
+<l>Clarescitque chalybs libyco pretiosior auro,</l>
+<l>Pellis et Eois praecellit fulgida gemmis.</l> 
+<l>
+<pb n="0594C"/>Tertius hic proceris servat nunc castra, beatum</l>
+<l>Alta secuturus haeres ad regna Parentem.</l> 
+</div2>
+
+<div2>
+          <head>CAPUT XLVI. <hi>Quantum Oedelwoldus successor vir Dei virtutes suas celare studuerit.</hi> </head>
+<l rend="indent">Hos nam inter medius sociis non segnior almis,</l>
+<l>Oedilwalde, sacras rexisti providus arces</l>
+<l>Quem raro proprias aiunt voluisse cuiquam</l>
+<l>Pandere virtutes, torvique cruenta chelydri</l>
+<l>Tela quibus victor confregerit obvius armis.</l> 
+<l>Unde manet longum memorabilis illa beatis</l>
+<l>Incaute prolapsa semel sententia labris.</l> 
+<l>Forte sacer fidam monitis coelestibus aurem</l>
+<l>Dum rigat, accipit has socio de pectore voces:</l>
+<l>Quae, rogo, causa tuo toties quod ab ore fluentem</l>
+<l>Perrumpant varientque silentia crebra loquelam,</l>
+<l>
+<pb n="0594D"/>Et mediis statuat metas oblivio dictis?</l> 
+<l>Cui responsa pius paucis ita reddidit heros:</l>
+<l>Hoc te, dulcis amor, fixo memorique perennem</l>
+<l>Corde tenere decet, studeat nisi quisque bidentum</l>
+<l>Funditus alloquiis avertere sedulus aures,</l>
+<l>Non queat aetherias inter dare verba catervas,</l>
+<l>Pandere nec laetis coeli concentibus aures.</l> 
+<l rend="indent">Dixerat, et trepido perculsus corda timore,</l>
+<l>Singultu afficitur, fervens ac pectora pugnis</l>
+<l>Casta ferit, tandemque gemens erumpit in istam</l>
+<l>Perfusus lacrymis post moesta silentia vocem:</l>
+<l>Obsecro te supplex summi per sceptra Tonantis</l>
+<l>Haec cunctis ut dicta tegas, moribunda quousque</l>
+<l>
+<pb n="0595A"/>Membra solo reddam, gradiarque in calle parentum.</l> 
+<l>Sic sua summa sacer conclavibus abdere quamvis</l>
+<l>Mallet, ab aetherio panduntur munera teste.</l> 
+<l rend="indent">At pia Cuthbertus memorans saepe acta priorum,</l>
+<l>Aetheria sub laude sui quoque Christus agonis</l>
+<l>Ut fuerit socius, fuerat subnectere paucis.</l> 
+<l>Sicque duos vario jam munere spiritus idem</l>
+<l>Lustravit per dona viros, atque aetheris alti</l>
+<l>Tramite diviso regnum provexit ad unum.</l> 
+</div2>
+
+<div2>
+          <head>CAPUT XLVII. <hi>Qualiter anachoreta Felgeldus ibidem sit a vultus tumore mundatus.</hi> </head>
+<l rend="indent">Ergo age, Felgeldus largitor muneris almi</l>
+<l>Prima salutiferi ipse capit documenta vigoris.</l> 
+<l>Cui pridem facies informi tacta tumore,</l>
+<l>Squalens, at rigido dum solus in abditur antro,</l>
+<l>
+<pb n="0595B"/>Latior ingenito surgit de fomite flamma,</l>
+<l>Atque genas maculis livor respergit adurens.</l> 
+<l>Qui nova pro veteri dum culmina pangeret aede,</l>
+<l>Illud ovans fesso direptum a pariete velum</l>
+<l>Partiri docuit fidae spes certa salutis.</l> 
+<l>Primaque dum lymphis corrigia tinguitur almis,</l>
+<l>Pervia cornigero pateat quo semita ferro,</l>
+<l>Exsiliens lasciva sacro de gurgite gutta</l>
+<l>Lumina respersit sancti, vultumque rubentem.</l> 
+<l>
+<pb n="0596A"/>Ille citus dextra lymphas abstergere curans</l>
+<l>Miratur pestem stupefactus abisse, foresque</l>
+<l>Pandere jam reduci sana sub fronte medelae.</l> 
+<l>Et ne forte putet mendum me dicere quisquam,</l>
+<l>Teste Deo dicam, quia presbyter ista fidelis</l>
+<l>Pandebat vatis fidam cui fatus in aurem.</l> 
+<l>En, inquit, nosti faciem quia presserit olim</l>
+<l>Labis acerba meam, sed jam modo gratia Christi</l>
+<l>Cuthberti meritis placavit tristia flagra.</l> 
+<l>Mitte manum, et tangens me dicere vera probato.</l> 
+<l>Clausus namque oculi non quibat acumine cerni,</l>
+<l>Fecerat et priscam morbo fugiente salutem.</l> 
+<l>Adfore temporibus persensit ab aethere sanctus.</l> 
+</div2>
+      </div1>
+
+<div1>
+        <head> <hi>Oratio Bedae beati presbyteri.</hi> </head>
+<l rend="indent">Haec tibi, cunctorum largitor Christe bonorum,</l>
+<l>
+<pb n="0596B"/>Dona tui obtulimus summo de munere doni,</l>
+<l>Magnaque pro modicis libantes gaudia dictis</l>
+<l>Sanctorum attigimus certamina celsa tuorum:</l>
+<l>Sperantes illis exoratoribus, ut tu,</l>
+<l>Sidereo dignos qui justus in axe coronas,</l>
+<l>Indignis mitis laxes vel debita nobis.</l> 
+<l>Ultima sufficiunt illius in aedibus aulae</l>
+<l>Praemia, qua cunctos tua visio, Christe, beabit,</l>
+<l>Vita manens castis lumenque salusque per aevum.</l> 
+
+</div1>
+</body>
+  </text>
+</TEI>

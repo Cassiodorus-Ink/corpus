@@ -1,0 +1,148 @@
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+        schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+     <fileDesc>
+         <titleStmt>
+              <title>Carmina aliquot</title>
+              <author ref="http://viaf.org/viaf/41865587">Hincmarus Rhemensis<date>806-882</date>
+        </author>
+         </titleStmt>
+         <editionStmt>
+              <edition>early modern edition, no apparatus</edition>
+              <editor>Jacques-Paul Migne</editor>
+         </editionStmt>
+         <publicationStmt>
+                 <publisher>J. P. Migne</publisher>
+                 <pubPlace>Parisiis</pubPlace>
+                 <date>1852</date>
+              </publicationStmt>
+          <seriesStmt>
+           <title>Patrologia Latina, vol. 125</title>
+           <idno>HinRhe.CarAli</idno>
+          </seriesStmt>
+          <notesStmt>
+  			<note/>
+ 		  <note>XML corrections by Jan Ctibor in 2023: isolated heads moved to corresponding divs</note>
+      </notesStmt>
+  		<sourceDesc>
+    		<p>Patrologia Latina</p>
+  		</sourceDesc>
+ 	</fileDesc>
+      <encodingDesc>
+         <projectDesc>
+        <p>this file was encoded in TEI xml for the University of Zurich's <emph>Corpus Corporum</emph> project (www.mlat.uzh.ch) by Ph. Roelli in 2019</p>
+      </projectDesc>
+          <editorialDecl>
+             <normalization>
+          <p>Classical Latin orthography</p>
+        </normalization>
+          </editorialDecl>
+      </encodingDesc>
+ 	  <profileDesc>
+		<creation>
+ 		<date/>
+  		</creation>
+  	  <langUsage>
+  		<language ident="lat">latin</language>
+  	  </langUsage>
+  	  <textClass>
+  		<keywords>
+ 		 <list>
+ 		  <item/>
+		  <item/>
+	  	 </list>
+  		</keywords>
+  		<keywords scheme="genre">
+  		 <list>
+   			<item/>
+  		</list>
+  		</keywords>
+  		<keywords scheme="period">
+ 		 <list>
+   			<item/>
+  		 </list>
+  		</keywords>
+ 	   </textClass>
+ 	</profileDesc>
+ </teiHeader>
+<text>
+ <body>	
+
+<div1>
+        <head>I. <hi>Epitaphium in honorem Tilpini Praesulis.</hi> [Apud Flodoard., Hist. Eccl. Rhem., lib. III.]</head>
+
+<pb n="1201A"/>
+<l>Hac requiescit humo Tilpinus praesul honoris</l>
+<l rend="indent">Vivere cui Christus Vita et obire fuit.</l> 
+<l>Hunc Rhemi populo martyr Dionysius almus</l>
+<l rend="indent">Pastorem vigilem misit, et esse patrem.</l> 
+<l>Quem pascens quadragenis ast amplius annis,</l>
+<l rend="indent">Veste senectutis despoliatus abit.</l> 
+<l>Quartas cum Nonas mensis September haberet,</l>
+<l rend="indent">Mortua quando fuit mors sibi vita manet.</l> 
+<l>Et quoniam locus atque gradus hoc junxerat, Hincmar</l>
+<l rend="indent">Huic fecit tumulum, composuit titulum.</l> 
+</div1>
+
+
+
+<div1>
+        <head>II. <hi>Epitaphium sancti Remigii.</hi> <note>(Require supra in Vita ejusdem.)</note>
+        </head>
+        <l/>
+        <head>III. <hi>In sepulcrum sancti Remigii.</hi> [Apud Flodoard. ibid.]</head>
+<l>Hoc tibi, Remigi, fabricavit magne sepulcrum,</l>
+<l rend="indent">Hincmarus praesul, ductus amore tuo,</l>
+<l>Ut requiem Dominus tribuat mihi, sancte, precatu,</l>
+<l rend="indent">Et dignis meritis, mi venerande, tuis.</l> 
+</div1>
+
+<div1>
+        <head>IV. <hi>In altari beatae Virginis restaurato.</hi> [Apud Marlot., Metrop. Rhem. Hist. lib. III.]</head>
+<l>
+<pb n="1201B"/>Hanc oram Domini genetricis honore dicatam,</l>
+<l>Cultor ubique suus decoravit episcopus Hincmar</l>
+<l>Muneribus sacris, functus hac sede sacerdos</l>
+<l>
+<pb n="1202A"/>Jam bene completis centenis octies annis,</l>
+<l>Quadraginta simul quinto volvente sub ipsis,</l>
+<l>Cum juvenis Carolus regeret diademata regni,</l>
+<l>Hunc sibi pastorem poscentibus urbis alumnis.</l> 
+</div1>
+
+<div1>
+        <head>V. <hi>Ad imaginem Dei genitricis in ipso altari positam.</hi> </head>
+<l>Virgo Maria tenet hominem, regemque, Deumque,</l>
+<l>Visceribus propriis natum de Flamine sancto.</l> 
+</div1>
+
+<div1>
+        <head>VI. <hi>Carmen inscriptum in libro Evangelii quem Hincmarus donavit ad usum altaris beatae Mariae.</hi> </head>
+<l>Sancta Dei genitrix, et semper virgo Maria,</l>
+<l rend="indent">Hincmarus praesul defero dona tibi,</l>
+<l>Haec pia quae gessit, docuit nos Christus Iesus</l>
+<l rend="indent">Editus ex utero, casta puella, tuo.</l> 
+</div1>
+
+<div1>
+        <head>VII. <hi>Ex Ferculo</hi> y, <hi>Salomonis.</hi> [Apud Sirmund.]</head>
+<l>Agnus, lux mundi, proprio nos corpore pascens,</l>
+<l rend="indent">In nobis maneat, mansio nostra fiat,</l>
+<l>Agnus, fons vitae, proprio nos sanguine potans,</l>
+<l rend="indent">Semper more suo debriet atque regat</l>
+<l>Hic Deus omnipotens, per quem Pater omnia fecit,</l>
+<l rend="indent">Naturas rerum mutat ut ipse volet,</l>
+<l>Hic cruce nostra creat propriis et munera Verbis</l>
+<l rend="indent">Fitque caro et sanguis pane liquore suus.</l> 
+<l>In cruce nam corpus fixum est, sanguis quoque fusus</l>
+<l rend="indent">
+<pb n="1202B"/>Chrysti, quem in coena jam dedit ante suis,</l>
+<l>Cum nos indigni haec memoramus jussa, Redemptor</l>
+<l rend="indent">Emptorum pretium munera nostra facit.</l> 
+
+</div1>
+</body>
+  </text>
+</TEI>

@@ -1,0 +1,656 @@
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+        schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+     <fileDesc>
+         <titleStmt>
+              <title>Excerpta ex commentario in Jobum</title>
+              <author>Auctor incertus (Hieronymus Stridonensis?)<date/> </author>
+         </titleStmt>
+         <editionStmt>
+              <edition>early modern edition, no apparatus</edition>
+              <editor>Jacques-Paul Migne</editor>
+         </editionStmt>
+         <publicationStmt>
+                 <publisher>J. P. Migne</publisher>
+                 <pubPlace>Parisiis</pubPlace>
+                 <date>1845</date>
+              </publicationStmt>
+          <seriesStmt>
+           <title>Patrologia Latina, vol. 23</title>
+           <idno>AuInHiS.ExExCoI</idno>
+          </seriesStmt>
+          <notesStmt>
+  			<note/>
+ 		  <note>XML corrections by Jan Ctibor in 2023: isolated heads moved to corresponding divs</note>
+      </notesStmt>
+  		<sourceDesc>
+    		<p>Patrologia Latina</p>
+  		</sourceDesc>
+ 	</fileDesc>
+      <encodingDesc>
+         <projectDesc>
+        <p>this file was encoded in TEI xml for the University of Zurich's <emph>Corpus Corporum</emph> project (www.mlat.uzh.ch) by Ph. Roelli in 2019</p>
+      </projectDesc>
+          <editorialDecl>
+             <normalization>
+          <p>Classical Latin orthography</p>
+        </normalization>
+          </editorialDecl>
+      </encodingDesc>
+ 	  <profileDesc>
+		<creation>
+ 		<date/>
+  		</creation>
+  	  <langUsage>
+  		<language ident="lat">latin</language>
+  	  </langUsage>
+  	  <textClass>
+  		<keywords>
+ 		 <list>
+ 		  <item/>
+		  <item/>
+	  	 </list>
+  		</keywords>
+  		<keywords scheme="genre">
+  		 <list>
+   			<item/>
+  		</list>
+  		</keywords>
+  		<keywords scheme="period">
+ 		 <list>
+   			<item/>
+  		 </list>
+  		</keywords>
+ 	   </textClass>
+ 	</profileDesc>
+ </teiHeader>
+<text>
+ <body>	
+
+<div1>
+        <head>EX PROOEMIO AD HUNC COMMENTARIUM.</head>
+<p>
+          <emph>
+            <pb n="1469C"/> <hi>De modo exponendi.</hi> </emph>
+        </p>
+<p>Quaedam historice hic dicuntur, et allegorice, et
+moraliter. Quaedam nequeunt ad litteram accipi,
+quia erronea essent, vel impossibilia, vel a se
+invicem discordantia; ut, <hi>sub quo curvantur, qui
+portant orbem:</hi> quasi gigantes mundum vehant. Et: <hi>elegit suspendium anima mea:</hi> 
+ quasi tam patiens velit
+suspendio vitam finire. Et: <hi>pereat dies, in qua natus
+sum,</hi> etc. Aliquando qui sensum litterae negligit,
+veritatis lumen sibi abscondit, dum intrinsecus aliud
+quaerendo, quod est foris, perdit: dum de misericordiae
+operibus dicit: <hi>si negavi, quod volebant, pauperibus.</hi> </p>
+<p>
+          <pb n="1470C"/>Divinus sermo, sicut mysteriis prudentes exercet:
+ita superficie simplices refovet, quia est ut
+fluvius planus et altus, in quo equus ambulet, elephas
+natet.</p>
+<p>Erranti homini data est lex: inobediens legi confunditur:
+exemplo maximi hominis, sine lege qui
+legaliter vixit. Unde <hi>erubesce Sidon,</hi> id est, stabilitas
+in lege positorum: <hi>ait mare,</hi> id est, gentilitas,
+quae dum legem custodit, auditores legis redarguit.</p>
+<p>Dicitur Moses haec de Jacob, quasi de antecedente
+scripsisse, quia in Genesi legitur Jobab de Esau
+descendisse, et Bela filio Beor in regnum successisse.
+Sed mos est sacri eloquii, in prioribus patribus
+<pb n="1471A"/>
+breviter longe post secutura perstringere, dum ad
+alia properat. Non igitur fuit Job ante legem, sed
+tempore Judicum. Qui ipse verius creditur gesta
+victoriae suae scripsisse. Nec nocet, quod ait: <hi>dixit</hi> 
+vel <hi>fecit</hi> hoc Job: quia mos est sancti, de se quasi
+de aliis loqui. Spiritus enim est, qui loquitur in illis
+de ipsis, sicut de aliis. Unde angelus Mosi modo angelus
+dicitur, qui exterius servit: modo dominus,
+qui interius praesidet. Unde et David: <hi>attendite,
+populus meus, legem meam.</hi> Non enim populus vel
+lex erat David, sed ejus, qui in eo loquitur.</p>
+<p>Et a gentili, sicut a Judaeo, voluit prophetari, qui
+pro utroque populo venerat.</p>
+<p>Infructuosa loquacitas quasi verborum folia a divinis
+resecatur, dum in templo Dei nemus plantari
+<pb n="1471B"/>
+prohibetur. Indignum est, ut verba coelestis oraculi
+restringantur sub regulis Donati.</p>
+<p>Virtus Job in quiete magna fuit sibi nota et Deo,
+sed flagellis commota, ut aromata, nobis redolet.
+Unde et fides grano sinapis comparatur, quod non
+contritum lene est, sed si conteritur, inardescit, et
+quod latebat in eo, prodit. Unde in psalmo: <hi>In die
+mandavit Dominus misericordiam suam, et nocte declaravit
+eam.</hi> Donum misericordiae, quod in diei quiete
+praecipitur, nocte adversitatis manifestari dicitur.
+Flagellatur autem, ut et inter mala gratias agere
+sciret: quod uno profecto deerat. Quod ergo hostis
+ad malum petiit, Deus ad bonum permisit. Nec putet
+quis, aliquando verba Job reprehendenda, quem
+Deus adeo commendat: in quo, quasi medio, diabolus
+<pb n="1471C"/>
+contra Dominum certat. Quod vero bona sua
+narrat, non est arrogantia, sed per ea se, ne desperet,
+confirmat, cum per tot mala et amicorum opprobria
+cogeretur desperare de vita sua.</p>
+<p>
+          <pb n="1472A"/>Omni genere tentationis feritur Job. Damnis rerum,
+quibus potens in saeculo moveri putabatur: sed
+haec despicit. Orbitate prolis, sed hanc aequanimiter
+dolet. Percussione carnis, quam patienter tolerat.
+Et haec fuerunt quasi exterior impetus belli, et quasi
+hostes a facie pugnantes. Intus vero per uxorem
+quasi per civem mens sustinet venena consilii; sed
+et hanc sapienter docet.</p>
+<p>Amici ad consolationem veniunt, sed ad increpationem
+prosiliunt. Inter quos et ultimus junior.
+ Quod indignus sit, acrius increpat: quia aliquando
+plus conturbant verba, quam vulnera. Ecce quasi
+hostes ex latere. Per vulnera probatur patientia:
+illa robore, haec ratione superavit.</p>
+<p>Amici Job magis ignorantia deliquerunt, quam
+<pb n="1472B"/>
+malitia. Non enim tantus vir amicos iniquos habuit,
+sed, dum causam percussionum discernere nequeunt,
+in culpam labuntur. Percussionum enim alia est,
+qua premitur iniquus, ut puniatur; alia, ut corrigatur;
+alia, ne futura committat; alia, ut cum sequitur
+salus, Salvator amplius ametur. Bonus si percutitur,
+merita cumulantur: quod nescientes distinguere,
+percussum pro culpa credunt. Unde et citius ad
+veniam redeunt. Quos Deus sic humiliat, ut non nisi
+per eum, quem despexerant, ad gratiam reciperet.</p>
+<p> Moraliter. Multa fa . . . . Innumera turba cogitationum,
+quae quasi ancillae domina, et ratione absente
+opus deserunt, perstrepunt, et ea redeunte
+cum silentio operantur. His scilicet, unde dominam
+<pb n="1472C"/>
+in earum multitudine animus superat. Orientales et
+angelos orienti luci inhaerentes magni sumus eorum
+socii, etc.
+</p>
+      </div1>
+
+
+<div1>
+        <head>EX IPSO COMMENTARIO.</head>
+        <pb n="1471"/>
+        <head> <hi>Ad Cap. I,</hi> 1.</head>
+
+<pb n="1471D"/>
+<p>Necesse est, ut simplicitatem columbae astutia serpentis
+instituat, et astutiam simplicitas temperet.
+Unde Christus in columba et igne apparuit: quia
+pleni illo sic mansuetudini simplicitatis deserviunt,
+ut contra mala zelo rectitudinis accendantur. <hi>Timens
+Deum.</hi> Salomon: <hi>Qui timet Deum, nihil negligit.
+Recedens a malo.</hi> Item Salomon: <hi>Qui in uno
+offendit, multa bona perdit.</hi> Prius persona apta
+describitur, quam pugna ejus dicatur, ut talis posse
+vicem reddere videatur.</p>
+</div1>
+
+<div1>
+        <head> <hi>Ad Cap. III,</hi> 8.</head>
+<p> <hi>Maledicant ei, qui maledicunt diei.</hi> Moraliter. In
+veteri translatione: <hi>Maledicat eam, qui maledicit
+diem, qui capturus est grande cetum.</hi> Diabolus, qui
+<pb n="1472D"/>
+modo nox, in fine erit visus dies, cum extolletur
+supra omne id, quod dicitur Deus, vel quod colitur.
+Sed modo malitiam ejus destruit, qui in fine adventu
+suo potentiam ejus destruet: qui in aquis sancti
+baptismi grande cetum, id est, fortitudinem ejus
+exstinguit. <hi>Vel maledicant ei,</hi> id est, nocti, tenebras
+damnando nuntiantes electi angeli. <hi>Qui maledicunt
+diei,</hi> id est, qui fictam ejus claritatem, qua praesumpsit
+aequalis Deo fieri, despiciendam monstrant. <hi>Qui parati sunt suscitare,</hi> 
+ id est, relaxare, ut totis
+viribus contra Ecclesiam agat. Modo ligatus tenetur
+in abysso et pressus, et qui superbus prae aliis se
+extulit, substratus ditioni eorum succubuit, ut modo
+eis ministris ligatus lateat, etsi in fine solutus aperte
+bella gerat.</p>
+</div1>
+
+<div1>
+        <head> <hi>Ad Cap. IV,</hi> 10, 11.</head>
+
+<pb n="1473A"/>
+<p>Postquam clementer monuit, aperte increpat. <hi>Rugitus leonis:</hi> 
+ id est, severitas et terror ipsius Job. <hi>Vox leaenae,</hi> 
+ loquacitas conjugis: <hi>dentes catulorum,</hi> 
+edacitas filiorum, destructa est. His rigidus insultat,
+quasi in re damnata. <hi>Tigridi</hi> etiam Job comparat,
+pro maculis simulationis. Hypocrita enim, qui rectus
+videtur, habet latentia vitia, quae aliquando erumpentia
+colorem variant. <hi>Praeda</hi> est justorum gloria,
+quam sibi arripit. Putans ergo iste, sanctum Job
+bona, quae in eo noverat, per hypocrisin tenuisse,
+dicit: <hi>Tigris periit,</hi> hoc est, varietas simulationis
+tuae exstincta est, quia adulatio laudis ablata. Pro <hi>tigride</hi> 
+ hic apud LXX <hi>mirmicoleon</hi> legitur, quod
+Latine dicitur formicarum leo, vel expressius, formica
+<pb n="1473B"/>
+et leo. Est autem parvum animal, quod latens
+in pulvere insidiatur formicis, eas comedit: volatilibus
+et aliis animalibus formica est, a quibus comeditur.
+Per hoc notat, Job fuisse contra erectos timidum,
+contra subjectos audacem, sed jam non habet
+praedam ejus elatio, quia percussus ab aliena laesione
+prohibetur. Eadem typice de haereticis. Leo
+diabolus pro saevitia. Leaena civitas mundi. Babylonia,
+leoni sociata, catuli, Qui quod reprobi ab
+illis generati, ab his cavent sibi sancti. At haeretici
+securi omnia se superasse putant, quasi dicant: ideo
+non flagellamur, quia virtutem diaboli vincimus, et
+vocem, id est, gloriam saeculi, et dentes, id est,
+persuasionem reproborum. Tigris iterum diabolus
+pro multiformi astutia, vel mirmicoleon, qui contra
+<pb n="1473C"/>
+resistentes debilis, contra consentientes fortis. Quem
+dicunt periisse, quia in eis praedam non habet. Hoc
+ pro gaudio repetunt, quia saepe repetitur, quod per
+gaudium dicitur.</p>
+</div1>
+
+<div1>
+        <head> <hi>Ad Cap. XIX,</hi> 24.</head>
+<p>Quod in plumbo scribitur, citius deletur. In silice
+difficile scribitur, sed manet. Sic Judaea verba Dei
+cito recipit et deserit: gentilitas vix recipit, sed
+fortiter servat.</p>
+</div1>
+
+<div1>
+        <head> <hi>Ad Cap. XIX,</hi> 25, 27.</head>
+<p> <hi>Scio enim, quod redemptor meus vivit.</hi> Non ait <hi>conditor,</hi> 
+sed <hi>redemptor,</hi> eum aperte denuntians, qui
+postquam omnia creavit, de captivitate passione sua
+nos redemit. Vivit autem, quod inter manus impiorum
+occubuit. <hi>Quem visurus sum ego,</hi> id est, caro
+<pb n="1473D"/>
+nostra post resurrectionem eadem erit, et diversa.
+Eadem per naturam, diversa per gloriam. Eritque
+spiritualis, quia incorruptibilis, et palpabilis, quia
+non amittitur essentia veracis naturae. <hi>Reposita est
+haec spes mea in sinu meo.</hi> Nihil nos certius habere
+credimus, quam quod in sinu tenemus. In sinu ergo
+spem repositam tenuit, quia vera certitudine de spe
+resurrectionis praesumpsit. Expresse indicat veritatem
+resurrectionis. Non alius moritur, alius resurgit:
+ut qui dicunt, invisibile corpus futurum: sed
+<pb n="1474A"/>
+idem ipse. Redemptor meus vivit, et per resurrectionem
+spero mihi similem: ut aliae virgae manserunt
+aridae, sed virga Aaron, id est, corpus sacerdotis
+nostri in florem resurrectionis erupit, quo flore
+sacerdos ille ostenditur, qui pro nobis interpellat.</p>
+</div1>
+
+<div1>
+        <head> <hi>Ad Cap. XXII,</hi> 11.</head>
+<p> <hi>Et impetu aquarum inundantium non oppressum iri.</hi> Tribulationes aquis inundantibus comparantur, quia
+aliae super alias irruunt, sicut unda super undam.
+Ideo non putabas te opprimendum, quia cogitabas
+Deum non videre haec inferiora. Et an adhuc cogitas?
+Haeretici se sapientes putant, et irrident catholicos,
+quod Deum non timeant, quia corporaliter
+eum non vident: nec putant eum terrena videre ex
+longinquo. Immo quod coelo altior sit, et quasi in
+<pb n="1474B"/>
+nube latens per caliginem judicet. Ideo, quod inter
+nos et coelum aeriae partes sunt, et superioribus
+intentus, minus videat ima, vel ambiens cardines
+coeli, inferiora non respiciat.</p>
+</div1>
+
+<div1>
+        <head> <hi>Ad Cap. XXII,</hi> 15, 16.</head>
+<p> <hi>Numquid semitam saeculorum custodire cupis?</hi> Sicut
+semita redemptoris humilitas, ita semita saeculorum
+superbia. Saeculorum itaque semitam viri iniqui calcant,
+quia per hujus vitae desideria in elatione perambulant. <hi>Qui sublati sunt ante tempus suum,</hi> 
+ qui
+praesentem vitam diligunt, longiora sibi spatia ejusdem
+vitae promittunt. Sed cum eos superveniens
+mors subtrahit, eorum vitae spatia, quae in cogitatione
+tetenderant, intercidit. <hi>Et fluvius subvertit fundamentum
+eorum.</hi> Iniqui, dum praesentia fugitiva
+<pb n="1474C"/>
+esse non intuentur, mentem in amore praesentis
+vitae infigunt, et quasi longae habitationis in ea sibi
+fundamentum construunt. Sed fluvius subvertit fundamentum
+eorum: quia ipse cursus mutabilitatis statum
+ejus subrui pravae constructionis.</p>
+</div1>
+
+<div1>
+        <head> <hi>Ad Cap. XXII,</hi> 16.</head>
+<p> <hi>Qui sublati sunt ante tempus suum.</hi> Sciendum quod
+ordinat annos Deus juxta merita singulorum, disponit
+et terminum, ut et malus breviter vivat, ne pluribus
+noceat, vel bonus diutius vivat, ut pluribus
+prosit: vel rursus malus diutius, ut mala augeat,
+quibus boni probentur, et [ <hi>Al.</hi> ut] bonus citius subtrahitur,
+ne si diutius vivat, malitia corrumpatur.
+Et mutatur sententia Dei, sed non consilium aeternum.</p>
+</div1>
+
+<div1>
+        <head> <hi>Ad. Cap. XXIV,</hi> 5-11.</head>
+
+<pb n="1474D"/>
+<p> <hi>Alii quasi onagri in deserto egrediuntur ad opus
+suum.</hi> Sunt enim haeretici, qui populis admisceri refugiunt,
+sed secessum vitae secretioris petunt, et eo
+amplius peste suae persuasionis inficiunt, quo quasi
+ex vitae meritis reverentiores videntur. Onagris autem
+comparantur, quod in suis voluntatibus dimissi
+a vinculo fidei et rationis sunt alieni. <hi>Egrediuntur
+ad opus suum.</hi> Non enim Dei, sed opus suum peragunt,
+dum non recta dogmata, sed propria desideria
+<pb n="1475A"/>
+sequuntur. <hi>Vigilantesque ad praedam, praeparant panem
+liberis.</hi> Ad praedam vigilant, qui verba justorum
+ad sensum proprium semper rapere conantur, ut
+per haec perversis filiis panem erroris parent. <hi>Agrum
+non suum demetunt.</hi> Agri vel vineae nomine Ecclesia
+signatur, quam perversi praedicatores demetunt,
+et auctorem ejus in membris opprimendo vindemiant:
+qui creatoris gratiam persequentes, dum quosdam
+de illa, qui recti videbantur, rapiunt, quid aliud,
+quam spicas, vel botros animorum [ <hi>Forte</hi> animarum]
+tollunt? <hi>Nudos dimittunt homines, indumenta tollentes,
+quibus non est operimentum in frigore.</hi> Sicut vestimenta
+corpus, sic bona opera protegunt animam.
+Haeretici itaque, cum quorumdam bona opera destruunt,
+vestimenta tollunt. <hi>Quibus non est operimentum
+in frigore.</hi> Operimentum ad justitiam pertinet,
+<pb n="1475B"/>
+frigus ad culpam. Alget ergo, et tegitur, qui ex alio
+opere fervescit ad justitiam, ex alio frigescit ad
+culpam. Sed cum haeretici talibus bona opera subtrahunt,
+agunt ne in frigore habeant, unde vestiantur. <hi>Quos imbres montium rigant,</hi> 
+ id est, fluenta praedicatorum
+sacrant. <hi>Et non habentes velamen, amplexantur
+lapides.</hi> Dicit fortes in Ecclesia viros, ut martyres.
+Qui itaque de nullo opere suo confidunt, sed ad
+sanctorum martyrum protectionem orando currunt,
+quid isti faciunt, nisi qui bonae actionis velamen
+non habent lapides amplexantur. <hi>Vim fecerunt depraedantes
+pupillos, et vulgum pauperum spoliaverunt.</hi> 
+Haeretici depraedantes vim faciunt quia [ <hi>Al.</hi> quae]
+contra infirmas fidelium mentes verborum et operum
+violentia grassantur. Vulgum pauperem spoliant,
+<pb n="1475C"/>
+quia, dum doctis non praevalent, indoctos a velamine
+fidei denudant. <hi>Nudis et incedentibus absque
+vestitu et esurientibus tulerunt spicas.</hi> Qui nec bona
+nec mala operatur, nudus est et otiosus: qui mala
+agit, nudus incedit, quia sine velamine boni operis
+per iter pravitatis pergit. Esurientibus et per poenitentiam
+pabulum verbi concupiscentibus, haeretici
+spicas tollunt, quia in eorum mente Patrum sententias
+destruunt, quae per spicas significantur. Quia
+dum per figuram eloquia proferuntur, ab iis tegimen
+litterae, quasi aristarum paleas, subtrahimus, ut medulla
+spiritus reficiamus. <hi>Inter acervos eorum meridiati
+sunt, qui calcatis torcularibus sitiunt.</hi> Qui Ecclesiam
+persequuntur, torcular calcant. Nam dum injusti
+justos deprimunt, botros sub pedibus mittunt,
+qui carne exuti ad coelestia velut in apothecam currunt.
+Calcant autem et sitiunt, qui agendo crudelia,
+eo ipso crudeliores fiunt, et graviora facere ambiunt:
+quos cum contra catholicos haeretici agere crudelia
+conspiciunt, inter acervos eorum meridiantur. <hi>Qui
+calcatis torcularibus sitiunt,</hi> quia eorum se multitudini
+adjungunt, quos vident gravia agere, et adhuc
+graviora sitire, et cum per se non possunt persecutionem
+<pb n="1476A"/>
+suscitare, potentes saeculi ad hoc excitant,
+quorum fervor dum eorum desideria satiat, in eorum
+actibus, quasi in meridie, quiescunt.</p>
+</div1>
+
+<div1>
+        <head> <hi>Ad Cap. XXVI,</hi> 2, 3, 4.</head>
+<p> <hi>Cujus adjutor es? numquid imbecillis?</hi> etc. Adjuvare
+imbecillem charitatis est: adjuvare potentem
+velle, elationis est. Et est sensus. Dum eum juvare
+intendas, sub cujus magnitudine succumbis, quod
+impendis solatium, de ostentatione est, non de pietate. <hi>Cui dedisti consilium?</hi> 
+ Consilium dare stulto,
+charitatis est: consilium dare sapienti, ostentationis
+est: consilium dare ipsi Sapientiae, perversitatis
+est. Unde sequitur, <hi>et prudentiam.</hi> Omnis, cui
+prudentia est, recta est. <hi>Plurima</hi> non est, quia non
+plus appetit sapere. <hi>Nonne eum, qui fecit spiramentum?</hi> 
+Baldad, quia Job flagellatum pro culpa credidit,
+<pb n="1476B"/>
+occultum Dei judicium, quod venerari debuit
+humiliter, superba nisus est temeritate penetrare.
+Ipsi ergo se per prudentiam praetulit, cujus judicium
+non intelligendo judicavit. Sed quia Job, Ecclesiae
+typum gerens, pauca in superborum correctione protulit,
+repente se ad doctrinam per sententias expandit
+dicens <note>(Vers. 5)</note>: <hi>Ecce gigantes gemunt sub aquis.</hi> 
+Gigantes, superbi: aquae sunt populi. Elati autem,
+dum in hoc saeculo assequi honorem celsitudinis cupiunt,
+sub ponderibus populorum gemunt. Eis populis
+supponitur quis mente, quibus supponitur dignitate.
+Et his verbis indicatur, quod omnis superbia
+eo ipso in imo jacet, quo se in altum erigit.</p>
+</div1>
+
+<div1>
+        <head> <hi>Ad Cap. XXIX,</hi> 19, 20.</head>
+<p> <hi>Radix mea aperta est juxta aquas.</hi> Radicis nomine
+<pb n="1476C"/>
+occulta cogitatio signatur. Juxta aquas radix aperitur,
+quoniam ad percipienda veritatis fluentia latenter
+cogitatio mentis aperitur. <hi>Et ros morabitur in
+messione mea.</hi> Subaudis, <hi>dicebam.</hi> Messio Ecclesiae
+accipitur, cum perfectae animae corporibus abstractae
+velut maturae segetes a terra decisae, ad coelestia
+horrea demigrant. Ros morabitur in messione, quia
+gratia desuper veniens agit, ut digni simus, qui de
+inferioribus colligamur. <hi>Gloria mea semper innovabitur:</hi> 
+ Quia amissam gloriam deplorat: quia eos,
+quos ipse novae vitae militare crediderat, vetustis
+desideriis servire cognoscit.</p>
+</div1>
+
+<div1>
+        <head> <hi>Ad Cap. XXXI,</hi> 25-28.</head>
+<p>Intellectus vel otio torpet, vel elatione vanescit,
+et ideo ait: <hi>si laetatus sum.</hi> Cum quis, quae intelligit,
+operatur, ex eo, quod foras ostenditur, saepe labitur.
+Sed beatum Job sicut intelligentiae aurum non extulit,
+sic nec lumen operationis. Et hoc est, <hi>si vidi solem.</hi> 
+Bene soli boni bona sua non vident, quae aliis
+videnda praebent, nec lunam, id est, famam boni
+operis, quae in tenebris ambulantibus lucet. Haec enim
+Job non extulit, quae plus timenda. Tunc enim,
+quasi alta arbor, flatibus amplius agitatur, quae per
+<pb n="1477A"/>
+intelligentiam erat quasi in semine operationum
+mortua. De laudibus vero non modo non est factus
+arrogans in verbis, sed nec in tanta cogitatione. Et
+hoc est, <hi>laetatum est cor meum in abscondito.</hi> Et quia
+inconsiderata mens, favoribus erecta, aliquando laudat,
+quae fecit, addit: <hi>et osculatus sum manum meam
+ore meo. Quae iniquitas est maxima.</hi> Omne peccatum,
+quod ex infirmitate est, spiritum non perdit, quia a
+Deo veniam quaerit. Praesumptio vero, quanto longius
+est ab humilitate, tanto gravior in desperatione
+est, et, dum vires sibi tribuit, a Deo non requirit.--Dum
+mali bona mirantur, lucerna ardet in nocte.
+Si et boni optima mirantur, sol fulget. In die dum
+bonum actione corporis lucet, lucerna est, id est,
+lumen in testa: dum contemplatione mentis, sol de
+<pb n="1477B"/>
+coelo.</p>
+</div1>
+
+<div1>
+        <head> <hi>Ad Cap. XXXVIII,</hi> 7.</head>
+<p> <hi>Cum me laudarent simul astra matutina.</hi> Incarnationis
+Christi mysterium etiam electi angeli mirati sunt,
+quia primi in tempore creati sunt, non in initio. Astra
+matutina dicuntur, vel quia saepe ad exhortandos
+homines missi, dum venturum mane nuntiant, ab
+humanis cordibus praesentis vitae tenebras fugant.
+Quae matutina astra etiam cum vespertinis Redemptoris
+potentiam laudant: quia redemptis in fine
+mundi hominibus largitatem supernae gratiae glorificant. <hi>Et jubilarent omnes filii Dei.</hi> 
+ Jubilatio dicitur,
+cum cordis laetitia oris efficacia non expletur. Laudant
+itaque angeli, qui jam tantae claritatis latitudinem
+in sublimibus vident: jubilant vero homines,
+<pb n="1477C"/>
+qui adhuc in inferioribus, oris sui angustias sustinent:
+quae quia futura Dominus noverat, facta narrat.
+Sed quia cum boni jubilant, malos invidia inflammat,
+quos tamen Dominus temperat, de his protinus
+subdit.</p>
+</div1>
+
+<div1>
+        <head> <hi>Ad Cap. XXXVIII,</hi> 31.</head>
+<p> <hi>Numquid conjungere valebis micantes stellas,</hi> etc.
+Constat hoc nullum hominem posse; sed cum Job
+de his interrogatur, ut humilis ad eum refugiat,
+qui solus posset hoc, ostenditur.</p>
+</div1>
+
+<div1>
+        <head> <hi>Ad principium Capitis XXXIX.</hi> </head>
+<p> Ibices parva quadrupedia dicuntur, quae in petris
+morantur, et pariunt: et ruentia in suis se
+cornibus illaesa suscipiunt. In quibus magistrorum
+spiritualium persona signatur, qui velut ibices in
+petris pariunt, quia in doctrina Patrum, qui petrae
+<pb n="1477D"/>
+pro soliditate sunt vocati, ad conversionem animas
+gignunt. Ipsi, velut ibices, casus nullius damna
+<pb n="1478A"/>
+sentiunt, dum in suis cornibus excipiuntur: quia,
+quicquid ruinae temporalis adversitatis accesserit,
+in testamentis se sacrae Scripturae suscipiunt, et
+quasi cornuum exceptione salvantur. Ipsi cervi vocantur,
+qui interemptis vitiis, quasi exstinctis serpentibus,
+vivunt, et de ipsa exstinctione vitiorum
+ad fontem vitae acrius inardescunt.</p>
+</div1>
+
+<div1>
+        <head> <hi>Ad Cap. XLII,</hi> 15.</head>
+<p> <hi>Deditque eis pater suus haereditatem inter fratres
+ipsarum.</hi> Ergo ex praefectorum numero speciosae
+memorantur. Ipsae etiam ex imperfectorum typo
+velut infirmae mentes haereditatem accipiunt. Sorores
+ergo cum fratribus ad haereditatem perveniunt:
+quia infirmi ad coelestia cum fortibus ad
+mittuatur. <hi>Vixit autem Job post haec. Vacuus dierum</hi> 
+<pb n="1478B"/>
+est, qui et quamlibet multum vixerit, aetatis suae
+tempora in vanitate consumpsit: at contra <hi>plenus
+dierum</hi> dicitur, cui nequaquam dies sui pereundo
+transeunt, sed ex quotidiana mercede boni operis
+apud justum judicem, et postquam transacti sunt
+vel fuerint, reservantur. In typo Ecclesiae, si 14 per
+denarium ducimus, ad centesimum et quadragesimum
+numerum pervenimus. Et recte Ecclesiae et
+multiplicata 10 et 4 computatur: quia utrumque
+testamentum custodiens, et tam secundum Legis
+decalogum, quam secundum Evangelii quatuor libros
+vivens, usque ad perfectionis culmen extenditur.
+Bene autem Job post flagella vivere dicitur, quia
+Ecclesia prius flagello disciplinae percutitur, et postmodum
+vitae perfectione roboratur. Quae etiam filios
+<pb n="1478C"/>
+suos, et filios filiorum suorum usque ad quartam
+generationem conspicit: quia hac aetate, quae annuis
+4 temporibus volvitur usque ad finem mundi,
+per ora praedicantium nascentes sibi soboles contemplatur.
+Videt filiorum filios, cum ab eisdem ad
+finem gigni et alios agnoscit. Quae senex et plena dierum
+moritur: quia subsequente luce ex mercede quotidianorum
+operum, deposito corruptionis pondere,
+ad incorruptionem spiritualis patriae mutatur. Plena
+dierum moritur, cui labentes anni non transeunt,
+sed stantium actuum retributione solidantur. Plena
+dierum moritur, quia per haec transeuntia tempora
+id, quod non transit, operatur.--Usu veteris vitae
+feminae inter mares haereditatem non habent: quia
+legis severitas fortia eligens, infirma contemnens,
+districta potius studuit, quam benigna sancire. Sed
+<pb n="1478D"/>
+pio Redemptore veniente, et infirmus cum perfectis
+ad regnum assumitur.</p>
+</div1>
+
+<div1>
+        <head>MISCELLA <hi>Excerpta ex variis paginis ejusdem codicis manuscripti.</hi> </head>
+
+<pb n="1479"/>
+<p>
+          <pb n="1479A"/> <hi>Pag.</hi> 3. Sicut omnes justi, ita Job, non modo
+verbis, sed rebus, Christum praesignavit, ut per passionem
+passurum ostendat Christum, id est, caput
+cum corpore, quod Ecclesia est. Uxor ejus carnales
+significat, qui intra Ecclesiam, quo per fidem
+propius sunt, durius in vita premuntur. Amici Job
+haereticos, qui specie consulendi, decipere volunt,
+et dum quasi pro Domino loquuntur, veritati adversantur.
+Job <hi>dolens</hi> dicitur, quo passio Christi, vel
+labor Ecclesiae exprimitur. Eliphaz, <hi>domini contemptus:</hi> 
+id est, haeretici, qui, dum falsa de Deo
+sentiunt, eum superbiendo contemnunt. Baldad, <hi>vetustas,</hi> 
+ id est, <hi>sola,</hi> quia non intentione bona, sed
+appetitu gloriae loquuntur: id est, non zelo novi
+hominis, sed pravitate vitae veteris. Sophar, <hi>dissipatio
+<pb n="1479B"/>
+speculae</hi> vel <hi>speculatorem dissipans:</hi> quia haeretici
+mentes superna contemplantes verbis pervertere
+appetunt. Contemnendo ergo Deum in vetustate se
+retinent, in qua manentes, malis sermonibus speculantibus
+nocent. Sed quia et ipsi aliquando ad Ecclesiam
+redeunt, haec annorum reconciliatio ostendit,
+pro quibus Job orat: quia haereticorum sacrificia
+Deo non sunt accepta, nisi manibus Ecclesiae
+<pb n="1480A"/>
+oblata. Septem procis sacrificia offeruntur, quia,
+dum septiformem Spiritum accipiunt, quasi septem
+oblationibus expiantur. Tauri et arietes pro eis oblati
+sunt. In tauro cervix superbiae signatur: in ariete
+ducatus gregis, quia per superbiam ab Ecclesia resilientes,
+post se infirmas greges trahebant.</p>
+<p> <hi>Pag. 147. Sardonychus</hi> terrae rubrae similitudinem
+tenet: <hi>sapphyrus</hi> aeriam tenet speciem.</p>
+<p> <hi>Pag.</hi> 148. Et <hi>topazion</hi> de Aethiopia, pro eo, quod
+omni colore resplendet, <hi>topazion</hi> quasi <hi>topadion</hi> 
+vocatur.</p>
+<p> <hi>Pag.</hi> 150. Mos veterum fuit ut seniores in porta
+civitatis consisterent, et causas innocentium judicarent,
+si urbis populus esset pacificus, in quam discordes
+ingredi non liceret. Quod et fecit divinus
+<pb n="1480B"/>
+Job.</p>
+<p> <hi>Pag.</hi> 158. Adversariorum semita fluctibus comparatur,
+quia pravorum insolenti inquietudine molesta,
+ad obruendam, ut ita dixerim, navem cordis, quasi
+tempestas illabitur.</p>
+<p> <hi>Pag.</hi> 169. Librum in humero portare, est Scripturam
+sacram operando perficere.
+
+</p>
+      </div1>
+</body>
+  </text>
+</TEI>

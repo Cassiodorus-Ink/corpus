@@ -1,0 +1,1765 @@
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+        schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+     <fileDesc>
+         <titleStmt>
+              <title>De dialectica</title>
+              <author ref="http://viaf.org/viaf/96533523">Alcuinus<date>730-804</date>
+        </author>
+         </titleStmt>
+         <editionStmt>
+              <edition>early modern edition, no apparatus</edition>
+              <editor>Jacques-Paul Migne</editor>
+         </editionStmt>
+         <publicationStmt>
+                 <publisher>J. P. Migne</publisher>
+                 <pubPlace>Parisiis</pubPlace>
+                 <date>1851</date>
+              </publicationStmt>
+          <seriesStmt>
+           <title>Patrologia Latina, vol. 101</title>
+           <idno>Alcuin.DeDia</idno>
+          </seriesStmt>
+          <notesStmt>
+  			<note/>
+ 		  </notesStmt>
+  		<sourceDesc>
+    		<p>Patrologia Latina</p>
+  		</sourceDesc>
+ 	</fileDesc>
+      <encodingDesc>
+         <projectDesc>
+        <p>this file was encoded in TEI xml for the University of Zurich's <emph>Corpus Corporum</emph> project (www.mlat.uzh.ch) by Ph. Roelli in 2019</p>
+      </projectDesc>
+          <editorialDecl>
+             <normalization>
+          <p>Classical Latin orthography</p>
+        </normalization>
+          </editorialDecl>
+      </encodingDesc>
+ 	  <profileDesc>
+		<creation>
+ 		<date/>
+  		</creation>
+  	  <langUsage>
+  		<language ident="lat">latin</language>
+  	  </langUsage>
+  	  <textClass>
+  		<keywords>
+ 		 <list>
+ 		  <item/>
+		  <item/>
+	  	 </list>
+  		</keywords>
+  		<keywords scheme="genre">
+  		 <list>
+   			<item/>
+  		</list>
+  		</keywords>
+  		<keywords scheme="period">
+ 		 <list>
+   			<item/>
+  		 </list>
+  		</keywords>
+ 	   </textClass>
+ 	</profileDesc>
+ </teiHeader>
+<text>
+ <body>	
+
+<div1>
+        <head> <emph>334</emph> MONITUM PRAEVIUM.</head>
+
+<pb n="0949B"/>
+<p>Dialecticam Alcuini una cum Rhetorica jam anno
+1529 publicis typis Hagenoae per Menradum Moltherum
+prodiisse supra meminimus; quod non advertit
+cl. scriptor Historiae Litterariae Franciae, qui tom. IV,
+pag. 317, num. 23 primam illius editionem Canisio
+attribuit. In magna Bibliotheca ecclesiastica recensetur
+similis utriusque opusculi editio Ingolstadiensis
+<pb n="0950B"/>
+facta anno 1604, in-4º, quae eadem est cum Canisiana.
+Separatim vero et absque Rhetorica ex quodam
+cod. ms. typis impressa est haec eadem Alcuini
+Dialectica Salisburgi cura viri cl.  P. Matthaei Weiss
+SS. theologiae doctoris et Universitatis rectoris, una
+cum <hi>Introductione ad Logicam sive Organum Aristotelis,</hi> 
+anno 1629, ex typographia Christophori Kazenbergeri.
+In fine cl.  P. Weiss hanc addidit censuram:
+<pb n="0951A"/>
+ « Animadvertis, credo, lector, Alcuinum enumeratione
+potius et definitionibus atque exemplis passim
+usum, eo quod non tam subtilem et accuratam Dialecticam
+(quo nomine extra lycaeum quidquid ad
+disserendi rationem pertinet, intelligitur) artem seu
+methodum scribere instituerit, quam ejusdem Dialecticae
+elementorum qualemqualem tradere cognitionem. » 
+Haec ille. Mihi haud dubium est hanc Alcuini
+Dialecticam, etsi fortassis minus subtilis videatur
+quam Logica vulgaris Peripateticorum proximi
+temporis, multo tamen ista esse utiliorem.</p>
+<p>Nos eam hoc loco exhibemus plurimis locis emendatam
+ex codd. mss. Vindobonensi, Frisingensi et
+S. Emmerami; lectiones variantes et suppleta in
+textu inter uncos conclusa more nostro collocavimus.</p>
+<p>Juvat huc transcribere quae ad hunc librum notavit
+celeberrimus Basnagius tom. II Lect. antiquarum,
+pag. 488, not. « Alia dialectica, inquit, sive alius est
+de Categoriis liber ex Aristotele ab Albino translatus
+<pb n="0951B"/>
+ apud me ms. quem Carolo Magno hoc titulo et
+carmine inscribit: » </p>
+<p>
+          <emph> <hi>Alcuinus magister e partibus Scythiae deveniens has
+Categorias ab Aristotele Graecorum sermone editas,
+et post ab Augustino Latinis litteris elucidatas Carolo
+regi Francorum cum his versibus destinavit.</hi> </emph>
+
+<l>Continet iste decem naturae verba libellus,</l>
+<l>Quae jam verba tenent, rerum ratione stupenda,</l>
+<l>Omne quod in nostrum poterit decurrere sensum.</l> 
+<l>Qui legit, ingenium veterum mirabile laudet,</l>
+<l>Atque suum studeat tali exercere labore,</l>
+<l>Exornans titulis vitae data tempora honestis.</l> 
+<l>Hunc Augustino placuit transferre magistro</l>
+<l>De veterum gazis Graecorum clave Latina:</l>
+<l>Quem tibi rex, magnus sophiae sectator, amator,</l>
+<l>Munere qui tali gaudes, modo mitto legendum.</l> 
+
+<pb n="0951C"/>.
+. . . « Sed Categoriae illae decem Augustino tribui
+non debent. Et revera Benedictini acutissimae naris
+in distinguendis genuinis Augustini operibus in ea
+praestantissima, quam curarunt, editione, non modo
+Dialecticam et Categorias ex Aristotele desumptas,
+sed et Grammaticam ut et Rhetoricam Augustino
+abjudicarunt, et in appendicem tomi I cum caeteris
+operibus spuriis rejecerunt. » </p>
+<p>Nec de versibus hic descriptis certum omnino est,
+num habeant Alcuinum auctorem, quamvis illius nomen
+in fronte praeferat codex quidam pervetustus
+Sanct-Germanensis his verbis: <hi>Prologus Alcuini ad
+Carolum Augustum super Categorias sancti Augustini.</hi> 
+Vide appendices ad Opera sancti Augustini.</p>
+<p>
+          <emph> <emph>335</emph> VERSUS</emph>
+<l>Me lege, qui veterum cupias cognoscere sensus,</l>
+<l rend="indent">Me quicunque capit, rusticitate caret.</l> 
+<l>
+<pb n="0951D"/>Nolo meus lector segnis sit, nolo superbus,</l>
+<l rend="indent">Devoti et humilis pectoris antra colo.</l> 
+<l>Has rogo divitias sophiae non temnat amator,</l>
+<l rend="indent">Navita quas pelagi portat ab orbe suo.</l> 
+</p>
+
+<div2>
+          <head>CAPUT PRIMUM. DE PHILOSOPHIA ET PARTIBUS EJUS.</head>
+<p> <hi>Carolus.</hi> Quia mentionem philosophiae in priore
+disputationis nostrae sermone fecimus [ <hi>Edit. Moltheri.,</hi> 
+quia mentionem in priori disputatione de philosophia
+sermone nostro fecimus], videtur condignum,
+magister, ut aliquanto latiore indagatione de
+ea disputare incipiamus.-- <hi>Albinus.</hi> Faciamus, sicuti
+tuae videtur [ <hi>Ms.,</hi> videatur] sapientiae condignum.-- <hi>C.</hi> 
+<pb n="0952A"/>
+Primo omnium dic unde dicta sit philosophia?-- <hi>A.</hi> 
+Ab amore sapientiae. [Nam philosophia
+amor est sapientiae]. Graeci <hi>philon</hi> ( <foreign xml:lang="greek">φίλον</foreign>) amorem, <hi>sophiam</hi> 
+ ( <foreign xml:lang="greek">σοφίαν</foreign>) sapientiam vocant.</p>
+<p> <hi>C.</hi> Dic ejus quoque definitionem.-- <hi>A.</hi> Philosophia
+est naturarum inquisitio, rerum humanarum
+divinarumque cognitio, quantum homini possibile
+est aestimare. Est quoque philosophia honestas [ <hi>Edit.</hi> 
+honestitas] vitae, studium bene vivendi, meditatio
+mortis, contemptus saeculi; quod magis convenit
+Christianis, qui saeculi ambitione calcata disciplinabili
+similitudine futurae patriae vivunt.</p>
+<p> <hi>C.</hi> Ex qua materia constat?-- <hi>A.</hi> Scientia et opinione
+[ <hi>Mss.,</hi> opinatione; et <hi>infra,</hi> opinatio].-- <hi>C.</hi> 
+Scientia quid est?-- <hi>A.</hi> Scientia est cum res aliqua
+<pb n="0952B"/>
+certa ratione percipitur, ut, eclipsis solis lunaris,
+corporis objectu est.-- <hi>C.</hi> Opinio quid est?-- <hi>A.</hi> 
+Opinio est, cum incerta res latet et nulla firma
+ratione diffiniri potest, ut, magnitudo coeli, vel
+profunditas terrae.-- <hi>C.</hi> In quot [ <hi>Ms.,</hi> in quas]
+partes dividitur philosophia?-- <hi>A.</hi> In tres: physicam,
+ethicam, logicam.-- <hi>C.</hi> Haec quoque latino
+ore exprome [ <hi>Al.,</hi> expone.-- <hi>A.</hi> Physica est naturalis,
+ethica moralis, logica rationalis.-- <hi>C.</hi> Officia
+singularum specierum pande.-- <hi>A.</hi> In physica
+igitur causa quaerendi, in ethica ordo vivendi, in
+logica ratio intelligendi versatur.</p>
+<p> <hi>C.</hi> In quot species physica dividitur?-- <hi>A.</hi> In quatuor:
+arithmeticam, geometriam, musicam, astronomiam.-- <hi>C.</hi> 
+In quot partes dividitur ethica?-- <hi>A.</hi> In quatuor
+<pb n="0952C"/>
+quoque: prudentiam, justitiam, fortitudinem,
+temperantiam,-- <hi>C.</hi> Logica in quot species dividitur?-- <hi>A.</hi> 
+In duas, in dialecticam et rhetoricam.
+In his quippe generibus tribus philosophiae etiam
+eloquia divina consistunt.</p>
+<p> <hi>C.</hi> Quomodo?-- <hi>A.</hi> Nam aut de natura disputare solent,
+ut in Genesi et in Ecclesiaste; aut de moribus, ut
+in Proverbiis et in omnibus sparsim libris; aut de
+logica, pro qua nostri theologicam sibi vindicant, ut
+in Canticis canticorum et sancto Evangelio.</p>
+<p> <hi>C.</hi> Theologica quid est?-- <hi>A.</hi> Theologica est, quae
+Latine inspectiva dicitur, qua supergressi visibilia
+de divinis et coelestibus aliquid mente solum contemplamur.
+Nam et in has quoque duas partes philosophia
+<pb n="0952D"/>
+vera dividitur, id est, in inspectivam et actualem.</p>
+<p> <hi>C.</hi> Actualis quae est?-- <hi>A.</hi> Actualis est, quae in
+operationibus huic vitae mortali necessariis consistit.
+Per hanc igitur modus [ <hi>Mss.,</hi> mos] honestus vivendi
+appetitur et instituta ad virtutes tendentia
+exercentur; per illam vero Deus amatur, spe et fide
+colitur.-- <hi>C.</hi> Quis est, qui philosophiae [ <hi>Edit.,</hi> philosophiam]
+detrahere audeat.-- <hi>A.</hi> Nullus sapiens.-- <hi>C.</hi> 
+Vere nullus sapiens. Sed pergamus ad dialecticae
+artis inquisitionem [ <hi>Al.,</hi> quaestionem]. Et primum
+dic, quid sit dialectica?-- <hi>A.</hi> Dialectica est disciplina
+rationalis quaerendi, diffiniendi et disserendi,
+<pb n="0953A"/>
+etiam et vera a falsis discernendi potens.-- <hi>C.</hi> Unde
+dicta est dialectica?-- <hi>A.</hi> Dicta est dialectica, quia
+in ea de dictis disputatur. Nam <hi>lecton</hi> [ <foreign xml:lang="greek">λέξις</foreign>] dictio
+dicitur.</p>
+<p> <emph>336</emph> <hi>C.</hi> Quid est inter dialecticam et rhetoricam?-- <hi>A.</hi> 
+Dialectica et rhetorica est, quod in manu hominis
+pugnus astrictus et palma distenta [ <hi>Edit.,</hi> distensa].
+Illa brevi oratione argumenta [ <hi>Al.,</hi> et argumento]
+concludit; ista per facundiae campos copioso
+sermone discurrit. Illa verba contrahit; ista
+distendit. Dialectica siquidem ad inveniendas res
+acutior; rhetorica ad inventas dicendas facundior.
+Illa raros et studiosos requirit; haec frequenter procedit
+in turbas.-- <hi>C.</hi> Quot sunt species dialecticae?-- <hi>A.</hi> 
+Quinque principales: isagogae, categoriae, syllogismorum
+<pb n="0953B"/>
+formulae [et] diffinitiones, topica, periermeniae.
+</p>
+        </div2>
+
+<div2>
+          <head>CAPUT II. DE ISAGOGIS.</head>
+<p> <hi>C.</hi> Quae sunt isagogae?-- <hi>A.</hi> Isagoga quippe Latine
+introductio dicitur.-- <hi>C.</hi> Quid significat introductio?-- <hi>A.</hi> 
+Introductio est, quae sensum nostrum
+per varias divisiones rerum communium ad proprietatem
+cujuslibet rei introducit.</p>
+<p> <hi>C.</hi> Quae sunt partes ejus?-- <hi>A.</hi> [Quinque], videlicet
+genus, species, differentia, accidens, proprium.-- <hi>C.
+Genus</hi> quid est?-- <hi>A.</hi> Genus est proprie quod
+speciebus differt; et quid sit ea substantia, de qua
+quaeris, communi vocabulo ostendit, ut <hi>animal.</hi> Per
+singulas enim species, id est, hominis, equi, bovis,
+<pb n="0953C"/>
+leonis et caeterorum, genus est animal, et aequaliter
+de omnibus praedicatur.</p>
+<p> <hi>C.</hi> Quid est <hi>species?--A.</hi> Species est, quod [ <hi>Al.,</hi> 
+quae] de pluribus et differentibus numero, non specie,
+in eo quod quid sit, praedicatur. Nam de Socrate,
+Platone et Cicerone aequaliter homo praedicatur.
+Una [enim] species hominum est secundum
+naturam; sed multi secundum numerum.</p>
+<p> <hi>C.</hi> Quid est <hi>differentia?--A.</hi> Differentia est, quae
+quale sit hoc vel illud animal, ostendit. Ut si quaeratur
+qualis sit homo, dicimus: Animal rationale
+et mortale. In his enim duobus ab omnibus aliis
+animantibus secernitur. In eo [enim] quod dicitur
+rationale, segregatur ab omnibus ratione non utentibus.
+Dum dicitur, mortale, in eo ab angelis differt.
+<pb n="0953D"/>
+Angeli enim rationales et immortales sunt; animalia
+vero caetera mortalia sunt, sed non rationalia.
+Homo autem solus ex utrisque constat; hoc habens
+cum angelis commune, illud cum caeteris animantibus.
+O mirum animal! una parte coeleste, et altera
+terrenum!</p>
+<p> <hi>C.</hi> Quid est <hi>proprium?--A.</hi> Proprium est, quando
+unaquaelibet species naturaliter aliquo certo additamento
+designari potest, et ab omni aliarum specierum
+communione separari. Ut, solius hominis proprietas
+est, risibilis [ <hi>Forte.,</hi> risibilem; <hi>al.,</hi> proprium
+est risus] esse. Et sciendum est quod singulare semper
+proprium circumverti posse necesse est; ut
+puta: Quidquid homo est risibile est. Et: Quidquid
+<pb n="0954A"/>
+risibile est, homo est. Et haec circumversio necessaria
+dicitur. Nec ita rationale circumverti potest.
+Dicere vero possumus: Quidquid homo est, rationale
+est; nec tamen converso ordine: Quidquid rationale
+est, homo est; quia angeli rationales sunt,
+non tamen homines sunt.</p>
+<p> <hi>C.</hi> Quid est <hi>accidens?--A.</hi> Accidens est quidquid
+accidit vel recedit praeter substantiae corruptionem,
+ut color candidus vel niger stare, vel jacere, esurire
+vel satiari, et caetera talia. Sunt quoque accidentia,
+quae sic accidunt [ <hi>Mss.,</hi> accedunt], ut penitus non
+recedant, ut proceritas vel brevitas in corpore, et
+caetera, quae in singulis quoque membris inseparabiliter
+aliquoties accidunt, ut curvitas nasi [ <hi>Mss.,</hi> naris],
+latitudo vel angustia oris rotunditas [ <hi>Edit.,</hi> jocunditas]
+<pb n="0954B"/>
+oculorum, aequalitas superciliorum et alia
+multa.</p>
+<p> <hi>C.</hi> Has quinque partes uno quolibet exemplo conjunge
+[ <hi>Al.,</hi> declara].-- <hi>A. Genus</hi> est, ut <hi>animal;</hi> est
+enim vocabulum generale, commune omnium animam
+habentium. <hi>Species</hi> est, ut <hi>homo.</hi> Sua enim
+quadam specie separatur a caeteris animantibus. Et
+genus est totum, ut puta, tota viventia, animalia dicimus;
+species quidem pars est; ut, pars quaedam
+animalium homo est. <hi>Differentia</hi> est, rationalis mortalis;
+his enim duobus, ut superius diximus, differt
+homo a caeteris animantibus. <hi>Proprium</hi> est [ <hi>ridere</hi> ];
+quia ridere praeter hominem nullius naturaliter animalis
+est [ <hi>Al.,</hi> nullum . . . animal potest]. <hi>Accidens</hi> 
+est, ut color in corpore, doctrina in animo. Haec
+<pb n="0954C"/>
+enim temporum varietate et accidunt, et mutantur.</p>
+<p> <emph>337</emph> Quomodo ex his quinque partibus oratio
+plenae [ <hi>Ms.,</hi> plena] sententiae conjungi debet?-- <hi>A.</hi> 
+Ita: Homo est animal rationale, mortale, risibile,
+boni malique capax. Sic etiam in omni oratione substantiali
+tandiu interponere debemus species et differentias,
+quandiu seclusis omnibus, quae idem esse
+possunt, quod inquiris, et ad id perveniatur [ <hi>Al.,</hi> ad
+id, quod inquiris, perveniatur], ut proprietas ejus
+substantiae certa teneatur, quam definire coepisti.
+Haec commentario [ <hi>Ms.,</hi> commentitio; <hi>al.,</hi> commentatitio]
+sermone de isagogis Porphyrii dicta sufficiant.
+Nunc ordo postulat ad Aristotelis categorias
+nos transire.
+</p>
+        </div2>
+
+<div2>
+          <head>CAPUT III. DE CATEGORIIS.</head>
+
+<pb n="0954D"/>
+<p> <hi>C.</hi> Sequamur ordinem, et ejus nobis nominis
+primo pande etymologiam.-- <hi>A.</hi> Categoriae Graece, Latine
+praedicamenta [dicuntur].-- <hi>C.</hi> Quid significas,
+dum dicis <hi>praedicamenta?--A.</hi> Dum de qualibet re
+loquor, tum de ea praedico, sicut philosophi voluerunt
+intelligi.-- <hi>C.</hi> Quot modis fit illa praedicatio, quam
+locutionem, ut mihi videtur, nominare possumus.-- <hi>A.</hi> 
+Recte tibi videtur. Duobus modis fit locutio nostra;
+aut de substantia, aut de accidentibus.-- <hi>C.</hi> 
+Unde dicitur substantia?-- <hi>A. Substantia</hi> dicitur,
+quia subsistit, ut [ <hi>Ms.,</hi> et] est unaquaeque natura in
+sua proprietate.-- <hi>C.</hi> Quot sunt accidentia?-- <hi>A.</hi> 
+Corporalibus naturis novem.-- <hi>C.</hi> Quae?-- <hi>A.</hi> 
+<pb n="0955A"/>
+Quantitas, ad aliquid, qualitas, facere, pati, situs,
+ubi, quando, habere [ <hi>Al.,</hi> habitus]. His novem junctis
+ad substantiam, quam Graeci <hi>usian</hi> vocant, fiunt
+decem categoriae. Et inter haec decem verba, quidquid
+homo loquitur, inevitabiliter invenitur. Sed
+priusquam de his singulis disputare incipiamus, omonymorum
+legem, quae categoriarum sunt instrumenta,
+videamus.</p>
+<p> <hi>C.</hi> Fiat! Et primum pande interpretationes nominum
+de illis tribus speciebus, quas in grammatica
+legebamus, id est, omonyma, synonyma, polyonyma.-- <hi>A.</hi> 
+Omonyma aequivoca, synonyma univoca, polyonyma
+plurivoca Latine dici possunt.-- <hi>C.</hi> Eorum
+quoque differentiam audire exspecto.-- <hi>A. Omonyma</hi> 
+sunt, cum duae res commune accipiunt nomen, rei
+<pb n="0955B"/>
+vero interpretatione separantur; ut, homo pictus et
+homo verus. In his namque unum nomen est, ratio
+vero vel interpretatio diversa. Cum enim dixeris,
+verum hominem animal esse, quod movetur et cibum
+capiat, et ratione vigeat; cum nihil horum de
+picto potes dicere, necessario videantur disparia. <hi>Synonyma</hi> 
+ vero sunt, quae et nomine et sui interpretatione
+junguntur; ut animal est, quod cibum capit,
+spirat, movetur et mortale est: haec enim omnia de
+homine, equo, et bove similiter dici possunt. <hi>Polyonyma</hi> 
+sunt, quando multa nomina unam rem significant,
+neque ulla differentia vel ratio redditur nominum,
+cur unam rem tot nomina significent, ut, <hi>ensis,
+mucro, gladius.</hi> </p>
+<p>His quoque junguntur <hi>heteronyma [Al.,</hi> homionyma]
+<pb n="0955C"/>
+[multis] aeque nominibus res singulas significantia,
+sed in his ratio diversitatem nominum discernit,
+velut, homo, mortalis, terrenus. Homo ab
+humanitate, mortalis a necessitate mortis, terrenus
+a terra, in [ <hi>Al.,</hi> ex] qua omnia gignuntur [dicitur].</p>
+<p> <hi>C.</hi> Ad quam speciem propria nomina pertinent?-- <hi>A.</hi> 
+Regulariter scire debemus, omnia propria nomina
+communia esse posse, et omonyma vocari, ut Cicero
+non unus sed plures: sed signis et proprietate quadam
+discernendi sunt; quis sit ille et quis alius et
+quis tertius Cicero, ut alium crassum dicas, alterum
+tenuem; vel longus dicatur alius, alter brevis; candido
+colore quis, alter nigro.</p>
+<p> <hi>C.</hi> Omonyma quot modis fiunt?-- <hi>A.</hi> Duobus. Aut
+enim fortuito fiunt, aut hominum voluntate nascuntur.-- <hi>C.</hi> 
+<pb n="0955D"/>
+Fortuito quomodo?-- <hi>A.</hi> Cum quodam
+casu simile quis alteri accipiat [ <hi>Al.,</hi> alterius accipit]
+nomen.-- <hi>C.</hi> Quomodo voluntate?-- <hi>A.</hi> Cum similitudo
+nominis ex industria imponentis affigitur [ <hi>Al.,</hi> 
+effingitur].-- <hi>C.</hi> Si hae partes plus possunt dividi?-- <hi>A.</hi> 
+Horum autem, quae ex industria vel voluntate
+nascuntur, quatuor sunt genera: <hi>Icon, cata analogiam,
+apenos, prosena</hi> [ <foreign xml:lang="greek">Εἰκὼν, κατ' ἀναλογίαν, ἀφ' ἑνός,
+πρὸς ἕν</foreign>].</p>
+<p> <emph>338</emph> <hi>C.</hi> Latino ore haec aperi.-- <hi>A.</hi> Similitudo,
+pro parte, ab uno, ad unum.-- <hi>C.</hi> Exemplis confirma.-- <hi>A.
+Similitudo,</hi> ut homo pictus et verus sola
+in similitudine copulantur. <hi>Pro parte,</hi> ut, quo pacto
+principium animalis cor dicimus, ita principium aquae
+<pb n="0956A"/>
+fontem dicimus; pro parte quadam utrique rei similitudo
+nominis videtur adjuncta. <hi>Ab uno,</hi> cum dicimus
+medicinale ferrum, medicinale praeceptum,
+medicinalis scientia, medicinalis usus; ab uno in
+cuncta descendunt. <hi>Ad unum</hi> est, ut, illa potio salubris
+est, ille medicus salubris est, illa herba salubris
+est. Haec enim cuncta [ <hi>Al.,</hi> juncta, <hi>et</hi> conjuncta]
+unum, id est, salutem, videntur attingere.</p>
+<p> <hi>C.</hi> Quia mihi perspicue nominum varietatem dixisti,
+superest ut quaestionum rationem exponas, quas
+non nisi nominibus et verbis constare posse aestimo.
+Ideo has duas partes principales esse natura nos docet.
+Nomen namque substantiam ostendit; verbum,
+quid quisque faciat, quidve patiatur.</p>
+<p> <hi>A.</hi> Tribus ex fontibus omnes profluunt quaestiones;
+<pb n="0956B"/>
+aut ab his quae sunt; aut ab his quae percipiuntur;
+aut de [ <hi>Al.,</hi> ab] his quae dicuntur. Una est substantiarum;
+quia [ <hi>Al.,</hi> et sunt] sunt omnes res, quas
+natura peperit. Altera sensuum; quia sensu percipi
+non possunt, nisi hae res quae sunt, et quarum imagines
+animo formamus et condimus. Tertia dictionum,
+id namque, quod quis concipit [ <hi>Al.,</hi> concepit]
+animo, lingua prosequenti demonstrat. Ergo quanquam
+separatim haec tria nominentur, mistam tamen
+de tribus disputationem debemus accipere. Nam de
+praeceptis [ <hi>Al.,</hi> perceptis] qui loquitur, et originem
+rerum trahit, et praesidia orationis implorat. Sunt
+igitur illa, quae aut percipimus sensibus corporis;
+aut mente et cogitatione colligimus. Sensibus tenemus,
+quae aut videndo, aut contrectando, aut audiendo,
+<pb n="0956C"/>
+aut gustando, aut odorando percipimus.
+Mente cognoscimus, dum quodlibet corpus, ut puta
+hominis vel animalis multis constare ex partibus intelligimus;
+etiam vel crescere vel senescere; modo
+angi curis, modo securo pectore conquiescere; sanitate
+alias frui, alias dolores perpeti; peritum ex imperito,
+ex indocto doctum.</p>
+<p> <hi>C.</hi> Forte haec sapientes propriis nominibus discernere
+voluerunt?-- <hi>A.</hi> Etiam. Nam id quod corporali
+sensu discernitur, <hi>usian,</hi> id est, substantiam dici
+jusserunt. Illud autem, quod animi tractatu solum
+colligitur, aut [ <hi>Ms.,</hi> ac] saepe mutatur <hi>symbebicos,</hi> id
+est, accidens nominari [ <hi>Mss.,</hi> nominare] maluerunt. <hi>Usian</hi> 
+ quoque <hi>ypocimenon,</hi> id est, subjacens appellare
+voluerunt. Illa vero quae accidunt, <hi>enypocimenon,</hi> 
+<pb n="0956D"/>
+id est, in subjacenti [accidentia] dixerunt. Necesse
+est vero accidentia in qualibet esse substantia. Ideo
+illa substantia subjacens dicitur; illa vero accidentia
+in subjacenti substantia: ut pote, disciplina in animo,
+color in corpore, aut de illis novem accidentibus
+quodlibet, quae superius nominavimus.</p>
+<p> <hi>C.</hi> Debemus tamen ipsa accidentia vel in ipsa <hi>usia,</hi> 
+vel extra <hi>usiam</hi> dicere esse?-- <hi>A.</hi> Alia in ipsa, alia
+extra. Intra <hi>usiam</hi> sunt qualitas, quantitas et situs.
+Haec enim sine ipsa esse non possunt. Mox enim, ut
+hominem vel equum dixeris, adverti necesse est bipedalem
+aut quadrupedalem; album aut nigrum,
+stantem aut jacentem. Extra <hi>usian</hi> vero sunt locus,
+tempus et habitus. Nam in loco vel tempore esse aliquem;
+<pb n="0957A"/>
+vestiri vel armari, ab <hi>usia</hi> separata sunt. Alia
+sunt communia, id est, intra et extra <hi>usian,</hi> ut, relatio,
+facere et pati. Majus vero et minus, unum <hi>in
+se</hi> habent, aliud <hi>extra se.</hi> Item <hi>facere</hi> et extra et intra,
+ut caedere quisque dici non potest, nisi alterum
+caedat; similiter <hi>pati:</hi> caedi enim vel uri nullus potest,
+nisi ab altero patiatur [ <hi>Ms.,</hi> patietur].</p>
+<p> <hi>C.</hi> Estne alia horum accidentium differentia?-- <hi>A.</hi> 
+Est. Ea enim quae insunt cuique, aut in solo, et
+in omni; aut in solo et non in omni; aut in omni et
+non in solo; aut nec in solo, nec in omni esse necesse
+est. Et has quatuor species Graeci vocant; <hi>Enmocepanti, enmonoceupanti, expanti, enmono</hi> 
+ [Mss., <hi>Enmonocepanti . . . enpanti, ceunomo] ceute, enmono
+utipanti.</hi> </p>
+<p>
+            <pb n="0957B"/> <hi>C.</hi> Haec exemplis planiora facias velim.-- <hi>A.</hi> Ut
+si hominem quis definire volens dicat, risus esse capacem;
+hoc et in solo homine est, et in omni: solus
+namque homo ridet, et cunctis ridere naturale est.
+In solo et non in omni, ut si quis diffiniens hominem
+capacem disciplinae dicat esse; hoc in solo quidem
+homine inveniri potest, non tamen in omni; neque
+enim omnes disciplinas <emph>339</emph> didicerunt aliquas.
+In omni et non in solo; ut si quis hominem diffiniens
+dicat, id esse hominem quod spirat, quod cibum capiat,
+hoc in omni quidem est homine, non tamen in
+solo; nam et pecudes cibum capiunt et ferae spirant.
+Nec in solo, nec in omni; ut si quis in hominis diffinitione
+id esse dicat hominem, quod album est; nec
+in solo nec in omni est, neque enim aut homo solus
+<pb n="0957C"/>
+candidus invenitur et non bos aut equus; aut omnis
+homo albus est.</p>
+<p> <hi>C.</hi> Quae ex istis speciebus certiorem in <hi>usia</hi> faciunt
+diffinitionem?-- <hi>A.</hi> Duae. In solo et in omni;
+altera, quae in solo, non in omni; ut, hominem esse
+risibilem, disciplinaeque capacem. Hae duae species
+ad investigandam <hi>usian,</hi> de qua inquiris, viam monstrant.
+Et duae aliae certum aliquid significare non
+possunt.</p>
+</div2>
+
+<div2>
+          <head>CAPUT IV. DE QUANTITATE.</head>
+<p> <hi>C.</hi> Decursis igitur breviter partibus, quibus <hi>usia</hi> 
+possit intelligi, restat nunc sermo de singulis <hi>usiae</hi> 
+accidentibus inquirere; et <hi>quantitatem,</hi> quam primam
+[ <hi>Al.,</hi> primo] posuisti, primum expone.-- <hi>A.</hi> 
+<pb n="0957D"/>
+Nec sine causa illa prima posita est; nam cum aliquod
+corpus viderimus, id, quantum sit, aestimare
+licebit.</p>
+<p> <hi>C.</hi> Quomodo quantitas aestimari solet?-- <hi>A.</hi> In
+mensura longitudinis, latitudinis et altitudinis; quia
+haec tria corpus quodlibet habere necesse est. Hisque
+singulis duae species adjacent. Longitudini, ante et
+retro; latitudini, dextrum et sinistrum; altitudini,
+sursum et deorsum. His enim sex partibus omne
+corpus circumscribitur.</p>
+<p> <hi>C.</hi> Quid si aliquis solam longitudinem metitur?-- <hi>A.</hi> 
+Longitudo sola sine latitudine mensurata <hi>gramme</hi> 
+dicitur, id est, linealis mensura.-- <hi>C.</hi> Quid si longitudini
+latitudinem metiendo quis adjecerit?-- <hi>A.</hi> Cum
+<pb n="0958A"/>
+emensa erit latitudo cum longitudine, <hi>epifania</hi> dicitur,
+id est, superficialis mensura.-- <hi>C.</hi> Quid si his duobus
+altitudinem adjungit?-- <hi>A.</hi> Cuncta haec tria
+mensurae sociata solidum corpus perficiunt cum sex
+suis partibus praescriptis, hisque ascribitur secundum
+positionem [loci], longe vel juxta. Nam aliud,
+quod mihi a dextris vel sinistris, ante vel retro <hi>juxta</hi> 
+ est; aliud quod <hi>longe;</hi> verbi gratia: Hic paries
+prope est; et ille vel ille mons longe.</p>
+<p> <hi>C.</hi> Potest ita de infra et supra intelligi?-- <hi>A.</hi> 
+Potest. [Sed] sciendum [est] aliud esse naturale
+super et subter: aliud vero, quod circa nos est.-- <hi>C.</hi> 
+Quod est naturale, et quod circa nos est?-- <hi>A.</hi> Naturaliter
+enim coelum [semper] supra est et terra
+infra, quod migratione nostra mutari [ <hi>Edit.,</hi> punctari;
+<pb n="0958B"/> <hi>Mss.,</hi> 
+ migratio . . . immutare] non potest. Nostrum
+autem super et subter migratione commutatur;
+ut si quis cum in inferioribus fuerit, ad superiora
+conscendat; aut e superioribus ad inferiora
+descendat.</p>
+<p> <hi>C.</hi> Num omnia ad quantitatem pertinentia his sex
+partibus includuntur?-- <hi>A.</hi> Non omnia has circumpositiones
+habent. Tempus vero et numerus et oratio,
+licet ad quantitatem pertineant, his tamen non
+subjacent claustris. Unum vero et [ <hi>Mss.,</hi> vel] decem
+et [ <hi>Mss.,</hi> vel] centum cum dicimus, ipsum numerum
+solum dicentes, non aliquid corporaliter numerantes,
+non reperimus in illis dextrum aliquid vel sinistrum.
+Similiter et in tempore aut [ <hi>Mss.,</hi> atque] sermone
+maxime cum haec citissime labuntur. Nam tempus
+<pb n="0958C"/>
+instabili motu semper decurrit, in tantum, ut diligentius
+considerantibus pene nihil praesens esse videatur.
+Ita et sermo, cum nondum dictus fuerit, non
+apparet. Manifestum est igitur haec tria positionem
+diversarum partium non habere.</p>
+<p> <hi>C.</hi> Si magis aut minus, quod Graeci <hi>malon, ceuton</hi> 
+[Mss., <hi>cecoton.;</hi> al., <foreign xml:lang="greek">μάλλον</foreign> et <foreign xml:lang="greek">ἔλαττον</foreign>] dicunt, quantitas
+habere potest?-- <hi>A.</hi> Non potest. [Nam] magis
+bipedale vel minus dici non potest; nec magis tres
+aut minus tres nominare licet. Similiter tempus et
+oratio magis aut minus non habent; sed omnia
+quantitatis paria aut imparia nuncupanda sunt.-- <hi>C.</hi> 
+Quid si magis longum aut minus dicamus?-- <hi>A.</hi> 
+Tunc <hi>ad aliquid</hi> categoria erit. Nam magis simile et
+minus simile solemus dicere; simile vero cuilibet simili
+<pb n="0958D"/>
+simile est.
+<emph>340</emph> </p>
+        </div2>
+
+<div2>
+          <head>CAPUT V. DE AD ALIQUID.</head>
+<p> <hi>C.</hi> Verum quia mentionem categoriae <hi>ad aliquid</hi> 
+fecisti, illius proprietates pande.-- <hi>A.</hi> Faciam, licet
+extraordinarie [ <hi>Al.,</hi> extra ordinem]. Nam post
+quantitatem qualitas ponebatur in ordine. <hi>Ad aliquid</hi> 
+ergo categoriam vocamus, qua [ <hi>Mss.,</hi> quae] id, quod
+est, dicitur ex altero, et sine cujus societate esse non
+possit; et cujus vis omnis ex alterius conjunctione
+descendit; ut duplum, simpli dicitur duplum; et
+majus, minori dicitur majus; et simile, simili dicitur
+simile.-- <hi>C.</hi> Et hoc claret, <hi>ad aliquid</hi> non sua
+vi, sed alterius conjunctione consistere. Sed si alio
+<pb n="0959A"/>
+modo possit diffiniri profer.-- <hi>A.</hi> Tunc ergo et vere
+et proprie <hi>ad aliquid</hi> dicitur, cum sub uno ortu
+atque occasu et id quod jungitur [et id cui jungitur],
+invenitur; ut puta, servus et dominus, utrumque
+vel simul est, vel simul non est. Etenim cum dominum
+dixeris, necessario existet et servus; cum vero
+dominum tuleris, nec servus apparet. Similiter duplum
+et simplum alterutrum se vel interimunt vel
+ostendunt. Apparente enim duplo nascitur simplum;
+duplo pereunte nec simplum [ <hi>Edit.,</hi> semiplum] poterit
+permanere: similiter si simplum non sit, nec
+duplum est. At si simplum fuerit, et duplum necessario
+apparebit.</p>
+<p> <hi>C.</hi> Quo numero vel quibus casibus hae conjunctiones
+nominum solent esse?-- <hi>A.</hi> Saepius singulari
+<pb n="0959B"/>
+numero, ut simplum dupli, pater filii. Sed et alia
+hujusmodi genitivo casui; alia [ <hi>Al.,</hi> nunc] dativo;
+pleraque [ <hi>Al.,</hi> nunc] ablativo copulari solent. Genitivo
+quidem, ut servus domini; duplum simpli. Dativo:
+Simile simili, par pari. Ablativo vero: Sensibile
+sensu sensibile.</p>
+<p>Si huic categoriae alterna conversio accidere potest?-- <hi>A.</hi> 
+Etiam. Nam utrumque rationabiliter dici
+potest; et servus domini, et dominus servi; et simplum
+dupli, et duplum simpli. Et sciendum est quod
+semper relativa vel simul nasci vel simul exstingui
+oportet, ut subtracto servo dominus non est; remoto
+domino nec servus apparet. Ita de patre et
+filio. Ac ideo secundum hanc categoriae regulam miranda
+est Arii, vel magis miseranda, et ejus quoque
+<pb n="0959C"/>
+sociorum stulta caecitas; asserentes Filium secundum
+tempus Patri esse posteriorem; dum omnino
+constat secundum dialecticam simul consempiternum
+esse Filium cum Patre [ <hi>Mss.,</hi> Filium Patri]. Et si
+Deus Pater (quod nec illorum impietas audebat negare)
+aeternus est, utique et Filius aeternus est secundum
+dialecticae rationis necessitatem.</p>
+</div2>
+
+<div2>
+          <head>CAPUT VI. DE QUALITATE.</head>
+<p> <hi>C.</hi> Nunc qualitatis rationem expone; et primum
+dic, quid sit inter qualitatem et quale?-- <hi>A.</hi> Qualitatem
+namque dicimus, dulcedinem, austeritatem,
+albediem, nigredinem. Quale vero intelligitur, quoties
+album aliquid dicimus, dulce vel austerum.-- <hi>C.</hi> 
+Videtur enim qualitatem magnam habere communionem
+<pb n="0959D"/>
+cum caeteris categoriis.-- <hi>A.</hi> Incurrit namque
+in caeteras omnes, et ideo difficilior est; ut puta <hi>in
+usia</hi> invenitur, cum dicimus, homo grammaticus. <hi>In quanto:</hi> 
+ Alba et nigra epifania [ <hi>Al.,</hi> mensura]. <hi>In ad aliquid:</hi> 
+ Prudens pater; optimus filius. <hi>In facere:</hi> 
+Dure saltat. <hi>In pati:</hi> Fert fortiter vulnera. <hi>In loco:</hi> 
+ Obscurus locus. <hi>In tempore:</hi> Calidus mensis
+aut frigidus. <hi>In jacere:</hi> Pronus aut supinus jacet. <hi>In habere:</hi> 
+ Decenter armatus.</p>
+<p> <hi>C.</hi> Quot habet haec categoria species?-- <hi>A.</hi> Quatuor,
+quas Aristoteles genera vocat. Primum genus
+est habitus et affectio, secundum potentia naturalis,
+tertium passivae qualitates sive passiones, quartum
+formae ac figurae.-- <hi>C.</hi> Habitus vel affectio
+<pb n="0960A"/>
+quid est?-- <hi>A.</hi> Habitus est, quod animus longo
+habet tempore; ut virtus et disciplina. Affectio est
+mutabilis mentis impulsio; ut repentina cupiditas
+vel iracundia.-- <hi>C.</hi> Quid est inter virtutem et disciplinam?-- <hi>A.</hi> 
+Hoc profecto, quod disciplina in ea
+parte animae, quae rationabilis dicitur, tantummodo
+versatur. Virtus vero omnes animae partes amplectitur,
+omnemque [ <hi>Al.,</hi> totamque] animam suo imperio
+gubernat et regit; ut et iracundiam domet et
+cupiditates <emph>341</emph> amoveat, quod disciplina haud
+facere potest.-- <hi>C.</hi> Quot sunt partes animae?-- <hi>A.</hi> 
+Tres, rationabilis, irascibilis, concupiscibilis. Sed
+haec alias. Nunc coeptum iter pergamus [ <hi>Al.,</hi> carpam].</p>
+<p> <hi>C.</hi> Potentia naturalis quid est?-- <hi>A.</hi> Quoties
+<pb n="0960B"/>
+quis videtur vel posse vel non posse se aliquid facere
+per naturam, ut verbi gratia visis corporibus puerorum,
+dicamus eos in futuro vel cursores vel pugillatores
+[ <hi>Al.,</hi> pugiles] fore; non quod adhuc hac arte
+teneantur, sed videntur per naturalem potentiam
+eam posse habere. Similiter de sanitate et infirmitate
+ex corporis qualitate saepe solent medici praedicere.</p>
+<p> <hi>C.</hi> Passivae qualitates vel passiones quae sunt?-- <hi>A.</hi> 
+Passivae autem qualitates sunt aut albedo aut
+nigredo et eorum media, rubor et pallor. Haec enim
+non nisi vel animae vel corporis passione nascuntur.
+Ut enim nigrescat aliquid, corporis passio est; ut
+pallescat vel rubescat, animae, quae cum turpitudinis
+verecundiam ferre nequiverit, quasi ad defensionem
+<pb n="0960C"/>
+sui, copiam sanguinis in exteriores partes corporis
+fundit; eoque fit, ut pudore nimio rubescamus.
+Pallor quoque simili animae passione consistit, cum
+perculsa [ <hi>Al.,</hi> perculsi] metu nimio ad cordis ulteriora
+confugit, eam sanguis insequitur, [adeo], ut
+desertum sanguine, quod est in conspectu, corpus
+albescat. Hae igitur qualitates, si diu perseverant
+[in corpore], passivae qualitates dicendae sunt; si
+vero ad breve tempus exstiterint ita, ut cito discedant,
+passiones eas potius nominamus</p>
+<p> <hi>C.</hi> Nunc quartam edissere speciem; et primo
+quid sit inter formas et figuras explana [ <hi>Al.,</hi> dicito].-- <hi>A.</hi> 
+Figurae inanimalibus [ <hi>Al.,</hi> animalibus, <hi>mendose</hi> ]
+tribuuntur, ut puta, trigonus vel tetragonus. Formae
+autem animalibus, in quibus formosos aliquos vel
+<pb n="0960D"/>
+deformes [ <hi>Al.,</hi> formosa aliqua vel deformia] asserimus.
+In eodem quoque qualitatis genere curvitas et
+rectitudo, asperitas et lenitudo, raritas et densitas
+inveniuntur.</p>
+<p> <hi>C.</hi> Si qualitas contrarietatem recipit?-- <hi>A.</hi> Quaedam
+recipit et quaedam non recipit. Quis enim dubitat
+saluti [ <hi>Edit.,</hi> salvo] contrarium esse languorem,
+justitiae justitiam, malo bonum? E contra vero fusco
+vel pallido; triangulo vel tetrangulo, vel tetragono
+contrarium nihil est.-- <hi>C.</hi> Si magis ac minus
+recipit?-- <hi>A.</hi> Recipit omnino, sed non omnis. Nam
+magis album vel magis nigrum dicere possumus:
+sed magis trigonum, vel magis tetragonum [ <hi>Mss.,</hi> 
+vel minus trigonum] dici non potest.</p>
+<p>
+            <pb n="0961A"/> <hi>C.</hi> Si etiam hae quatuor praedictae categoriae proprium
+aliquid per se singulae habeant, velim exponas.-- <hi>A.</hi> 
+Habent. Nam <hi>usiae</hi> proprium est, ut sit
+singularis atque una numero, et contraria in se suscipiat,
+ut puta, homo singularis <hi>usia</hi> est atque
+unius numeri et susceptibilis contrarietatis. Itaque
+modo sanitatem modo aegritudinem suscipere potest. <hi>Quantitati</hi> 
+ vero proprium est, ut ejus omnia paria
+vel imparia dicantur; ut, iste homo illi homini par
+vel impar est magnitudine. <hi>Ad aliquid</hi> vero proprietatem
+habet, ut in se convertantur, sicuti est servus
+domini et dominus servi. <hi>Qualitatis</hi> vero singulare
+est, ut cuncta ejus secundum qualitatem similia aut
+dissimilia nominentur, ut dulce omni dulci, albo
+album, calido calidum aut simile aut dissimile nuncupatur.</p>
+</div2>
+
+<div2>
+          <head>CAPUT VII. DE FACERE ET PATI.</head>
+
+<pb n="0961B"/>
+<p> <hi>C.</hi> Superest ut de facere et pati, in quibus maxime
+verborum ratio constat, quia pariter esse necesse
+est, pariter respondeas.-- <hi>A.</hi> Haec duo ex qualitatis
+fonte videntur descendere. Id namque, quod calidum
+facit, calidum sit necesse est. Calidum vero <hi>quale [Edit.,</hi> 
+ quod] esse cognoscimus. Similiter quod
+calidum fit, a passione qualitatis accipit calorem:
+et qui docet, cum docet doctor est, et discipulum
+facit: uterque [ <hi>Ed.,</hi> utrumque] autem sive doctor
+sive discipulus <hi>qualis</hi> est: et caetera his similia.</p>
+<p> <hi>C.</hi> Num in his categoriis contraria inveniuntur?-- <hi>A.</hi> 
+Solent enim genere esse similia, contraria
+<pb n="0961C"/>
+qualitate. Etenim calidum, quod frigido praestat calorem
+sui [ <hi>Al.,</hi> quod frigido obstat caloris vi], sub
+eodem genere est. Similiter quod dulce est, dulce
+non facit, nisi id quod dulce non fuerit. Nam si id
+quod patitur, dulce fuerit per naturam sui, <emph>342</emph> alterius
+dulcedinem, quam [ <hi>Mss.,</hi> quo] recipiat, non
+habet. Necesse est ergo dulce non esse id quod patitur,
+ut dulcedinem recipiat alienam; et contraria
+sunt in qualitate dulce et amarum.</p>
+<p> <hi>C.</hi> Quid est, quod dixisti genere esse similia?-- <hi>A.</hi> 
+Ignis non potest a melle accipere dulcedinem;
+aqua vero potest; quia quamdam similitudinem habent
+in genere.-- <hi>C.</hi> An magis an minus admittunt?-- <hi>A.</hi> 
+Etiam. Possumus enim dicere, magis vel minus
+<pb n="0961D"/>
+docet magister; et magis vel minus doctus est
+discipulus.</p>
+</div2>
+
+<div2>
+          <head>CAPUT VIII. DE JACERE.</head>
+<p> <hi>C.</hi> Quid de <hi>jacere</hi> habemus intelligere?-- <hi>A.</hi> Quid
+aliud, nisi situm et positionem corporis, si jaceat,
+stet, vel sedeat quislibet? Necesse est enim, omne
+corpus, quod sex [ <hi>Edit.,</hi> in] partibus, ut praediximus,
+includitur, in quolibet esse loco et quolibet modo in
+loco esse, ut aut per longitudinem extendatur, aut per
+latitudinem diffundatur, ut per altitudinem erigatur.
+Et haec omnia ad situm pertinent corporis, situs
+vero ipse localis [ <hi>Forte,</hi> situm. . . localem] esse necesse
+est.</p>
+</div2>
+
+<div2>
+          <head>CAPUT IX. DE UBI ET QUANDO.</head>
+
+<pb n="0962A"/>
+<p> <hi>C.</hi> Quid habes de <hi>ubi</hi> et <hi>quando</hi> dicere?-- <hi>A.</hi> Quid
+aliud, nisi quod <hi>ubi</hi> in loco et <hi>quando</hi> in tempore significant?
+Nam omne corpus necesse est locum aliquem,
+in quolibet tempore occupare; ut, Romae in
+senatu fui, ante horam tertiam, post Martium mensem.
+Haec in loco et tempore esse debent; non locus
+et tempus.</p>
+</div2>
+
+<div2>
+          <head>CAPUT X. DE HABERE.</head>
+<p> <hi>C.</hi> Restat, ut de <hi>habere</hi> incipias dicere, et quot modis
+habere dicamur aliquid?-- <hi>A.</hi> Octo habendi
+sunt species. Prima est, quoties animo aliquid habemus,
+ut justitiam, disciplinas, virtutes vel vitia.
+<pb n="0962B"/>
+Secunda, quoties in corpore habere aliquid dicimur,
+ut albedinem, nigredinem, varietatem vel caetera
+quae per qualitatem corpori insunt [ <hi>Edit.,</hi> insidunt].
+Tertia de quantitate descendit, quoties quatuor vel
+quinque pedum habere dicimur [ <hi>Al.,</hi> quid habere
+dicitur] longitudinem. Quarta, cum non in toto corpore,
+sed in parte corporis aliquid habere firmamur,
+ut digito annulum, in pede calceos vel cothurnos.
+Quinta species est, cum non in corpore, sed circa
+corpus habere aliquid dicimur, ut vestis atque indumenta
+omnia. Sexta, quoties ipsas corporis partes
+habere narramur, ut manus, pedes, caput, aut reliqua,
+quae sunt in compage membrorum. Septimus
+vero locus est [ <hi>Al.,</hi> septima in locum pertinet], quoties
+far vel vinum vas aliquod habere dicitur. Octavus
+<pb n="0962C"/>
+habendi gradus [ <hi>Al.,</hi> octava. . . species], est,
+qui possessionem nostram vel dominium videtur
+ostendere, cum aedes vel rus quis habere dicitur.</p>
+<p> <hi>C.</hi> Nunquid non licet nobis dicere, mulierem habere
+maritum; vel vir uxorem habet, pater filium,
+et filius genitorem?-- <hi>A.</hi> Sane ita dici [ <hi>Al.,</hi> dicere]
+doctores respuunt, atque improprie proferri [ <hi>Edit.,</hi> 
+conferre] confirmant. Propterea, quod asserunt non
+haberi posse, quod habet habentem; sed rectius
+dici autumant, esse mulieri virum, vel uxorem viro
+esse, patrem filio esse, famulis dominum esse; siquidem
+verbi hujus vim in hoc esse contendunt, ut
+significare non possit, et habere aliquem et haberi.</p>
+<p> <hi>C.</hi> Ex his omnibus decem praedicamentis unam
+<pb n="0962D"/>
+mihi conjunge orationem.-- <hi>A.</hi> Plena [ <hi>Al.,</hi> perfecta]
+enim oratio de his ita conjungi potest: Augustinus
+magnus orator, filius illius, stans in templo,
+hodie infolatur [ <hi>Mss.,</hi> infulatus], disputando fatigatur.
+Augustinus <hi>usia</hi> est; magnus, <hi>quantitas;</hi> orator, <hi>qualitas;</hi> 
+ filius illius, <hi>ad aliquid,</hi> stans, <hi>situs;</hi> 
+in templo, <hi>locus;</hi> hodie, <hi>tempus;</hi> infolatus, <hi>habitus;</hi> 
+disputando, <hi>agere;</hi> fatigatur, <hi>pati.</hi> </p>
+<p> <emph>343</emph> <hi>C.</hi> Et est prima <hi>usia</hi> his novem accidentibus
+subjacens?-- <hi>A.</hi> Nam necesse est magnitudinem vel
+qualitatem in quolibet corpore inveniri, et patrem
+et filium inter duas <hi>usias</hi> versari; similiter et in
+loco et in tempore esse cujuslibet corporis est; vestiri
+vero et stare; et aliquid agere vel pati quis
+<pb n="0963A"/>
+non agnoscit in quolibet corpore esse consideranda?
+Et haec accidentia non nisi in qualibet subjecta substantia
+inveniuntur.
+</p>
+        </div2>
+
+<div2>
+          <head>CAPUT XI. DE CONTRARIIS VEL OPPOSITIS.</head>
+<p> <hi>C.</hi> Dum saepius in nostra disputatione de contrariis
+introduxisti [ <hi>Al.,</hi> mentionem fecisti], contrariorum
+vel oppositorum velim rationem exponas.-- <hi>A.</hi> 
+Contrariorum vero genera quatuor sunt, quae Aristoteles <hi>anticimena</hi> 
+ [ <foreign xml:lang="greek">ἀντικέιμενα</foreign>], id est, opposita
+vocat. Primum genus est, quod diversum vocatur,
+ut sapientia, stultitia: quod genus in tres dividitur species.
+Nam sunt quaedam ex eis [ <hi>Mss.,</hi> sunt quaedam
+ejus], quae medium habent, ut candidum et nigrum
+medium habent colorem pallidum et fuscum. Sunt
+<pb n="0963B"/>
+quaedam quae sine medio sunt, ut salus, aegritudo:
+horum nihil medium est, quia necesse est unum e
+duobus inesse corpori. Et sunt quaedam, quae medium
+habent, sed sine nomine est medietas eorum, nisi
+huic, oppositorum negatione, formetur nomen; ut
+justum et injustum habent quiddam medium, ut est
+sputa screare, aures purgare, quae vocabulum non
+habent, nisi dicamus nec justum nec injustum.</p>
+<p>Secundum genus contrarietatis est relativorum,
+quae ita sibi opponuntur, ut ad se conferantur, sicut
+duplum et simplum, magis et minus. Et hoc solum
+genus oppositorum conferatur.</p>
+<p>Tertium genus est, quae per habitum et privationem
+fiunt; in his namque observari oportet, ut sint
+utraque in eodem negotio, in eodem loco, in opportuno
+<pb n="0963C"/>
+tempore. In eodem negotio sunt caecitas et visus;
+in videndo enim et non videndo consistunt.
+Haec in eodem loco sunt; utrique namque, caecitati
+et visioni, in oculis locus [est]. In tempore congruo,
+ut calvum non dicere, nisi si eo tempore, quo capillos
+habere debuerat, non habeat: capillos vero habere,
+vel non habere sibi oppositum est.</p>
+<p>Quartum vero genus contrarietatis ex affirmatione
+et negatione, ut Homerus disputat, Homerus non
+disputat; Macharius currit, Macharius non currit:
+quod genus apud dialecticos omnes quaestiones pene
+generare solet.</p>
+<p> <hi>C.</hi> Si aliquando mala malis opponuntur?-- <hi>A.</hi> 
+Etiam secundum philosophos, qui virtutes semper
+<pb n="0963D"/>
+medias esse dixerunt, et ex utraque parte habere
+vitia. Et hoc reor Apostolum significasse, dum dicit:
+Via regia nobis gradiendum, neque ad dexteram,
+neque ad sinistram declinandum: ut plus justum,
+et minus justum.-- <hi>C.</hi> Quomodo plus justum?-- <hi>A.</hi> 
+Plus justum [ <hi>Mss.,</hi> justo] est severitas; minus
+justo adulatio. Inter quae duo mala mediam justitiam
+locaverunt. Similiter inter versutiam, hebetudinemque,
+prudentiam posuerunt; inter libidinem insensibilitatemque
+temperantia constituta est; inter timiditatem
+et audaciam fortitudo regnat.</p>
+<p> <hi>C.</hi> Quot modis <hi>prius</hi> dicimus?-- <hi>A.</hi> Quinque modis
+aliud [ <hi>Edit.,</hi> alius] altero prius dicitur. Primus
+est, cum aliquem dicimus <hi>tempore</hi> priorem, id est,
+seniorem. Secundus modus est <hi>numero,</hi> dum dicimus,
+<pb n="0964A"/>
+unum esse prius quam duo, quia duo ex uno nascuntur,
+non unum ex duobus; et uno pereunte duo
+esse non possunt; duobus autem pereuntibus, unum
+tamen permanet. Tertius modus est <hi>ordinis,</hi> ut in
+disciplinis prius est singularium [ <hi>Mss.,</hi> singularum]
+discere formas, et nomina litterarum; dehinc syllabarum
+conjunctiones cognoscere; tunc verborum
+sumere notitiam; postremus nobis est orationis
+[ <hi>Edit.,</hi> rationis] usus assumendus, propter quem
+cuncta quasi praecurrentia membra prius discimus.
+Quartus modus est, dum feliciores et meliores, priores
+vulgus assolet dicere. Quintum genus est,
+quando illud prius est, quod ex se [ <hi>Mss.,</hi> esse] alterum
+facit, ut exempli gratia, si homo est, recte
+eum dicimus animal rationale, mortale, risus capax.
+<pb n="0964B"/>
+Sed hoc genus prioris, in se converti potest.-- <hi>C.</hi> 
+Quomodo?-- <hi>A.</hi> Nam quidquid homo est, <emph>344</emph> animal
+est mortale, rationale, risus capax; item, quidquid
+animal est mortale, rationale, risus capax, hominem
+esse necesse est. Sed tamen hominem necesse
+est prius esse; et sic tandem ista definitio vel conversio
+vera esse poterit.</p>
+<p> <hi>C.</hi> Modos quoque, quibus aliquid simul esse dicamus,
+voluissem audire.-- <hi>A.</hi> Tribus modis aliquid
+simul esse dicimus, aut tempore, aut natura, aut
+genere.-- <hi>C.</hi> Da exempla-- <hi>A. Tempore,</hi> ut duos
+homines uno tempore simul esse dicimus, verbi gratia
+Albinus et Homerus. <hi>Natura,</hi> ut simplum et duplum. <hi>Genere,</hi> 
+ ut animalia, quae specie discernuntur;
+aliud pedestre, aliud volatile, aliud aquatile, quibus
+<pb n="0964C"/>
+omnibus aequaliter animal genus est.-- <hi>C.</hi> Quot
+modis fit differentia?-- <hi>A.</hi> Materia, aut opere, aut
+in utroque.-- <hi>C.</hi> Pone exemplum.-- <hi>A. Materia,</hi> 
+si sint annuli similes duo, unus aureus, alter argenteus. <hi>Opere,</hi> 
+ si ex auro dissimiles annuli fabricentur. <hi>Utroque,</hi> 
+ ut si annulus sit aureus et stilus argenteus.</p>
+</div2>
+
+<div2>
+          <head>CAPUT XII. DE ARGUMENTIS.</head>
+<p> <hi>C.</hi> Argumentorum rationem diversitatemque voluissem,
+ut enotares [ <hi>Mss.,</hi> enucleares] mihi. Et primum,
+ut dicas, quid sit argumentum, flagito.-- <hi>A.</hi> 
+Argumentum est rei dubiae affirmatio. Et constat ex
+annuntiatione [ <hi>Forte,</hi> enuntiatione].-- <hi>C.</hi> Annuntiatio
+quid est?-- <hi>A.</hi> Oratio verum aut falsum significans,
+<pb n="0964D"/>
+in nominativo casu cum [ <hi>Hoc est,</hi> addito] <hi>est</hi> 
+et <hi>non est;</hi> ut: Homo est, homo non est.</p>
+<p> <hi>C.</hi> Quid in aliis casibus?-- <hi>A.</hi> Nihil verum significat
+addito <hi>est</hi> [vel] <hi>non est,</hi> nisi addantur aliae partes,
+ut, hominis est, ut mortalis sit et rationalis.
+Item, homini est risus proprium [ <hi>Edit.,</hi> proprietas]
+accidens. Ita et [in] caeteris casibus.-- <hi>C.</hi> Scio cum
+dico: Homo est, vel, homo non est, verum esse vel
+falsum. Sed cum dico: Homo vel non homo; <hi>homo</hi> 
+enim nomen est; sed quid sit <hi>non homo</hi> velim ut
+dicas.-- <hi>A. Homo</hi> nomen est, ut dicis; <hi>non homo</hi> 
+infinitum nomen est; hominem enim negas, nec tamen
+quid sit ostendis.</p>
+<p> <hi>C.</hi> Argumentorum rationes [ <hi>Al.,</hi> enumerationes]
+prosequere, et quomodo proponantur edissere.-- <hi>A.</hi> 
+<pb n="0965A"/>
+Aliae igitur sunt propositiones argumentorum universales;
+aliae particulares, aliae singulares, aliae
+indiffinitae.-- <hi>C.</hi> Harum singularum exempla profer.-- <hi>A.</hi> 
+Universales sunt, ut, <hi>Omnis homo justus
+est,</hi> vel: <hi>Omnis homo injustus est.</hi> Particulares, ut, <hi>Quidam homo justus est,</hi> 
+ vel: <hi>Quidam homo injustus
+est.</hi> Singulares, ut, <hi>Homerus justus est,</hi> vel: <hi>Homerus
+injustus.</hi> Indiffinitae, ut, <hi>Homo justus est,</hi> vel: <hi>Homo injustus est.</hi> </p>
+<p> <hi>C.</hi> Quomodo hae appellantur propositiones argumentorum?-- <hi>A.</hi> 
+Hae enim sunt simplices, et appellantur
+categoricae, id est, praedicativae.-- <hi>C.</hi> 
+Unde dicuntur praedicativae?-- <hi>A.</hi> Quia homo substantia
+est, justitia accidens; et praedicatur de homine.-- <hi>C.</hi> 
+Quid est inter hominem et justum;
+<pb n="0965B"/>
+nonne sunt duo nomina, [et duo termini]?-- <hi>A.</hi> Sunt
+enim duo nomina et duo termini; et terminus major
+de termino minori praedicatur.-- <hi>C.</hi> Quomodo?-- <hi>A.</hi> 
+Justitia enim de homine praedicatur, et homo est
+minor terminus. Non enim de solo homine, sed de
+Deo et angelis justitia praedicatur; et ideo major
+terminus justitia est quam homo, quia latius patet
+[ <hi>Mss.,</hi> vadit]; et homo subjectus est justitiae; et minor
+terminus subjectus dicitur; major, quia [ <hi>Ms.,</hi> 
+qui] latius vadit, praedicatus terminus dicitur.-- <hi>C.</hi> 
+Mirum mihi est, quomodo accidens major sit quam
+substantia.-- <hi>A.</hi> Quid enim, candela vel lux, quae
+de candela emicat, major vel melior? <hi>C.</hi> Utique lux.-- <hi>A.</hi> 
+Nonne lux accidens est candelae, et candela
+substantia est?-- <hi>C.</hi> Est, et agnosco in eo accidens
+<pb n="0965C"/>
+posse esse substantia melius et majus. Sed prosequere
+caetera.</p>
+<p> <hi>A.</hi> Sunt enim aliae propositiones argumentorum
+hypotheticae, id est, conditionales.-- <hi>C.</hi> Quomodo
+conditionales?-- <hi>A.</hi> Quibus conditio aliqua supponitur;
+et sunt duplices, hoc modo, ut <hi>Omnis homo, si
+bonus est, justus est;</hi> ita tandem justus est homo,
+si bonitatem habet. Item: <hi>Coelum, si rotundum est,
+volubile est;</hi> ita tandem [ <hi>Coelum] volubile est, si rotundum
+est.</hi> </p>
+<p> <emph>345</emph> <hi>C.</hi> An necesse est, ut priora repetam,
+unum terminum majorem esse, alterum minorem?-- <hi>A.</hi> 
+Non, quia saepe accidit aequales esse terminos,
+ut, <hi>homo risibilis est.</hi> Nam alia natura risibilis non
+<pb n="0965D"/>
+est, nisi homo; nec latius risibilis vadit [extenditur],
+nisi ad hominem solum.</p>
+<p> <hi>C.</hi> Quomodo discerni possunt, quae sint aequales
+vel inaequales?-- <hi>A.</hi> Quod aequales aequaliter circumverti
+possunt, hoc modo: <hi>Quidquid homo est,
+risibile est;</hi> et <hi>Quidquid risibile est, homo est.</hi> Nec
+sic inaequales circumverti possunt, ut, <hi>Quidquid
+homo sit, justum sit;</hi> vel <hi>Quidquid justum sit, homo
+sit.</hi> </p>
+<p> <hi>C.</hi> Quomodo quaelibet res his argumentis confirmari
+potest aut destrui?-- <hi>A.</hi> Hoc modo: Si omni
+homini recte loqui bonum est, tum grammatica
+bona est. Nulli dubium est, quin recte loqui bonum
+est; utique grammatica bona est; quia rectiloquium
+sine grammatica esse non potest. Item: Si rusticitas
+<pb n="0966A"/>
+mala est, utique grammaticam non legere malum
+est, quia omnis homo absque grammatica rusticus
+est. Item: Si omnis sapientia bona est, utique philosophia
+bona est, quia philosophia summa sapientia
+est. Et hi sunt syllogismi conditionales.</p>
+<p> <hi>C.</hi> Et qui sunt praedicativi?-- <hi>A.</hi> Qui simpliciter
+vadunt [ <hi>Al.,</hi> constant], hoc modo, ut. <hi>Omne justum
+honestum; omne honestum bonum: omne igitur justum
+bonum.</hi> Haec [enim] universalia confirmativa
+dicuntur; quia universaliter concluditur, omne justum
+bonum esse. Item: <hi>Omne justum honestum;
+nullum honestum turpe; nullum igitur justum turpe.</hi> 
+Hic enim ex universali affirmatione transit ad universalem
+negationem, et confirmat nullum justum
+esse turpe. Item: <hi>Quoddam justum honestum; omne
+<pb n="0966B"/>
+honestum utile; quoddam igitur justum utile.</hi> Hic
+particulariter affirmat quoddam justum utile esse.
+Item: <hi>Quoddam justum honestum; nullum honestum
+turpe; quoddam igitur justum non est turpe.</hi> Hic
+quoque particulariter per negationem affirmat,
+quoddam justum non esse turpe. Horum enim syllogismorum
+multae sunt species. Sed haec [ <hi>Ms.,</hi> hae]
+ad praesens sufficiant ad cognoscendum universales
+et particulares conclusiones in affirmando et negando.</p>
+<p> <hi>C.</hi> Qualiter syllogismus confici debet?-- <hi>A.</hi> Ex
+tribus saepissime membris; ita ut ex duabus primis
+propositionibus tertia conficiatur conclusio. Ut si
+quaeratur, an castitas utilis sit, dicamus: <hi>Omnis
+virtus utilis est; castitas autem virtus est: castitas
+<pb n="0966C"/>
+igitur utilis est.</hi> Ex utilitate igitur et virtute quoddam
+tertium colligitur et necessario concluditur, ut
+castitas utilis sit.
+</p>
+        </div2>
+
+<div2>
+          <head>CAPUT XIII. DE MODIS DIFFINITIONUM.</head>
+<p> <hi>C.</hi> Modo enim velim ut diffinitionum modos
+et divisiones enuclees mihi. Et primum dicito, quid
+sit diffinitio?-- <hi>A.</hi> Diffinitio est oratio brevis et
+lucida ejus rei de qua quaeritur, naturam ab aliis
+rebus divisam propria significatione concludens.-- <hi>C.</hi> 
+Quomodo haec incipere debet [vel] finiri [ <hi>Edit.,</hi> 
+diffiniri].-- <hi>A.</hi> Primum enim hanc per immensum
+tendi oportet, incipientem a genere, dehinc paulatim
+currendo per partes devenire debet ad id, in
+<pb n="0966D"/>
+quo solum est id, quod diffinitum est: ut hi qui signa
+formant, primo immensum sibi deligunt lapidem,
+dehinc paulatim minuendo et abscindendo superflua
+ad formandos vultus et membra perveniunt.
+Sic diffinitio a genere incipiens, depulsa paulatim
+generalitate verborum ad proprium demonstrandae
+rei cubile tendit accedere.</p>
+<p> <hi>C.</hi> Da exemplum.-- <hi>A. Homo est substantia animata,
+rationalis, mortalis, risus capax.</hi> A latitudine <hi>substantiae</hi> 
+ primo haec incipit diffinitio; quia quidquid
+naturarum est, substantia dici potest. Deinde
+dicit hominem substantiam <hi>animatam;</hi> in eo, quod
+dicit animatam, secernit eam ab his quae animam,
+id est vitam, non habent. In eo, quod dicit, <hi>rationalis,</hi> 
+segregat eam ab omnibus rationem non habentibus.
+<pb n="0967A"/>
+In eo, quod dicit, <hi>mortalis,</hi> dividit [ <hi>Al.,</hi> 
+separat] eum ab angelis, qui non moriuntur. Et sic
+pervenit ad proprietatem hominis, id est, <hi>risus capax,</hi> 
+quod solius est hominis.
+<emph>346</emph> </p>
+        </div2>
+
+<div2>
+          <head>CAPUT XIV. DE SPECIEBUS DIFFINITIONUM.</head>
+<p> <hi>C.</hi> Quot species sunt diffinitionum?-- <hi>A.</hi> Quindecim.
+Sed aliae ex his ad dialecticos pertinent, aliae
+ad rhetores.-- <hi>C.</hi> Illas maxime velim audire, quae
+magis ad dialecticos pertinent.-- <hi>A.</hi> Est enim principalis
+diffinitio, quae substantiam cujuslibet naturae
+propriae [ <hi>Mss.,</hi> proprie] demonstrat, qua maxime
+philosophi utuntur, ut: Homo est animal rationale,
+mortale, sensus disciplinaeque capax; haec enim
+<pb n="0967B"/>
+diffinitio per species et differentias descendens venit
+ad proprium, et designat plenissime quid sit homo.</p>
+<p>Item est species diffinitionis, quae a notitia dicitur,
+et rem aliquam per actum significat, non per substantiam,
+ut: Homo est quid [ <hi>Ms.,</hi> quod] rationale
+conceptione et exercitatione naturali praeest animalibus
+cunctis; hic enim actum hominis significat,
+non substantiam. Item in Psalmis: <hi>Beatus vir, qui in
+lege Domini meditabitur die ac nocte:</hi> hic enim per
+actum significatur quid agat beatus vir.</p>
+<p>Item est species diffinitionis, quae qualitativa dicitur,
+quae quamlibet personam per qualitatem designat,
+ut, si quaeratur, qualis sit homo, respondetur:
+Homo est, qui ingenio valet, artibus pollet, inter
+bonum malumque discernit. Item in psalmis
+<pb n="0967C"/>
+propheta ostendit, qualis sit Christus, dicendo: <hi>Speciosus forma prae filiis hominum, diffusa est gratia
+in labiis tuis.</hi> </p>
+<p>Item diffinitio est per differentiam; ut si quaeratur
+quid inter regem et tyrannum sit, adjecta differentia,
+quid uterque sit, diffinitur hoc modo: Rex
+est pius et modestus; tyrannus vero impius et immitis.
+Et in psalmo: <hi>Mutuatur peccator et non solvit:
+justus autem miseretur et tribuit.</hi> </p>
+<p>Item fit diffinitio quaedam per privantiam [ <hi>Al.,</hi> 
+privationem], ut si quaeratur quid sit substantia,
+dicatur quod neque qualitas est, neque quantitas,
+neque aliquod accidens; hoc enim genere diffinitionis
+et Deus utcunque intelligi potest; dum enim,
+quid sit Deus, nullo modo comprehendere valeamus,
+<pb n="0967D"/>
+id est, naturam ejus, ut est, nullus effari potest; sed
+ex eo, quod non est, secundum philosophos, definiendus
+est; ut si dicamus: Deus neque corpus est,
+neque animal, neque ullum elementum, neque sensus
+noster, neque intellectus, neque aliquid, quod ex
+his capi possit.</p>
+<p>Item quaedam diffinitio est per indigentiam pleni
+in eodem genere; ut, si quaeratur, quid sit quadrans;
+respondetur, cui dodrans deest, ut sit assis.</p>
+<p>Item quaedam diffinitio est per laudem, ut: Dux
+[ <hi>Mss.,</hi> Lex est animi consilium] est animus, [consilium]
+et disciplina civitatis. Et in psalmo: <hi>Lex Domini
+irreprehensibilis, convertens animas, testimonium
+Domini fidele, sapientiam praestans parvulis.</hi> </p>
+<p>
+            <pb n="0968A"/>Item quaedam diffinitio est quasi juxta rationem,
+id est, cum majoris rei nomine [ <hi>Al.,</hi> in homine] minor
+res ostenditur; ut, Homo est minor mundus;
+et: Edictum est lex annua [ <hi>Al.,</hi> animi].</p>
+<p> <hi>C.</hi> Cui enim parti dialecticae artis hae diffinitiones
+maxime jungendae sunt?-- <hi>A.</hi> Topicis.</p>
+</div2>
+
+<div2>
+          <head>CAPUT XV. DE TOPICIS.</head>
+<p> <hi>C.</hi> Quae sunt Topica?-- <hi>A.</hi> Argumentorum sedes,
+fontes sensuum, origines dictionum.-- <hi>C.</hi> In quot
+species dividuntur topicorum argumentationes?-- <hi>A.</hi> 
+Topicorum, id est, localium argumentatio triplex
+est, quia sunt argumenta, aut in ipso negotio, de
+quo agitur; aut ex rebus aliis tracta nascuntur; aut
+<pb n="0968B"/>
+certe extrinsecus assumuntur.</p>
+<p> <hi>C.</hi> Primam expone speciem.-- <hi>A.</hi> Tribus modis <hi>ab ipso negotio,</hi> 
+ secundum dialecticos, sumuntur argumenta.
+A toto, a partibus, a fine.-- <hi>C.</hi> Exemplis
+confirma.-- <hi>A.</hi> Totum duobus modis dici solet: aut
+a genere, ut, si quaeratur, an justitia utilis sit, fiat
+hujusmodi syllogismus: <hi>Omnis virtus utilis est; justitia
+autem virtus [est]: ergo justitia utilis est.</hi> Hic
+autem a toto, id est, a genere, virtute scilicet, quae
+justitiae genus est, comprobatur, justitiam utilem
+esse. <emph>347</emph> Item totum est, quod ex multis partibus
+integrum constat; ut, mundi integritas ex multis
+conficitur partibus, cujus quaedam pars homines
+sunt. At si quaeratur, si humanae res divina providentia
+regantur, fiat hujusmodi syllogismus: <hi>Si
+<pb n="0968C"/>
+mundus Dei providentia regitur, homines autem pars
+mundi sunt; humanae igitur res divina providentia
+reguntur.</hi> Hic necesse est intelligi, id parti congruere,
+quod toti convenit [ <hi>Edit.,</hi> toto evenit]. Item
+a partibus argumenta ducuntur [ <hi>Edit.,</hi> dicuntur]:
+ut si quaestio sit, an sit utilis medicina, dicatur: <hi>Si depelli morbos salutemque servari, mederique vulneribus
+utile est, quae sunt partes medicinae, utilis est
+ergo medicina.</hi> 
+ Item a fine, quem quidam <hi>notam</hi> vocant,
+fit argumentum; ut, si quaeratur, an justitia
+bona sit, fiat syllogismus talis: <hi>Si beatum esse bonum
+est,</hi> et <hi>justitia bona est;</hi> hic est enim justitiae finis, ut
+qui secundum justitiam vivat [ <hi>Mss.,</hi> quis . . . vivat, et],
+ad beatitudinem perveniat; et necesse est eam rem
+bonam esse, cujus finis bonus est.</p>
+<p>
+            <pb n="0968D"/> <hi>C.</hi> Illa argumenta, quae <hi>aliunde</hi> attrahuntur, quot
+species habent?-- <hi>A.</hi> Tredecim. Alia a conjugatis
+fiunt, alia a genere, alia a specie, alia a similitudine,
+alia a differentia, alia a contrariis, alia a consequente,
+alia ab antecedentibus, alia ab adjunctis, alia
+a repugnantibus, alia a causis, alia ab effectis, alia a
+comparatione.-- <hi>C.</hi> Hoc quoque exemplis lucidius
+aperi.-- <hi>A.</hi> Faciam.</p>
+</div2>
+      </div1>
+
+<div1>
+        <head> <hi>A conjugatis.</hi> </head>
+<p>Primum a conjugatis ducitur argumentum hoc
+modo, cum ex conjugatione, id est, derivatione nominis
+vel verbi fiat conjectura; ut, si scripsit, scriptor
+est; si compascuus ager est, jus est compascere;
+compascuus enim et compascere inter se juncta sunt.
+<pb n="0969A"/>
+Et Terentius: <hi>Homo sum, humani a me nihil alienum
+aestimo.</hi> Et Cicero: <hi>Verrem</hi> dixit <hi>everrisse</hi> [Ms., <hi>evertisse</hi> 
+] provinciam.</p>
+</div1>
+
+<div1>
+        <head> <hi>A genere.</hi> </head>
+<p>A genere argumentum est, quando a re generali ad
+speciem aliquam descenditur; ut, <hi>Mulierum genus
+avarum est; nam Euripila auro vitam viri vendidit</hi> 
+[Mss., <hi>Erypila,</hi> al., <hi>Eriphyle . . . prodidit</hi> ]. Et item: <hi>Si libidinosus, et adulter; si avarus, et fur.</hi> </p>
+</div1>
+
+<div1>
+        <head> <hi>A specie.</hi> </head>
+<p>A specie; ut cum probare crudelem volumus, quaedam
+ab eo crudeliter facta doceamus. Item illud Virgilii <note>(Aen., VII, 363)</note> 
+:
+<l>At non sic Phrygius penetrat Lacedaemona pastor</l>
+<l>Ledeamque Helenam Trojanas vexit ad urbes?</l> 
+
+<pb n="0969B"/>
+Nam <hi>Phrygius pastor</hi> species est; et si istud ille unus
+fecit, et illi [ <hi>Ms.,</hi> alii] hoc Trojani generaliter facere
+possunt. Species enim semper subest generi, ut homo
+subest animali. Ac ideo genus totum dicitur, species
+pars; ut cupiditas genus est omnium libidinum. Pars
+etiam quaedam cupiditatis, id est species, avaritia.</p>
+</div1>
+
+<div1>
+        <head> <hi>A similitudine.</hi> </head>
+<p>A similitudine argumentum est, quando rebus aliquibus
+similia proferuntur, ut ex eo, quod certum
+circa rem similem acciderit, id quoque, quod dubium
+est, et in quaestionem venit, comprobetur. Inspicitur
+saepe similitudo in contrariis; ut: Si his qui
+imprudentes laeserunt, ignosci convenit, his qui necessario
+profuerunt, gratiam habere non oportet. Hic
+contraria sunt, prodesse et nocere. Similitudo autem
+<pb n="0969C"/>
+animorum est, quod neque ille voluit obesse, neque
+hic prodesse. Fit et per paria, cum non ex contrariis
+rebus, sed ex simillimis per naturam probabile colligimus
+argumentum. Num ut locus in mari sine
+portu navibus intutus est; sic animus, qui sine fide
+est, amicis non potest esse portuosus. Fit et in his
+rebus, quae sub eamdem rationem cadunt, dum ex
+unius rei ratione alterius quoque ratio comprobatur;
+ut puta, qui filium vendidit, iniquam rem fecerit;
+et qui emit, inique fecerit [ <hi>Mss.,</hi> fecit].</p>
+</div1>
+
+<div1>
+        <head> <hi>A differentia.</hi> </head>
+<p>A differentia fit [ <hi>Mss.,</hi> est] argumentum, quando
+per differentiam aliquae res separantur, ut Virgilius <note>(Aen., X, 581)</note> 
+:
+<l>
+<pb n="0969D"/>Non Diomedis equos, non currum cernis Achillis.</l>
+        </p>
+<p> <emph>348</emph> Fit quoque differentia, cum in eodem genere
+species ab alia specie secernitur, ut Marcus Tullius: <hi>Qualis in urbana provincia fuerit Verres, talem in
+provinciali esse.</hi> 
+</p>
+      </div1>
+
+<div1>
+        <head> <hi>A contrariis</hi> </head>
+<p>A contrariis sumitur argumentum, quando res sibimet
+discrepantes opponuntur; ut Virgilius <note>(Aen.
+IX, 94)</note>:
+<l>O genitrix, quo fata vocas, aut quid petis istis?</l> 
+<l>Mortaline manu factae immortale carinae</l>
+<l>Fas habeant; certusque incerta pericula lustret</l>
+<l>Aeneas?</l> 
+Jovis [Jupiter] ad Berecynthiam fertur dixisse. Et:
+Si desertor appellandus est, qui hostem vitat ac fugit,
+<pb n="0970A"/>
+is certe, qui non vitavit, nec fugit, sed ultro appetit
+[ <hi>Ms.,</hi> appetiit], desertor nullo modo dici potest. Et:
+Si honestum est aliquid, turpe non est. Et: Si jure
+factum est aliquid, non potest pro injuria vindicari.</p>
+</div1>
+
+<div1>
+        <head> <hi>A consequente.</hi> </head>
+<p>A consequente, quando positam rem aliquid inevitabiliter
+consequitur, ut Virgilius <note>(Aen., I, 531)</note>:
+<l>Non nos aut ferro Libycos populare Penates</l>
+<l>Venimus; aut raptas ad littora vertere praedas,</l>
+<l>Non ea vis animo. <hi>Et reliqua.</hi> </l>
+Et: Si mulier peperit, cum viro concubuit; peperit:
+igitur, consequens fit, necesse est, quia concubuit
+cum viro.</p>
+</div1>
+
+<div1>
+        <head> <hi>Ab antecedentibus.</hi> </head>
+<p>Ab antecedentibus argumentum est, quando ex his,
+<pb n="0970B"/>
+quae prius gesta sunt, consequentia approbantur. Ut
+Marcus Tullius pro Milone: <hi>Cumque ante diem tertium
+praedixerit Clodius, Milonem periturum; cum
+ille non dubitaverit aperire, quid esset facturus, vos
+potestis dubitare quid fecerit? Praecessit enim praedicatio</hi> 
+[Forte, <hi>praedicatio], et secutum est factum.</hi> Et
+reliqua.</p>
+</div1>
+
+<div1>
+        <head> <hi>Ab adjunctis.</hi> </head>
+<p>Ab adjunctis argumenti fides sumitur, cum probabiliter
+ostenditur, quid sit ex re quaque venturum,
+ut Virgilius <note>(Aen., VIII, 147)</note>:
+<l rend="indent">. . . . . Nos si pellant, nihil abfore credunt</l>
+<l>Quin omnem Hesperiam penitus sua sub juga mittant.</l> 
+Omnis enim res habet aliquid praecedens, aliquid
+simul, aliquid subsequens: et ideo ex his omnibus
+<pb n="0970C"/>
+argumenta colligimus. In adjunctis etiam, ut Cicero
+voluit, maxime quaeritur, quid ante rem, quid cum
+re, quid post rem evenerit; qui locus maxime ad
+conjecturam pertinet. <hi>Ante rem,</hi> apparatus, colloquia. <hi>In re,</hi> 
+ strepitus pedum. <hi>Post rem,</hi> pallor,
+rubor, et si qua sunt similia</p>
+<p>Locus ab antecedentibus, et consequentibus et repugnantibus
+in eo differt a conjunctis sive adjunctis
+[quod] conjuncta non semper eveniunt; consequentia
+vero semper. Ea igitur sunt consequentia, quae
+rem necessario consequuntur, ut: Si dies est, lucet.
+Item, antecedentia et repugnantia; quidquid enim
+consequitur quamque rem, id cohaeret cum re necessario
+[et quidquid antecedit, id trahit consequentem
+<pb n="0970D"/>
+necessario]; et quidquid repugnat, ejusmodi est, ut
+cohaerere nunquam possit.
+</p>
+      </div1>
+
+<div1>
+        <head> <hi>A repugnantibus.</hi> </head>
+<p>A repugnantibus argumentum est, quando illud
+quod objicitur reo, aliqua contrarietate destruitur.
+Ut Cicero dicit: Is igitur non modo a te periculo
+liberatus, sed etiam amplissimo honore ditatus arguitur,
+domi suae te interficere voluisse. Item: Si,
+qua die caedes ista Romae facta est, ego Athenis fui,
+in caede interesse non potui.</p>
+</div1>
+
+<div1>
+        <head> <hi>A causis.</hi> </head>
+<p>A causis argumentum ducitur, quando ex consuetudine
+communi res, quae tractatur, fieri potuisse
+convincitur. Ut Terentius <note>(And. III, IV, 3)</note>:
+<l>
+<pb n="0971A"/>Ego non nihil ( <hi>Mss.</hi> <foreign xml:lang="greek">τὸ</foreign> nihil <hi>omittunt</hi> ) veritus sum, dudum abs te cavere, ne faceres,</l>
+<l>Quod vulgus servorum sollicitat <note>( <hi>Al.,</hi> solet)</note> dolis ut me deluderes.</l>
+        </p>
+<p> <emph>349</emph> Fit quoque hoc modo a causa argumentum,
+dum causam adulterii libidinem esse dicimus; sive
+parricidii, avaritiam. Sed et tum latius disputandum
+est de vi causae, id est, avaritiae sive libidinis; quatenus
+si causa turpis videatur, res quoque inhonesta
+videatur; ut: Qui lucri faciendi causa venit in templum,
+sacrilegus est. Non enim res maleficium facit,
+sed causa faciendi; nec exitu, sed conatu malefacta
+existimantur.
+</p>
+      </div1>
+
+<div1>
+        <head> <hi>Ab effectis.</hi> </head>
+<p>Ab effectis argumentum est, cum ex his quae facta
+sunt, aliquid approbatur, ut Virgilius <note>(Aen., IV, 13)</note>:
+<l>
+<pb n="0971B"/>Degeneres animos timor arguit. . . . .</l> 
+Nam timor est causa, ut degener sit animus; quod
+timoris est effectivum.</p>
+<p>Efficientia sunt, quae vel vi sua aliquid conficiunt,
+ut ignis incendium; vel sine quibus effici non potest
+aliqua res, ut naves sine trabibus. Efficientia alia
+sunt necessaria, alia non. Huic loco efficientium
+causarum junctus locus est, effectus a causis, id est,
+eventus; ut enim causa, quid sit effectum, indicat;
+sic effectus, quae fuerit causa, demonstrat, ut fumus
+ignem. Et ideo Cicero loco causarum efficientiam
+[ <hi>Edit.,</hi> loco efficientiae] posuit, eventum vero loco
+effectorum; ut si quem [ <hi>Edit.,</hi> siquidem] insolentem
+probaveris, dicas, etiam arrogantem futurum. Ita
+per [ <hi>Ms. om.</hi> per] eventum, id est, effectum insolentiae
+<pb n="0971C"/>
+arrogantiam probas; arrogantiae vero causam,
+id est, efficientiam, insolentiam [ <hi>Al.,</hi> arrogantiae
+causa est insolentia.
+</p>
+      </div1>
+
+<div1>
+        <head> <hi>A comparatione.</hi> </head>
+<p>A comparatione argumentum ducitur, quando per
+collationem personarum sive causarum sententiae
+ratio confirmatur. Et semper augendae rei studet
+comparatio; fitque tribus modis; <hi>a majore, a minore,
+a pari.</hi> </p>
+<p> <hi>A majore</hi> hoc modo; ut Virgilius <note>(Aen., VII, 335)</note>:
+<l>Tu potes unanimes armare in praelia fratres.</l>
+        </p>
+<p>Ergo qui in fratribus hoc potes, quanto magis in
+aliis. Item a majore: Si adulterum occidere licet,
+licet et loris caedere.</p>
+<p>
+          <pb n="0971D"/> <hi>A minorum comparatione,</hi> ut: Si furem nocturnum
+occidere licet, quid [ <hi>Al.,</hi> cur non] latronem?
+Item a minore: Si exiguae pecuniae causa peccare
+non dubitabit, quid cum illi majus esset propositum
+lucrum? Certe non abstinuit [ <hi>Al.,</hi> non abstineret].</p>
+<p> <hi>A parium comparatione,</hi> ut Virgilius <note>(Aen. X, 81,
+82)</note>:
+<l>Tu potes Aeneam manibus subducere Grajum:</l>
+<l>Nos aliquid Rutilos contra juvisse nefandum est?</l> 
+Item <hi>a pari:</hi> Si quis neget caedem a se esse factam,
+eo quod non ipse percusserit; dicitur ei, nihilum interesse
+ut auctor quis fuisset caedis, an ipse percusserit,
+quia ex utroque in eumdem exitum scelus venerit.</p>
+<p> <hi>C.</hi> Si evangelicae similitudines pertinent, an non,
+ad istas species, ubi dixisti a similitudine vel a contrario
+<pb n="0972A"/>
+argumenta esse ducenda?-- <hi>A.</hi> Pertinent utique.-- <hi>C.</hi> 
+Quonam modo?-- <hi>A.</hi> Quaedam enim similitudines
+a pari dicuntur, quaedam a contrario.
+Quae vero a paribus, his verbis jungi possunt: <hi>Sicut
+istud, sic et illud.</hi> Sicut de servo, qui dimissus a Domino
+suum suffocavit conservum, dici potest: Sicut
+Dominus huic servo nequam non dimittenti conservo
+suo fecit; sic pater vester coelestis faciet vobis. Et
+reliqua.</p>
+<p>Item de feneratore qui, cum duobus debitoribus
+donavit quod debebant, ab eo plus dilectus est, cui
+plus donavit. Et de homine qui habebat duos filios,
+majorem in agro sibi propinquantem; minorem in
+longinquo luxuriantem, et innumerabilia hujusmodi.
+De his enim, quantum similia sunt, ducitur intellectus
+<pb n="0972B"/>
+ejus rei, cui adhibentur, insinuandae.</p>
+<p>Quae sunt a contrario, his verbis jungi possunt: <hi>Si istud, quanto magis et illud.</hi> 
+ Ut ille, qui non propter
+amicitiam, sed ut taedio careret, jam dormiens
+excitatur, ut tres panes accommodet amico suo. Si
+enim ille molestia compulsus dedit, quanto magis
+Deus, qui suos servos diligens hortatur, ut petamus
+[ <hi>Al.,</hi> petant], dabit bona petentibus se? Item iniquitatis
+villicus, qui falsatis chirographis providebat sibi
+et laudatus est a domino suo; hoc argumento concludendus
+[ <hi>Al.,</hi> concludendum] <emph>350</emph> est: si laudari
+potuit ille a domino suo, qui fraudem faciebat, quanto
+amplius placeant Domino Deo, qui praecepta [et] instituta
+fideliter agunt [ <hi>Al.,</hi> servant]. Sicut etiam de
+judice iniquitatis, qui interpellabatur a vidua, comparationem
+<pb n="0972C"/>
+duxit ad judicem Deum, cui nulla ex
+parte judex iniquus conferendus est.
+</p>
+
+<div2>
+          <head>CAPUT XVI. DE PERIHERMENIIS.</head>
+<p> <hi>C.</hi> Perihermeniarum subtilitates a te audire desidero,
+de quibus dictum est, Aristotelem in mente
+tinxisse calamum, dum eas scriptitabat [ <hi>Al.,</hi> scriptitaret].-- <hi>A.</hi> 
+Subtilitas earum nimia est; sed angustia
+nostrae disputationis pauca de eis tangere habet;
+et tantummodo, quo illae spectent, aperiendum videtur
+[ <hi>Al.,</hi> est].</p>
+<p> <hi>C.</hi> Illius nominis interpretationem primum expone.-- <hi>A.</hi> 
+Perihermeniae dicuntur, quasi de interpretatione.-- <hi>C.</hi> 
+Quomodo de interpretatione?-- <hi>A.</hi> 
+Omnis quippe res, quae una est, et uno significari
+<pb n="0972D"/>
+sermone poterit, aut per nomen, aut per verbum demonstratur. <hi>C.</hi> 
+ Quomodo demonstratur vel hoc, vel
+illud? <hi>A.</hi> Per nomen substantia omnium rerum significatur,
+ut, <hi>homo.</hi> Per verbum actio vel passio cujuslibet
+rei ostenditur, ut, <hi>homo currit; homo uritur.</hi> 
+Quae duae partes orationis interpretantur totum, quidquid
+mens conceperit ad eloquendum [ <hi>Mss.,</hi> loquendum.]</p>
+<p> <hi>C.</hi> Quid est, conceperit?-- <hi>A.</hi> Conceperit, id est,
+intellexerit; omnis enim elocutio mentis [est] interpres;
+quia quod mens intelligit, elocutio interpretatur
+per catafasin vel apofasin.</p>
+<p> <hi>C.</hi> Haec duo nomina, quae induxisti, Latino ore
+profer.-- <hi>A</hi> Catafasis [ <foreign xml:lang="greek">κατάφασις</foreign>] est affirmatio; ut,
+<pb n="0973A"/> <hi>homo currit.</hi> 
+ Apofasis [ <foreign xml:lang="greek">ἀπόφασις</foreign>] est negatio; ut, <hi>homo non currit.</hi> </p>
+<p> <hi>C.</hi> Quot species sunt Perihermeniarum?-- <hi>A.</hi> In septem
+species praedictus philosophus [ <hi>Al.,</hi> ipse Aristoteles]
+eas dividit, id est, nomen, verbum, orationem,
+enuntiationem, affirmationem, negationem, contradictionem.-- <hi>C.</hi> 
+Num me iterum per grammaticam
+ducere disponis?-- <hi>A.</hi> Dispono, sed excelsiore gradu.
+Et si interrogas, videbis, quantum distat dialectica
+[ <hi>Al.,</hi> dialecticae] subtilitas a grammatica simplicitate.</p>
+</div2>
+      </div1>
+
+<div1>
+        <head> <hi>Definitio nominis</hi> </head>
+<p> <hi>C.</hi> Nomen quid est?-- <hi>A.</hi> Vox significativa secundum
+placitum, sine tempore, diffinitum aliquid significans,
+in nominativo casu, cum <hi>est</hi> et <hi>non est,</hi> in
+obliquis casibus nihil, cujus nulla pars est significativa
+<pb n="0973B"/>
+separata. Ut: Socrates.-- <hi>C.</hi> Lucidius hanc philosophicam
+diffinitionem explana. <hi>A.</hi> Nomen est <hi>vox
+significativa.</hi> Nam omne nomen aliquid significat,
+visibile vel invisibile, substantiale vel accidens.-- <hi>C.</hi> 
+[Quomodo substantiale, vel accidens]?-- <hi>A.</hi> Omnis
+enim natura, quae substantia dici potest; ut <hi>homo.</hi> 
+Et omni igitur naturae, praeter Dei solius, aliquid accidit;
+ut homini in corpore calor, in animo disciplina.</p>
+<p> <hi>C.</hi> Nunquid non Deo accidit bonitas, justitia, et
+caeterae virtutes?-- <hi>A.</hi> Non accidit ei bonitas et justitia;
+sed [ <hi>Al.,</hi> quia] ipse est bonitas et justitia. ita et
+de aliis virtutibus sentiendum est.</p>
+<p> <hi>C.</hi> Quid est, <hi>secundum placitum?--A.</hi> Id est, secundum
+compositionem singularum gentium. Nam res
+eaedem omnibus gentibus sunt; nomina vero diversa,
+<pb n="0973C"/>
+et secundum placitum imponentium composita, ut auri
+eadem natura est apud Graecos et Latinos; dum illi
+hoc <hi>Kryson</hi> nominant, isti <hi>aurum.--C.</hi> Quomodo <hi>sine tempore?--A.</hi> 
+ Quia nomen tempus non attrahit,
+sicut verba faciunt.</p>
+<p> <hi>C.</hi> Quid est, <hi>diffinitum aliquid significat?--A.</hi> Omne
+enim nomen in nominativo casu cum verbo substantiali <hi>sum</hi> 
+ aliquid certum significat, in affirmatione
+vel negatione; ut, <hi>homo sum, homo es, homo est.
+Arbor non sum, non es, non est.</hi> In obliquis vero casibus
+nihil certum significat, nisi additis aliis partibus
+ab plenam significationem, ut, <hi>Hominis istius est liber
+iste;</hi> ut, <hi>Huic homini da hunc librum;</hi> ut, <hi>Hunc
+hominem legere fac librum istum,</hi> ut, <hi>Ab hoc homine
+librum istum didici.</hi> </p>
+<p>
+          <pb n="0973D"/> <hi>C.</hi> Quid est, <hi>cujus nulla pars est significativa separata?
+ A. </hi> Nam Socrates trisyllabum nomen est; separatis
+vero singulis syllabis, nil per se significat, nec <hi>So,</hi> 
+ nec <hi>cra,</hi> nec <hi>tes.</hi> </p>
+<p> <emph>351</emph> <hi>C.</hi> Num non domus, si dividitur in duas
+syllabas, id est, <hi>do</hi> et <hi>mus,</hi> significat tamen aliquid?
+et talia innumera.-- <hi>A.</hi> Significat enim, sed nihil
+ad prioris nominis significationem pertinet secundi
+nominis significatio. Nam <hi>mus</hi> animal est per se;
+et <hi>do</hi> verbum aliquid actionis significans: sed utrorumque
+significatio nil ad domum significandam
+pertinet.</p>
+<p> <hi>C.</hi> Qualiter in compositis nominibus, ut est <hi>hircocervus,</hi> 
+quod graece <hi>tragelaphus</hi> dicitur; num non
+<pb n="0974A"/>
+ideo hircocervus videtur dici, quia quamdam similitudinem
+habet cervi, quamdam hirci?-- <hi>A.</hi> Forte
+fieri potest, ut ideo dicatur. Sed si hircocervum nomino,
+quod animal tunc intelligis me significare;
+vel hircum vel cervum [ <hi>Mss.,</hi> hircorum vel cervorum]?-- <hi>C.</hi> 
+Nec hircum, nec cervum; sed illud animal,
+quod eo solet nomine significari.-- <hi>A.</hi> Et ideo
+nihil illud nomen separatum significat, quod ad primam
+naturam pertineat, quam primo significare incipiebat.</p>
+</div1>
+
+<div1>
+        <head> <hi>Definitio verbi.</hi> </head>
+<p> <hi>C.</hi> Verbum quid est?-- <hi>A.</hi> Vox significativa secundum
+placitum, cum tempore diffinitum aliquid
+significans, et accidens.-- <hi>C.</hi> Intelligo enim ex
+prioris diffinitionis interpretatione, quid est vox
+<pb n="0974B"/>
+significativa, et quid secundum placitum. Et forte
+quid sit <hi>cum tempore</hi> video, quia verbum solet secum
+tempus attrahere. Sed expone, quid sit diffinitum
+aliquid significans et accidens?-- <hi>A.</hi> Nam
+omne verbum certam significat actionem et [ <hi>Al.,</hi> 
+vel] passionem, ut, video vel videor. Et cuilibet substantiae
+illa actio vel passio solet accidere, ut, puta,
+homini videre vel videri.</p>
+<p> <hi>C.</hi> Si omnia [verba] actionem [ <hi>Ms.,</hi> actum] vel
+passionem significant, unde aliqua dicuntur neutralia?-- <hi>A.</hi> 
+Non ideo, quod unam ex his non habeant
+significationem; sed quia uniformiter semper proferuntur,
+id est, vel actum solum, ut manduco,
+curro; vel passionem, ut, vapulo, veneo. Sed haec
+alias.
+</p>
+      </div1>
+
+<div1>
+        <head> <hi>Definitio orationis.</hi> </head>
+
+<pb n="0974C"/>
+<p> <hi>C.</hi> Oratio quid est?-- <hi>A.</hi> Congrua partium ordinatio,
+perfectam sententiam demonstrans, cujus
+partium aliquid separatum significativum est.-- <hi>C.</hi> 
+Quomodo separatum significativum?-- <hi>A.</hi> Plena
+oratio: <hi>Virgilius Aeneadas cecinit. Virgilius</hi> igitur
+et <hi>Aeneadas</hi> et <hi>cecinit</hi> haec tria separata aliquid per
+se significant: Virgilius hominem, Aeneadas gentem,
+cecinit [actum].</p>
+</div1>
+
+<div1>
+        <head> <hi>Definitio enuntiationis.</hi> </head>
+<p> <hi>C.</hi> Quid est enuntiatio?-- <hi>A.</hi> Enuntiatio est oratio
+veri vel falsi significativa.-- <hi>C.</hi> Quomodo veri
+vel falsi significativa?-- <hi>A.</hi> Principales sunt species
+orationis, secundum dialecticos, quinque; sed haec
+<pb n="0974D"/>
+sola, id est, enuntiativa verum aliquid vel falsum
+significat; ut, <hi>homo est,</hi> vel <hi>homo non est; Socrates
+disputat, Socrates non disputat.</hi> Horum enim unum
+verum esse necesse est, id est, aut Socratem disputare,
+aut Socratem non disputare. Et in hac sola
+specie philosophi, qui de veritate rerum vel de falsitate
+disputaverunt, omnes suas posuerunt controversias.</p>
+<p> <hi>C.</hi> Num et illae aliae species quatuor ad dialecticos
+non pertinent?-- <hi>A.</hi> Non pertinent ad dialecticos,
+sed ad grammaticos.</p>
+<p> <hi>C.</hi> Tamen illarum nomina cum exemplis dicito.</p>
+</div1>
+
+<div1>
+        <head> <hi>Interrogativa</hi> </head>
+<p> <hi>A.</hi> Est enim quaedam species orationis interrogativa,
+ut:
+<l>
+<pb n="0975A"/> Quo te, Moeri, pedes? an, qua <note>( <hi>Ms.,</hi> et quo)</note> via ducit, in urbem?</l>
+        </p>
+</div1>
+
+<div1>
+        <head> <hi>Imperativa.</hi> </head>
+<p>Est quoque quaedam species orationis imperativa</p>
+<p> Vade age, nate, voca Zephyros et labere pennis.
+</p>
+      </div1>
+
+<div1>
+        <head> <hi>Deprecativa.</hi> </head>
+<p>Est etiam quaedam orationis species deprecativa,
+ut:
+<l> Juppiter esto pius, precibus si flecteris ullis.</l>
+        </p>
+</div1>
+
+<div1>
+        <head> <emph>352</emph> <hi>Vocativa.</hi> </head>
+<p>Est etiam species quaedam orationis vocativa, ut:
+<l>Huc ades, o Meliboee.</l> 
+Sed nulla harum specierum aliquid verum vel falsum
+<pb n="0975B"/>
+significare potest; sed sola enuntiativa aliquid
+veritatis vel falsitatis ostendit.</p>
+</div1>
+
+<div1>
+        <head> <hi>Definitio affirmationis.</hi> </head>
+
+<pb n="0976A"/>
+<p> <hi>C.</hi> Affirmatio quid est?-- <hi>A.</hi> Affirmatio est enuntiatio
+alicujus de aliquo, ut, <hi>Socrates est;</hi> vel alicujus
+de aliqua re, ut, <hi>Coelum volubile est.</hi> </p>
+</div1>
+
+<div1>
+        <head> <hi>Item definitio contradictionis et negationis</hi> </head>
+<p> <hi>C.</hi> Negatio quid est?-- <hi>A.</hi> Negatio est alicujus ab
+aliquo, ut, <hi>Socrates non est;</hi> vel alicujus de aliqua
+re; ut, <hi>coelum volubile non est.--C.</hi> Contradictio
+quid est?-- <hi>A.</hi> Contradictio est affirmationis et negationis
+oppositio, ut: <hi>Socrates disputat; Socrates
+non disputat.</hi> </p>
+<p>Philosophia</p>
+<p>Physica</p>
+<p>Arithmetica
+Geometria
+Musica
+Astronomia.</p>
+<p>Ethica</p>
+<p>Prudentia
+Justitia
+<pb n="0976B"/>
+Fortitudo
+Temperantia.</p>
+<p>Logica</p>
+<p>Dialectica
+Rhetorica.
+
+</p>
+      </div1>
+</body>
+  </text>
+</TEI>

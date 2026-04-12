@@ -1,0 +1,100 @@
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+        schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+     <fileDesc>
+         <titleStmt>
+              <title>Epitaphium</title>
+              <author ref="http://viaf.org/viaf/220004375">Venantius Fortunatus<date>530-609</date>
+        </author>
+         </titleStmt>
+         <editionStmt>
+              <edition>early modern edition, no apparatus</edition>
+              <editor>Jacques-Paul Migne</editor>
+         </editionStmt>
+         <publicationStmt>
+                 <publisher>J. P. Migne</publisher>
+                 <pubPlace>Parisiis</pubPlace>
+                 <date>1847</date>
+              </publicationStmt>
+          <seriesStmt>
+           <title>Patrologia Latina, vol. 58</title>
+           <idno>VenFor.Epitap</idno>
+          </seriesStmt>
+          <notesStmt>
+  			<note/>
+ 		  </notesStmt>
+  		<sourceDesc>
+    		<p>Patrologia Latina</p>
+  		</sourceDesc>
+ 	</fileDesc>
+      <encodingDesc>
+         <projectDesc>
+        <p>this file was encoded in TEI xml for the University of Zurich's <emph>Corpus Corporum</emph> project (www.mlat.uzh.ch) by Ph. Roelli in 2019</p>
+      </projectDesc>
+          <editorialDecl>
+             <normalization>
+          <p>Classical Latin orthography</p>
+        </normalization>
+          </editorialDecl>
+      </encodingDesc>
+ 	  <profileDesc>
+		<creation>
+ 		<date/>
+  		</creation>
+  	  <langUsage>
+  		<language ident="lat">latin</language>
+  	  </langUsage>
+  	  <textClass>
+  		<keywords>
+ 		 <list>
+ 		  <item/>
+		  <item/>
+	  	 </list>
+  		</keywords>
+  		<keywords scheme="genre">
+  		 <list>
+   			<item/>
+  		</list>
+  		</keywords>
+  		<keywords scheme="period">
+ 		 <list>
+   			<item/>
+  		 </list>
+  		</keywords>
+ 	   </textClass>
+ 	</profileDesc>
+ </teiHeader>
+<text>
+ <body>	
+<div1>
+        <head>Epitaphium</head>
+
+<l>
+<pb n="0123D"/>Invida mors, rapido quamvis miniteris hiatu,</l>
+<l rend="indent">Non tamen in sanctos jura tenere vales.</l> 
+<l>Nam postquam remeans domuit fera tartara Christus,</l>
+<l rend="indent">Justorum meritis sub pede victa jaces.</l> 
+<l>Hic sacra pontificum, toto radiantia mundo,</l>
+<l rend="indent">Membra sepulcra tegunt; spiritus astra colit.</l> 
+<l>Ruricii gemini flores quibus Anniciorum,</l>
+<l rend="indent">Juncta parentali culmine Roma fuit.</l> 
+<l>Accumulante gradus praenomine, sanguine nexi,</l>
+<l rend="indent">Exsultant pariter hinc anus, inde nepos.</l> 
+<l>
+<pb n="0124D"/>Tempore quisque suo fundans pia templa patroni,</l>
+<l rend="indent">Iste Augustini, condidit ille Petri.</l> 
+<l>Hic probus, ille pius; hic serius, ille serenus,</l>
+<l rend="indent">Certantes pariter quis sibi major erit.</l> 
+<l>Plurima pauperibus tribuentes divite censu,</l>
+<l rend="indent">Miserunt coelos, quas sequerentur opes.</l> 
+<l>Quos spargente manu redimentes crimina mundi,</l>
+<l rend="indent">Inter apostolicos credimus esse choros.</l> 
+<l>Felices qui sic de nobilitate fugaci</l>
+<l rend="indent">Mercati, in coelis jura senatus habent.</l> 
+
+</div1>
+</body>
+  </text>
+</TEI>

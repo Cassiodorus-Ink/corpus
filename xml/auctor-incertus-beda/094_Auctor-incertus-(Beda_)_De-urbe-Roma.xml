@@ -1,0 +1,103 @@
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+        schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+     <fileDesc>
+         <titleStmt>
+              <title>De urbe Roma</title>
+              <author>Auctor incertus (Beda?)<date/> </author>
+         </titleStmt>
+         <editionStmt>
+              <edition>early modern edition, no apparatus</edition>
+              <editor>Jacques-Paul Migne</editor>
+         </editionStmt>
+         <publicationStmt>
+                 <publisher>J. P. Migne</publisher>
+                 <pubPlace>Parisiis</pubPlace>
+                 <date>1850</date>
+              </publicationStmt>
+          <seriesStmt>
+           <title>Patrologia Latina, vol. 94</title>
+           <idno>AuInBe.DeUrRo2</idno>
+          </seriesStmt>
+          <notesStmt>
+  			<note/>
+ 		  </notesStmt>
+  		<sourceDesc>
+    		<p>Patrologia Latina</p>
+  		</sourceDesc>
+ 	</fileDesc>
+      <encodingDesc>
+         <projectDesc>
+        <p>this file was encoded in TEI xml for the University of Zurich's <emph>Corpus Corporum</emph> project (www.mlat.uzh.ch) by Ph. Roelli in 2019</p>
+      </projectDesc>
+          <editorialDecl>
+             <normalization>
+          <p>Classical Latin orthography</p>
+        </normalization>
+          </editorialDecl>
+      </encodingDesc>
+ 	  <profileDesc>
+		<creation>
+ 		<date/>
+  		</creation>
+  	  <langUsage>
+  		<language ident="lat">latin</language>
+  	  </langUsage>
+  	  <textClass>
+  		<keywords>
+ 		 <list>
+ 		  <item/>
+		  <item/>
+	  	 </list>
+  		</keywords>
+  		<keywords scheme="genre">
+  		 <list>
+   			<item/>
+  		</list>
+  		</keywords>
+  		<keywords scheme="period">
+ 		 <list>
+   			<item/>
+  		 </list>
+  		</keywords>
+ 	   </textClass>
+ 	</profileDesc>
+ </teiHeader>
+<text>
+ <body>	
+<div1>
+        <head>De urbe Roma</head>
+
+<p>Roma, urbs in Italia, totius quondam orbis domina,
+a conditoris sui Romuli nomine sic vocata:
+quam propter eximiam virtutem plerique scriptorum
+quasi sola esset, appellare Urbem malebant. Quae
+quidem, ut Orosius in chronica sua commemorat,
+post annos quatuor millia quadringentos quadraginta
+septem, id est, septingentesimo quinquagesimo
+secundo ante incarnationem Domini anno, condita
+est.
+<l>
+<pb n="0656A"/>Nobilibus quondam fueras constructa patronis,</l>
+<l rend="indent">Subdita nunc servis, heu male Roma ruis.</l> 
+<l>Deseruere tui tanto te tempore reges,</l>
+<l rend="indent">Cessit et ad Graecos nomen honosque tuus.</l> 
+<l>Constantinopolis florens, nova Roma vocatur,</l>
+<l rend="indent">Moribus et muris Roma vetusta cadis.</l> 
+<l>Transit et imperium, mansitque superbia tecum.</l> 
+<l rend="indent">Cultus avaritiae te nimium superat.</l> 
+<l>Vulgus ab extremis distractum partibus orbis,</l>
+<l rend="indent">Servorum servi, nunc tibi sunt Domini.</l> 
+<l>In te nobilium rectorum nemo remansit,</l>
+<l rend="indent">Ingenuique tui, rura Pelasga colunt.</l> 
+<l>Truncasti vivos crudeli funere sanctos,</l>
+<l rend="indent">Vendere nunc horum mortua membra doles.</l> 
+<l>Nam nisi te meritum, Petri Paulique foveret,</l>
+<l rend="indent">Tempore jam longo Roma misella fores.</l> 
+</p>
+</div1>
+</body>
+  </text>
+</TEI>

@@ -1,0 +1,720 @@
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+        schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+     <fileDesc>
+         <titleStmt>
+              <title>De ratione calculi</title>
+              <author>Auctor incertus (Beda?)<date/> </author>
+         </titleStmt>
+         <editionStmt>
+              <edition>early modern edition, no apparatus</edition>
+              <editor>Jacques-Paul Migne</editor>
+         </editionStmt>
+         <publicationStmt>
+                 <publisher>J. P. Migne</publisher>
+                 <pubPlace>Parisiis</pubPlace>
+                 <date>1850</date>
+              </publicationStmt>
+          <seriesStmt>
+           <title>Patrologia Latina, vol. 90</title>
+           <idno>AuInBe.DeRaCa</idno>
+          </seriesStmt>
+          <notesStmt>
+  			<note/>
+ 		  </notesStmt>
+  		<sourceDesc>
+    		<p>Patrologia Latina</p>
+  		</sourceDesc>
+ 	</fileDesc>
+      <encodingDesc>
+         <projectDesc>
+        <p>this file was encoded in TEI xml for the University of Zurich's <emph>Corpus Corporum</emph> project (www.mlat.uzh.ch) by Ph. Roelli in 2019</p>
+      </projectDesc>
+          <editorialDecl>
+             <normalization>
+          <p>Classical Latin orthography</p>
+        </normalization>
+          </editorialDecl>
+      </encodingDesc>
+ 	  <profileDesc>
+		<creation>
+ 		<date/>
+  		</creation>
+  	  <langUsage>
+  		<language ident="lat">latin</language>
+  	  </langUsage>
+  	  <textClass>
+  		<keywords>
+ 		 <list>
+ 		  <item/>
+		  <item/>
+	  	 </list>
+  		</keywords>
+  		<keywords scheme="genre">
+  		 <list>
+   			<item/>
+  		</list>
+  		</keywords>
+  		<keywords scheme="period">
+ 		 <list>
+   			<item/>
+  		 </list>
+  		</keywords>
+ 	   </textClass>
+ 	</profileDesc>
+ </teiHeader>
+<text>
+ <body>	
+
+<div1>
+        <head>PRAEFATIO.</head>
+<p>
+          <pb n="0677A"/>Unitas illa, unde omnis multitudo numerorum
+procedit, quae proprie ad arithmeticam disciplinam
+pertinet, quia vere simplex est, et nulla partium congregatione
+subsistit, nullam utique recipit sectionem.
+De caeteris vero rebus, licet aliquid tale sit, ut propter
+integritatem ac soliditatem suam unitatis meruerit
+vocabulo nuncupari; tamen quod compositum
+est, divisioni necessario subjacebit. Nihil enim
+in tota rerum natura, praeter memoratam numerorum
+unitatem, nisi unum inveniri potest, quod non
+ulla omnino valeat divisione distribui. Quod ideo fit
+quia non simplicitate, sed compositione subsistit.
+Dicitur enim: Unus homo, unus equus, unus dies,
+una hora, unus nummus, unum templum, et alia
+hujusmodi innumerabilia; quae licet unitatis sint
+sortita vocabulum, tamen pro causae atque rationis
+necessitate dividuntur. Ad hujus divisionis compendium
+tale calculandi argumentum antiqui commenti
+sunt, ut omnis integritas dividenda rationabili per
+<pb n="0677B"/>
+illud possit partitione secari, sive id corpus, sive res
+incorporea sit, quod dividendum proponitur. In hoc
+argumento unitas assis vocatur, cujus partes juxta
+proportionalitatem suam propriis sunt definitae vocabulis:
+notis etiam ad hoc excogitatis, per quas
+eadem vocabula exprimantur, ut per discretionem
+nominum et notas nominibus affixas, uniuscujusque
+particulae notio facilius advertatur.</p>
+<p>
+          <emph>
+            <pb n="0678A"/> <hi>De asse et partibus ejus.</hi> </emph>
+        </p>
+<p>Et assis quidem, qui per I litteram, sicut in numeris
+unum scribi solet, exprimitur, duodecim partes
+habet; quarum si unam detraxeris, reliquae undecim
+partes labus dicuntur. Illa vero quam detraxisti, id
+est duodecima, uncia vocatur.</p>
+<p>Si duas sustuleris, decem residuae appellantur
+dextans, et quod sustulisti, id est duae, sextans nominatur.</p>
+<p>At si tres dempseris, novem quae remanserunt
+dodrans nuncupantur, et tres demptae quadrans
+vocantur.</p>
+<p>Quod si quatuor tollere velis, octo reliquas bissem,
+vel bessem; et quatuor, trientem nominabis.</p>
+<p>Quinque vero sublatis, septem residuas septuncem;
+et quinque sublatas, quincuncem, vel quinquncem
+placuit appellari.</p>
+<p>Cum vero per medium fuerit facta divisio, utrumque
+dimidium senis partibus constans, semissem
+<pb n="0678B"/>
+vocitarunt.</p>
+<p>Unciam autem et dimidiam, sescunciam vel sesqunciam,
+aut sesquiunciam nuncuparunt.</p>
+<p>Postremo, unciae dimidium, semunciam appellarunt.</p>
+<p>Jam reliquae minutiae, quarum congestione dimidium
+unciae conficitur, ut sunt sicilici, sextulae, et
+caetera, melius ex ipsius calculi inspectione cognoscuntur.</p>
+</div1>
+
+<div1>
+        <head>MODUS CALCULI.</head>
+
+<pb n="0677"/>
+<p>
+          <pb n="0677C"/>Incipit autem idem calculus a mille, et usque ad
+quinquaginta millia progreditur.</p>
+<p>Sed primo per duplicationem, postea per triplicationem,
+deinde per caeteras multiplicationes incrementa
+capiens, tanta numerositate concrescit, ut usque
+ad infinitum quantitatis ejus summa perveniat.</p>
+<p>Scribitur vero lineis a superiori parte in inferiorem
+descendentibus, superius millium summas ex
+multiplicatione venientes, inferius divisionum minutias
+lineis continentibus, a quibus tamen in legendo
+principium est faciendum: et sic sursum versus
+eumdem, quousque ad millium summam, quae ex illa
+multiplicatione paulatim accrescit, legendo veniatur.</p>
+<p>Incipiendumque a dimidia sextula per duplicationem
+usque ad II, id est duo millia.</p>
+<p>Inde iterum per triplicationem, a dimidia sextula
+usque ad III, hoc est tria millia.</p>
+<p>Tum a dimidia sextula per quadruplicationem
+usque ad IIII, scilicet quatuor millia.</p>
+<p>Et sic deinceps usque ad finem.</p>
+<p>
+          <emph>
+            <pb n="0678C"/> <hi>De numerorum consonantia.</hi> </emph>
+        </p>
+<p>Finales ergo sunt lichanos hypaton, hypate meson,
+parhypate meson, hircanos meson. Omnis ergo pars
+et subjugalis ejus, id est primi ac secundi, tota melodia
+lichanos hypaton auctore regitur et finitur.
+Secundi vero et subjugalis ejus, id est tertii
+ac quarti, hypate meson regitur et finitur.
+Tertii cum suo subjugali, id est quinti ac sexti,
+parhypate meson regitur ac finitur. Quarti cum suo
+subjugali, id est septimi ac octavi, lichanos meson
+regitur ac finitur. Et haec est regula inchoandi ad
+quodlibet medium, ut nec supra quintum superiorem
+locum, nec infra quintum inferiorem aliquando incipiant:
+sed inter eas octo voces, vel aliquando novem,
+initia sua cohibeant.</p>
+<p>Notandum vero est quod quinto semper loco superioribus
+cum inferioribus finalibus quaedam talis est
+concordia, ut aliqu., etc. . . . . <note>( <hi>Reliquum desideratur.</hi> )</note>
+<table>
+</table>
+<table>
+<pb n="0677"/>
+</table>
+<table>
+<row>
+<cell>
+                <emph>Dupli.</emph>
+              </cell>
+<cell>
+                <emph>Tripli.</emph>
+              </cell>
+<cell>
+                <emph>Quadrupli.</emph>
+              </cell>
+<cell>
+                <emph>Quincupli.</emph>
+              </cell>
+<cell>
+                <emph>Sexcupli.</emph>
+              </cell>
+<cell>
+                <emph>Septupli.</emph>
+              </cell>
+<cell>
+                <emph>Octupli.</emph>
+              </cell>
+<cell>
+                <emph>Nonecupli.</emph>
+              </cell>
+<cell>
+                <emph>Decupli.</emph>
+              </cell>
+<cell>
+                <emph>Undecupli.</emph>
+              </cell>
+<cell>
+                <emph>Duodecupli.</emph>
+              </cell>
+<cell>
+                <emph>Tredecupli.</emph>
+              </cell>
+<cell>
+                <emph>Quadrecupli.</emph>
+              </cell>
+<cell>
+                <emph>Quindecupli.</emph>
+              </cell>
+<cell>
+                <emph>Sedecupli.</emph>
+              </cell>
+</row>
+<row>
+<cell>2000 1000</cell>
+<cell>3000 1000</cell>
+<cell>4000 1000</cell>
+<cell>5000 1000</cell>
+<cell>6000 1000</cell>
+<cell>7000 1000</cell>
+<cell>8000 1000</cell>
+<cell>9000 1000</cell>
+<cell>10000 1000</cell>
+<cell>11000 1000</cell>
+<cell>12000 1000</cell>
+<cell>13000 1000</cell>
+<cell>14000 1000</cell>
+<cell>15000 1000</cell>
+<cell>16000 1000</cell>
+</row>
+<row>
+<cell>1800 900</cell>
+<cell>2700 900</cell>
+<cell>3600 900</cell>
+<cell>4500 900</cell>
+<cell>6400 900</cell>
+<cell>6300 900</cell>
+<cell>7200 900</cell>
+<cell>8100 900</cell>
+<cell>9000 900</cell>
+<cell>9900 900</cell>
+<cell>10800 900</cell>
+<cell>11700 900</cell>
+<cell>12600 900</cell>
+<cell>13500 900</cell>
+<cell>14400 900</cell>
+</row>
+<row>
+<cell>1600 800</cell>
+<cell>2400 800</cell>
+<cell>3200 800</cell>
+<cell>4000 800</cell>
+<cell>4800 800</cell>
+<cell>5800 800</cell>
+<cell>6400 800</cell>
+<cell>7200 800</cell>
+<cell>8000 800</cell>
+<cell>8800 800</cell>
+<cell>9600 800</cell>
+<cell>10400 800</cell>
+<cell>11200 800</cell>
+<cell>12000 800</cell>
+<cell>12800 800</cell>
+</row>
+<row>
+<cell>1400 700</cell>
+<cell>2100 700</cell>
+<cell>2800 700</cell>
+<cell>3500 700</cell>
+<cell>4200 700</cell>
+<cell>4900 700</cell>
+<cell>5600 700</cell>
+<cell>6300 700</cell>
+<cell>7000 700</cell>
+<cell>7700 700</cell>
+<cell>8400 700</cell>
+<cell>9100 700</cell>
+<cell>9800 700</cell>
+<cell>10500 700</cell>
+<cell>11200 700</cell>
+</row>
+<row>
+<cell>1200 600</cell>
+<cell>1800 600</cell>
+<cell>2400 600</cell>
+<cell>3000 600</cell>
+<cell>3600 600</cell>
+<cell>4200 600</cell>
+<cell>4800 600</cell>
+<cell>5400 600</cell>
+<cell>6000 600</cell>
+<cell>6600 600</cell>
+<cell>7200 600</cell>
+<cell>7800 600</cell>
+<cell>8400 600</cell>
+<cell>9000 600</cell>
+<cell>9600 600</cell>
+</row>
+<row>
+<cell>1000 500</cell>
+<cell>1500 500</cell>
+<cell>2000 500</cell>
+<cell>2500 500</cell>
+<cell>3000 500</cell>
+<cell>3500 500</cell>
+<cell>4000 500</cell>
+<cell>4500 500</cell>
+<cell>5000 500</cell>
+<cell>5500 500</cell>
+<cell>6000 500</cell>
+<cell>6500 500</cell>
+<cell>7000 500</cell>
+<cell>7500 500</cell>
+<cell>8000 500</cell>
+</row>
+<row>
+<cell>800 400</cell>
+<cell>1200 400</cell>
+<cell>1600 400</cell>
+<cell>2000 400</cell>
+<cell>2400 400</cell>
+<cell>2800 400</cell>
+<cell>3200 400</cell>
+<cell>3600 400</cell>
+<cell>4000 400</cell>
+<cell>4400 400</cell>
+<cell>4800 400</cell>
+<cell>7000 400</cell>
+<cell>5600 400</cell>
+<cell>5000 400</cell>
+<cell>6400 400</cell>
+</row>
+<row>
+<cell>600 300</cell>
+<cell>900 300</cell>
+<cell>1200 300</cell>
+<cell>1500 300</cell>
+<cell>1800 300</cell>
+<cell>2200 300</cell>
+<cell>2400 300</cell>
+<cell>2700 300</cell>
+<cell>3000 300</cell>
+<cell>3300 300</cell>
+<cell>3600 300</cell>
+<cell>4900 300</cell>
+<cell>4200 300</cell>
+<cell>4500 300</cell>
+<cell>4800 300</cell>
+</row>
+<row>
+<cell>400 200</cell>
+<cell>600 200</cell>
+<cell>800 200</cell>
+<cell>1000 200</cell>
+<cell>1200 200</cell>
+<cell>1400 200</cell>
+<cell>1600 200</cell>
+<cell>1800 200</cell>
+<cell>2000 200</cell>
+<cell>2200 200</cell>
+<cell>2400 200</cell>
+<cell>3700 200</cell>
+<cell>2800 200</cell>
+<cell>3000 200</cell>
+<cell>3200 200</cell>
+</row>
+<row>
+<cell>200 100</cell>
+<cell>300 100</cell>
+<cell>400 100</cell>
+<cell>500 100</cell>
+<cell>600 100</cell>
+<cell>700 100</cell>
+<cell>800 100</cell>
+<cell>900 100</cell>
+<cell>1000 100</cell>
+<cell>1100 100</cell>
+<cell>1200 100</cell>
+<cell>2300 100</cell>
+<cell>1400 100</cell>
+<cell>1500 100</cell>
+<cell>1600 100</cell>
+</row>
+<row>
+<cell>180 90</cell>
+<cell>270 90</cell>
+<cell>360 90</cell>
+<cell>450 90</cell>
+<cell>540 90</cell>
+<cell>630 90</cell>
+<cell>720 90</cell>
+<cell>810 90</cell>
+<cell>900 90</cell>
+<cell>990 90</cell>
+<cell>1080 90</cell>
+<cell>1170 90</cell>
+<cell>1260 90</cell>
+<cell>1350 90</cell>
+<cell>1410 90</cell>
+</row>
+<row>
+<cell>160 80</cell>
+<cell>240 80</cell>
+<cell>320 80</cell>
+<cell>400 80</cell>
+<cell>480 80</cell>
+<cell>560 80</cell>
+<cell>640 80</cell>
+<cell>720 80</cell>
+<cell>800 80</cell>
+<cell>880 80</cell>
+<cell>960 80</cell>
+<cell>1040 80</cell>
+<cell>1120 80</cell>
+<cell>1200 80</cell>
+<cell>1280 80</cell>
+</row>
+<row>
+<cell>140 70</cell>
+<cell>210 70</cell>
+<cell>280 70</cell>
+<cell>350 70</cell>
+<cell>420 70</cell>
+<cell>490 70</cell>
+<cell>560 70</cell>
+<cell>630 70</cell>
+<cell>700 70</cell>
+<cell>770 70</cell>
+<cell>840 70</cell>
+<cell>910 70</cell>
+<cell>9080 70</cell>
+<cell>1050 70</cell>
+<cell>1120 70</cell>
+</row>
+<row>
+<cell>120 60</cell>
+<cell>180 60</cell>
+<cell>240 60</cell>
+<cell>300 60</cell>
+<cell>360 60</cell>
+<cell>420 60</cell>
+<cell>480 60</cell>
+<cell>540 60</cell>
+<cell>600 60</cell>
+<cell>660 60</cell>
+<cell>720 60</cell>
+<cell>780 60</cell>
+<cell>8060 60</cell>
+<cell>900 60</cell>
+<cell>960 60</cell>
+</row>
+<row>
+<cell>100 50</cell>
+<cell>150 50</cell>
+<cell>200 50</cell>
+<cell>250 50</cell>
+<cell>300 50</cell>
+<cell>350 50</cell>
+<cell>400 50</cell>
+<cell>450 50</cell>
+<cell>500 50</cell>
+<cell>550 50</cell>
+<cell>600 50</cell>
+<cell>650 50</cell>
+<cell>700 50</cell>
+<cell>750 50</cell>
+<cell>800 50</cell>
+</row>
+<row>
+<cell>80 40</cell>
+<cell>120 40</cell>
+<cell>160 40</cell>
+<cell>200 40</cell>
+<cell>240 40</cell>
+<cell>280 40</cell>
+<cell>320 40</cell>
+<cell>360 40</cell>
+<cell>400 40</cell>
+<cell>440 40</cell>
+<cell>480 40</cell>
+<cell>520 40</cell>
+<cell>560 40</cell>
+<cell>600 40</cell>
+<cell>640 40</cell>
+</row>
+<row>
+<cell>60 30</cell>
+<cell>90 30</cell>
+<cell>120 30</cell>
+<cell>150 30</cell>
+<cell>180 30</cell>
+<cell>210 30</cell>
+<cell>240 30</cell>
+<cell>270 30</cell>
+<cell>300 30</cell>
+<cell>330 30</cell>
+<cell>360 30</cell>
+<cell>390 30</cell>
+<cell>420 30</cell>
+<cell>450 30</cell>
+<cell>480 30</cell>
+</row>
+<row>
+<cell>40 20</cell>
+<cell>60 20</cell>
+<cell>80 20</cell>
+<cell>100 20</cell>
+<cell>120 20</cell>
+<cell>140 20</cell>
+<cell>160 20</cell>
+<cell>180 20</cell>
+<cell>200 20</cell>
+<cell>220 20</cell>
+<cell>240 20</cell>
+<cell>260 20</cell>
+<cell>280 20</cell>
+<cell>300 20</cell>
+<cell>320 20</cell>
+</row>
+<row>
+<cell>20 10</cell>
+<cell>30 10</cell>
+<cell>40 10</cell>
+<cell>50 10</cell>
+<cell>60 10</cell>
+<cell>70 10</cell>
+<cell>80 10</cell>
+<cell>90 10</cell>
+<cell>100 10</cell>
+<cell>110 10</cell>
+<cell>120 10</cell>
+<cell>130 10</cell>
+<cell>140 10</cell>
+<cell>150 10</cell>
+<cell>160 10</cell>
+</row>
+<row>
+<cell>18 9</cell>
+<cell>27 9</cell>
+<cell>36 9</cell>
+<cell>45 9</cell>
+<cell>54 9</cell>
+<cell>63 9</cell>
+<cell>72 9</cell>
+<cell>81 9</cell>
+<cell>90 9</cell>
+<cell>99 9</cell>
+<cell>108 9</cell>
+<cell>110 9</cell>
+<cell>126 9</cell>
+<cell>135 9</cell>
+<cell>144 9</cell>
+</row>
+<row>
+<cell>16 8</cell>
+<cell>24 8</cell>
+<cell>32 8</cell>
+<cell>40 8</cell>
+<cell>47 8</cell>
+<cell>56 8</cell>
+<cell>64 8</cell>
+<cell>72 8</cell>
+<cell>80 8</cell>
+<cell>88 8</cell>
+<cell>96 8</cell>
+<cell>104 8</cell>
+<cell>112 8</cell>
+<cell>120 8</cell>
+<cell>128 8</cell>
+</row>
+<row>
+<cell>14 7</cell>
+<cell>21 7</cell>
+<cell>28 7</cell>
+<cell>35 7</cell>
+<cell>42 7</cell>
+<cell>49 7</cell>
+<cell>56 7</cell>
+<cell>63 7</cell>
+<cell>70 7</cell>
+<cell>77 7</cell>
+<cell>84 7</cell>
+<cell>91 7</cell>
+<cell>98 7</cell>
+<cell>105 7</cell>
+<cell>112 7</cell>
+</row>
+<row>
+<cell>12 6</cell>
+<cell>18 6</cell>
+<cell>24 6</cell>
+<cell>30 6</cell>
+<cell>36 6</cell>
+<cell>42 6</cell>
+<cell>48 6</cell>
+<cell>54 6</cell>
+<cell>60 6</cell>
+<cell>66 6</cell>
+<cell>72 6</cell>
+<cell>78 6</cell>
+<cell>84 6</cell>
+<cell>95 6</cell>
+<cell>96 6</cell>
+</row>
+<row>
+<cell>10 5</cell>
+<cell>15 5</cell>
+<cell>20 5</cell>
+<cell>25 5</cell>
+<cell>30 5</cell>
+<cell>35 5</cell>
+<cell>40 5</cell>
+<cell>45 5</cell>
+<cell>50 5</cell>
+<cell>55 5</cell>
+<cell>60 5</cell>
+<cell>65 5</cell>
+<cell>70 5</cell>
+<cell>75 5</cell>
+<cell>80 5</cell>
+</row>
+<row>
+<cell>8 4</cell>
+<cell>12 4</cell>
+<cell>16 4</cell>
+<cell>20 4</cell>
+<cell>24 4</cell>
+<cell>28 4</cell>
+<cell>32 4</cell>
+<cell>36 4</cell>
+<cell>40 4</cell>
+<cell>44 4</cell>
+<cell>48 4</cell>
+<cell>52 4</cell>
+<cell>56 4</cell>
+<cell>60 4</cell>
+<cell>64 4</cell>
+</row>
+<row>
+<cell>6 3</cell>
+<cell>9 3</cell>
+<cell>12 3</cell>
+<cell>15 3</cell>
+<cell>18 3</cell>
+<cell>21 3</cell>
+<cell>24 3</cell>
+<cell>27 3</cell>
+<cell>30 3</cell>
+<cell>33 3</cell>
+<cell>36 3</cell>
+<cell>39 3</cell>
+<cell>42 3</cell>
+<cell>45 3</cell>
+<cell>48 3</cell>
+</row>
+<row>
+<cell>4 2</cell>
+<cell>6 2</cell>
+<cell>8 2</cell>
+<cell>10 2</cell>
+<cell>12 2</cell>
+<cell>14 2</cell>
+<cell>16 2</cell>
+<cell>18 2</cell>
+<cell>20 2</cell>
+<cell>22 2</cell>
+<cell>24 2</cell>
+<cell>26 2</cell>
+<cell>28 2</cell>
+<cell>30 2</cell>
+<cell>32 2</cell>
+</row>
+<row>
+<cell>2 1</cell>
+<cell>3 1</cell>
+<cell>4 1</cell>
+<cell>5 1</cell>
+<cell>6 1</cell>
+<cell>7 1</cell>
+<cell>8 1</cell>
+<cell>9 1</cell>
+<cell>10 1</cell>
+<cell>11 1</cell>
+<cell>12 1</cell>
+<cell>13 1</cell>
+<cell>14 1</cell>
+<cell>15 1</cell>
+<cell>16 1</cell>
+</row>
+</table>
+<table>
+<pb n="0679"/> 
+</table>
+<table>
+</table>
+
+
+</p>
+      </div1>
+</body>
+  </text>
+</TEI>

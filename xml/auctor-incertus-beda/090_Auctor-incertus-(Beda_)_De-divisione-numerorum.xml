@@ -1,0 +1,400 @@
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+        schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+     <fileDesc>
+         <titleStmt>
+              <title>De divisione numerorum</title>
+              <author>Auctor incertus (Beda?)<date/> </author>
+         </titleStmt>
+         <editionStmt>
+              <edition>early modern edition, no apparatus</edition>
+              <editor>Jacques-Paul Migne</editor>
+         </editionStmt>
+         <publicationStmt>
+                 <publisher>J. P. Migne</publisher>
+                 <pubPlace>Parisiis</pubPlace>
+                 <date>1850</date>
+              </publicationStmt>
+          <seriesStmt>
+           <title>Patrologia Latina, vol. 90</title>
+           <idno>AuInBe.DeDiNu</idno>
+          </seriesStmt>
+          <notesStmt>
+  			<note/>
+ 		  </notesStmt>
+  		<sourceDesc>
+    		<p>Patrologia Latina</p>
+  		</sourceDesc>
+ 	</fileDesc>
+      <encodingDesc>
+         <projectDesc>
+        <p>this file was encoded in TEI xml for the University of Zurich's <emph>Corpus Corporum</emph> project (www.mlat.uzh.ch) by Ph. Roelli in 2019</p>
+      </projectDesc>
+          <editorialDecl>
+             <normalization>
+          <p>Classical Latin orthography</p>
+        </normalization>
+          </editorialDecl>
+      </encodingDesc>
+ 	  <profileDesc>
+		<creation>
+ 		<date/>
+  		</creation>
+  	  <langUsage>
+  		<language ident="lat">latin</language>
+  	  </langUsage>
+  	  <textClass>
+  		<keywords>
+ 		 <list>
+ 		  <item/>
+		  <item/>
+	  	 </list>
+  		</keywords>
+  		<keywords scheme="genre">
+  		 <list>
+   			<item/>
+  		</list>
+  		</keywords>
+  		<keywords scheme="period">
+ 		 <list>
+   			<item/>
+  		 </list>
+  		</keywords>
+ 	   </textClass>
+ 	</profileDesc>
+ </teiHeader>
+<text>
+ <body>	
+
+<div1>
+        <head>PRAEFATIO. <hi>Ad Constantinum suum.</hi>
+        </head>
+
+
+<pb n="0681A"/>
+<p>Vis amicitiae pene impossibilia redigit ad possibilia,
+nam quomodo rationes numerorum abaci explicare
+contenderemus, nisi te adhortante, o mi dulce solamen
+laborum, Constantine? Itaque cum aliquot lustra
+jam transierint, ex quo nec librum, nec exercitium
+harum rerum habuerimus, quaedam repetita
+memoria eisdem verbis proferimus, quaedam eisdem
+sententiis. Nec putet philosophus sine litteris haec alicui
+arti vel sibi esse contraria. Quid enim dicet esse
+digitos, articulos, minuta, qui auditor majorum fore
+<pb n="0682A"/>
+dedignatur. Vult tamen videri solus scire, quod mecum
+ignorat, ut ait Flaccus. Quid cum idem numerus
+modo simplex, modo compositus: nunc digitus,
+nunc constituatur ut articulus? Habes ergo (talium
+diligens investigator) viam rationis, brevem quidem
+verbis, sed prolixam sententiis, et ad collectionem
+intervallorum et distributionem in actualibus geometrici
+radii secundum inclinationem et erectionem,
+et in speculationibus et actualibus simul dimensionis
+coeli et terrae plena fide comparatam.</p>
+</div1>
+
+<div1>
+        <head>INCIPIT LIBELLUS.</head>
+<div2>
+          <head> <hi>De simplici.</hi> </head>
+          <p>
+<pb n="0681B"/>Si multiplicaveris singularem numerum per singularem,
+dabis unicuique digito singularem, et omni
+articulo decem, directe scilicet, et conversim.
+</p>
+          <p>Si singularem per decenum, dabis unicuique digito
+decem, et omni articulo centum.</p>
+<p>Si singularem per centenum, dabis unicuique digito
+centum, et articulo mille.</p>
+<p>Si singularem per millenum, dabis digito mille, et
+articulo decem millia.</p>
+<p>Si singularem per decenum millenum, dabis digito
+decem millia, et articulo centum millia.</p>
+<p>Si singularem per centenum millenum, dabis digito
+centum millia, et articulo mille millia.
+</p>
+        </div2>
+
+<div2>
+          <head> <hi>De deceno.</hi> </head>
+<p>Si decenum per decenum, dabis digito centum,
+et articulo mille.</p>
+<p>Si decenum per centenum, dabis digito mille, et
+articulo decem millia.</p>
+<p>
+            <pb n="0681C"/>Si decenum per millenum, dabis digito decem millia,
+et articulo centum millia.</p>
+<p>Si decenum per decenum millenum, dabis digito
+centum millia, et articulo mille millia.</p>
+<p>Si decenum per centenum millenum, dabis digito
+mille millia, et etiam unicuique articulo decies mille
+millia.</p>
+</div2>
+
+<div2>
+          <head> <hi>De centeno.</hi> </head>
+<p>Si centenum per centenum, dabis digito decem
+millia, et articulo centum millia.</p>
+<p>Si centenum per millenum, dabis digito centum
+millia, et articulo decies centena millia.</p>
+<p>Si centenum per decenum millenum, dabis digito
+mille millia, et articulo decies mille millia.</p>
+<p>Si centenum per centenum millenum, dabis digito
+decies mille millia, et articulo centies mille millia.
+</p>
+        </div2>
+
+<div2>
+          <head> <hi>De milleno.</hi> </head>
+<p>Si millenum per millenum, dabis digito decies
+centena millia, et articulo millies mille millia.</p>
+<p>
+            <pb n="0681D"/>Si millenum per decenum millenum, dabis digito
+decies mille millia, et articulo centies mille millia.</p>
+<p>Si millenum per centenum millenum, dabis digito
+centies mille millia, et articulo centies millies mille
+millia.</p>
+</div2>
+
+<div2>
+          <head> <hi>De deceno milleno.</hi> </head>
+<p>Si decenum millenum per decenum millenum, dabis
+digito centies mille millia, et articulo millios
+mille millia.</p>
+<p>Si decenum millenum per centenum millenum,
+dabis digito millies mille millia, et articulo decies
+millies mille millia.
+</p>
+        </div2>
+
+<div2>
+          <head> <hi>De centeno milleno.</hi> </head>
+
+<pb n="0682A"/>
+<p>
+            <pb n="0682B"/>Si centenum millenum per centenum millenum,
+dabis digito decies millies mille millia, et articulo
+centies millies mille millia.</p>
+</div2>
+
+<div2>
+          <head> <hi>Quomodo dividatur singularis per singularem, vel centenus per centenum, vel millenus per millenum.</hi> </head>
+<p>In partitione numemorum abaci, sicut se habent
+singulares ad singulares, sic quodammodo habent
+se decem ad decenos, centeni ad centenos, milleni
+ad millenos, hoc modo:</p>
+<p>Si volueris dividere singulares per singulares, vel
+decenum per decenum, vel centenum per centenum,
+vel millenum per millenum, secundum denominationem
+eorum singulares singularibus subtrahes.
+</p>
+        </div2>
+
+<div2>
+          <head> <hi>Quomodo singulares sua quantitate metiantur decenos, centenos, millenos.</hi> </head>
+<p>In partitione numerorum abaci, sicut se habent
+singulares ad decenos et centenos et millenos, sic se
+habent decem ad centenos et millenos, et centeni ad
+<pb n="0682C"/>
+millenos, et milleni ad ultra se compositos decenos
+millenos, et centenos millenos, hoc modo: Si volueris
+per singularem numerum dividere decenum
+aut centenum, aut millenum, vel simul vel intermisse,
+differentiam divisionis a singulari ad decenum,
+per integram denominationem dividendi multiplicabis,
+et articulos quidem propria denominatione
+et posita differentia diminues, digitos vero
+digitis aggregabis: et si articuli provenient ut supra,
+diminues usque ad solos digitos, et millenus quidem
+habebit articulos in millenis, digitos in centenis,
+digitos in decenis; decenus articulos in decenis,
+digitos in singularibus.</p>
+</div2>
+
+<div2>
+          <head> <hi>Quomodo metiatur decenus centenum aut millenum, vel centenum millenum, vel millenum et ulteriores.</hi> </head>
+<p>Si volueris per decenum numerum dividere centenum
+vel millenum, aut per centenum millenum vel
+ulteriores, aut per millenum sequentes, differentiam
+<pb n="0682D"/>
+divisoris quasi singularis ad decenum, per integram
+denominationem dividendi multiplicabis, id est per
+vocabula singularis, ac decem articulos ac digitos
+diminues usque ad extremum divisorem, sicut fiebat
+in singularibus quemlibet numerum dividentibus.</p>
+</div2>
+
+<div2>
+          <head> <hi>Quomodo singulares cuncti, decenis metiantur decenos centenos, millenos, vel simul, vel intermisse.</hi> </head>
+<p>Si volueris per compositum decenum cum singulari
+dividere, vel simplicem decenum vel cum singulari
+compositum, considera quotam partem divisoris
+teneat singularis; nam secundus singularis habet
+<pb n="0683A"/>
+rationem ad secundas dividendi, tertius ad tertias,
+quartus ad quartas, quintus ad quintas, et deinceps,
+id est differentia a singulari divisoris ad decenum
+multiplicabitur per denominationem secundarum,
+tertiarum, quartarum; quod vero exsuperat secundas,
+tertias, quartas, quintas aggregabis; et si multipliciores
+sunt divisore, eadem regula diminuentur:
+similiter vero et singulares compositi ad dividendum
+aggregabuntur. Et in centenis et millenis idem facies,
+nisi quod unum centenum vel millenum in caeteros
+dissipabis, quod in uno non evenit deceno, et articuli
+quidem ab uno centeno vel milleno secundabuntur,
+a pluribus dividendorum obtinebunt sedes.</p>
+</div2>
+
+<div2>
+          <head> <hi>Item alia divisio centeni vel milleni, et deinceps per eosdem divisores.</hi> </head>
+<p>Si volueris dividere centenum vel millenum, et
+deinceps, per decenum cum singulari compositum,
+primum centenum veluti supra divides, sumpta differentia
+divisoris a singulari ad decenum: et quod
+<pb n="0683B"/>
+superaverit, per denominationem propositi centeni
+multiplicabis: et si singulariter centeno ad compositionem
+additur: aut decenus cum singulari, diminues
+vel aggregabis (quemadmodum superius dictum
+est) in decenis et singularibus: et primi quidem
+articuli sunt in summa dividendis proxima ac
+minore: augmentati vero in articulos alios, dividendorum
+obtinent sedes.</p>
+</div2>
+
+<div2>
+          <head> <hi>Quomodo decem juncti centenis, vel centeni millenis metiantur centenos aut millenos aut ulteriores.</hi> </head>
+<p>Si volueris per compositum centenum cum deceno,
+vel compositum millenum cum centeno dividere,
+aut centenum, aut millenum: considera quotam
+partem divisoris teneat quingenus, vel centenus, vel
+millenus, et per denominationem earum partium
+multiplica differentiam divisoris, sicut faciebas in
+singularibus junctis cum decenis.</p>
+</div2>
+
+<div2>
+          <head> <hi>Item alia divisio centeni vel milleni, et deinceps per eosdem compositos divisores et simplices.</hi> </head>
+
+<pb n="0683C"/>
+<p>Si volueris dividere centenum, vel millenum, per
+decenum, aut millenum per centenum, sumes differentiam
+divisoris, secundum rationem singularium
+ad decenum, et multiplicabis. Aut per totam denominationem
+dividendi, si simplex decenus, vel centenus
+divisor est, vel per secundas, vel per tertias,
+vel per quartas, vel per quintas, si compositus est;
+habita videlicet ratione, quam partem compositi divisoris
+teneat decenus vel centenus.</p>
+</div2>
+
+<div2>
+          <head> <hi>Quomodo, uno medio numerorum intermisso, juncti duo extremi caeteros metiantur.</hi> </head>
+<p>Si volueris dividere centenum vel millenum per
+compositum centenum vel millenum, uno intermisso,
+unum dividendorum sumes ad minuta componenda,
+et maximum divisorem reliquae parti comparabis. Et
+si quid abundaverit, relinquendis repones. Minutum
+autem per denominationem ejus, per quem divisor
+<pb n="0683D"/>
+coaequatur, dividendo multiplicabis. Et in digitis
+quidem perfecta ponetur differentia. Ante articulos
+vero, altera differentia, uno minus, quasi rationem
+habens ad juxta positos, cum sunt digiti et articuli.
+Nam solus articulus, id est sine digitis, integram
+proponit sibi differentiam. Solus digitus, integram
+supponit: et tum cum solus est digitus, ei qui ad
+minuta componenda seclusus est, differentia integra
+secundabitur. Et hae quidem differentiae, et si quis
+forte a maximo divisore seclusus est, significabunt
+quod relinquitur ex dividendis.</p>
+</div2>
+
+<div2>
+          <head> <hi>Quomodo centenus cum singulari metiatur millenum et ulteriores, vel millenus cum decenis decenos millenos et ulteriores.</hi> </head>
+
+<pb n="0684A"/>
+<p>Si volueris dividere millenum vel ulteriores, per
+centenum cum singulari compositum, unum millenum
+in centenos dissipabis. Et rursus unum centenum
+ad minuta componenda secludes, et maximum
+divisorem reliquae parti comparabis. Et si quid secludetur,
+relinquendis repones. Minutum autem, ut
+in superiori capitulo multiplicabis, reliquaque omnia
+vel quae secluduntur, vel quae pro differentiis adhibentur,
+ordinabis. Rursusque easdem differentias,
+ac si qui forte seclusi sunt, per denominationem
+propositi dividendi multiplicabis. Ac iterum eadem
+regula deduces, usque ad extremas differentias, et
+in millenis divisoribus cum decenis, ad decenos millenos
+et ulteriores, quasi eamdem ipsam rationem
+servabis.</p>
+</div2>
+
+<div2>
+          <head> <hi>Quot divisores sint in quolibet dividendo.</hi> </head>
+
+<pb n="0684B"/>
+<p>Si volueris nosse quot divisores sint in quolibet
+dividendo, articulos a quibus denominationes fiunt
+multiplicationis secundabis ad digitos, et si augmento
+eorum articuli provenient, reflectes ad articulos; et
+si in singularibus pares divisoribus provenerint, totidem
+unitates collectionibus aggregabis. Igitur et
+in denominationibus a toto et a partibus quae sunt a
+secundis et tertiis et quartis, et deinceps secundum
+eamdem rationem pro extremo divisore unitatem
+constitues. Et sicut in centenis et millenis, quod ab
+uno exsuperat, per denominationem totius summae
+multiplicantur: sic divisores, per denominationem
+totius dividendi multiplicabuntur. Sed in ipsis tantummodo
+centenis et millenis, simplex decenus divisor
+centeni vel milleni, et ultra compositorum denominationes
+mittit ad tertias, idem ad tertium locum
+ab eo quem dividit, scilicet in colligendis divisoribus.
+Centenus vel millenus divisores sui, et
+<pb n="0684C"/>
+compositi, uno relicto, denominationes suas mittunt
+ad extremos digitos.</p>
+</div2>
+
+<div2>
+          <head> <hi>De protensione quarumdam mensurarum terrae.</hi> </head>
+<p>Digitus est minima pars agrestium mensurarum.</p>
+<p>Uncia habet digitos tres.</p>
+<p>Palmus in quatuor protenditur digitos.</p>
+<p>Pedem sedecim metiuntur digiti.</p>
+<p>Passus quinque pedum mensuram sortitur.</p>
+<p>Pertica duos passus, videlicet decem pedes explicit.</p>
+<p>Passus centum et viginti quinque stadium absolvunt.</p>
+<p>Stadia octo milliarium praestant.</p>
+<p>Mille passus, idest milliarium et dimidium, leucam
+faciunt, habentem passus mille et quingentos.</p>
+<p>Duae leuvae, sive milliaria tria, restam efficiunt.</p>
+<p>Quidam leucam, pro leuva legunt.</p>
+<p>Ambitus totius terrae ducentorum quinquaginta
+duorum millium stadiorum absolvitur, quae faciunt
+<pb n="0684D"/>
+leuvas Gallorum viginti et unam, per duodecim divisis
+eisdem stadiis; milliaria triginta unum et quingenta:
+per quinquaginta in divisis eisdem stadiis.
+Passus tricies et semel, mille millia et quingentos
+pedes (centies vicies et quinquies, multiplicatis eisdem
+stadiis); centies quinquagies et septies mille
+(passibus) millia et quingentas uncias (quinquies
+multiplicatis) millies octingenties (pedibus) nonagies
+mille millia (duodecies multiplicatis) mille millia.
+Digitos quinque millia, sex centies septuagesies et
+unum mille; unciae per tres multiplicatae.
+
+</p>
+        </div2>
+</div1>
+</body>
+  </text>
+</TEI>

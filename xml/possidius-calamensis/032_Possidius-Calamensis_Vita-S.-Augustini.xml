@@ -1,0 +1,1740 @@
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+        schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+     <fileDesc>
+         <titleStmt>
+              <title>Vita S. Augustini</title>
+              <author ref="http://viaf.org/viaf/77108519">Possidius Calamensis<date/> </author>
+         </titleStmt>
+         <editionStmt>
+              <edition>early modern edition, no apparatus</edition>
+              <editor>Jacques-Paul Migne</editor>
+         </editionStmt>
+         <publicationStmt>
+                 <publisher>J. P. Migne</publisher>
+                 <pubPlace>Parisiis</pubPlace>
+                 <date>1841</date>
+              </publicationStmt>
+          <seriesStmt>
+           <title>Patrologia Latina, vol. 32</title>
+           <idno>PosCal.ViSAu</idno>
+          </seriesStmt>
+          <notesStmt>
+  			<note/>
+ 		  </notesStmt>
+  		<sourceDesc>
+    		<p>Patrologia Latina</p>
+  		</sourceDesc>
+ 	</fileDesc>
+      <encodingDesc>
+         <projectDesc>
+        <p>this file was encoded in TEI xml for the University of Zurich's <emph>Corpus Corporum</emph> project (www.mlat.uzh.ch) by Ph. Roelli in 2019</p>
+      </projectDesc>
+          <editorialDecl>
+             <normalization>
+          <p>Classical Latin orthography</p>
+        </normalization>
+          </editorialDecl>
+      </encodingDesc>
+ 	  <profileDesc>
+		<creation>
+ 		<date/>
+  		</creation>
+  	  <langUsage>
+  		<language ident="lat">latin</language>
+  	  </langUsage>
+  	  <textClass>
+  		<keywords>
+ 		 <list>
+ 		  <item/>
+		  <item/>
+	  	 </list>
+  		</keywords>
+  		<keywords scheme="genre">
+  		 <list>
+   			<item/>
+  		</list>
+  		</keywords>
+  		<keywords scheme="period">
+ 		 <list>
+   			<item/>
+  		 </list>
+  		</keywords>
+ 	   </textClass>
+ 	</profileDesc>
+ </teiHeader>
+<text>
+ <body>	
+
+
+<note>
+        <div1>
+          <head>NOTA.</head>
+<pb n="0033"/>
+<p> <hi>Variis lectionibus quas PP. Maurini tum e sex codicibus, scilicet duobus Floriacensibus, Germanensi, Vedastino,
+Fossatensi et Cisterciensi, tum ex editionibus antiquis eruere, complures alias adjecimus depromptas ex
+Joanne Salinas, de quo supra in Vita Possidii. Eruditus ille vir, cui nonnullae debentur ejusdem generis lucubrationes
+et imprimis Commonitorii Lirinensis exquisitissima editio, ut bene noverunt nostri</hi> Theologiae Cursus Completi <hi>lectores, Vitam D. Augustini auctore Possidio Romae vulgavit, anno 1731. Hi sunt fontes unde variantes
+sibi proprias hausit: Duo codices in Bibliotheca Suecorum Reginae inscripti numeris 541 et 1025, tresque alii codices
+Bibliothecae Vaticanae, 1188, 1190 et 1191 numerati.</hi> 
+ M.
+<pb n="0033"/>
+          </p>
+</div1>
+      </note>
+
+<div1>
+        <head>PRAECIPUARUM ABBREVIATIONUM EXPLICATIO.</head>
+<list>
+<item>
+<pb n="0033"/>Cd. Codex.</item>
+<item>Cdd. Codices.</item>
+<item>Ms. Manuscriptus.</item>
+        </list>
+
+<pb n="0034"/>
+<list>
+<item>Mss. Manuscripti.</item>
+<item>Edd. Editi.</item>
+<item>Vatic. Vaticanus codex.  M. </item>
+        </list>
+
+
+<div2>
+          <head>PRAEFATIO.</head>
+
+<pb n="0033"/>
+<p>Inspirante rerum omnium factore et gubernatore
+Deo, mei memor propositi, quo per gratiam Salvatoris
+omnipotenti ac divinae per fidem Trinitati servire
+decrevi, et antea in vita laicorum, et nunc
+in officio episcoporum, studens ex qualicumque
+accepto ingenio et sermone aedificationi prodesse
+sanctae ac verae Christi Domini catholicae Ecclesiae, de
+vita et moribus praedestinati, et suo tempore praesentati
+ sacerdotis optimi Augustini, quae in eodem vidi,
+ab eoque audivi, minime reticere debeo. Id enim
+etiam ante nos factitatum fuisse a religiosissimis sanctae
+matris Ecclesiae catholicae viris legimus et comperimus,
+qui divino afflati Spiritu, sermone proprio
+atque stilo, et auribus et oculis scire volentium, dicendo
+et scribendo similia studiosorum notitiae intulerunt,
+quales quantique viri ex communi Domini gratia
+ in rebus humanis, et vivere, et usque in finem
+obitus perseverare meruerunt. Idcirco ipse quoque dispensatorum
+omnium minimus, fide non ficta, qua Domino
+dominantium omnibusque bonis serviendum et
+placendum est fidelibus, de praedicti venerabilis viri
+et exortu, et procursu, et debito fine, quae per eum
+didici, et expertus sum, quam plurimis annis ejus inhaerens
+charitati, ut Dominus donaverit, explicandum
+suscepi. Verum summam quaeso majestatem, quo munus
+<pb n="0034"/>
+hujusmodi a me arreptum ita geram et peragam,
+ut nec Patris luminum offendam veritatem, nec bonorum
+Ecclesiae filiorum ulla ex parte fraudare videar
+charitatem. Nec attingam ea omnia insinuare, quae
+idem beatissimus Augustinus in suis Confessionum
+libris de semetipso, qualis ante perceptam gratiam
+fuerit, qualisque jam sumpta viveret, designavit. Hoc
+enim facere voluit, ut ait Apostolus, ne de se quisquam
+hominum supra quam se esse noverat, aut de se auditum
+fuisset, crederet vel putaret <note>(II Cor. XII, 6)</note>,
+humilitatis sanctae more utens, et jam nullum fallens,
+sed laudem non suam, sed sui Domini, de
+propria liberatione ac munere quaerens, ex iis videlicet
+quae jam perceperat; et fraternas preces poscens,
+de iis quae accipere cupiebat. <hi>Sacramentum</hi> igitur <hi>regis,</hi> 
+ut angelica auctoritate prolatum est, <hi>bonum est abscondere:
+opera autem Domini revelare et confiteri, honorificum
+est <note>(Tobiae XII, 7)</note>
+            </hi>.</p>
+</div2>
+
+<div2>
+          <head>CAPUT PRIMUM.-- <hi>Augustini ortus, conversio et baptismus. Ambrosii doctrina revocatur ab errore Manichaeorum. Baptizatur ab eodem.</hi> </head>
+<p>Ex provincia ergo Africana, civitate Tagastensi,
+<pb n="0035"/>
+de numero curialium parentibus honestis et
+christianis progenitus erat; alitusque ac nutritus
+eorum cura, et diligentia impensisque, secularibus litteris
+eruditus apprime, omnibus videlicet disciplinis
+imbutus, quas liberales vocant. Nam et grammaticam
+prius in sua civitate, et rhetoricam in Africae capite
+Carthagine postea docuit. Consequenti etiam tempore
+trans mare in urbe Roma, et apud Mediolanum,
+ubi tunc imperatoris Valentiniani minoris comitatus
+fuerat constitutus. In qua urbe tunc episcopatum administrabat
+acceptissimus Deo, et in optimis viris praeclarissimus
+sacerdos Ambrosius. Hujus interea verbi
+Dei praedicatoris frequentissimis in ecclesia disputationibus
+astans in populo, intendebat suspensus atque
+affixus. Verum aliquando Manichaeorum apud Carthaginem
+adolescens fuerat errore seductus: et ideo caeteris
+suspensior aderat, ne quid vel pro ipsa, vel contra
+ipsam haeresim diceretur. Et praevenit Dei liberatoris
+clementia sui sacerdotis cor pertractantis, ut contra
+illum errorem incidentes legis solverentur quaestiones:
+atque ita edoctus, sensim atque paulatim haeresis
+illa miseratione divina ejus ex animo pulsa est;
+protinusque ipse in fide catholica confirmatus, proficiendi
+in religione eidem amoris ardor innatus est,
+quo propinquantibus diebus sanctis Paschae salutis
+aquam perciperet. Et factum est divina praestante opitulatione,
+ut per illum talem ac tantum antistitem
+Ambrosium, et doctrinam salutarem Ecclesiae catholicae,
+et divina perciperet Sacramenta.</p>
+</div2>
+
+<div2>
+          <head>CAPUT II.-- <hi>Relictis omnibus suscipit propositum serviendi Deo, jam annis major triginta.</hi> </head>
+<p>Moxque ex intimis cordis medullis spem omnem
+quam habebat in saeculo, dereliquit; jam non uxorem,
+non filios carnis, non divitias, non honores saeculi
+quaerens; sed Deo cum suis servire statuit, et in illo, et
+ex illo pusillo grege esse studens, quem Dominus alloquitur,
+dicens: <hi>Nolite timere, pusillus grex, quoniam
+complacuit Patri vestro dare vobis regnum. Vendite quae
+possidetis, et date eleemosynam: facite vobis sacculos
+non veterascentes, thesaurum non deficientem in coelis <note>(Luc. XII, 32)</note>
+            </hi>,
+et caetera. Et illud quod dicit iterum
+<pb n="0036"/>
+Dominus, idem vir sanctus facere cupiens: <hi>Si vis esse
+perfectus, vende omnia quae habes, et da pauperibus, et
+habebis thesaurum in coelis; et veni, sequere me <note>(Matth.
+XIX, 21)</note>
+            </hi>. Et super fidei fundamentum aedificare desiderans,
+non ligna, fenum, et stipulam; sed aurum,
+argentum, et lapides pretiosos. Et erat tunc annis
+major triginta, sola superstite matre, sibique adhaerente,
+et de suscepto ejus proposito serviendi Deo
+amplius quam de carnis nepotibus exsultante. Nam
+ejus pater antea defunctus erat. Renuntiavit etiam
+scholasticis, quos rhetoricam docebat, ut sibi magistrum
+alium providerent, eo quod servire Deo ipse
+decrevisset.</p>
+</div2>
+
+<div2>
+          <head>CAPUT III.-- <hi>Secessus Augustini. Quidam ab Augustino conversus.</hi> </head>
+<p>Ac placuit ei percepta gratia cum aliis civibus
+et amicis suis Deo pariter servientibus ad Africam
+et propriam domum agrosque remeare. Ad quos
+veniens, et in quibus constitutus, ferme triennio, et à
+se jam alienatis curis saecularibus, cum iis qui eidem
+adhaerebant, Deo vivebat, jejuniis, orationibus, bonisque
+operibus, in lege Domini meditans die ac nocte.
+Et de iis quae sibi Deus cogitanti atque oranti intellecta
+revelabat; et praesentes et absentes sermonibus
+ac libris docebat. Contigit forte eodem tempore, ut
+quidam ex iis quos dicunt Agentes in rebus, apud
+Hipponem-Regium constitutus, bene christianus,
+Deumque timens, comperta ejus bona fama atque doctrina,
+desideraret atque optaret eum videre, promittens
+se posse mundi hujus omnes contemnere cupiditates
+atque illecebras, si aliquando ex ejus ore Dei
+verbum audire meruisset. Quod cum ad se fideli fuisset
+relatione delatum, liberare animam cupiens ab
+hujus vitae periculis morteque aeterna, ad memoratam
+ultro atque confestim venit civitatem, et hominem
+visum allocutus frequentius atque exhortatus est,
+quantum Deus donabat, ut quod Deo voverat reddidisset.
+Ac se ille de die in diem facturum pollicebatur,
+nec tamen in ejus tunc hoc implevit praesentia:
+sed vacare utique et inane esse non potuit, quod
+per tale vas mundum et in honore, utile Domino, et
+ad omne opus bonum paratum <note>(II Tim. II, 21)</note>, in
+omni loco divina gerebat providentia.</p>
+</div2>
+
+<div2>
+          <head>CAPUT IV.-- <hi>Capitur ad presbyterii gradum.</hi> </head>
+<p>Eodem itaque tempore in Ecclesia Hipponensi
+catholica Valerius sanctus episcopatum gerebat. Qui
+cum, flagitante ecclesiastica necessitate, de providendo
+<pb n="0037"/>
+et ordinando presbytero civitati, plebem Dei
+alloqueretur, et exhortaretur; jam scientes catholici
+sancti Augustini propositum et doctrinam, manu injecta
+(quoniam et idem in populo securus et ignarus
+quid futurum esset astabat: solebat autem laicus, ut
+nobis dicebat, ab eis tantum ecclesiis quae non haberent
+episcopos, suam abstinere praesentiam) eum ergo
+tenuerunt, et, ut in talibus consuetum est, episcopo
+ordinandum intulerunt, omnibus id uno consensu et
+desiderio fieri perficique petentibus, magnoque studio
+et clamore flagitantibus, ubertim eo flente: nonnullis
+quidem lacrymas ejus, ut nobis ipse retulit, tunc superbe
+interpretantibus, et tanquam eum consolantibus
+ac dicentibus, quia et locus presbyterii, licet ipse
+majore dignus esset, appropinquaret tamen episcopatui,
+cum ille homo Dei, ut nobis retulit, majori consideratione
+intelligeret et gemeret, quam multa et magna
+suae vitae pericula de regimine et gubernatione
+Ecclesiae impendere jam ac provenire spectaret, atque
+ideo fleret. Et eorum, ut voluerunt, completum
+est desiderium.</p>
+</div2>
+
+<div2>
+          <head>CAPUT V.-- <hi>Monasterium instituit. Valerius episcopus Augustino presbytero dat potestatem coram se praedicandi verbum Dei.</hi> </head>
+<p>Factus ergo presbyter monasterium intra ecclesiam
+mox instituit; et cum Dei servis vivere coepit
+secundum modum et regulam sub sanctis Apostolis
+constitutam <note>(Act. IV, 32)</note>: maxime ut nemo quidquam
+proprium in illa societate haberet, sed eis
+essent omnia communia, et distribueretur unicuique
+sicut opus erat; quod jam ipse prior fecerat, dum
+de transmarinis ad sua remeasset. Sanctus vero Valerius
+ordinator ejus, ut erat vir pius et Deum timens,
+exsultabat, et Deo gratias agebat, suas exauditas a
+Domino fuisse preces, quas se frequentissime fudisse
+narrabat, ut sibi divinitus homo concederetur talis,
+qui posset verbo Dei et doctrina salubri Ecclesiam
+Domini aedificare: cui rei se homo natura Graecus,
+minusque latina lingua et litteris instructus, minus
+utilem pervidebat. Et eidem presbytero potestatem
+dedit coram se in ecclesia Evangelium praedicandi,
+ac frequentissime tractandi; contra usum quidem et
+consuetudinem Africanarum Ecclesiarum: unde etiam
+ei nonnulli episcopi detrahebant. Sed ille vir venerabilis
+ac providus in Orientalibus Ecclesiis id ex more
+fieri sciens et certus, et utilitati Ecclesiae consulens,
+obtrectantium non curabat linguas, dummodo
+factitaretur a presbytero, quod a se episcopo impleri
+minime posse cernebat. Unde accensa et ardens
+elevata super candelabrum lucerna, omnibus qui in
+domo erant lucebat <note>(Matth. V, 15)</note>. Et postea currente
+et volante hujusmodi fama, bono praecedente
+exemplo, accepta ab episcopis potestate, presbyteri
+<pb n="0038"/>
+nonnulli coram episcopis populis tractare coeperunt
+verbum Dei.</p>
+</div2>
+
+<div2>
+          <head>CAP. VI.-- <hi>Conflictus August cum Fortunato Manichaeo.</hi> </head>
+<p>Sane in illa tunc Hipponensi urbe Manichaeorum
+pestilentia quam plurimos vel cives vel peregrinos
+et infecerat et penetraverat, seducente et decipiente
+ejusdem haeresis quodam presbytero nomine
+Fortunato, ibidem conversante atque manente.
+Interea Hipponenses cives et peregrini Christiani
+tam catholici quam etiam Donatistae adeunt presbyterum,
+ac deposcunt, ut illum hominem Manichaeorum
+presbyterum, quem doctum credebant, videret,
+et cum eodem de Lege tractaret. Quod idem, ut
+scriptum est, paratus ad responsionem omni poscenti
+se rationem de fide et spe quae in Deum est <note>(I Petr.
+III, 15)</note>, potensque exhortari in doctrina sana, et contradicentes
+redarguere <note>(Tit. I, 9)</note>, minime renuit.
+Sed utrum etiam ille hoc fieri vellet, sciscitatus est.
+At illi confestim ad ipsum Fortunatum id detulerunt,
+petentes et exhortantes ac flagitantes, quod id minime
+recusaret. Sane quoniam idem Fortunatus jam
+apud Carthaginem sanctum noverat Augustinum adhuc
+in eodem secum errore constitutum; cum eodem
+congredi pavitabat. Verumtamen suorum maxime
+instantia coactus ac verecundatus, promisit in cominus
+se esse venturum, certamenque disputandi subiturum.
+Unde condicto die et loco convenerunt in
+unum, concurrentibus quam plurimis studiosis turbisque
+curiosis, et apertis notariorum tabulis, disputatio
+coepta primo, et secundo finita est die. In qua
+ille Manichaeus praeceptor, ut gestorum continet fides,
+nec catholicam assertionem potuit vacuare, nec Manichaeorum
+sectam veritate subnixam valuit comprobare:
+sed responsione deficiens, ultimo collaturum
+se cum suis majoribus ea, quae refellere non potuit,
+prosecutus est; et si sibi forte de his satis minime
+fecissent, suae animae consulturum: atque ita ab
+omnibus apud quos magnus et doctus videbatur, nihil
+valuisse in suae sectae assertione judicatus est. Qua
+ille confusione affectus, et sequenti tempore de Hipponensi
+civitate profectus, ad eam amplius non remeavit:
+ac sic per memoratum Dei hominem omnium
+cordibus, vel qui aderant, vel qui absentes illa quae
+gesta sunt cognoverant, error ille ablatus, catholica
+est intimata ac retenta sincera religio.</p>
+</div2>
+
+<div2>
+          <head>CAPUT VII.-- <hi>Libri et tractatus Augustini contra fidei hostes ab ipsis etiam haereticis ingenti ardore excepti.</hi> </head>
+<p>Et docebat ac praedicabat ille privatim et publice,
+<pb n="0039"/>
+in domo et in ecclesia, salutis verbum cum
+omni fiducia adversus Africanas haereses, maximeque
+contra Donatistas, Manichaeos et Paganos, libris
+confectis, et repentinis sermonibus, ineffabiliter
+admirantibus Christianis et collaetantibus, et
+hoc ipsum ubi poterant non tacentibus, sed diffamantibus.
+Sicque, adjuvante Domino, levare in
+Africa Ecclesia catholica exorsa est caput, quae
+multo tempore illic convalescentibus haereticis, praecipueque
+rebaptizante Donati parte majorem multitudinem
+Afrorum, seducta et oppressa jacebat. Et
+hos ejus libros sive tractatus mirabili Dei gratia procedentes
+ac profluentes, instructos rationis copia,
+atque auctoritate sanctarum Scripturarum, ipsi quoque
+haeretici concurrentes cum Catholicis ingenti
+ardore audiebant: et quisquis, ut voluit, et potuit,
+notarios adhibens, etiam ea quae dicebantur excepta
+descripsit. Et inde jam per totum Africae corpus praeclara
+doctrina odorque suavissimus Christi diffusus
+et manifestatus est, congaudente quoque, eo comperto,
+Ecclesia Dei transmarina. Quoniam sicut dum
+patitur unum membrum, compatiuntur omnia membra;
+ita etiam cum glorificatur unum membrum,
+congaudent omnia membra <note>(I Cor. XII, 26)</note>.</p>
+</div2>
+
+<div2>
+          <head>CAPUT VIII.-- <hi>Designatur episcopus, vivo Valerio, et à Megalio primate ordinatur.</hi> </head>
+<p>Ille vero beatus senex Valerius caeteris ex hoc
+amplius exsultans, et Deo gratias agens de concesso
+sibi speciali beneficio, metuere coepit, ut est humanus
+animus, ne ab alia Ecclesia sacerdote privata,
+ad episcopatum quaereretur, et sibi auferretur:
+nam et id provenisset, nisi et hoc idem episcopus
+cognito, ad locum secretum eum transire curasset,
+atque occultatum a quaerentibus minime
+inveniri fecisset. Unde amplius formidans idem venerabilis
+senex, et sciens se corpore et aetate infirmissimum,
+egit secretis litteris apud primatem episcoporum
+Carthaginensem, allegans imbecillitatem corporis
+sui aetatisque gravitatem, et obsecrans ut Hipponensi
+Ecclesiae ordinaretur episcopus, quo suae cathedrae
+non tam succederet, sed consacerdos accederet Augustinus.
+Et quae optavit et rogavit satagens, rescripto
+impetravit. Et postea petito ad visitandum et
+adveniente ad Ecclesiam Hipponensem tunc primate
+<pb n="0040"/>
+Numidiae Megalio Calamensi episcopo, et Valerius
+antistes episcopis qui forte tunc aderant, et clericis
+omnibus Hipponensibus, et universae plebi inopinatam
+cunctis suam insinuat tunc voluntatem:
+omnibusque audientibus gratulantibus, atque id fieri
+perficique ingenti desiderio clamantibus, episcopatum
+suscipere contra morem Ecclesiae suo vivente episcopo
+presbyter recusabat. Dumque illi fieri solere, ab
+omnibus suaderetur, atque id ignaro transmarinis et
+Africanis Ecclesiae exemplis probaretur, compulsus
+atque coactus succubuit, et episcopatus curam et
+majoris loci ordinationem suscepit. Quod in se postea
+fieri non debuisse, ut vivo suo episcopo ordinaretur,
+et dixit, et scripsit <note>(Epist. 213, n. 4)</note>, propter concilii
+universalis vetitum, quod jam ordinatus didicit:
+nec quod sibi factum esse doluit, aliis fieri voluit.
+Unde etiam sategit, ut conciliis constitueretur
+episcoporum, ab ordinatoribus deberi ordinandis vel
+ordinatis omnium statuta sacerdotum in notitiam
+esse deferenda.</p>
+</div2>
+
+<div2>
+          <head>CAPUT IX.-- <hi>Pugnat cum Donatistis.</hi> </head>
+<p>Atque ita factum est, ut episcopus multo instantius
+ac ferventius, majore auctoritate, non adhuc
+in una tantum regione, sed ubicumque rogatus venisset,
+verbum salutis aeternae alacriter ac gnaviter
+pullulante atque crescente Domini Ecclesia praedicaret,
+paratus semper poscentibus reddere rationem
+de fide et spe, quae in Deum est. Et ejus dicta atque
+excepta, maxime Donatistae in eadem Hipponensi
+vel vicina manentes civitate, ad suos episcopos deferebant.
+Quae cum audissent, et contra forte aliquid
+dicerent, aut a suis refellebantur, aut eadem responsa
+ad sanctum Augustinum deferebantur, eisque compertis,
+patienter ac leniter, et, ut scriptum est, cum
+timore et tremore salutem omnium operabatur <note>(Philipp. II, 12)</note>:
+ostendens, quam nihil illi refellere
+voluerint ac valuerint, quamque verum manifestumque
+sit quod Ecclesiae Dei fides tenet ac docet.
+Et haec diebus ac noctibus ab eodem jugiter agebantur.
+Nam et epistolas privatas ad quosque ejusdem
+erroris episcopos, et eminentes scilicet laicos dedit,
+ratione reddita admonens atque exhortans, ut vel ab
+illa se pravitate corrigerent, vel certe ad disputationem
+venirent. At illi causae diffidentia ne quidem unquam
+<pb n="0041"/>
+rescribere voluerunt: sed irati furiosa loquebantur,
+atque seductorem et deceptorem animarum Augustinum
+esse, et privatim et publice conclamabant; et ut
+lupum occidendum esse in defensionem gregis sui,
+dicebant et tractabant; omniaque peccata a Deo indubitanter
+esse credendum posse dimitti iis qui hoc
+facere ac perficere potuissent, nec Deum timentes,
+nec homines erubescentes. Et ut eorum causae diffidentia
+ cunctis innotesceret, elaboravit: et publicis
+gestis conventi, non sunt ausi conferre.</p>
+</div2>
+
+<div2>
+          <head>CAPUT X.-- <hi>Circumcellionum furor.</hi> </head>
+<p>Habebant etiam iidem Donatistae per suas pene
+omnes Ecclesias inauditum hominum genus perversum
+ac violentum, velut sub professione continentium
+ambulantes, qui Circumcelliones dicebantur.
+Et erant in ingenti numero et turbis per omnes pene
+Africanas regiones constituti. Qui malis imbuti doctoribus,
+audacia superba et temeritate illicita, nec
+suis, nec alienis aliquando parcebant, contra jus
+fasque incautis interdicentes hominibus: et nisi
+obedissent, damnis gravissimis et caedibus afficiebant,
+armati diversis telis, bacchantes per agros villasque,
+usque ad sanguinis effusionem accedere non
+metuentes. Sed dum verbum Dei sedulo praedicaretur,
+et cum his qui oderant pacem, pacis ratio haberetur;
+illi loquentem debellabant gratis. Et cum
+adversus eorum dogma veritas innotesceret, qui volebant
+<pb n="0042"/>
+et poterant, sese inde vel eripiebant vel subducebant,
+et paci atque unitati Ecclesiae cum suis
+quibus poterant cohaerebant. Unde illi sui erroris congregationes
+minui videntes, atque augmentis Ecclesiae
+invidentes, accensi exardescebant ira gravissima,
+et intolerabiles persecutiones unitati Ecclesiae compacti
+ faciebant; ipsisque sacerdotibus catholicis
+et ministris aggressiones diurnas atque nocturnas,
+direptionesque rerum omnium inferebant. Nam et
+multos Dei servos caedibus debilitaverunt. Aliquibus
+etiam calcem cum aceto in oculos miserunt, aliosque
+occiderunt. Unde etiam suis iidem Donatistae rebaptizatores
+in odium veniebant.</p>
+</div2>
+
+<div2>
+          <head>CAPUT XI.-- <hi>Profectus Ecclesiae per Augustinum. Monasteria per ejus alumnos instituta.</hi> </head>
+<p>Proficiente porro doctrina divina, sub sancto et
+cum sancto Augustino in monasterio Deo servientes,
+Ecclesiae Hipponensi clerici ordinari coeperunt.
+Ac deinde innotescente et clarescente de die in
+diem Ecclesiae catholicae praedicationis veritate,
+sanctorumque servorum Dei proposito, continentia,
+et paupertate profunda, ex monasterio quod per
+illum memorabilem virum et esse et crescere coeperat,
+magno desiderio poscere atque accipere episcopos
+et clericos pax Ecclesiae atque unitas et coepit
+primo, et postea consecuta est. Nam ferme decem,
+quos ipse novi, sanctos ac venerabiles viros continentes
+et doctissimos, beatus Augustinus diversis Ecclesiis,
+nonnullis quoque eminentioribus, rogatus
+dedit. Similiterque et ipsi ex illorum sanctorum proposito
+venientes, Domini Ecclesiis propagatis, et monasteria
+instituerunt; et studio crescente aedificationis
+verbi Dei, caeteris Ecclesiis promotos fratres ad suscipiendum
+sacerdotium praestiterunt. Unde per multos
+et in multis salubris fidei, spei, et charitatis Ecclesiae
+innotescente doctrina, non solum per omnes Africae
+partes, verum etiam in transmarinis, et per libros
+editos atque in graecum sermonem translatos, ab illo
+uno homine, et per illum multis, favente Deo, multa
+innotescere meruerunt. Atque hinc, ut scriptum est,
+peccator videns irascebatur, dentibus suis frendebat,
+et tabescebat <note>(Psal. CXI, 10)</note>: servi autem Dei, ut
+<pb n="0043"/>
+dictum est, cum his qui oderant pacem, erant pacifici;
+et cum loquerentur, debellabantur gratis ab eis <note>(Psal. CXIX, 7)</note>.</p>
+</div2>
+
+<div2>
+          <head>CAPUT XII.-- <hi>Augustinus paratas sibi insidias errore ductoris devitat. Multa auraria haereticis indicta.</hi> </head>
+<p>Aliquoties vero etiam vias armati iidem Circumcelliones
+contra famulum Dei Augustinum obsederunt,
+dum forte iret rogatus ad visitandas, instruendas
+et exhortandas catholicas plebes; quod ipse
+frequentissime faciebat. Et aliquando contigit, ut illi
+succenturiati hactenus perderent captionem: evenit
+enim Dei quidem providentia, sed ducatoris hominis
+errore, ut per aliam viam cum suis comitibus,
+sacerdos quo tendebat venisset, atque per hunc quem
+postea cognovit errorem, manus impias evasisset. Et
+cum in omnibus liberatori Deo gratias egisset, omnino
+suo more illi nec laicis nec clericis pepercerunt,
+sicut publica contestantur gesta.</p>
+<p>Inter ea silendum non est, quod ad laudem Dei
+per illius tam egregii in Ecclesia viri studium domusque
+Dei zelum adversus praedictos rebaptizatores Donatistas
+gestum et perfectum est. Cum forte unus ex
+iis quos de suo monasterio et clero episcopos Ecclesiae
+propagaverat, ad suam curam pertinentem Calamensis
+Ecclesiae dioecesim visitaret, et quae didicerat
+pro pace Ecclesiae contra illam haeresim praedicaret,
+factum est ut medio itinere eorum insidias incurrisset,
+et pervasum cum omnibus illi comitantibus, sublatis
+animalibus et rebus, injuriis et caede eum gravissima
+affecissent. De qua re, ne pacis Ecclesiae amplius
+impediretur profectus, defensor Ecclesiae inter
+leges non siluit. Et praeceptus est Crispinus, qui eisdem
+Donatistis in Calamensi civitate et regione episcopus
+fuit, praedicatus scilicet et multi temporis, et
+doctus ad mulctam teneri aurariam publicis legibus
+contra haereticos constitutam. Qui resultans legibus
+praesentatus cum apud Proconsulem se negaret haereticum,
+oborta est necessitas, ut illi recedente Ecclesiae
+defensore, a catholico episcopo resisteretur,
+et convinceretur eum esse, quod se fuisse negaverat:
+quoniam si ab eodem dissimularetur, forte catholicus
+episcopus ab ignorantibus haereticus crederetur,
+illo se quod erat negante, atque ita ex hac desidia infirmis
+scandalum nasceretur. Et memorabili Augustino
+antistite omnimodis instante, ad controversiam
+ambo illi Calamenses episcopi venerunt, et de ipsa diversa
+communione tertio conflictum secum egerunt,
+magna populorum christianorum multitudine causae
+exitum, et apud Carthaginem, et per totam Africam
+<pb n="0044"/>
+exspectante: atque ille Crispinus proconsulari et libellari
+sententia est pronuntiatus haereticus. Pro quo
+ille apud Cognitorem catholicus episcopus intercessit,
+ne auraria mulcta exigeretur; et ei est beneficium impetratum.
+Unde cum ingratus ad piissimum Principem
+ provocasset, et ab Imperatore relationi debitum
+est responsum solutum, et consecutum est praeceptum,
+nullo prorsus loco haereticos Donatistas esse
+debere, et eos ad vim legum omnium contra haereticos
+latarum ubique teneri debere. Ex quo et Judex,
+et Officium, et idem Crispinus, quod minime fuerit
+exactus, praecepti sunt denas auri libras fisci juribus
+inferre. Sed protinus opera data est per catholicos
+episcopos, praecipue per sanctae memoriae Augustinum,
+ut illa omnium condemnatio principis dimitteretur
+indulgentia: et Domino adjuvante perfectum est.
+Qua diligentia et sancto studio multum crevit Ecclesia.
+</p>
+        </div2>
+
+<div2>
+          <head>CAPUT XIII.-- <hi>Pax Ecclesiae per Augustinum.</hi> </head>
+<p>Et de his omnibus pro pace Ecclesiae gestis, Augustino
+Dominus et hic palmam dedit, et apud se
+justitiae coronam reservavit: ac magis magisque,
+juvante Christo, de die in diem augebatur et multiplicabatur
+pacis unitas, et Ecclesiae Dei fraternitas.
+Et id maxime factum est post collationem, quae ab
+universis episcopis catholicis apud Carthaginem cum
+eisdem Donatistarum episcopis postmodum facta est,
+id jubente gloriosissimo et religiosissimo imperatore
+Honorio; propter quod perficiendum etiam a suo latere
+tribunum et notarium Marcellinum ad Africam
+judicem miserat. In qua controversia illi omnimodis
+confutati, atque de errore a Catholicis convicti, sententia
+Cognitoris notati sunt; et post eorum appellationem,
+piissimi Regis responso juste inter haereticos
+condemnati sunt. Ex qua ratione solito amplius eorum
+episcopi cum suis clericis et plebibus communicaverunt,
+et pacem tenentes catholicam, multas eorum
+persecutiones usque ad membrorum amputationem
+et internecionem pertulerunt. Et totum illud
+bonum, ut dixi, per sanctum illum hominem, consentientibus
+nostris episcopis et pariter satagentibus, et
+coeptum et perfectum est.</p>
+</div2>
+
+<div2>
+          <head>CAPUT XIV.-- <hi>Emeritus episcopus Donatista superatus.</hi> </head>
+<p>Porro autem quoniam post illam, quae cum Donatistis
+facta est, collationem, non defuerunt qui dicerent,
+<pb n="0045"/>
+permissos non fuisse eosdem episcopos apud
+potestatem, quae causam audivit, dicere omnia
+pro suis partibus, quoniam catholicae communionis
+Cognitor suae favebat Ecclesiae: licet hoc deficientes
+et victi ad excusationem jactarent, quandoquidem et
+ante controversiam iidem haeretici catholicae communionis
+eumdem esse noverant, et cum ab eodem convenirentur
+publicis gestis, quod ad collationem occurrerent,
+se esse facturos prosecuti sunt. Poterant
+utique suspectum eum habentes, recusare congressum.
+Tamen omnipotentis Dei praestitit auxilium, ut postea
+in Caesareensi Mauritaniae civitate constitutus venerabilis
+memoriae Augustinus, quo eum venire cum aliis
+ejus coepiscopis Sedis apostolicae litterae compulerant,
+ob terminandas videlicet alias Ecclesiae necessitates:
+hac ergo occasione provenit, ut Emeritum
+ejusdem loci Donatistarum episcopum, quem suae
+sectae praecipuum in illa collatione habuerunt defensorem,
+videret, et cum eodem publice in ecclesia populo
+astante diversae communionis, ex hoc ipso disputaret,
+et provocaret gestis ecclesiasticis, ut quod forte,
+sicut dicebant, prosequi potuit in collatione, sed permissus
+non erat, in praesenti sine alicujus potestatis
+prohibitione aut potentia securus dicere minime dubitaret,
+et in sua civitate suis omnibus praesentibus
+civibus fiducialiter propriam defendere communionem
+non denegaret. Ille neque hac hortatione, nec suorum
+parentum et civium instanti petitione id facere voluit,
+qui ei pollicebantur, se ad ejus redituros communionem,
+etiam cum discrimine patrimoniorum salutisque
+suae temporalis, si modo catholicam superaret assertionem.
+At ille amplius dicere illis gestis nihil voluit,
+nec valuit, nisi tantum: <hi>Jam illa,</hi> inquit, <hi>gesta continent
+apud Carthaginem inter episcopos confecta, utrum
+vicerimus, an victi fuerimus.</hi> Et alio loco, dum a notario,
+ut responderet, admoneretur, et reticeret, ejus
+cunctis manifestata diffidentia, Ecclesiae Dei augmenta
+ac firmamenta provenerunt. Quisquis ergo diligentiam
+et operam beatissimae memoriae Augustini pro Ecclesiae
+Dei statu cognoscere plenius voluerit, etiam illa
+percurrat gesta: et inveniet quae vel qualia protulerit,
+quibus illum doctum, eloquentem, et praedicatum
+hominem provocarit, hortatusque fuerit ut pro
+suae defensione partis quod vellet ediceret; illumque
+victum cognoscet.</p>
+</div2>
+
+<div2>
+          <head>CAPUT XV.-- <hi>Digressione concionantis conversus negotiator, nomine Firmus.</hi> </head>
+<p>Scio item non solus ipse, verum etiam alii fratres
+et conservi, qui nobiscum tunc intra Hipponensem
+Ecclesiam cum eodem sancto viro vivebant,
+nobis pariter ad mensam constitutis eum dixisse: <hi>Advertistis
+hodie in ecclesia meum sermonem, ejusque initium
+et finem contra meam consuetudinem processisse,
+<pb n="0046"/>
+quoniam non eam rem terminatam explicuerim quam pro
+posueram, sed pendentem reliquerim?</hi> Cui respondimus. <hi>Ita nos in tempore miratos fuisse scimus et recognoscimus.</hi> 
+At ille: <hi>Credo,</hi> ait, <hi>quod forte aliquem errantem
+in populo Dominus per nostram oblivionem et errorem
+doceri et curari voluerit, in cujus manu sunt et nos et
+sermones nostri. Nam cum propositae quaestionis latebras 
+ pertractarem, in aliud sermonis excursu perrexi,
+atque ita non conclusa vel explicata quaestione, disputationem
+terminavi, magis adversum Manichaeorum errorem,
+unde nihil dicere decreveram, disputans, quam de
+iis quae asserere proposueram.</hi> Et post haec, nisi fallor,
+ecce alia die vel post biduum venit quidam Firmus
+nomine, negotiator, et intra monasterium sedente
+sancto Augustino, nobis coram, ad pedes ejus genibus
+provolutus sese jactavit, lacrymas fundens, et rogans
+ut pro suis delictis sacerdos cum sanctis Dominum
+precaretur, confitens quod Manichaeorum sectam secutus
+fuisset, et in ea quam plurimis annis vixisset, et
+propterea pecuniam multam ipsis Manichaeis, vel eis
+quos dicunt electos, incassum erogasset: ac se in ecclesia,
+Dei misericordia, fuisse ejus tractatibus nuper
+correctum atque catholicum factum. Quod et ipse venerabilis
+Augustinus, et nos qui tunc aderamus, ab
+eodem diligenter inquirentes, ex qua re potissimum in
+illo tractatu sibi fuerit satisfactum, et referente eo,
+nobisque omnibus sermonis seriem recognoscentibus,
+profundum consilium Dei pro salute animarum admirantes
+et stupentes, glorificavimus sanctum ejus nomen,
+et benediximus; qui cum voluerit, et unde voluerit,
+et quomodo voluerit, et per scientes et per
+nescientes salutem operatur animarum. Et ex eo ille
+homo proposito servorum Dei adhaerens, negotiatoris
+dimisit actionem, et proficiens in Ecclesiae membris,
+in alia regione ad presbyterii quoque Dei voluntate
+petitus et coactus accessit officium, tenens atque custodiens
+propositi sanctitatem: et forte adhuc usque
+in rebus humanis vivit trans mare constitutus.</p>
+</div2>
+
+<div2>
+          <head>CAPUT XVI.-- <hi>Manichaeorum exsecrandae turpitudines detectae. Felix Manichaeus conversus.</hi> </head>
+<p>Apud Carthaginem quoque, dum per quemdam
+domus regiae procuratorem, nomine Ursum, fidei
+catholicae hominem, ad quosdam Manichaeorum,
+quos electos vel electas dicunt, praesentes perveniretur,
+atque ad ecclesiam ab eodem deducerentur et
+perducerentur, ab episcopis ad tabulas auditi sunt.
+Inter quos etiam sanctae memoriae Augustinus fuit, qui
+prae caeteris illam exsecrabilem sectam noverat, et
+eorum prodens ejusmodi damnabiles blasphemias ex
+locis librorum, quos illi accipiunt Manichaei, usque ad
+confessionem earumdem blasphemiarum eos perduxit:
+et quae inter se illi suo more malo indigna et turpia
+facere consueverant, feminarum illarum velut electarum
+<pb n="0047"/>
+proditione, illis ecclesiasticis gestis declaratum
+est. Atque ita pastorum diligentia, dominico gregi et
+augmentum accessit, et adversus fures atque latrones
+defensio competens procurata est. Cum quodam etiam
+Felice, de numero eorum quos electos dicunt Manichaei,
+publice in Hipponensi ecclesia notariis excipientibus
+disputavit populo astante: et post secundam
+vel tertiam collationem ille Manichaeus frustrata
+vanitate et errore ipsius sectae, ad nostram conversus
+est fidem atque Ecclesiam, sicut eadem relecta docere
+poterit scriptura.</p>
+</div2>
+
+<div2>
+          <head>CAPUT XVII.-- <hi>Pascentius comes Arianus in collatione revincitur. Collatio cum Maximino episcopo Ariano.</hi> </head>
+<p>Praeterea cum quodam etiam Pascentio comite
+domus regiae Ariano, qui per auctoritatem suae personae
+fisci vehementissimus exactor, fidem catholicam
+atrociter ac jugiter oppugnabat, et quam plurimos
+sacerdotes Dei simpliciori fide viventes, dicacitate
+ac potestate exagitabat, et perturbabat, interpositis
+honoratis et nobilibus viris, apud Carthaginem ab illo
+provocatus, coram contulit. Sed idem haereticus tabulas
+atque stilum, quod magister noster et ante
+congressum et in congressu instantissime fieri volebat,
+ne adessent omni modo recusabat. Et dum id
+pernegasset, dicens quod metu legum publicarum
+periclitari tabulis scriptis nollet; atque interpositis id
+placere Augustinus episcopus cum suis qui aderant
+consacerdotibus videret, ut absque ulla scriptura privatim
+disputarent, collationem suscepit: praedicens,
+ut postmodum contigit, quod post solutum conventum
+esse cuiquam posset liberum forte dicere, nullo
+scripturae documento, se dixisse quod forte non dixerit,
+vel non dixisse quod dixerit. Et miscuit cum
+eodem sermonem, atque asseruit quid crederet, et ab
+illo quid teneret audivit, et vera ratione atque auctoritate
+Scripturarum probata docuit, et ostendit
+nostrae fidei firmamenta: illius autem asserta nulla
+veritate, nulla Scripturarum sanctarum auctoritate
+suffulta docuit, et frustravit. Et ut a se invicem partes
+digressae sunt, ille magis magisque iratus et furens,
+mendacia multa pro fide sua falsa jactabat, victum esse
+a se ipso proclamans, multorum ore laudatum Augustinum.
+Quae cum minime laterent, coactus est ad
+ipsum scribere Pascentium, propter illius metum omissis
+nominibus conferentium; et in eis litteris quidquid
+inter partes dictum vel gestum fuerat, fideliter intimavit:
+ad ea, si negarentur, probanda magnam testium
+habens copiam, clarissimos scilicet atque honorabiles,
+qui tunc aderant, viros. Atque ille ad duo sibi directa
+scripta, unum vix reddidit rescriptum, in quo magis
+injuriam facere, quam suae sectae rationem valuit
+<pb n="0048"/>
+declarare. Quod a volentibus et a valentibus legere
+comprobatur.</p>
+<p>Cum ipsorum quoque Arianorum episcopo quodam
+Maximino cum Gothis ad Africam veniente, apud
+Hipponem quam plurimis volentibus atque petentibus,
+et praeclaris interpositis viris contulit: et quid singulae
+asseruerint partes, scriptum est. Quae si studiosi diligenter
+legere curaverint, procul dubio indagabunt,
+vel quid callida et irrationabilis haeresis ad seducendum
+et decipiendum profiteatur, vel quid Ecclesia
+catholica de divina teneat et praedicet Trinitate. Sed
+quoniam ille haereticus de Hippone rediens ad Carthaginem,
+de sua multa in collatione loquacitate victorem
+se de ipsa collatione recessisse jactavit,
+et mentitus est; quae utique non facile a divinae legis
+ignaris examinari et dijudicari possent: a venerabili
+Augustino sequentis temporis stilo, et illius totius collationis
+de singulis objectis et responsis facta est recapitulatio,
+et quam nihil ille objectis referre potuerit,
+nihilominus demonstratum est, additis supplementis,
+quae in tempore collationis angusto cuncta inferri et
+scribi minime potuerunt. Id enim egerat nequitia hominis,
+ut sua novissima prosecutione multo longissima,
+totum quod remanserat diei spatium occuparet.
+</p>
+        </div2>
+
+<div2>
+          <head>CAPUT XVIII.-- <hi>Pelagianistae novi haeretici, expugnati et condemnati. Ecclesiae catholicae quantum profuerint labores Augustini. Haeretici et Pagani deficiunt. Augustini operum quam ingens copia.</hi> </head>
+<p>Adversus Pelagianistas quoque novos nostrorum
+temporum haereticos et disputatores callidos, arte
+magis subtili et noxia scribentes, et ubicumque
+poterant publice et per domos loquentes, per annos
+ferme decem laboravit , librorum multa
+condens et edens, et in ecclesia populis ex eodem errore
+frequentissime disputans. Et quoniam iidem perversi
+Sedi apostolicae per suam ambitionem eamdem
+perfidiam persuadere conabantur, instantissime etiam
+conciliis Africanis sanctorum episcoporum gestum est,
+ut sancto papae Urbis, et prius venerabili Innocentio,
+et postea sancto Zosimo ejus successori persuaderetur,
+quam illa secta a fide catholica et abominanda
+et damnanda fuisset. At illi tantae sedis antistites,
+suis diversis temporibus eosdem notantes, atque
+a membris Ecclesiae praecidentes, datis litteris et ad
+<pb n="0049"/>
+Africanas Occidentis, et ad Orientis partis Ecclesias,
+eos anathemandos et devitandos ab omnibus Catholicis
+censuerunt. Et tale de illis Ecclesiae Dei catholicae
+prolatum judicium, etiam piissimus imperator Honorius
+audiens ac sequens, suis eos legibus damnatos,
+inter haereticos haberi debere constituit. Unde nonnulli
+ex eis ad sanctae matris Ecclesiae gremium, unde resilierant,
+redierunt, et adhuc alii redeunt, innotescente
+et praevalescente adversus illum detestabilem
+errorem rectae fidei veritate.</p>
+<p>Et erat ille memorabilis vir, praecipuum dominici
+corporis membrum, circa universalis Ecclesiae
+utilitatem sollicitus semper ac pervigil. Et illi divinitus
+donatum est, ut de suorum laborum fructu, etiam
+in hac vita gaudere provenisset, prius quidem in Hipponensi
+Ecclesia et regione, cui maxime praesidebat,
+unitate ac pace perfecta; deinde in aliis Africae partibus,
+sive per se ipsum, sive per alios, et quos ipse
+dederat sacerdotes, pullulasse, et multiplicatam fuisse
+Domini Ecclesiam pervidens, illosque Manichaeos, Donatistas,
+Pelagianistas, et Paganos ex magna parte
+defecisse, et Ecclesiae Dei sociatos esse congaudens:
+profectibus quoque et studiis favens erat et exsultans
+bonorum omnium; indisciplinationes pie ac sancte
+tolerans fratrum, ingemiscensque de iniquitatibus
+malorum, sive eorum qui intra Ecclesiam, sive eorum
+qui extra Ecclesiam sunt constituti, dominicis, ut
+dixi, lucris semper gaudens, et damnis moerens.</p>
+<p>Tanta autem ab eodem dictata et edita sunt, tantaque
+in Ecclesia disputata, excepta atque emendata,
+vel adversus haereticos conscripta, vel ex
+canonicis Libris exposita ad aedificationem sanctorum
+Ecclesiae filiorum, ut ea omnia vix quisquam
+studiosorum perlegere et nosse sufficiat.
+Verumtamen ne veritatis verbi avidissimos in aliquo
+fraudare videamur, statui, Deo praestante, in hujus
+opusculi fine etiam eorumdem librorum, tractatuum,
+et epistolarum indiculum adjungere: quo lecto qui
+magis Dei veritatem quam temporales amant divitias,
+sibi quisque quod voluerit ad legendum et cognoscendum
+eligat, et id ad describendum, vel de bibliotheca
+Hipponensis Ecclesiae petat, ubi emendatiora exemplaria
+forte poterunt inveniri, vel unde valuerit inquirat,
+et inventa describat et habeat, et petenti ad describendum,
+sine invidia etiam ipse tribuat.</p>
+</div2>
+
+<div2>
+          <head>CAPUT XIX.-- <hi>In causis audiendis quomodo se gesserit Augustinus. Partes, facta opportunitate, docet quae ad aeternam vitam spectant. Merces operae judiciariae.</hi> </head>
+<p>Secundum Apostoli quoque sententiam, dicentis, <hi>Audet quisquam vestrum adversus alterum negotium
+habens judicari ab iniquis, et non apud sanctos?
+An nescitis quia sancti mundum judicabunt? Et si in
+<pb n="0050"/>
+vobis judicatur mundus, indigni estis judiciorum minimorum</hi>?
+<hi>Nescitis quia angelos judicabimus, nedum
+saecularia? Saecularia igitur judicia si habueritis inter
+vos, eos qui contemptibiles sunt in Ecclesia, hos collocate
+ad judicandum</hi>.
+ <hi>Ad reverentiam vobis loquor: sic
+non est inter vos quisquam sapiens, qui possit inter fratrem
+suum dijudicare? sed frater cum fratre dijudicatur</hi>, <hi>et hoc apud infideles 
+ <note>(I Cor. VI, 1-6)</note>
+            </hi>: interpellatus
+ergo a Christianis, vel a cujusque sectae hominibus,
+causas audiebat diligenter ac pie cujusdam
+sententiam ante oculos habens, dicentis se malle inter
+incognitos, quam inter amicos causas audire: eo
+quod de incognitis, pro quo arbitra aequitate judicaretur,
+amicum posset acquirere; de amicis vero unum
+esset, contra quem sententia proferretur, perditurus.
+Et eas aliquando usque ad horam refectionis, aliquando
+autem tota die jejunans, semper tamen noscebat
+et dirimebat: intendens in eis christianorum
+momenta animorum, quantum quisque vel in fide
+bonisque moribus proficeret, vel ab iis deficeret;
+atque compertis rerum opportunitatibus, divinae legis
+veritatem partes docebat, eamque illis inculcabat,
+et eas quo adipiscerentur vitam aeternam edocebat et
+admonebat: nihil aliud quaerens ab iis quibus ad
+hoc vacabat, nisi tantum obedientiam et devotionem
+christianam, quae et Deo debetur et hominibus: peccantes
+coram omnibus arguens, ut caeteri timorem
+haberent <note>(I Tim. V, 20)</note>: et faciebat hoc tanquam
+speculator a Domino constitutus domui Israel, praedicans
+verbum atque instans opportune, importune,
+arguens, hortans, increpans, in omni longanimitate
+et doctrina <note>(II Tim. IV, 2)</note>; praecipueque operam
+dans instruere eos qui essent idonei et alios docere <note>(Id.)</note>.
+Rogatus quoque a nonnullis in eorum temporalibus
+causis, epistolas ad diversos dabat. Sed hanc
+suam a melioribus rebus occupationem tanquam angariam
+deputabat, suavem semper habens de iis quae
+Dei sunt vel allocutionem vel collocutionem fraternae
+ac domesticae familiaritatis.</p>
+</div2>
+
+<div2>
+          <head>CAPUT XX.-- <hi>Pro reis quomodo intercesserit.</hi> </head>
+<p>Novimus quoque eum a suis charissimis litterarum
+intercessum apud saeculi potestates postulatum
+non dedisse, dicentem cujusdam sapientis servandam
+esse sententiam, de quo scriptum esset, quod
+multa suae famae contemplatione amicis non praestitisset:
+et illud nihilominus suum addens, quoniam
+plerumque potestas quae praestat, premit. Cum vero
+<pb n="0051"/>
+intercedendum esse rogatus videbat, tam id honeste
+ac temperate agebat, ut non solum onerosus aut molestus
+non videretur, verum etiam mirabilis existeret.
+Nam dum exorta necessitate suo more apud quemdam
+Africae vicarium, Macedonium nomine, pro supplici
+litteris interveniret, atque ille paruisset, hoc modo
+rescriptum misit: <hi>Miro modo afficior sapientia tua, et
+in illis quae edidisti, et in iis quae interveniens pro sollicitis 
+ mittere non gravaris. Nam et illa tantum habent
+acuminis, scientiae</hi>, <hi>sanctitatis, ut nihil supra sit; et
+haec tantum verecundiae, ut nisi faciam quod mandas,
+culpam penes me remanere, non in negotio esse, dijudicem,
+domine merito venerabilis, et suscipiende pater</hi>. <hi>Non enim instas (quod plerique homines istius loci faciunt</hi> 
+), <hi>ut quodcumque sollicitus petitor 
+ voluerit,
+extorqueas; sed quod tibi a judice tot curis obstricto
+petibile visum fuerit, admones subserviente verecundia,
+quae maxima difficilium inter bonos efficacia est. Proinde
+statim commendatis effectum desiderii tribui: nam sperandi
+viam ante patefeceram <note>(Maced., in Epist. inter
+Augustinianas, 154, n. 1)</note>
+            </hi>.</p>
+</div2>
+
+<div2>
+          <head>CAPUT XXI.-- <hi>Conciliis quo animo interesse soleret. In ordinandis sacerdotibus major consensus et Ecclesiae consuetudo inquirenda.</hi> </head>
+<p>Sanctorum concilia sacerdotum per diversas provincias
+celebrata, cum potuit, frequentavit; non in
+eis quae sua sunt, sed quae Jesu Christi quaerens;
+ut vel fides sanctae Ecclesiae catholicae inviolata
+maneret, vel nonnulli sacerdotes et clerici, sive per
+fas sive per nefas excommunicati, vel absolverentur
+vel abjicerentur. In ordinandis vero sacerdotibus et
+clericis consensum majorem  Christianorum, et
+consuetudinem Ecclesiae sequendam arbitrabatur.</p>
+</div2>
+
+<div2>
+          <head>CAPUT XXII.-- <hi>In vestitu et victu qualis fuerit Augustinus.</hi> </head>
+<p>Vestes ejus et calceamenta vel lectualia ex moderato
+et competenti habitu erant, nec nitida nimium,
+nec abjecta plurimum: quia his plerumque
+vel jactare se insolenter homines solent, vel abjicere;
+ex utroque non quae Jesu Christi, sed quae sua sunt
+iidem quaerentes: at iste, ut dixi, medium tenebat,
+neque in dexteram, neque in sinistram declinans.
+Mensa usus est frugali et parca, quae quidem inter
+olera et legumina, etiam carnes aliquando propter
+hospites, vel quosque infirmiores, semper autem vinum
+<pb n="0052"/>
+habebat. Quia noverat, et docebat, ut Apostolus
+dicit, quod <hi>omnis creatura Dei bona sit, et nihil abjiciendum,
+quod cum gratiarum actione percipitur; sanctificatur
+enim per verbum Dei et orationem <note>(I Tim. IV, 4, 5)</note>
+            </hi>.
+Et, ut idem Augustinus sanctus in suis Confessionum
+libris posuit, dicens: <hi>Non ego immunditiam obsonii timeo,
+sed immunditiam cupiditatis. Scio Noe omne genus
+carnis quod cibo esset usui, manducare permissum;
+Etiam cibo carnis refectum; Joannem mirabili abstinentia
+praeditum, animalibus, hoc est locustis, in escam
+cedentibus non fuisse pollutum. Scio et Esau lenticulae
+concupiscentia deceptum; et David propter aquae desiderium
+a se ipso reprehensum; et Regem nostrum, non
+de carne, sed de pane esse tentatum</hi>. <hi>Ideoque et populus
+in eremo, non quia carnes desideravit, sed quia
+escae desiderio contra Deum murmuravit, meruit improbari <note>(Confessionum lib. 10, cap. 31, n. 46)</note>
+            </hi>.
+De vino
+autem sumendo Apostoli exstat sententia ad Timotheum
+scribentis, ac dicentis: <hi>Noli usque adhuc aquam
+bibere, sed vino modico utere propter stomachum et frequentes
+tuas infirmitates <note>(I Tim. V, 23)</note>
+            </hi>. Cochlearibus
+tantum argenteis utens, caetera vasa quibus mensae
+inferebantur cibi, vel testea, vel lignea, vel marmorea
+fuerunt: non tamen necessitatis inopia, sed proposito
+voluntatis. Sed et hospitalitatem semper exhibuit.
+Et in ipsa mensa magis lectionem vel disputationem,
+quam epulationem potationemque diligebat.
+Et contra pestilentiam humanae consuetudinis in ea
+scriptum ita habebat:
+<l>Quisquis amat dictis absentum rodere vitam,</l>
+<l rend="indent">Hanc mensam indignam noverit esse sibi.</l> 
+Et ideo omnem convivam a superfluis et noxiis fabulis
+et detractionibus sese abstinere debere admonebat.
+Nam et quosdam suos familiarissimos coepiscopos illius
+scripturae oblitos, et contra eam loquentes, tam
+aspere aliquando reprehendit, commotus ut diceret,
+aut delendos esse illos de mensa versus, aut se de
+media refectione ad suum cubiculum surrecturum.
+Quod ego et alii, qui illi mensae interfuimus, experti
+sumus.</p>
+</div2>
+
+<div2>
+          <head>CAPUT XXIII.-- <hi>In usu redituum ecclesiasticorum qualis.</hi> </head>
+<p>Compauperum vero semper memor erat, eisque
+inde erogabat, unde et sibi suisque omnibus secum
+habitantibus; hoc est, vel ex reditibus possessionum
+<pb n="0053"/>
+Ecclesiae, vel etiam ex oblationibus fidelium.
+Et dum forte (ut assolet) de possessionibus
+ipsis invidia clericis fieret, alloquebatur plebem Dei,
+malle se ex collationibus magis plebis Dei vivere,
+quam illarum possessionum curam vel gubernationem
+pati; et paratum se esse illis cedere, ut eo modo
+omnes Dei servi et ministri viverent, quo in Vetere
+Testamento leguntur <note>(Deut. XVIII, 1)</note>, altari deservientes
+de eodem comparticipari. Sed nunquam id
+laici suscipere voluerunt.</p>
+</div2>
+
+<div2>
+          <head>CAPUT XXIV.-- <hi>In re domestica qualis. Donata et legata Ecclesiae quaenam suscipiebat aut recusabat. A rerum temporalium curis liberum semper animum habere volebat.</hi> </head>
+<p>Domus Ecclesiae curam omnemque substantiam
+ad vices valentioribus clericis delegabat et credebat.
+Nunquam clavem, nunquam annulum in manu
+habens: sed ab eisdem domus praepositis cuncta
+et accepta et erogata notabantur: quae anno completo
+eidem recitabantur, quo sciretur quantum
+acceptum, quantumque dispensatum fuisset, vel quid
+dispensandum remansisset; et in multis titulis magis
+illius praepositi domus fidem sequens, quam probatum
+manifestatumque cognoscens. Domum, agrum,
+seu villam nunquam emere voluit. Verum si forte
+Ecclesiae a quoquam sponte tale aliquid vel donaretur,
+vel titulo legati dimitteretur, non respuebat, sed suscipi
+jubebat. Nam et aliquas eum haereditates recusasse
+novimus, non quia pauperibus inutiles esse
+possent, sed quoniam justum et aequum esse videbat,
+ut a mortuorum vel filiis vel parentibus vel affinibus
+magis possiderentur, quibus ea deficientes dimittere
+noluerunt. Quidam etiam ex honoratis Hipponensium
+apud Carthaginem vivens Ecclesiae Hipponensi possessionem
+donare voluit, et confectas tabulas, sibi
+usu fructu retento, ultro eidem sanctae memoriae Augustino
+misit: cujus ille oblationem libenter accepit,
+congratulans ei quod aeternae suae memor esset salutis.
+Verum post aliquot annos nobis forte cum eodem cominus
+constitutis, ecce ille donator litteras per suum
+filium mittens, rogavit ut illae donationum tabulae suo
+redderentur filio; pauperibus vero erogandos direxit
+solidos centum: quo ille sanctus cognito, ingemuit,
+hominem vel finxisse donationem, vel eum de bono
+opere poenituisse, et quanta potuit Deo suggerente
+cordi ejus cum dolore animi ex eadem refragatione
+dixit, in illius scilicet increpationem et correctionem:
+et tabulas quas ille sponte miserat, nec desideratas,
+nec exactas, confestim reddidit, pecuniamque
+illam respuit; atque rescriptis eumdem, sicut oportuit,
+et arguit et corripuit, admonens ut de sua simulatione
+<pb n="0054"/>
+vel iniquitate cum poenitentiae humilitate Deo
+satisfaceret, ne cum tam gravi delicto de saeculo
+exiret.</p>
+<p>Frequentius quoque dicebat, magis securius et
+tutius Ecclesiam legata a defunctis dimissa debere
+suscipere, quam haereditates forte sollicitas et damnosas;
+ipsaque legata magis offerenda esse, quam
+exigenda. Commendata vero quaeque ipse non suscipiebat,
+sed volentes suscipere clericos non prohibebat.
+In iis quoque quae Ecclesia habebat et possidebat,
+intentus amore vel implicatus non erat: sed majoribus
+magis ac spiritualibus suspensus et inhaerens
+rebus, vix aliquando se ipsum ad illa temporalia ab
+aeternorum cogitatione relaxabat et deponebat. Quibus
+ille dispositis et ordinatis, tanquam a rebus mordacibus
+ac molestis, animi recursum ad interiora
+mentis et superiora faciebat; quo vel de inveniendis
+divinis rebus cogitaret, vel de jam inventis aliquid
+dictaret, aut certe ex jam dictatis atque transcriptis
+aliquid emendaret. Et id agebat in die laborans, et in
+nocte lucubrans. Et erat tanquam illa religiosissima
+Maria typum gestans supernae Ecclesiae, de qua scriptum
+est, quod sederet ad pedes Domini atque intenta
+ejus verbum audiret: de qua soror conquesta, quod
+ab eadem circa multum ministerium occupata non adjuvaretur,
+audivit: <hi>Martha, Martha, meliorem partem
+elegit Maria, quae non auferetur ab ea <note>(Luc. X, 39-41)</note>
+            </hi>.
+Nam fabricarum novarum nunquam studium habuit,
+devitans in eis implicationem sui animi, quem semper
+liberum habere volebat ab omni molestia temporali:
+non tamen illa volentes et aedificantes prohibebat,
+nisi tantum immoderatos. Interea dum Ecclesiae pecunia
+deficeret, hoc ipsum populo christiano denuntiabat,
+non se habere quod indigentibus erogaret.
+Nam et de vasis dominicis, propter captivos et quam
+plurimos indigentes, frangi et conflari jubebat, et
+indigentibus dispensari. Quod non commemorassem,
+nisi contra carnalem sensum quorumdam fieri perviderem.
+Et hoc ipsum etiam venerabilis memoriae
+Ambrosius in talibus necessitatibus indubitanter esse
+faciendum, et dixit, et scripsit <note>(Offic. lib. 2, cap. 18)</note>.
+Sed et de neglecto a fidelibus gazophylacio et secretario,
+unde altari necessaria inferuntur, aliquando in
+ecclesia loquens admonebat: quod etiam beatissimum
+Ambrosium se praesente in ecclesia tractavisse, nobis
+aliquando retulerat.
+</p>
+        </div2>
+
+<div2>
+          <head>CAPUT XXV.-- <hi>Disciplina domestica. Poena jurantis.</hi> </head>
+<p>Cum ipso semper clerici, una etiam domo ac
+mensa sumptibusque communibus alebantur et vestiebantur.
+Et ne quisquam facili juratione etiam
+ad perjurium decidisset, et in ecclesia populo praedicabat,
+et suos instituerat, ne quis juraret, ne ad
+<pb n="0055"/>
+mensam quidem. Quod si prolapsus fuisset, unam
+de statutis perdebat potionem: numerus enim erat
+suis secum commorantibus et convivantibus poculorum
+praefixus. Indisciplinationes quoque et transgressiones
+suorum a regula recta et honestate, arguebat,
+et tolerabat quantum decebat et oportebat: in talibus
+praecipue docens, ne cujusquam cor declinaretur in
+verba maligna ad excusandas excusationes in peccatis <note>(Psal. CXL, 4)</note>,
+et dum quisque offerret munus suum
+ad altare, et illic recordatus fuisset quod frater suus
+haberet aliquid adversus illum, relinquendum esse
+munus ante altare, atque eundum quo fratri reconcilietur,
+et tunc veniendum, et munus ad altare offerendum <note>(Matth. V, 23, 24)</note>.
+Si vero ipse adversus fratrem
+suum aliquid haberet, corripere eum debere in
+parte; et si eum audisset, lucratus esset suum fratrem:
+sin minus, adhibendum esse unum aut duos:
+quod si et ipsos contemneret, Ecclesiam adhibendam:
+sin vero et huic non obediret, esset illi ut ethnicus et
+publicanus. Et illud addens, ut fratri peccanti et veniam
+petenti, non septies, sed septuagies septies delictum
+relaxetur <note>(Id. XVIII, 15-17, 21, 22)</note>, sicut quisque
+a Domino quotidie sibi postulat relaxari.</p>
+</div2>
+
+<div2>
+          <head>CAPUT XXVI.-- <hi>De convictu feminarum.</hi> </head>
+<p>Feminarum intra domum ejus nulla unquam conversata
+est, nulla mansit, ne quidem germana
+soror, quae vidua Deo serviens multo tempore
+usque in diem obitus sui praeposita ancillarum Dei
+vixit. Sed nec patrui sui filiae, et fratris sui filiae,
+quae pariter Deo serviebant: quas personas sanctorum
+episcoporum concilia in exceptis posuerunt. Dicebat
+vero, quia etsi de sorore et neptibus secum commorantibus
+nulla nasci posset mala suspicio; tamen
+quoniam illae personae sine aliis necessariis secumque
+manentibus feminis esse non possent, et quod ad eas
+aliae etiam a foris intrarent, de his posse offendiculum
+aut scandalum infirmioribus nasci; et illos qui cum
+episcopo vel quolibet clerico forte manerent, ex illis
+omnibus feminarum personis posse una commorantibus
+vel adventantibus, aut tentationibus humanis
+perire, aut certe malis hominum suspicionibus pessime
+diffamari. Ob hoc ergo dicebat, nunquam debere
+feminas cum servis Dei, etiam castissimis, una
+manere domo, ne, ut dictum est, aliquod scandalum
+aut offendiculum tali exemplo poneretur infirmioribus:
+et si forte ab aliquibus feminis ut videretur vel
+salutaretur, rogabatur; nunquam sine clericis testibus
+ad eum intrabant, vel solus cum solis unquam est
+locutus, nec si secretorum aliquid interesset.</p>
+</div2>
+
+<div2>
+          <head>CAPUT XXVII.-- <hi>Officium erga destitutos et aegrotantes. Ambrosii in extremis praeclarum dictum. Altera episcopi morti propinquantis eximia sententia contra vitae hic prolixioris cupiditatem.</hi> </head>
+
+<pb n="0056"/>
+<p>In visitationibus vero modum tenebat ab apostole
+definitum, ut nonnisi pupillos et viduas in tribulationibus
+constitutas visitaret <note>(Jacobi I, 27)</note>. Et si
+forte ab aegrotantibus ob hoc peteretur, ut pro eis
+in praesenti Dominum rogaret, eisque manus imponeret;
+sine mora pergebat. Feminarum autem monasteria
+nonnisi urgentibus necessitatibus visitabat.</p>
+<p>Servandum quoque in vita et moribus hominis
+Dei referebat, quod in instituto sanctae memoriae
+Ambrosii compererat, ut uxorem cuiquam nunquam
+posceret, neque militare volentem ad hoc commendaret,
+neque in sua patria petitus iret ad convivium.
+De singulis rebus reddens causas, scilicet ne dum inter
+se conjugati casu jurgarent, ei maledicerent per
+quem conjuncti essent: sed plane ad hoc sibi jam
+illis consentientibus petitum interesse debere sacerdotem,
+ut vel eorum jam pacta et placita firmarentur,
+vel benedicerentur. Et ne militiae commendatus ac
+male agens, ejus culpa suffragatori tribueretur. Et
+ne per frequentiam in patriae conviviis constitutus
+temperantiae amitteretur modus.</p>
+<p>Indicaverat quoque nobis se praedicti beatae memoriae
+viri in ultimo vitae constituti audisse sapientissimum
+et piissimum responsum, et multum laudabat
+ac praedicabat. Nam cum ille venerabilis ultima
+jaceret aegritudine, et a fidelibus honoratis lecto ejus
+astantibus, et videntibus eum de saeculo ad Deum
+migraturum, et ob hoc moerentibus tanti ac talis antistitis
+Ecclesiam posse privari verbi et sacramenti
+Dei dispensatione, rogaretur cum lacrymis, ut sibi a
+Domino vitae posceret commeatum, eum illis dixisse: <hi>Non sic vixi, ut me pudeat inter vos vivere; sed nec
+mori timeo, quia bonum Dominum habemus</hi>.
+Et in
+his noster Augustinus senex elimata ac librata admirabatur
+et laudabat verba. Ideo enim eum dixisse intelligendum
+esse, <hi>Nec mori timeo, quia bonum Dominum
+habemus;</hi> ne crederetur praefidens de suis purgatissimis
+moribus praesumpsisse, <hi>Non sic vixi, ut
+me pudeat inter vos vivere.</hi> Hoc enim dixerat ad illud
+quod homines de homine nosse poterant. Nam sciens
+examen aequitatis divinae, de bono se dixit Domino
+magis confidere: cui etiam in oratione quotidiana
+dominica dicebat, <hi>Dimitte nobis debita nostra <note>(Matth.
+VI, 12)</note>
+            </hi>.</p>
+<p>Cujusdam quoque coepiscopi, et familiarissimi
+<pb n="0057"/>
+sui amici, in extremis vitae de talibus frequentissime
+referebat dictum: ad quem cum visitandum jam morti
+propinquantem ventitasset, et ille manus gestu se de
+saeculo exiturum significaret, atque a se illi esset responsum,
+adhuc eum Ecclesiae necessarium vivere
+posse; illum, ne putaretur hujus vitae teneri cupiditate,
+ei respondisse: <hi>Si nunquam, bene; si aliquando, quare
+non modo?</hi> Et talem sententiam mirabatur et laudabat
+hominem protulisse, Deum quidem timentem, verumtamen
+in villa natum et nutritum, sed non multa lectionis
+eruditum scientia: contra illum scilicet sensum
+aegrotantis episcopi, de quo sanctus in epistola
+sua quam de Mortalitate scripsit martyr Cyprianus, ita
+retulit, dicens: <hi>Cum quidam de collegis et consacerdotibus
+nostris infirmitate defessus, et de appropinquante
+morte sollicitus, commeatum sibi precaretur, astitit deprecanti
+et jam pene morienti juvenis honore et majestate
+venerabilis, statura celsus, et clarus aspectu, et quem astantem
+sibi vix posset humanus aspectus oculis carnalibus
+intueri, nisi quod talem videre jam poterat de saeculo recessurus:
+atque ille non sine quadam animi et vocis indignatione
+infremuit, et dixit, Pati timetis, exire non vultis;
+quid faciam vobis?</hi> 
+</p>
+        </div2>
+
+<div2>
+          <head>CAPUT XXVIII.-- <hi>Quae proxime ante mortem ab Augustino edita. Retractationum libri. Barbarorum irruptio. Hipponis obsidio.</hi> </head>
+<p>Ante proximum vero diem obitus sui a se dictatos
+et editos recensuit libros, sive eos quos primo
+tempore conversionis suae adhuc laicus, sive
+quos presbyter, sive quos episcopus dictaverat: et
+quaecumque in his recognovit aliter quam sese habet
+ecclesiastica regula a se fuisse dictata et scripta, cum
+adhuc ecclesiasticum usum minus sciret, minusque sapuisset,
+a semetipso et reprehensa et correcta sunt.
+Unde etiam duo conscripsit volumina, quorum est titulus, <hi>De recensione librorum</hi>.
+Praereptos etiam sibi
+quosdam libros ante diligentiorem emendationem
+a nonnullis fratribus conquerebatur, licet eos postmodum
+emendasset. Imperfecta etiam quaedam suorum
+librorum praeventus morte dereliquit. Quique
+prodesse omnibus volens, et valentibus multa librorum
+legere, et non valentibus, ex utroque divino Testamento,
+Vetere et Novo, praemissa praefatione praecepta
+divina seu vetita ad vitae regulam pertinentia
+excerpsit, atque ex his unum codicem fecit; ut qui
+vellet legeret, atque in eo vel quam obediens Deo inobediensve
+esset, agnosceret: et hoc opus voluit Speculum
+appellari.</p>
+<p>Verum brevi consequenti tempore divina voluntate
+et potestate provenit, ut manus ingens diversis
+telis armata et bellis exercitata, immanium hostium
+Vandalorum et Alanorum commixtam secum habens
+Gothorum gentem, aliarumque diversarum personas,
+ex Hispaniae partibus transmarinis, navibus Africae
+influxisset et irruisset: universaque per loca Mauritaniarum
+<pb n="0058"/>
+etiam ad alias nostras transiens provincias
+et regiones, omni saeviens crudelitate et atrocitate,
+cuncta quae potuit, exspoliatione, caedibus, diversisque
+tormentis, incendiis, aliisque innumerabilibus et infandis
+malis depopulata est; nulli sexui, nulli parcens
+aetati, nec ipsis Dei sacerdotibus vel ministris, nec
+ipsis ecclesiarum ornamentis seu instrumentis vel
+aedificiis. Et hanc ferocissimam hostium grassationem
+et vastationem, ille Dei homo, et factam fuisse et fieri,
+non ut caeteri hominum sentiebat et cogitabat: sed
+altius et profundius ea considerans, et in his animarum
+praecipue vel pericula vel mortes praevidens, solito
+amplius (quoniam, ut scriptum est, <hi>Qui apponit
+scientiam, apponit dolorem <note>(Eccle. I, 18)</note>
+            </hi>; et, <hi>Cor intelligens,
+tinea ossibus</hi> ) fuerunt ei lacrymae panes die ac
+nocte <note>(Psal. XLI, 4)</note>, amarissimamque et lugubrem
+prae caeteris suae senectutis jam pene extremam ducebat
+ac tolerabat vitam. Videbat enim ille homo Dei
+civitates excidio perditas, pariterque cum aedificiis
+villarum habitatores, alios hostili nece exstinctos,
+alios effugatos atque dispersos; Ecclesias sacerdotibus
+ac ministris destitutas, virginesque sacras et quosque
+continentes ubique dissipatos; et in his alios tormentis
+defecisse, alios gladio interemptos esse, alios
+in captivitate, perdita animi et corporis integritate
+ac fidei, malo more ac duro hostibus deservire; hymnos
+Dei et laudes de ecclesiis deperisse, aedificia ecclesiarum
+quam plurimis locis ignibus concremata,
+solemnia quae Deo debentur de propriis locis desiisse
+sacrificia, sacramenta divina vel non quaeri, vel
+quaerenti qui tradat non facile reperiri; in ipsas montium
+silvas et cavernas petrarum et speluncas confugientes,
+vel ad quasque munitiones, alios fuisse expugnatos
+et interfectos, alios ita necessariis sustentaculis
+evolutos atque privatos, ut fame contabescerent;
+ipsosque Ecclesiarum praepositos et clericos, qui forte
+Dei beneficio vel eos non incurrerant, vel incurrentes
+evaserant, rebus omnibus exspoliatos atque nudatos
+egentissimos mendicare, nec eis omnibus ad omnia
+quibus fulciendi essent subveniri posse: vix tres superstites
+ex innumerabilibus Ecclesias, hoc est, Carthaginensem,
+Hipponensem, et Cirtensem, quae Dei
+beneficio excisae non sunt, et earum permanent civitates,
+et divino et humano fultae praesidio; licet post
+ejus obitum urbs Hipponensis incolis destituta ab hostibus
+fuerit concremata. Et se inter haec mala cujusdam
+sapientis sententia consolabatur, dicentis: Non
+erit magnus magnum putans, quod cadunt ligna et lapides,
+et moriuntur mortales.</p>
+<p>Haec ergo omnia ille, ut erat alte sapiens, quotidie
+ubertim plangebat. Accrevitque moeroribus et
+lamentationibus ejus, ut etiam adhuc in suo statu consistentem
+<pb n="0059"/>
+ad eamdem Hipponensium-Regiorum civitatem
+ab iisdem hostibus veniretur obsidendam: quoniam
+in ejus tunc fuerat defensione constitutus comes
+quondam Bonifacius cum Gothorum foederatorum
+exercitu, quam urbem ferme quatuordecim mensibus
+conclusam obsederunt: nam et littus illi marinum
+interclusione abstulerunt. Quo etiam ipsi nos
+de vicino cum aliis nostris coepiscopis confugeramus,
+in eademque omni ejus obsidionis tempore fuimus.
+Unde nobiscum saepissime colloquebamur, et Dei tremenda
+judicia prae oculis nostris posita considerabamus,
+dicentes: <hi>Justus es, Domine, et rectum judicium
+tuum <note>(Psal. CXVIII, 137)</note>
+            </hi>. Pariterque dolentes, gementes
+et flentes orabamus miserationum Patrem et Deum
+omnis consolationis <note>(II Cor. I, 3)</note>, ut in eadem nos
+tribulatione sublevare dignaretur.</p>
+</div2>
+
+<div2>
+          <head>CAPUT XXIX.-- <hi>Morbus extremus Augustini.</hi> </head>
+<p>Et forte provenit, ut una cum eodem ad mensam
+constitutis, et inde confabulantibus nobis diceret: <hi>Noveritis me hoc tempore nostrae calamitatis
+id Deum rogare, ut aut hanc civitatem ab hostibus circumdatam
+liberare dignetur, aut si aliud ei videtur, suos
+servos ad perferendam suam voluntatem fortes faciat,
+aut certe ut me de hoc saeculo ad se accipiat.</hi> 
+ Quae ille
+dicens, nosque instruens, deinceps cum eodem et nos,
+et nostri omnes, et ipsi qui in eadem fuerant civitate,
+a summo Deo similiter petebamus. Et ecce tertio illius
+obsidionis mense decubuit febribus fatigatus, et illa
+ultima exercebatur aegritudine. Nec suum sane Dominus
+famulum fructu suae precis fraudavit. Nam et sibi
+ipsi et eidem civitati, quod lacrymosis depoposcit precibus,
+in tempore impetravit. Novi quoque eumdem
+et presbyterum, et episcopum, pro quibusdam energumenis
+patientibus ut oraret rogatum, eumque in
+oratione lacrymas fundentem Deum rogasse, et daemones
+ab hominibus recessisse. Itemque ad aegrotantem
+et lecto vacantem quemdam cum suo aegroto
+venisse, et rogavisse ut eidem manum imponeret, quo
+sanus esse posset: eumque respondisse, si aliquid in
+his posset, sibi hoc utique primitus praestitisset: et
+illum dixisse visitatum se fuisse, sibique per somnium
+dictum esse: <hi>Vade ad Augustinum episcopum, ut eidem
+manum imponat, et salvus erit.</hi> Quod dum comperisset,
+facere non distulit, et illum infirmum continuo Dominus
+sanum ab eodem discedere fecit.</p>
+</div2>
+
+<div2>
+          <head>CAPUT XXX.-- <hi>Consilium an hostibus adventantibus ex Ecclesiis episcopis recendum sit.</hi> </head>
+<p>Interea reticendum minime est, cum memorati
+<pb n="0060"/>
+impenderent hostes, a sancto viro quoque nostro
+coepiscopo Thiabensis Ecclesiae Honorato, litteris
+fuisse consultum, utrumnam illis adventantibus, ex
+Ecclesiis episcopis vel clericis recedendum esset,
+necne: eique rescriptis insinuasse quid magis ab illis
+Romaniae eversoribus esset metuendum. Quam ejus
+epistolam huic scripturae inserere volui: est enim sacerdotum
+Dei et ministrorum moribus valde utilis et necessaria.
+Isto modo rescriptum est ad eumdem ab eodem: <hi>Sancto fratri et coepiscopo Honorato, Augustinus,
+in Domino salutem. Charitati tuae misso exemplo epistolae</hi> 
+(non exstat) <hi>quam fratri Quodvultdeo nostro coepiscopo
+scripsi, putabam me hoc onere caruisse quod mihi imposuisti,
+quaerendo consilium quid in his periculis quae
+tempora nostra invenerunt</hi>, <hi>facere debeatis. Quamvis
+enim epistolam illam breviter scripserim, nihil me tamen
+praetermisisse arbitror, quod et respondenti dicere, et
+quaerenti audire sufficeret: quandoquidem dixi nec eos
+esse prohibendos qui ad loca, si possunt, munita migrare
+desiderant; et ministerii nostri vincula, quibus nos Christi
+charitas alligavit, ne deseramus Ecclesias quibus servire
+debemus, non esse rumpenda. Ista quippe verba
+sunt quae in illa epistola posui: Restat ergo, inquam,
+ut nos quorum ministerium quantulaecumque plebi Dei
+ubi sumus manenti, ita necessarium est, ut sine hoc eam
+non oporteat remanere, dicamus Domino,  « Esto nobis in
+Deum protectorem, et in locum munitum</hi> »  <note>(Psal. XXX, 3)</note>. <hi>Sed hoc consilium tibi propterea non sufficit, ut scribis,
+ne contra Domini praeceptum vel exemplum facere nitamur,
+ubi fugiendum esse de civitate in civitatem monet.
+Recolimus enim verba dicentis,  « Cum autem persequentur
+vos in civitate ista, fugite in aliam</hi> 
+ »  <note>(Matth. X, 23)</note>: <hi>quis autem credat ita hoc Dominum fieri voluisse, ut necessario
+ministerio, sine quo vivere nequeunt, deserantur
+greges, quos suo sanguine comparavit? Numquid hoc
+fecit ipse, quando portantibus parentibus in Aegyptum
+parvulus fugit 
+ <note>(Id. II, 14)</note>
+            </hi>, <hi>qui nondum Ecclesias congregaverat,
+quas ab eo desertas fuisse dicamus? Numquid
+quando apostolus Paulus, ne illum comprehenderet
+inimicus, per fenestram in sporta submissus est, et
+effugit manus ejus <note>(II Cor. XI, 33)</note>
+            </hi>, <hi>deserta est quae ibi
+erat Ecclesia necessario ministerio, et non ab aliis fratribus
+ibidem constitutis quod oportebat impletum est?
+Eis quippe volentibus hoc Apostolus fecerat, ut se ipsum
+servaret Ecclesiae, quem proprie persecutor ille quaerebat.
+Faciant ergo servi Christi, ministri verbi et Sacramenti
+ejus, quod praecepit sive permisit. Fugiant omnino de civitate
+in civitatem, quando eorum quisquam specialiter
+a persecutoribus quaeritur, ut ab aliis qui non ita requiruntur,
+non deseratur Ecclesia, sed praebeant cibaria
+conservis suis, quos aliter vivere non posse noverunt. Cum
+autem omnium, id est episcoporum, clericorum et laicorum 
+ est commune periculum, hi qui aliis indigent,
+non deserantur ab his quibus indigent. Aut igitur ad loca
+munita omnes transeant; aut qui habent remanendi necessitatem,
+<pb n="0061"/>
+non relinquantur ab eis per quos illorum est
+ecclesiastica supplenda necessitas, ut aut pariter vivant,
+aut pariter sufferant quod eos Paterfamilias volet perpeti.
+Quod si contigerit ut sive alii minus, alii majus,
+sive omnes aequaliter patiantur, qui eorum sint qui pro
+aliis patiuntur, apparet; illi scilicet qui cum se possent
+talibus malis eripere fugiendo, ne aliorum necessitatem
+desererent, manere maluerunt. Hinc maxime probatur
+illa charitas quam Joannes apostolus commendat, dicens:
+ « Sicut Christus animam suam pro nobis posuit,
+sic et nos debemus animas pro fratribus ponere</hi> »  <note>(I Joan.
+III, 16)</note>. <hi>Nam qui fugiunt vel suis devincti necessitatibus
+fugere non possunt; si comprehensi patiuntur,
+pro se ipsis, non pro fratribus, utique patiuntur: qui
+vero propterea patiuntur, quia fratres, qui eis ad christianam
+salutem indigebant, deserere noluerunt, sine dubio
+suas animas pro fratribus ponunt. Unde illud quod
+episcopum quemdam dixisse audivimus, Si Dominus nobis
+imperavit fugam in eis persecutionibus, ubi potest
+fructus esse martyrii; quanto magis debemus fugere steriles
+passiones, quando est barbaricus et hostilis incursus?
+verum est quidem et acceptabile, sed his quos ecclesiastici
+officii non tenent vincula. Nam qui clades hostiles
+ideo non fugit, cum possit effugere, ne deserat ministerium
+Christi</hi>, <hi>sine quo non possunt homines vel
+fieri vel vivere christiani, majorem charitatis invenit fructum,
+quam qui non propter fratres, sed propter se ipsum
+fugiens, atque comprehensus non negat Christum, suscipitque
+martyrium. Quid est ergo quod in epistola tua
+priore posuisti? dicis enim, Si in Ecclesiis persistendum
+est, quid simus nobis vel populo profuturi non video,
+nisi ut ante oculos nostros viri cadant, feminae constuprentur,
+incendantur ecclesiae, nos ipsi in tormentis deficiamus,
+cum de nobis quaeritur quod non habemus.
+Potens est quidem Deus audire preces familiae suae, et
+haec, quae formidantur, avertere; nec ideo tamen propter
+ista, quae incerta sunt, debet nostri officii esse certa desertio,
+sine quo est plebi certa pernicies, non in rebus
+vitae hujus, sed alterius incomparabiliter diligentius sollicitiusque
+curandae. Nam si certa essent ista mala, quae
+timentur ne in locis in quibus sumus, forte contingant,
+prius inde fugerent omnes propter quos ibi manendum
+est, et nos a manendi necessitate liberos redderent: non
+enim quisquam est qui dicat ministros manere oportere,
+ubi jam non fuerint, quibus necesse sit ministrare. Ita
+quidam sancti episcopi de Hispania profugerunt, prius
+plebibus partim fuga lapsis, partim peremptis, partim
+obsidione consumptis, partim captivitate dispersis: sed
+multo plures, illic manentibus propter quos manerent,
+sub eorumdem periculorum densitate manserunt. Et si
+aliqui deseruerunt plebes suas, hoc est quod dicimus fieri
+non debere: neque enim tales docti auctoritate divina,
+sed humano vel errore decepti, vel timore sunt victi. Cur
+enim sibi putant indifferenter obtemperandum esse praecepto,
+ubi legunt de civitate in civitatem esse fugiendum;
+et mercenarium non exhorrent, qui videt lupum venientem
+et fugit, quoniam non est ei cura de ovibus (Joan.
+<pb n="0062"/>
+X, 12, 13)</hi>? <hi>Cur non istas duas dominicas verasque sententias,
+unam scilicet ubi fuga sinitur aut jubetur, alteram
+ubi arguitur atque culpatur, sic intelligere student,
+ut inter se reperiantur non esse contrariae, sicut non sunt?
+Et hoc quomodo reperitur, nisi attendatur quod jam superius
+disputavi, tunc de locis in quibus sumus, premente
+persecutione fugiendum esse Christi ministris, quando ibi
+aut plebs Christi non fuerit cui ministretur; aut etiam
+fuerit, et potest impleri per alios necessarium ministerium,
+quibus eadem non est causa fugiendi: sicut in
+sporta submissus, quod supra memoravi, fugit Apostolus,
+cum a persecutore proprie ipse quaereretur, aliis utique
+necessitatem similem non habentibus, a quibus illic ministerium
+absit ut desereretur Ecclesiae; sicut fugit sanctus
+Athanasius Alexandrinus episcopus, cum eum specialiter
+apprehendere Constantius cuperet imperator, nequaquam
+a caeteris ministris deserta plebe catholica quae in
+Alexandria commanebat? Cum autem plebs manet, et ministri
+fugiunt, ministeriumque subtrahitur; quid erit
+nisi mercenariorum illa fuga damnabilis, quibus non
+est cura de ovibus? Veniet enim lupus, non homo, sed
+diabolus, qui plerumque fideles apostatas esse persuasit,
+quibus quotidianum ministerium dominici corporis defuit;
+et peribit infirmus in tua non scientia</hi>, <hi>sed ignorantia frater,
+propter quem Christus mortuus est <note>(I Cor. VIII, 11)</note>
+            </hi>. <hi>Quod autem ad eos attinet, qui in hac re non falluntur
+errore, sed formidine superantur; quare non potius contra
+suum timorem Domino miserante atque adjuvante
+fortiter dimicant, ne mala sine comparatione graviora,
+quae multo amplius sunt tremenda, contingant? Fit hoc
+ubi Dei charitas flagrat, non mundi cupiditas fumat.
+Charitas enim dicit:</hi> 
+ Quis infirmatur, et non ego infirmor?
+quis scandalizatur, et non ego uror <note>(II Cor. XI,
+29)</note>? <hi>Sed charitas ex Deo est. Oremus ergo ut ab illo
+detur, a quo jubetur: et per hanc magis timeamus ne
+oves Christi spiritualis nequitiae gladio in corde, quam ne
+ferro in corpore trucidentur, ubi quandocumque, quocumque
+mortis genere, morituri sunt. Magis timeamus
+ne sensu interiori corrupto, pereat castitas fidei, quam
+ne feminae violenter constuprentur in carne: quia violentia
+non violatur pudicitia, si mente servatur; quoniam
+nec in carne violatur, quando voluntas patientis sua
+turpiter carne non utitur, sed sine consensione tolerat
+quod alius operatur. Magis timeamus ne lapides vivi exstinguantur
+deserentibus nobis, quam ne lapides et ligna
+terrenorum aedificiorum incendantur praesentibus nobis.
+Magis timeamus ne membra corporis Christi destituta spirituali
+victu necentur, quam ne membra corporis nostri
+oppressa hostili impetu torqueantur. Non quia ista non
+sunt vitanda cum possunt; sed quia potius ferenda sunt,
+quando vitari sine impietate non possunt: nisi forte quisquam
+contenderit non esse ministrum impium, qui tunc
+subtrahit ministerium pietati necessarium, quando magis
+est necessarium. An non cogitamus, cum ad istorum periculorum
+pervenitur extrema, nec est potestas ulla fugiendi,
+quantus in Ecclesia fieri soleat ab utroque sexu,
+atque ab omni aetate concursus; aliis Baptismum flagitantibus,
+aliis reconciliationem, aliis etiam poenitentiae
+<pb n="0063"/>
+ipsius actionem, omnibus consolationem et Sacramentorum
+confectionem et erogationem? Ubi si ministri desint,
+quantum exitium sequitur eos, qui de isto saeculo vel non
+regenerati exeunt vel ligati! quantus est etiam luctus fidelium
+suorum, qui eos secum in vitae aeternae requie non
+habebunt! quantus denique gemitus omnium, et quorumdam
+quanta blasphemia de absentia ministeriorum et
+ministrorum</hi>! <hi>Vide quid faciat malorum temporalium
+timor, et quanta in eo sit acquisitio malorum aeternorum.
+Si autem ministri adsint, pro viribus quas eis Dominus
+subministrat, omnibus subvenitur: alii baptizantur,
+alii reconciliantur, nulli dominici corporis communione
+fraudantur, omnes consolantur, aedificantur,
+exhortantur, ut Deum rogent, qui potens est omnia
+quae timentur, avertere; parati ad utrumque, ut si non
+potest ab eis calix iste transire, fiat voluntas ejus <note>(Matth.
+XXVI, 42)</note> qui mali aliquid non potest velle. Certe jam vides
+quod te scripseras non videre, quantum boni consequantur
+populi Christiani, si in praesentibus malis non eis desit
+praesentia ministrorum Christi: quorum vides etiam
+quantum obsit absentia, dum sua quaerunt non quae Jesu
+Christi <note>(Philipp. II, 21)</note>
+            </hi>; <hi>nec habent illam de qua dictum
+est:</hi> Non quaerit quae sua sunt <note>(I Cor. XIII, 5)</note>; <hi>nec imitantur eum qui dixit:</hi> 
+ Non quaerens quod mihi
+utile, sed quod multis ut salvi fiant <note>(Id. X, 33)</note>. <hi>Qui
+etiam persecutoris principis illius insidias non fugisset,
+nisi se aliis quibus necessarius erat, servare voluisset:
+propter quod ait,</hi> Compellor autem ex duobus: concupiscentiam
+habens dissolvi et esse cum Christo,
+multo magis optimum; manere autem in carne, necessarium
+propter vos <note>(Philipp. I, 23)</note>.</p>
+</div2>
+
+<div2>
+          <head>CAPUT XXXI.-- <hi>Mors et sepultura Augustini. Psalmi poenitentiales. Sacrificium pro mortuo oblatum. Bibliotheca. Monasteria. Epitaphium poetae cujusdam.</hi> </head>
+<p>Sane ille sanctus in vita sua prolixa pro utilitate
+ac felicitate sanctae Ecclesiae catholicae divinitus
+condonata, vixit annis septuaginta et sex, in
+clericatu autem vel episcopatu annis ferme quadraginta.
+Dicere autem nobis inter familiaria colloquia
+consueverat, post perceptum Baptismum, etiam laudatos
+Christianos et sacerdotes absque digna et competenti
+poenitentia exire de corpore non debere. Quod
+et ipse fecit, ultima qua defunctus est aegritudine:
+nam sibi jusserat Psalmos Davidicos, qui sunt paucissimi
+de poenitentia, scribi, ipsosque quaterniones
+jacens in lecto contra parietem positos diebus suae
+infirmitatis intuebatur, et legebat, et jugiter ac ubertim
+flebat: et ne intentio ejus a quoquam impediretur,
+ante dies ferme decem quam exiret de corpore, a nobis
+<pb n="0064"/>
+postulavit praesentibus, ne quis ad eum ingrederetur,
+nisi iis tantum horis, quibus medici ad inspiciendum
+intrarent, vel cum ei refectio inferretur. Et
+ita observatum ac factum est: et omni illo tempore
+orationi vacabat. Verbum Dei usque ad ipsam suam
+extremam aegritudinem impraetermisse, alacriter et
+fortiter, sana mente, sanoque consilio in ecclesia
+praedicavit. Membris omnibus sui corporis incolumis,
+integro aspectu atque auditu, et, ut scriptum est, nobis
+astantibus, et videntibus, et cum eo pariter orantibus
+obdormivit cum patribus suis, enutritus in
+bona senectute; et nobis coram pro ejus commendanda
+corporis depositione sacrificium Deo oblatum
+est, et sepultus est. Testamentum nullum fecit, quia
+unde faceret pauper Dei non habuit. Ecclesiae bibliothecam,
+omnesque codices diligenter posteris custodiendos
+semper jubebat. Si quid vero Ecclesia, vel in
+sumptibus, vel in ornamentis habuit, fidei presbyteri,
+qui sub eodem domus Ecclesiae curam gerebat, dimisit.
+Nec suos consanguineos, vel in proposito vel
+extra constitutos, in sua vita et morte vulgi more
+tractavit: quibus, dum adhuc superesset, id si opus
+fuit, quod et caeteris, erogavit, non ut divitias haberent,
+sed ut aut non, aut minus egerent. Clerum sufficientissimum,
+et monasteria virorum ac feminarum,
+continentibus cum suis praepositis plena, Ecclesiae
+dimisit, una cum bibliothecis, libros et tractatus vel
+suos vel aliorum sanctorum habentibus, in quibus
+dono Dei qualis quantusque in Ecclesia fuerit noscitur,
+et in his semper vivere a fidelibus invenitur. Juxta
+quod etiam saecularium quidam poetarum, suis jubens
+quo sibi tumulum mortuo in aggere publico collocarent,
+programmate finxit, dicens,
+<l>Vivere post obitum vatem vis nosse viator,</l>
+<l rend="indent">Quod legis ecce loquor, vox tua nempe mea est.</l> 
+Et in suis quidem scriptis ille Deo acceptus et charus
+sacerdos, quantum lucente veritate videre conceditur,
+recte ac sane, fidei, spei, et charitatis catholicae Ecclesiae
+vixisse manifestatur: quod agnoscunt qui eum de
+divinis scribentem legentes proficiunt. Sed ego arbitror
+plus ex eo proficere potuisse, qui eum et loquentem
+in ecclesia praesentem audire et videre potuerunt,
+et ejus praesertim inter homines conversationem
+non ignoraverunt. Erat enim non solum eruditus
+scriba in regno coelorum, de thesauro suo proferens
+nova et vetera, et unus negotiatorum, qui inventam
+pretiosam margaritam, quae habebat venditis, comparavit <note>(Matth. XIII, 52, 45, 46)</note>:
+verum etiam ex iis
+ad quos scriptum est, <hi>Sic loquimini, et sic facite (Jacobi
+<pb n="0065"/>
+II, 12)</hi>; et de quibus Salvator dicit, <hi>Qui fecerit et
+docuerit sic homines, hic magnus vocabitur in regno coelorum <note>(Matth. V, 19)</note>
+            </hi>.</p>
+<p>Peto autem impendio vestram charitatem, qui haec
+scripta legitis, ut mecum omnipotenti Deo gratias
+agatis, Dominumque benedicatis, qui tribuit mihi intellectum,
+ut haec in notitiam et praesentium et absentium
+praesentis temporis et futuri hominum, et vellem
+deferre, et valuissem; et mecum ac pro me oretis, ut
+illius quondam viri, cum quo ferme annis quadraginta
+Dei dono absque amara ulla dissensione familiariter
+<pb n="0066"/>
+ac dulciter vixi, et in hoc saeculo aemulator et imitator
+existam, et in futuro omnipotentis Dei promissis
+cum eodem perfruar. Amen.
+
+</p>
+        </div2>
+      </div1>
+</body>
+  </text>
+</TEI>

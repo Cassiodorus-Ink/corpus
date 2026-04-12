@@ -1,0 +1,2869 @@
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+        schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+     <fileDesc>
+         <titleStmt>
+              <title>Chronicon</title>
+              <author ref="http://viaf.org/viaf/95230707">Cassiodorus Vivariensis<date>485-580</date>
+        </author>
+         </titleStmt>
+         <editionStmt>
+              <edition>early modern edition, no apparatus</edition>
+              <editor>Jacques-Paul Migne</editor>
+         </editionStmt>
+         <publicationStmt>
+                 <publisher>J. P. Migne</publisher>
+                 <pubPlace>Parisiis</pubPlace>
+                 <date>1848</date>
+              </publicationStmt>
+          <seriesStmt>
+           <title>Patrologia Latina, vol. 69</title>
+           <idno>CasViv.Chroni7</idno>
+          </seriesStmt>
+          <notesStmt>
+  			<note/>
+ 		  <note>XML corrections by Jan Ctibor in 2023: isolated heads moved to corresponding divs</note>
+      </notesStmt>
+  		<sourceDesc>
+    		<p>Patrologia Latina</p>
+  		</sourceDesc>
+ 	</fileDesc>
+      <encodingDesc>
+         <projectDesc>
+        <p>this file was encoded in TEI xml for the University of Zurich's <emph>Corpus Corporum</emph> project (www.mlat.uzh.ch) by Ph. Roelli in 2019</p>
+      </projectDesc>
+          <editorialDecl>
+             <normalization>
+          <p>Classical Latin orthography</p>
+        </normalization>
+          </editorialDecl>
+      </encodingDesc>
+ 	  <profileDesc>
+		<creation>
+ 		<date/>
+  		</creation>
+  	  <langUsage>
+  		<language ident="lat">latin</language>
+  	  </langUsage>
+  	  <textClass>
+  		<keywords>
+ 		 <list>
+ 		  <item/>
+		  <item/>
+	  	 </list>
+  		</keywords>
+  		<keywords scheme="genre">
+  		 <list>
+   			<item/>
+  		</list>
+  		</keywords>
+  		<keywords scheme="period">
+ 		 <list>
+   			<item/>
+  		 </list>
+  		</keywords>
+ 	   </textClass>
+ 	</profileDesc>
+ </teiHeader>
+<text>
+ <body>	
+
+<div1>
+        <head>PRAEFATIO.</head>
+<p>
+          <pb n="1213D"/> <emph>380</emph> Sapientia principali, qua semper magna revolvitis,
+in ordinem me consules digerere censuistis: ut
+qui annum ornaveratis glorioso nomine, redderetis
+<pb n="1214D"/>
+fastis veritatis pristinae veritatem. Parui libens praeceptis,
+et librariorum varietate detersa, operi fidem
+historicae auctoritatis impressi; quatenus vester animus
+<pb n="1215A"/>
+per illustres delectatus eventus, blando compendio
+longissimam mundi percurrat aetatem.</p>
+<p>Ab Adam primo homine usque ad diluvium, quod
+factum est sub Noc, colliguntur anni 2242.</p>
+<p>Diluvium autem factum est propter gigantum nimiam
+<pb n="1216A"/>
+feritatem, qui corporis magnitudine parique
+animi saevitia praevalentes, humanitatis jus omne
+confuderant.</p>
+<p>Et a diluvio usque ad Ninum, qui primus omnium
+apud Assyrios regnavit, anni sunt 899.
+</p>
+      </div1>
+
+
+<div1>
+        <head>CHRONICON.</head>
+        <pb n="1215"/>
+        <head>REGES ASSYRII.</head>
+
+<pb n="1215A"/>
+<list>
+<item>Ninus itaque regnavit apud Assyrios annis 52.
+Hujus imperii anno 43 natus est Abraham. Is etiam
+condidit Niniven.</item>
+<item>Semiramis uxor Nini regnavit annos 42. Haec Babyloniae
+muros instaurasse memoratur, non quod
+condiderit.</item>
+        </list>
+
+<pb n="1215B"/>
+<list>
+<item>Ninias filius Nini et Semiramidis regnavit annis 38.</item>
+<item>Arius regnavit annis 30.</item>
+<item>Arelius regnavit annis 40.</item>
+<item>Xerxes, qui et Baleus [ <hi>ed. Niv. et Orry.,</hi> Balaneus],
+regnavit annis 30.</item>
+<item>Armametres regnavit annis 38.</item>
+<item>Bolechus [ <hi>Cusp.,</hi> Belochus] regnavit annis 35.</item>
+<item>Baleus regnavit annis 52.</item>
+<item>Altadas regnavit annis 32.</item>
+<item>Hujus temporibus fuit Prometheus vir sapiens.</item>
+<item>Mamithus regnavit annis 30.</item>
+<item>Manchaleus [ <hi>Cusp.,</hi> Magelaus] regnavit annis 30.</item>
+<item>Hujus temporibus Atlas frater Promethei praecipuus
+astrologus habetur.</item>
+        </list>
+
+<pb n="1215C"/>
+<list>
+<item>Spherus [ <hi>ed. Niv. et Onuph.,</hi> Iphereus] regnavit
+annis 20.</item>
+<item>Mamylus regnavit annis 30.</item>
+<item>Sparetus regnavit annis 40.</item>
+<item>Hujus temporibus a Cecrope rege Athenae sunt
+conditae.</item>
+<item>Ascades [ <hi>Cusp.,</hi> Astacades] regnavit annis 40.</item>
+<item>Hujus temporibus Moyses in monte Sina divinam
+suscepit legem.</item>
+<item>Amynthes regnavit annis 45.</item>
+<item>Hujus temporibus Jesus successor Moysis terram
+Palaestinorum Judaeae genti distribuit.</item>
+<item>Belochus regnavit annis 25.</item>
+<item>Bellepares [ <hi>Cusp.,</hi> Belopares] regnavit annis 30.</item>
+<item>Lamprides regnavit annis 32.</item>
+        </list>
+
+<pb n="1215D"/>
+<list>
+<item>Sosares regnavit annis 20.</item>
+<item>Hujus temporibus equus velocissimus Pegasus invenitur.</item>
+<item>Lampares regnavit annis 30.</item>
+<item>Panias regnavit annis 45.</item>
+<item>Sosarmus regnavit annis 19.</item>
+<item>Hujus temporibus Argonautarum navigatio et Orpheus
+Thrax musicus opinabilis habetur.</item>
+<item> <emph>381</emph> Mithreus regnavit annis 27.</item>
+<item>Hujus temporibus Hercules athleticam exercuit, et
+Priamus apud Ilium regnat.</item>
+<item>Per hos igitur reges Assyriorum colliguntur anni 852.</item>
+        </list>
+
+</div1>
+
+<div1>
+        <head>REGES LATINI.</head>
+<list>
+<item>Latinus regnavit annis 32. A quo Latini sunt appellati.</item>
+        </list>
+
+<pb n="1216A"/>
+<list>
+<item>Hujus imperii anno 25 Troja capta est, ad quem
+Aeneas profugus venit, factusque gener ejus, ei successit
+in regnum.</item>
+<item>Aeneas post 8 annos Trojae captae regnavit in Italia
+annis 3.</item>
+<item>Ascanius filius ejus regnavit annis 38; qui Albanum
+[ <hi>Cusp.,</hi> Albam Longam) condidit.</item>
+        </list>
+
+<pb n="1216B"/>
+<list>
+<item>Silvius Aeneae filius de Lavinia regnavit annis 29.</item>
+<item>Hujus temporibus Homerus poeta fuisse memoratur.</item>
+<item>Aeneas Silvius regnavit annis 31.</item>
+<item>Hujus temporibus Hebraeorum rex David Hierosolymis
+regnat.</item>
+<item>Latinus Silvius regnavit annis 50.</item>
+<item>Hujus temporibus Amazones Asiam vastaverunt.
+Carthago condita est a Carchedone Tyrio, ut quidam
+dicunt. Salomon quoque filius David regnans Hierosolymis,
+templum famosissimum condit.</item>
+<item>Alba Silvius regnavit annis 39.</item>
+<item>Aegyptius Silvius regnavit annis 24.</item>
+<item>Capys Silvius regnavit annis 28.</item>
+<item>Capetus [ <hi>Cusp.,</hi> Calpetus] Silvius regnavit annis 13.</item>
+        </list>
+
+<pb n="1216C"/>
+<list>
+<item>Tiberinus Silvius regnavit annis 8.</item>
+<item>Agrippa Silvius regnavit annis 40.</item>
+<item>Aremulus Silvius regnavit annis 19.</item>
+<item>Hujus temporibus Lycurgus apud Lacedaemonas
+jura composuit.</item>
+<item>Aventinus Silvius regnavit annis 37.</item>
+<item>A quo mons Romanorum, quia ibi sepultus est,
+nomen accepit.</item>
+<item>Procas Silvius regnavit annis 23.</item>
+<item>Amulius Silvius regnavit annis 44.</item>
+<item>Qui fratrem suum Numitorem regno expulit, cujus
+tempora isti sunt applicita.</item>
+        </list>
+
+</div1>
+
+<div1>
+        <head>REGES ROMANI.</head>
+<list>
+<item>Romulus regnavit annis 38. A quo Roma condita
+est, et ex Latinis Romani sunt [ <hi>Al. ed.,</hi> conditi] nuncupati.
+<pb n="1216D"/>
+Hic primum centum constituit senatores.</item>
+<item>Hujus temporibus Syracusae et Catina in Sicilia
+conditae sunt.</item>
+<item>Numa Pompilius regnavit annis 41. Qui duos menses
+anno addidit, Januarium et Februarium, cum ante
+hunc decem tantum menses apud Romanos fuissent.
+Capitolium quoque a fundamentis construxit. Cujus
+etiam temporibus sibylla in Samo insignis habita est.</item>
+<item>Tullus Hostilius regnavit annis 32. Qui primus
+apud Romanos purpura usus est.</item>
+<item>Hujus temporibus Chalcedon conditur, et Byzantium,
+quae nunc Constantinopolis appellatur.</item>
+<item>Ancus Martius regnavit annis 23. Qui sexto decimo
+milliario ab urbe Roma, Ostiam condidit.</item>
+        </list>
+
+<pb n="1217A"/>
+<list>
+<item>Tarquinius Priscus regnavit annis 37.</item>
+<item>Hujus temporibus Massilia in Galliis condita est.</item>
+<item>Ser. Tullius regnavit annis 34. Qui primus censum
+instituit civium Romanorum.</item>
+<item>Hujus temporibus apud Persas Cyrus primum regnare
+coepit.</item>
+<item>Tarquinius Superbus regnavit annis 35.</item>
+<item>Hujus temporibus Pythagoras physicus philosophus
+clarus habetur. Expulso autem Tarquinio, bini consules
+coeperunt pro uno rege annis singulis administrare
+rempublicam.</item>
+        </list>
+
+</div1>
+
+<div1>
+        <head>HINC CONSULES.</head>
+        <p>
+Hi annum integrum minime tenuerunt ad peragendum
+tempus aliis subrogatis, id est, P. Valerio, Sp.
+<list>
+<item>L. Junius Brutus et L. Tarquinius Collatinus.</item>
+        </list>
+
+<pb n="1217B"/>
+<list>
+<item>
+Lucretio, et Horatio Pulvillo.</item>
+<item> P. Valerius II [ <hi>Cusp.,</hi> Valer. Publicola] et T. Lucretius.</item>
+<item>[ <hi>Cusp.,</hi> Pub. Valerius III et Marcus Horatius II.]</item>
+<item>Sp. Largius et T. Herminius.</item>
+<item> P. Valerius III et P. Posthumius.</item>
+<item> P. Valerius IV et T. Lucretius II [ <hi>Cusp.,</hi> Lucret.
+Tricipitinus].</item>
+<item>Agrippa Menenius et P. Posthumius II.</item>
+<item>Opiter Verginius et Sp. Cassius.</item>
+<item>Posthumius Cominius et T. Largius.</item>
+<item>His coss. dictator primus T. Largius et magister
+equitum Sp. Cassius ordinantur.</item>
+<item>Ser. Sulpicius et Manlius Tullius.</item>
+<item> T. Aebutius et L. Vetusius.</item>
+        </list>
+
+<pb n="1217C"/>
+<list>
+<item> Q. Cloelius et T. Largius II.</item>
+<item> A. Sempronius et M. Minucius [ <hi>Cusp.,</hi> Minut. Augurinus].</item>
+<item> A. Posthumius et T. Verginius.</item>
+<item>App. Claudius et P. Servilius.</item>
+<item> C. Verginius et T. Vetusius.</item>
+<item>Sp. Cassius II et Posthuminius Cominius II.</item>
+<item> T. Geganius et P. Minucius.</item>
+<item> M. Minucius II et A. Sempronius.</item>
+<item>Sp. Nautius et Sex. Furius.</item>
+<item> T. Sicinius [ <hi>Al.,</hi> Siccius] et C. Aquillius.</item>
+<item> S. Cassius et Proculus Verginius.</item>
+<item>Ser. Cornelius et Q. Fabius.</item>
+<item> L. Aemilius et K. [ <hi>Cusp.,</hi> Ceso] Fabius.</item>
+<item> M. Fabius et L. Valerius.</item>
+        </list>
+
+<pb n="1217D"/>
+<list>
+<item> Q. Fabius II et C. Julius.</item>
+<item> K. [ <hi>Cusp.,</hi> Ceso] Fabius II et Sp. Furius.</item>
+<item> M. Fabius II et Cn. Manlius.</item>
+<item> K. [ <hi>Cusp.,</hi> Ceso] Fabius III et T. Verginius.</item>
+<item> L. Aemilius II et C. Servilius.</item>
+<item> C. Horatius et T. Menenius.</item>
+<item> A. Verginius et Sp. Servilius.</item>
+<item> C. Nautius et P. Valerius.</item>
+<item> L. Furius et C. Manlius.</item>
+<item> L. Aemilius III et Opiter Verginius.</item>
+<item> L. Pinarius et P. Furius.</item>
+<item>Ap. Claudius et T. Quinctius Capitolinus.</item>
+<item> L. Valerius II et Tit. Aemilius.</item>
+<item> T. Numicius et A. Verginius.</item>
+        </list>
+
+<pb n="1218A"/>
+<list>
+<item> T. Quinctius II et Q. Servilius.</item>
+<item> T. Aemilius II et Q. Fabius.</item>
+<item> Q. Servilius II et Sp. Posthumius.</item>
+<item> Q. Fabius II et T. Quinctius III.</item>
+<item> A. Posthumius Albus et Sp. Furius.</item>
+<item> L. Aebutius et P. Servilius.</item>
+<item> L. Lucretius Tricipitinus et T. Veturius Geminus.</item>
+<item> P. Volumnius et Ser. Sulpicius.</item>
+<item> C. Claudius et P. Valerius II.</item>
+<item> Q. Fabius III et L. Cornelius Maluginensis.</item>
+<item> L. Minutius et L. Nautius.</item>
+<item> Q. Minucius et M. Horatius Pulvillus.</item>
+<item> M. Valerius et Sp. Verginius.</item>
+<item> C. Veturius et T. Romilius.</item>
+<item> <emph>382</emph> Sp. Tarpeius et A. Aternius.</item>
+        </list>
+
+<pb n="1218B"/>
+<list>
+<item>His coss. legati Athenas missi ad leges describendas.</item>
+<item> P. Curiatius et Sex. Quinctilius.</item>
+<item> T. Menenius et P. Sestius.</item>
+<item>Hoc tempore a coss. ad decemviros translatum imperium
+est, per quos 3 [ <hi>Cusp.,</hi> duobus] annis administrata
+respublica est, atque iterum consules creati
+sunt.</item>
+<item> L. Valerius et M. Horatius.</item>
+<item> L. [ <hi>Cusp.,</hi> Sp.] Herminius et T. Verginius.</item>
+<item> M. Geganius et C. Julius.</item>
+<item> T. Quinctius IV et Agrippa Furius.</item>
+<item> M. Genucius et T. Curiacius.</item>
+<item> L. Papirius et L. Sempronius.</item>
+<item> M. Geganius II et T. Quinctius V.</item>
+        </list>
+
+<pb n="1218C"/>
+<list>
+<item> M. Fabius et Posthumius Aebutius.</item>
+<item> C. Furius Pacilus et M. Papirius Crassus.</item>
+<item>Proculus Geganius et L. Menenius.</item>
+<item> T. Quinctius VI et Agrippa Menenius.</item>
+<item>[ <hi>Cuspinianus hoc anno pro consulibus tribunos militum
+creatos notat.</hi> ]</item>
+<item> M. Geganius III et L. Sergius.</item>
+<item> M. Cornelius Maluginensis et L. Papirius Crassus.</item>
+<item> C. Julius II et L. Verginius.</item>
+<item> C. Julius III et L. Verginius II.</item>
+<item>[ <hi>Duobus annis sequentibus creati sunt pro consulibus
+tribuni militum ex Cuspin.</hi> ]</item>
+<item> T. Quinctius Pennus, et Cn. Julius Mento.</item>
+<item> L. Papirius Crassus, et L. Julius.</item>
+<item> L. Sergius II et Hostius Lucretius.</item>
+        </list>
+
+<pb n="1218D"/>
+<list>
+<item> A. Cornelius Cossus, et T. Quinctius Pennus II.</item>
+<item> C. Servilius Ahala, et L. Papirius Mugillanus.</item>
+<item>[ <hi>Cuspin. hic adnotat tribunos militum per tres annos
+consulari potestate creatos.</hi> ]</item>
+<item> C. [ <hi>Cusp.,</hi> A.] Sempronius, et Q. Fabianus Vibulanus.</item>
+<item>[ <hi>Hoc anno pro consulibus iterum tribuni militum, ex
+Cuspin.</hi> ]</item>
+<item> M. [ <hi>Cusp.,</hi> Cn.] Fabius Vibulanus, et T. Quinctius
+Capitolinus.</item>
+<item>[ <hi>Per septem annos tribunos pro consulibus creatos ait
+Cuspin.</hi> ]</item>
+<item> M. [ <hi>Cusp.,</hi> A.] Cornelius Cossus et L. Furius Medullinus</item>
+        </list>
+
+<pb n="1219A"/>His coss. post Urbem captam redeuntes Gallos dux
+Romanus nomine Camillus exstinxit; de quibus triumphans
+in Urbe, quasi et ipse patriae conditor, Romulus
+meruit nuncupari. Tunc dignitates mutatae sunt,
+et in loco consulum per annos 17 tribuni militares fuerunt,
+quibus ob insolentiam remotis, per annos 4 potestas
+consulum tribunorumque cessavit. Deinde rursus
+<list>
+<item> Q. Fabius Ambustus et C. Furius Pacilus.</item>
+<item> M. Papirius et C. Nautius [ <hi>Cusp.,</hi> Naut. Rutilius].</item>
+<item> M. Aemilius et C. Valerius [ <hi>Cusp.,</hi> Valer. Potinus].</item>
+<item>Cn. Cornelius et L. Furius II.
+[ <hi>Pro consulibus tribunos militum sequentibus quindecim
+annis creatos recenset Cuspin.</hi> ]</item>
+<item> L. Lucretius et Ser. Sulpicius Camerinus.</item>
+<item> L. Valerius Potitus et M. Manlius.</item>
+        </list>
+
+<pb n="1219B"/>
+<list>
+<item>
+tribus annis per tribunos militares est administrata
+respublica: post annum 24 reversa est dignitas consularis.</item>
+<item> L. Sextius de plebe, et L. Aemilius Mamercus patricius.</item>
+<item> L. Genucius et Q. Servilius.</item>
+<item> C. Sulpicius Peticus et C. Licinius Stolo.</item>
+<item>Cn. Genucius et L. Aemilius Mamercus II.</item>
+<item> Q. Servilius Ahala et L. Genucius.</item>
+<item> C. Sulpicius II et C. Licinius.</item>
+<item> C. Poetelius Balbus et M. Fabius Ambustus.</item>
+<item> M. Popilius Laenas et Cn. Manlius.</item>
+<item> C. Plautius et C. Fabius.</item>
+<item> C. Marcius et C. Manlius.</item>
+<item> M. Fabius Ambustus II et M. Popilius Laenas II.</item>
+        </list>
+
+<pb n="1219C"/>
+<list>
+<item> C. Sulpicius Peticus III et Marcus Valerius Publicola.</item>
+<item> M. Fabius III et Titus Quinctius.</item>
+<item> C. Sulpicius IV et M. Valerius II.</item>
+<item> P. Valerius et C. Marcius Rutilus II.</item>
+<item> C. Sulpicius Peticus et T. Quinctius Pennus.</item>
+<item> M. Popilius III et L. Cornelius Scipio.</item>
+<item> L. Furius Camillus et Ap. Claudius Crassus.</item>
+<item> M. Valerius Corvinus et M. Popilius Laenas IV.</item>
+<item> T. Manlius Torquatus et C. Plautius.</item>
+<item> M. Valerius II et C. Poetelius II.</item>
+<item> M. Fabius Dorso et Ser. Sulpicius Camerinus.</item>
+<item> C. Marcius III et Tit. Manlius II.</item>
+<item> M. Valerius III et A. Cornelius Cossus.</item>
+<item> C. Marcius Rutilus et Q. Servilius.</item>
+        </list>
+
+<pb n="1219D"/>
+<list>
+<item> C. Plautius II et L. Aemilius Mamercus.</item>
+<item> T. Manlius III et P. Decius Mus.</item>
+<item>Tit. Aemilius Mamercus et Q. Publilius Philo.</item>
+<item> L. Furius Camillus et C. Maenius [ <hi>Cusp.,</hi> Maenius Nepos].</item>
+<item>His coss. rostra navium de Antiatibus in foro fixa
+sunt.</item>
+<item> C. Sulpicius Longus et P. Aelius Paetus.</item>
+<item> L. Papirius Crassus et K. Duilius.</item>
+<item> M. Valerius IV et M. Atilius Regulus.</item>
+<item>Tit. Veturius et Sp. Posthumius.</item>
+<item> A. [ <hi>Cusp.,</hi> L.] Cornelius II et Cn. Domitius.</item>
+        </list>
+
+<pb n="1220A"/>
+<list>
+<item>His coss. pax cum Alexandro rege Epyri facta est.</item>
+<item> M. Claudius Marcellus et C. [ <hi>Cusp.,</hi> T. Valerius.</item>
+<item> L. Papirius Crassus II et L. Plautius Venno.</item>
+<item> L. Aemilius Mamercus et C. Plautius.</item>
+<item> C. Plautius Proculus et P. Cornelius Scapula.</item>
+<item> L. Cornelius Lentulus et Q. Publilius Philo II.</item>
+<item> C. Poetelius III et L. Papirius Mugillanus [ <hi>Cusp.,</hi> 
+Cursor].</item>
+<item>His coss. Alexandria in Aegypto condita est.</item>
+<item> L. Furius Camillus II et Junius Brutus Saeva.</item>
+<item> C. Sulpicius Longus II et Q. Aulius [ <hi>Cusp.,</hi> Ceretanus].</item>
+<item>Qu. Fabius [ <hi>Cusp.,</hi> Rullianus] et L. Fulvius.</item>
+<item> T. Veturius Calvinus II et Sp. Posthumius II.</item>
+<item> L. Papirius II et Qu. Publilius Philo III.</item>
+        </list>
+
+<pb n="1220B"/>[ <hi>Cusp. haec ponit sub seqq. coss.</hi> ] His coss. viae per
+<list>
+<item> L. Papirius III et Qu. Aulius Caerretanus.</item>
+<item> M. Foslius [ <hi>Cusp.,</hi> Fulvius] et L. Plautius Venno.</item>
+<item> C. Junius Bubulcus et Q. Aemilius Barbula.</item>
+<item>Sp. Nautius et M. Popillius. [ <hi>Cusp.,</hi> Lenas].</item>
+<item> L. Papirius Jun. et Qu. Publilius [ <hi>Cusp.,</hi> Publius].</item>
+<item> M. Poetelius [ <hi>Cusp.,</hi> Libo] et C. Sulpicius.</item>
+<item> L. Papirius Cursor et C. Junius Bubulcus II.</item>
+<item> M. Valerius et P. Decius.</item>
+<item>His coss. per Ap. Claudium censorem via facta,
+et aqua inducta est quae ipsius nomine nuncupantur.</item>
+<item> C. Junius Buculcus III et Q. Aemilius Barbula II.</item>
+<item> Q. Fabius II et C. Marcius Rutilus.</item>
+<item> Q. Fabius III et P. Decius [ <hi>Cusp.,</hi> Mus] II.</item>
+<item>App. Claudius et L. Volumnius.</item>
+        </list>
+
+<pb n="1220C"/>Qu. Fabius Maximus [ <hi>Cusp.,</hi> Rullianus] IV et P.
+<list>
+<item>.</item>
+</list>
+<list>
+<item>.</item>
+</list>
+<list>
+<item>.</item>
+</list>
+<list>
+<item> <emph>383</emph>.</item>
+</list>
+<list>
+<item>
+agros publicae factae.</item>
+<item> P. Cornelius Arvina et Q. Marcius Tremulus.</item>
+<item> L. Posthumius et Ti. Minucius.</item>
+<item> P. Sulpicius Saverrio et P. Sempronius Sophus.</item>
+<item> L. Genucius et Ser. Cornelius.</item>
+<item> M. Livius [ <hi>Cusp.,</hi> Dexter] et L. Aemilius.</item>
+<item> M. Valerius et Q. Appuleius.</item>
+        </list>
+
+<pb n="1219"/> P. Sulpicius Severrio et P. Sempronius
+Sophus.
+
+
+<pb n="1219"/> L. Genucius et Ser. Cornelius.
+
+
+<pb n="1219"/> M. Livius et L. Aemilius.
+
+
+<pb n="1219"/> M. Valerius et Q. Appuleius.
+<item> M. Fulvius Paetus et T. Manlius Torquatus.</item>
+<item> L. Cornelius Scipio et Cn. Fulvius.</item>
+
+<pb n="1220D"/>
+<list>
+<item>
+Decius Mus III.</item>
+<item> L. Volumnius II et Ap. Claudius.</item>
+<item>Qu. Fabius [ <hi>Cusp.,</hi> Maximus] V et P. Decius IV.</item>
+<item> L. Posthumius Megellus et M. Attilius Regulus.</item>
+<item> L. Papirius Cursor et Sp. Carvilius.</item>
+<item> Q. Fabius Gurges et D. Junius Brutus Saeva.</item>
+<item> L. Posthumius et C. Junius.</item>
+<item> P. Cornelius Rufinus et M. Curius Dentatus.</item>
+<item> M. Valerius et Q. Caedicius.</item>
+<item> Q. Marcius et P. Cornelius.</item>
+<item> M. Marcellus et C. Nautius.</item>
+<item> M. Valerius et C. Aelius.</item>
+        </list>
+
+<pb n="1221A"/>
+<list>
+<item> C. Claudius et M. Aemilius.</item>
+<item> C. Servilius et Lucius Coelius [ <hi>Cusp.,</hi> Caecilius Metellus].</item>
+<item> P. Cornelius Dolabella et Cn. Domitius.</item>
+<item> C. Fabricius et Qu. Aemilius.</item>
+<item> L. Aemilius et Q. Marcius.</item>
+<item> P. Valerius et Ti. Coruncanius.</item>
+<item> P. Sulpicius et P. Decius.</item>
+<item> C. Fabricius et Q. Aemilius.</item>
+<item> P. Cornelius et C. Junius.</item>
+<item> Q. Fabius et C. Genucius [ <hi>Cusp.,</hi> Gurges].</item>
+<item> M. Curius et L. Lentulus.</item>
+<item>Ser. Cornelius [ <hi>Cusp.,</hi> Merenda] et M. Curius
+[ <hi>Cusp.,</hi> Dentatus III].</item>
+<item> C. Fabius et C. Claudius [ <hi>Cusp.,</hi> Cannia II].</item>
+        </list>
+
+<pb n="1221B"/>
+<list>
+<item> L. Papirius Cursor et Sp. Carvilius.</item>
+<item> C. Quinctius et L. Genucius.</item>
+<item> C. Genucius II et Cn. Cornelius.</item>
+<item> P. Sempronius et Ap. Claudius.</item>
+<item> M. Attilius et L. Julius Libo.</item>
+<item> D. Junius et N. Fabius.</item>
+<item>[ <hi>Cusp.,</hi> Q. Fabius et L. Manulius.]</item>
+<item>App. Claudius, et Qu. Fulvius.</item>
+<item> M. Valerius et M. Otacilius.</item>
+<item> L. Posthumius et Qu. Mamilius.</item>
+<item> L. Valerius et T. Otacilius.</item>
+<item>Cn. Cornelius et C. Duilius.</item>
+<item> C. Aquillius et L. Cornelius</item>
+<item> A. Atilius Calatinus et Qu. Sulpicius.</item>
+<item> C. Cornelius et C. Atilius Serranus:</item>
+        </list>
+
+<pb n="1221C"/>
+<list>
+<item> Q. Caedicius et L. Manlius.</item>
+<item> M. Aemilius Paulus et Ser. Fulvius nobilior.</item>
+<item>Cn. Cornelius et A. Atilius.</item>
+<item>Cn. Servilius et C. Sempronius.</item>
+<item> C. Aurelius Cotta et P. Servilius.</item>
+<item> L. Caecilius Metellus et C. Furius.</item>
+<item> C. Atilius Regulus et L. Manlius [ <hi>Cusp.,</hi> Volso].</item>
+<item> P. Claudius et L. Junius.</item>
+<item> P. Servilius et C. Aurelius.</item>
+<item> L. Caecilius et Cn. Fabius.</item>
+<item> M. Fabius et M. Octacilius [ <hi>Cusp.,</hi> Octatius].</item>
+<item> M. Fabius et C. Atilius [ <hi>Cusp.,</hi> Octacilius].</item>
+<item> A. Manlius et C. Sempronius.</item>
+<item> C. Fundanius et C. Sulpicius.</item>
+<item> C. Lutatius Cerco et A. Posthumius.</item>
+        </list>
+
+<pb n="1221D"/>
+<list>
+<item> Q. Lutatius Catulus et A. Manlius.</item>
+<item> C. Claudius Centho et M. Sempronius.</item>
+<item> C. Mamilius et Q. Valerius.</item>
+<item>His coss. ludis Romanis primum tragoedia et comoedia
+a L. Livio [ <hi>Cusp. addit</hi> Andronico] ad scenam
+data.</item>
+<item> T. Sempronius et P. Cornelius.</item>
+<item> L. Cornelius et Qu. Fulvius.</item>
+<item> C. Licinius et P. Cornelius.</item>
+<item> T. Manlius Torquatus et C. Atilius.</item>
+<item> L. Posthumius et Sp. Carvilius.</item>
+<item> Q. Fabius et M. Pomponius.</item>
+<item> M. Lepidus et M. Poblicius.</item>
+<item> C. Papirius et M. Pomponius.</item>
+<item> M. Aemilius et M. Junius.</item>
+        </list>
+
+<pb n="1222A"/>His coss. via Flaminia munita et circus factus qui
+<list>
+<item>His coss. Hamilear Hannibalis pater in Hispania
+bellum Romanis parans occisus est. Hic solitus est
+dicere quatuor filios contra P. R. se velut catulos
+leoninos educare.</item>
+<item> L. Posthumius et Cn. Fulvius.</item>
+<item> Q. Fabius II et Sp. Carvilius.</item>
+<item> P. Valerius et M. Atilius.</item>
+<item> L. Apustius et M. Valerius.</item>
+<item> C. Atilius et L. Aemilius.</item>
+<item> T. Manlius et Q. Fulvius II.</item>
+<item> C. Flaminius et P. Furius Philus [ <hi>Cusp.,</hi> Pilo].</item>
+<item> M. [ <hi>Cusp.,</hi> Claudius] Marcellus, et Cn. Cornelius.</item>
+<item> P. Cornelius et M. Minucius.</item>
+<item> L. Veturius et C. Lutatius.</item>
+        </list>
+
+<pb n="1222B"/>
+<list>
+<item>
+Flaminius appellatur.</item>
+<item> L. Livius et L. Aemilius.</item>
+<item>His coss. Hannibal Hamilcaris filius in Hispania
+bellum molitur.</item>
+<item> P. Cornelius Scipio et Tit. Sempronius Longus.</item>
+<item>Cn. Servilius Geminus et C. Flaminius.</item>
+<item> L. Aemilius Paulus et C. Terentius Varro.</item>
+<item> T. Sempronius Gracchus et Qu. Fabius Maximus
+III.</item>
+<item>Qu. Fabius Maximus IV et M. Marcellus II [ <hi>Cusp.,</hi> 
+Claudius.]</item>
+<item> Q. Fabius Maximus et Tit. Sempronius Gracchus.</item>
+<item>Qu. Fulvius Flaccus III et Appius Claudius Pulcher
+III.</item>
+        </list>
+
+<pb n="1222C"/>
+<list>
+<item>Cn. Fulvius, Centumalus et P. Sulpicius Galba.</item>
+<item> M. [ <hi>Cusp.,</hi> Claudius] Marcellus III et M. Valerius
+Laevinus.</item>
+<item> Q. Fabius V et Q. Fulvius Flaccus IV.</item>
+<item> M. [ <hi>Cusp.,</hi> Claudius] Marcellus IV et Tit. Quinctius.</item>
+<item> C. Claudius Nero et M. Livius Salinator.</item>
+<item> L. Veturius Philo et Q. Caecilius Metellus.</item>
+<item> P. [ <hi>Cusp.,</hi> Cornelius] Scipio et P. Licinius Crassus.</item>
+<item> M. Cornelius Cethegus et P Sempronius Tuditanus.</item>
+<item>Cn. Servilius Caepio et Cn. Servilius Germinus</item>
+<item> M. [ <hi>Cusp.,</hi> Aurelius] Servilius Geminus et T. Claudius
+Nero.</item>
+        </list>
+
+<pb n="1222D"/>
+<list>
+<item>Cn. Cornelius Lentulus et P. Aelius Paetus.</item>
+<item> P. Sulpicius Galba et C. Aurelius Cotta.</item>
+<item> L. Cornelius Lentulus et P. Villius [ <hi>Cusp.,</hi> Julius
+Apulus].</item>
+<item>Sex. Aelius Paetus, et T. Quinctius Flaminius.</item>
+<item>[ <hi>Cusp.,</hi> Cn. Cornelius <hi>et</hi> II Minutius].</item>
+<item> P. Furius et M. [ <hi>Cusp.,</hi> Claudius] Marcellus.</item>
+<item> L. Valerius Flaccus et M. Porcius Cato.</item>
+<item> P. [ <hi>Cusp.,</hi> Cornelius] Scipio Africanus II et Tit.
+Sempronius Longus.</item>
+<item> L. Cornelius Merula et Qu. Minucius Thermus.</item>
+<item> L. Quinctius et Cn. Domitius Abenobarbus.</item>
+<item> P. Cornelius Scipio Nasica et M. Acilius Glabrio.</item>
+<item> L. Cornelius Scipio et C. Laelius Africanus.</item>
+        </list>
+
+<pb n="1223A"/>
+<list>
+<item> M. Fulvius Nobilior et Cn. Manlius Vulso.</item>
+<item> M. Valerius Messala et C. Livius Salinator.</item>
+<item> M. Aemilius Lepidus et C. Flaminius.</item>
+<item>Sp. Posthumius Albinus et Q. Marcius Philippus.</item>
+<item>His coss. athletarum certamina primum a Fulvio
+edita.</item>
+<item> <emph>384</emph> Ap. Claudius Pulcher et M. Sempronius Tuditanus.</item>
+<item> P. Claudius Pulcher et L. Porcius Licinus.</item>
+<item> M. Claudius Marcellus et Q. Fabius Labeo.</item>
+<item>His coss. Hannibal apud Prusiam veneno periit.</item>
+<item> L. Aemilius Paulus et Cn. Baebius Tamphilus.</item>
+<item> P. Cornelius Lentulus et M. Baebius Tamphilus.</item>
+<item>A Posthumius Albinus et C. Calpurnius Piso.</item>
+<item> Q. Fulvius et L. Manlius.</item>
+        </list>
+
+<pb n="1223B"/>
+<list>
+<item> M. Junius et Cn. Manlius.</item>
+<item> T. Sempronius et C. Claudius.</item>
+<item>Cn. Cornelius et Qu. Petillius.</item>
+<item> M. Lepidus et P. Mucius.</item>
+<item>Sp. Posthumius et Q. Mucius.</item>
+<item> L. Posthumius Albinus et M. Popillius.</item>
+<item> C. Popillius et P. Aelius.</item>
+<item> P. Licinius et C. Cassius.</item>
+<item> C. Hostilius Mancinus et C. Atilius.</item>
+<item> L. Marcius Philippus et Q. Servilius.</item>
+<item> L. Paulus II [ <hi>Cusp.,</hi> Aemilius] et C. Licinius.</item>
+<item> Q. Aelius Paetus et M. Junius.</item>
+<item> M. Marcellus [ <hi>Cusp.,</hi> Claudius] et C. Sulpicius.</item>
+<item>Cn. Octavius et Tit. Manlius.</item>
+<item> A. Manlius et Q. Cassius.</item>
+        </list>
+
+<pb n="1223C"/>
+<list>
+<item> T. Sempronius et M. Juventius.</item>
+<item> P. Scipio Nasica et C. Marcius.</item>
+<item> M. Messala et C. Fannius.</item>
+<item> L. Anicius et M. Cornelius.</item>
+<item> C. Cornelius Dolabella et M. Fulvius.</item>
+<item> M. Aemilius et C. Popillius.</item>
+<item>His coss. metalla in Macedonia instituta.</item>
+<item>Sex. Julius et L. Aurelius.</item>
+<item> L. Lentulus et C. Marcius.</item>
+<item> P. Scipio et M. Claudius.</item>
+<item> L. Posthumius et Qu. Opimius.</item>
+<item> Q. Fulvius et T. Annius.</item>
+<item>Hi primi consules calendis Januariis magistratum
+inierunt propter subitum Celtiberiae bellum.</item>
+<item> M. [ <hi>Cusp.,</hi> Claudius] Marcellus et L. Valerius.</item>
+        </list>
+
+<pb n="1223D"/>
+<list>
+<item> L. [ <hi>Cusp.,</hi> Licinius] Lucullus et A. Posthumius.</item>
+<item> L. Quinctius et M. Acilius.</item>
+<item> L. Marcius et M. Manilius.</item>
+<item>Sp. Posthumius et L. [ <hi>Cusp.,</hi> Calphurnius] Piso.</item>
+<item> P. Africanus et C. Livius.</item>
+<item>Cn. Cornelius et L. Mummius.</item>
+<item> Q. Fabius Maximus et L. Hostilius.</item>
+<item>Ser. Galba et L. Aurelius.</item>
+<item>App. Claudius et Q. Metellus.</item>
+<item> L. [ <hi>Cusp.,</hi> Caecilius] et Qu. Maximus.</item>
+<item>Cn. [ <hi>Cusp.,</hi> Servilius] Caepio et Qu. Pompeius.</item>
+<item>Cn. [ <hi>Cusp.,</hi> Servilius] Caepio et C. Laelius.</item>
+<item>Cn. Piso et M. Popillius [ <hi>Cusp.,</hi> Laenas].</item>
+<item> P. Scipio et D. [ <hi>Cusp.,</hi> Junius] Brutus.</item>
+<item> M. Aemilius et C. Hostilius Mancinus.</item>
+        </list>
+
+<pb n="1224A"/>
+<list>
+<item> P. Furius et Sex. Atilius Serranus.</item>
+<item>Ser. Fulvius et Q. Calpurnius.</item>
+<item>His coss. Aemilianus Scipio ob Numantinum bellum,
+cum candidatus non esset, consul creatur.</item>
+<item> P. Africanus et C. Fulvius Flaccus.</item>
+<item> C. Mucius et L. Calpurnius.</item>
+<item> P. Popillius et P. Rupilius [ <hi>Cusp.,</hi> Sulpicius].</item>
+<item> P. Crassus et L. Valerius Flaccus.</item>
+<item>App. Claudius et M. Perperna.</item>
+<item> C. Sempronius et M. Aquillius.</item>
+<item>Cn. Octavius et T. Annius.</item>
+<item> L. Cassius et L. Cinna.</item>
+<item> M. Aemilius et L. Aurelius.</item>
+<item> M. Plautius et M. Fulvius.</item>
+<item> C. Cassius Longinus et C. Sextius [ <hi>Cusp.,</hi> Domitius].</item>
+        </list>
+
+<pb n="1224B"/>
+<list>
+<item> Q. Caecilius et T. Quinctius.</item>
+<item>Cn. Domitius et C. Fannius.</item>
+<item>His. coss. Sextius oppidum aedificavit, in quo
+Aquae Sextiae in Galliis.</item>
+<item> L. Opimius et Q. [ <hi>Cusp.,</hi> Fabius] Maximus.</item>
+<item> P. Manilius et C. Papirius.</item>
+<item> L. Caecilius et L. Aurelius.</item>
+<item> M. [ <hi>Cusp.,</hi> Porcius] Cato et Q. Marcius.</item>
+<item> L. Caecilius et Q. Mucius.</item>
+<item> C. Licinius Geta et Qu. Maximus.</item>
+<item> M. Metellus et M. Scaurus.</item>
+<item>His coss. L. Metellus et Cn. Domitius censores artem
+ludicram ex Urbe removerunt, praeter Latinum
+tibicinem cum cantore, et ludum talorum [ <hi>Cusp.,</hi> calanum].</item>
+        </list>
+
+<pb n="1224C"/>
+<list>
+<item> M. Acilius Balbus et C. [ <hi>Cusp.,</hi> Porcius] Cato.</item>
+<item> C. Caecilius et Cn. Papirius.</item>
+<item> M. Livius Drusus et L. Piso [ <hi>Cusp.,</hi> Cesonianus].</item>
+<item> P. Scipio et L. Calpurnius Bestia.</item>
+<item>Sp. Posthumius et M. Minucius.</item>
+<item> Q. [ <hi>Cusp.,</hi> Caecilius] Metellus et M. [ <hi>Cusp.,</hi> Junius]
+Silanus.</item>
+<item>Ser. Galba et M. [ <hi>Cusp.,</hi> Aurelius] Scaurus.</item>
+<item> L. Cassius et C. Marius.</item>
+<item> Q. Servillius et C. Atilius Serranus.</item>
+<item>His coss. per Servilium Caepionem consulem judicia
+equitibus et Senatoribus communicata sunt.</item>
+<item> P. Rutilius Rufus et C. Manilius.</item>
+<item> C. Marius II et C. [ <hi>Cusp.,</hi> Flaccus] Flavius Fimbria.</item>
+        </list>
+
+<pb n="1224D"/>
+<list>
+<item> C. Marius III et L. Aurelius Orestes.</item>
+<item> C. Marius IV et Qu. Lutatius.</item>
+<item> C. Marius V et M. Aquillius.</item>
+<item> C. Marius VI et L. Valerius Flaccus.</item>
+<item> M. Antonius et A. Posthumius.</item>
+<item> Q. Metellus et T. Didius.</item>
+<item>Cn. [ <hi>Cusp.,</hi> Cornelius] Lentulus et P. Crassus.</item>
+<item>Cn. Domitius et C. Cassius.</item>
+<item>His coss. Ptolemaeus Aegypti rex [ <hi>Cusp.,</hi> Cyrenis
+mortuus] populum Romanum haeredem reliquit.</item>
+<item> P. Crassus et Q. Scaevola.</item>
+<item> C. Coelius et L. Domitius.</item>
+<item> C. Valerius Flaccus et M. Herennius.</item>
+<item> C. Claudius Pulcher et M. Perpenna.</item>
+        </list>
+
+<pb n="1225A"/>
+<list>
+<item> L. Marcius et Sex. Julius.</item>
+<item> L. Caesar et C. Rutilius Lupus.</item>
+<item>Cn. Pompeius et L. Porcius Cato.</item>
+<item> L. [ <hi>Cusp.,</hi> Cornelius] Sylla et Q. Pompeius.</item>
+<item> L. [ <hi>Cusp.,</hi> Cornelius] Cinna et Cn. Octavius.</item>
+<item> L. Cinna II et C. Marius VII.</item>
+<item> L. Cinna III et Cn. Papirius.</item>
+<item> L. Cinna IV et Cn. Papirius II.</item>
+<item>His coss. Asiam in quadraginta regiones Sylla distribuit.</item>
+<item> L. Scipio et C. Norbanus.</item>
+<item>His coss. Capitolium custodum negligentia concrematur.</item>
+<item>Cn. [ <hi>Cusp.,</hi> Papyrius] Carbo III et C. Marius.</item>
+<item> M. [ <hi>Cusp.,</hi> Sylvius] Tullius et Cn. Dolabella.</item>
+        </list>
+
+<pb n="1225B"/>His coss. a Q. Catulo reparatum dedicatumque
+<list>
+<item> L. [ <hi>Cusp.,</hi> Cornelius] Sylla II et Q. Metellus.</item>
+<item> P. Servilius et App. [ <hi>Cusp.,</hi> Cornelius] Claudius.</item>
+<item> M. [ <hi>Cusp.,</hi> Aemilius] Lepidus et Q. Catulus [ <hi>Cusp.,</hi> 
+Luctatius].</item>
+<item> M. Aemilius et D. Brutus.</item>
+<item>Cn. Octavius et C. Curio.</item>
+<item> L. Octavius et C. [ <hi>Cusp.,</hi> Aurelius] Cotta.</item>
+<item> L. Licinius Lucullus et M. [ <hi>Cusp.,</hi> Aurelius]
+Cotta.</item>
+<item> <emph>385</emph> M. Lucullus et C. Cassius.</item>
+<item> L. Gellius et Cn. Lentulus.</item>
+<item>Cn. Aufidius et P. [ <hi>Cusp.,</hi> Cornelius] Lentulus.</item>
+<item> M. [ <hi>Cusp.,</hi> Licinius] Crassus et Cn. Pompeius.</item>
+<item>Qu. Metellus et Qu. Hortensius.</item>
+        </list>
+
+<pb n="1225C"/>
+<list>
+<item>
+Capitolium est.</item>
+<item> L. Metellus et Qu. Marcius.</item>
+<item> C. Piso [ <hi>Cusp.,</hi> Calphurnius] et M. Glabrio.</item>
+<item> M. Lepidus et L. Torquatus.</item>
+<item> M. Lepidus et L. Volcatius.</item>
+<item> L. Caesar et Q. Marcius.</item>
+<item> M. [ <hi>Cusp.,</hi> Tullius] Cicero et C. Antonius.</item>
+<item> D. [ <hi>Cusp.,</hi> Junius] Silanus et L. Muraena.</item>
+<item> M. Pupius et M. Valerius.</item>
+<item>His coss. Catilina in agro Pistoriensi a C. Antonio
+bello peremptus est.</item>
+<item>Qu. Metellus et L. Afranius.</item>
+<item> C. [ <hi>Cusp.,</hi> Julius] Caesar et M. [ <hi>Cusp.,</hi> Calphurnius]
+Bibulus.</item>
+<item> L. Piso [ <hi>Cusp.,</hi> Calphurnius] et A. Gabinius.</item>
+        </list>
+
+<pb n="1225D"/>His coss. perniciosae in curia conflantur de Pompeio
+<list>
+<item>His coss. Clodii rogatione Cicero in exsilium est
+profectus.</item>
+<item> P. Lentulus et Qu. Metellus.</item>
+<item>His coss. propter civiles dissensiones per SC. de
+exsilio Cicero revocatur.</item>
+<item>Cn. Lentulus et L. [ <hi>Cusp.,</hi> Marcius] Philippus.</item>
+<item>Cn. Pompeius et M. [ <hi>Cusp.,</hi> Licinius] Crassus.</item>
+<item>App. Claudius et L. Domitius.</item>
+<item>Cn. Domitius et M. Messala.</item>
+<item>Cn. Pompeius et Q. Metellus.</item>
+<item> M. [ <hi>Cusp.,</hi> Claudius] Marcellus et Ser. Sulpicius.</item>
+<item> L. [ <hi>Cusp.,</hi> Aemilius] Paulus et M. Marcellus.</item>
+<item> L. Lentulus et C. Marcellus.</item>
+        </list>
+
+<pb n="1226A"/>
+<list>
+<item>
+Caesareque discordiae. Sed C. Julius Caesar de
+Galliis veniens Pompeium fugavit Italia; aurum atque
+argentum Romae de aerario sustulit, ac primus
+Romanorum singulare obtinuit imperium, a quo Caesares
+Romani principes appellati. Imperavit autem
+annis quatuor, mensibus sex. Sub quo hi consules
+fuerunt.</item>
+        </list>
+
+</p>
+      </div1>
+
+<div1>
+        <head>IMPERATORES ROMANI.</head>
+<div2>
+          <head>C. JULIUS CAESAR I.</head>
+<list>
+<item>C. Julius Caesar II et P. Servilius.</item>
+<item> Q. Fusius et P. Vatinius.</item>
+<item>His coss. Caesar Pompeium Pharsalico praelio
+superavit; Pompeius fugiens in Aegyptum occisus est
+[ <hi>Cusp.,</hi> a Theodoto milite].</item>
+<item> C. Julius Caesar III et M. [ <hi>Cusp.,</hi> Aemilius] Lepidus.</item>
+          </list>
+
+<pb n="1226B"/>
+<list>
+<item> C. Julius Caesar IV et Fabius Maximus.</item>
+<item>His coss.  C. Julius Caesar per quatriduum triumphavit.</item>
+<item> C. Julius Caesar V et M. Antonius.</item>
+<item>His coss.  M. Antonius Lupercalibus sella aurea
+sedenti Caesari diademo renuenti imposuit, atque
+idibus Martiis Caesar in Pompeiana curia occisus est;
+cui successit Octavianus Caesar, qui regnavit annis
+quinquaginta sex, mensibus sex. Per quae tempora
+hi consules exstiterunt.</item>
+          </list>
+</div2>
+<div2>
+          <head>OCTAVIANUS AUGUSTUS II.</head>
+          <p>
+His coss. Caesar Octavianus, Antonius et Lepidus
+<list>
+<item> C. Pansa et A. Hirtius.</item>
+          </list>
+
+<pb n="1226C"/>
+<list>
+<item>
+amicitiae foedus inierunt; M. Cicero per Popillium
+militem Cajetae occisus est annorum 62 [ <hi>Cusp.,</hi> 63].
+Caesar Octavianus forum Augustum aedificavit.</item>
+<item> M. Lepidus et L. Plancus.</item>
+<item> P. Servilius II et L. Antonius.</item>
+<item> C. Domitius et C. Asinius.</item>
+<item> L. Censorinus et C. Calvisius.</item>
+<item>App. Claudius et C. Norbanus.</item>
+<item> M. Agrippa et L. Caninius [ <hi>Cusp.,</hi> Gallus].</item>
+<item>His coss. lacus Lucrinus in portum conversus
+est.</item>
+<item> L. Gellius [ <hi>Cusp.,</hi> Publicola] et M. Cocceius.</item>
+<item>Sex. Pompeius et L. Cornificius.</item>
+<item> L. Scribonius et L. Atracinus.</item>
+<item> C. Caesar et L. Volcatius.</item>
+          </list>
+
+<pb n="1226D"/>Caesar leges protulit, judices ordinavit, provincias
+<list>
+<item>Cn. Domitius et C. Sosius.</item>
+<item> C. Caesar II et M. Messalla.</item>
+<item>His coss. apud Actium M. Antonius a Caesare superatur.</item>
+<item> C. Caesar III et M. [ <hi>Cusp.,</hi> Licinius] Crassus.</item>
+<item>His coss. Nicopolim Caesar construit, ludos Actiacos
+instituit. Antonius a Caesare praelio peremptus,
+Alexandriae in mausoleo cum Cleopatra reconditur.</item>
+<item> C. Caesar IV et Sex. Appuleius.</item>
+<item> C. Caesar V et M. Agrippa II.</item>
+<item>His coss. Parthorum dissensiones per Caesarem
+sedatae sunt.</item>
+<item> C. Caesar VI et M. Agrippa III.</item>
+          </list>
+
+<pb n="1227A"/>His coss. aquilas et signa Crassiana de Parthis Caesar
+<list>
+<item>
+disposuit; et ideo Augustus cognominatus est.
+Cujus temporibus floruerunt Virgilius, Horatius et
+Livius.</item>
+<item> C. Augustus Caesar VII et T. Statilius.</item>
+<item> C. Augustus Caesar VIII et M. Silanus.</item>
+<item>His coss. Cantabros [ <hi>Cusp.,</hi> Astures], Germanos,
+Salassos Caesar perdomuit.</item>
+<item> C. Augustus Caesar IX et C. Norbanus.</item>
+<item>His coss. Astures et Cantabros per L. Lamiam
+Caesar perdomuit.</item>
+<item> C. Augustus Caesar X et Cn. Piso.</item>
+<item> M. Marcellus et L. Arruntius.</item>
+<item> M. Lollius et Q. Lepidus [ <hi>Cusp.,</hi> Aemilius].</item>
+<item> M. Appuleius et P. Silius.</item>
+          </list>
+
+<pb n="1227B"/>His coss. apud Lingonum gentem templum Caesari
+<list>
+<item>
+recepit.</item>
+<item> C. Sentius et Qu. Lucretius.</item>
+<item>His coss. Caesari ex provinciis redeunti currus cum
+corona aurea decretus est, quo ascendere noluit.</item>
+<item>Cn. Lentulus et P. Lentulus.</item>
+<item> C. Furnius et C. Silanus.</item>
+<item> L. Domitius et P. Scipio.</item>
+<item> M. Drusus et L. Piso.</item>
+<item>Cn. Lentulus et M. Crassus.</item>
+<item>Tiberius Nero et P. Quinctilius.</item>
+<item> M. Messalla et P. Sulpicius.</item>
+<item>Paulus Fabius et Qu. Aelius [ <hi>Cusp.,</hi> Tubero].</item>
+<item>Julius Antonius et Africanus Fabius.</item>
+<item>Drusus Nero et L. Quinctius [ <hi>Cusp.,</hi> Crispinus].</item>
+          </list>
+
+<pb n="1227C"/>
+<list>
+<item>
+Drusus sacravit.</item>
+<item> C. Asinius et C. Marcius [ <hi>Cusp.,</hi> Censorinus.</item>
+<item>His coss. inter Albim et Rhenum Germani omnes
+Tib. Neroni dediti, per Sex. Appuleium Pannoni
+subacti.</item>
+<item>Tib. Nero et Cn. Piso.</item>
+<item> D. Laelius et C. Antistius.</item>
+<item> C. Augustus Caesar XI et L. Sylla.</item>
+<item> C. Calvisius et L. Passienus.</item>
+<item> C. Lentulus et M. Messalla.</item>
+<item>His coss. Dominus noster Jesus Christus Filius <emph>386</emph> 
+ Dei, in Bethleem nascitur, anno imperii Augusti
+41.</item>
+<item> C. Augustus Caesar XII et M. Plautius.</item>
+<item>Cossus Lentulus et L. Piso.</item>
+          </list>
+
+<pb n="1227D"/>
+<list>
+<item> C. Augustus Caesar XIII et L. Paulus.</item>
+<item> P. Vinicius et P. Alphenus [ <hi>Cusp.,</hi> Varus.]</item>
+<item> M. Servilius et L. Lamia.</item>
+<item>Sex. Aelius et C. Sentius.</item>
+<item>Cn. Cinna et L. Valerius.</item>
+<item>His coss. per dies octo Tiberis impetu miseranda
+clades hominum domorumque fuit.</item>
+<item> M. Lepidus et L. Arruntius.</item>
+<item> Q. Caecilius et A. Licinius.</item>
+<item> M. Furius et Sex. Nonius.</item>
+<item>Qu. Sulpicius et C. Poppaeus [ <hi>Cusp.,</hi> Pompeius].</item>
+<item> P. Dolabella et C. Silanus.</item>
+<item> M. Lepidus et T. Statilius.</item>
+<item>Germanicus Caesar et C. Fonteius.</item>
+<item> L. Plancus et C. Silius.</item>
+          </list>
+
+<pb n="1228A"/>
+<list>
+<item>Sex. Pompeius et Sex. Appuleius.</item>
+<item>His coss. imp. Augustus obiit 76 [ <hi>ed. Bross.,</hi> 77]
+anno aetatis suae, imperii autem 56 [ <hi>Cusp.,</hi> semis].
+Nolae. Huic successit in imperium Tib. Caesar, qui
+imperavit annis 23. Sub quo hi consules fuerunt.</item>
+          </list>
+</p>
+        </div2>
+<div2>
+          <head>TIB. CAESAR III.</head>
+          <p>
+<list>
+<item>Drusus Caesar et C. Norbanus.</item>
+<item>Sesenna Statilius et L. Scribonius.</item>
+<item>His coss. mathematici Urbe pelluntur.</item>
+<item> L. Pomponius et C. Caecilius.</item>
+<item>Tib. Caesar et Germanicus Caesar.</item>
+<item> M. Silanus et C. Norbanus.</item>
+<item>His coss. Germanicus Caesar in Syria mortuus.</item>
+<item> M. Valerius et M. Aurelius.</item>
+<item>Tib. Caesar et Drusus Caesar.</item>
+          </list>
+
+<pb n="1228B"/>His coss. Dominus noster Jesus Christus passus
+<list>
+<item> D. Haterius et C. Sulpicius.</item>
+<item> C. Asinius et C. Antistius.</item>
+<item>His coss. Drusus Caesar publice funeratur.</item>
+<item>Ser. Cornelius et L. Visellius.</item>
+<item> M. Asinius et Cossus Cornelius.</item>
+<item> C. Calvisius et Cn. Getulicus.</item>
+<item> L. Piso et M. Crassus.</item>
+<item>Ap. Silanus et P. Silius.</item>
+<item>[ <hi>Cuspin.,</hi> Hoc anno D. noster Jesus Christus a
+Joanne baptizatur, et praedicare coepit.]</item>
+<item> C. Rubellius et C. Fusius.</item>
+<item> M. Vinicius et L. Cassius.</item>
+<item>Tib. Caesar V [ <hi>Cusp.,</hi> et solus] coss.</item>
+<item>[ <hi>Cusp.,</hi> Domitius et Scribonianus.]</item>
+          </list>
+
+<pb n="1228C"/>
+<list>
+<item>
+est 8 calend. Aprilis, et defectio solis facta est,
+qualis ante vel postmodum nunquam fuit.</item>
+<item>Vinicius et Longinus [ <hi>Cusp. hos omittit</hi> ].</item>
+<item>Sulpicius et Silla.</item>
+<item>Persicus et Vitellius.</item>
+<item>Gallus et Nonianus.</item>
+<item>His coss. Persius Flaccus satyricus poeta Volaterris
+nascitur.</item>
+<item>Galienus et Plautianus.</item>
+<item>His coss. Tiberius imperator in Campania moritur;
+cui successit C. Caesar cognomento Caligula,
+qui regnavit annis tribus et mensibus 10. Sub quo hi
+consules exstiterunt.</item>
+          </list>
+</p>
+        </div2>
+<div2>
+          <head>C. CALIGULA IV.</head>
+<list>
+<item>
+<pb n="1228D"/>Proculus et Nigrinus.</item>
+<item>Julianus et Asprenas.</item>
+<item>Publicola et Nerva.</item>
+<item>His coss. Pilatus in multas incidens calamitates,
+propria se manu interfecit.</item>
+<item>Caesar et Julianus.</item>
+<item>His coss.  C. Caesar cognomento Caligula a protectoribus
+suis occiditur in palatio an. aetatis 24.
+Cui successit Claudius, qui imperavit annis 13
+mensib. 8 dieb. 28. Sub quo hi consules fuerunt.</item>
+          </list>
+</div2>
+<div2>
+          <head>CLAUDIUS V.</head>
+          <p>
+His coss. Petrus apostolus Romam mittitur, ubi
+<list>
+<item>Caesar II et Saturninus.</item>
+<item>[ <hi>Cusp.,</hi> Saturninus] Secundus et Venustus.</item>
+          </list>
+
+<pb n="1229A"/>
+<list>
+<item>
+Evangelium praedicans, 25 annis ejusdem urbis
+episcopus perseverat.</item>
+<item>Tiberius et Gallus.</item>
+<item>Crispinus et Taurus.</item>
+<item>His coss. Claudius de Britannis triumphavit, et
+Orcadas insulas Romano adjecit imperio.</item>
+<item>Vinicius et Cornelius.</item>
+<item>His coss. inter Theram et Therasiam exorta est
+insula habens stadia 30.</item>
+<item>Asiaticus et Cornelius.</item>
+<item>His coss. descriptio Romae facta est et inventa
+sunt civium Romanorum centena millia et 43 [ <hi>Cusp.,</hi> 
+sexaginta novem centena. <hi>Onuph</hi> . . . . , centena millia
+et 44]. Thracia hucusque regnum in provinciam Romanorum
+redigitur.</item>
+          </list>
+
+<pb n="1229B"/>
+<list>
+<item>Tiberius II et Vitellius.</item>
+<item>Vitellius II et Publicola.</item>
+<item>Verannius et Gallus.</item>
+<item>Vetus et Servilianus.</item>
+<item>Claudius et Orfitus.</item>
+<item>Silvanus et Silvius.</item>
+<item>Tiberius III et Antoninus.</item>
+<item>Silanus et Otho.</item>
+<item>His coss. Claudius moritur in palatio anno aetatis
+64. Huic successit Nero, qui regnavit annis 13, mensib.
+7, diebus 28. Sub quo hi consules fuerunt.</item>
+          </list>
+</p>
+        </div2>
+<div2>
+          <head>NERO CLAUDIUS VI.</head>
+          <p>
+His coss. sanctus Paulus apostolus Romam vinctus
+<list>
+<item>Silanus II et Antonius II.</item>
+<item>Marcellinus et Aviola.</item>
+          </list>
+
+<pb n="1229C"/>
+<list>
+<item>
+a Felice praeside Judaeae destinatur. Probus
+etiam eruditissimus grammaticus Romae cognoscitur.
+Ursulus Tholosensis celeberrime in Gallia rhetoricam
+docet.</item>
+<item>Nero et Vetus.</item>
+<item>Nero II et Piso.</item>
+<item>Nero III et Messalla.</item>
+<item>Nero IV et Cornelius.</item>
+<item>Pius et Turpilianus.</item>
+<item>Macrinus et Gallus.</item>
+<item>Crassus et Bassus.</item>
+<item>His coss. thermae a Nerone aedificatae, quas Neronianas
+appellavit; cujus odio mutato vocabulo,
+nunc Alexandrinae nominantur.</item>
+          </list>
+
+<pb n="1229D"/>His coss. Romae sanctus Petrus et Paulus apostoli
+trucidati sunt a Nerone; qui turpiter vivens, cum a
+senatu quaereretur ad poenam, e palatio fugiens ad 4 urbis
+milliarium in suburbano Nomentana via sese interfecit
+anno aetatis 32. Cui successit Galba, qui regnavit
+<list>
+<item>Sylvanus et Paullinus.</item>
+<item>His coss. Nero, ut similitudinem Trojae ardentis
+inspiceret, plurimam partem Romae urbis incendit.</item>
+<item>Telesinus et Appulerus.</item>
+<item>His coss. duae provinciae factae sunt, Pontus Polemoniacus,
+et Alpes Cottiae, Cottio rege defuncto.</item>
+<item> <emph>387</emph> Capito et Rufus.</item>
+<item>Italicus et Turpilianus.</item>
+<item>Silvanus et Otho.</item>
+          </list>
+
+<pb n="1230A"/>
+<list>
+<item>
+mensibus 7. Post hunc Otho mensibus 3, diebus 5.
+Post Vitellius regnavit mensibus 8, die 1. Qui omnes
+infra scriptos duos consules tenuerunt.</item>
+<item>Vespasianus et Titus.</item>
+<item>Vespasianus II et Titus II.</item>
+<item>His coss. Vespasianus suscepit imperium; qui regnavit
+annis 9, mensibus 11, diebus 22. Sub quo hi
+consules fuerunt.</item>
+          </list>
+</p>
+        </div2>
+<div2>
+          <head>VESPASIANUS VII.</head>
+<list>
+<item>Vespasianus III et Nerva.</item>
+<item>Vespasianus IV et Titus III.</item>
+<item>His coss. Titus filius Vespasiani, Judaea capta,
+praeter quos gladio interfecit, centum [ <hi>Cusp.,</hi> sexcenta]
+millia captivorum publice venundedit.</item>
+<item>Vespasianus V et Titus IV.</item>
+          </list>
+
+<pb n="1230B"/>
+<list>
+<item>Vespasianus VI et Titus V.</item>
+<item>Vespasianus VII et Titus VI.</item>
+<item>His coss. Vespasianus incensum Capitolium aedificare
+orsus est.</item>
+<item>Commodus et Rufus.</item>
+<item>Vespasianus VIII et Titus VII.</item>
+<item>His coss. colossus erectus est, habens altitudinis
+pedes centum et septem.</item>
+<item>Vespasianus IX et Titus VIII.</item>
+<item>Silvanus et Verus.</item>
+<item>Domitianus et Messalinus.</item>
+<item>His coss. Vespasianus est mortuus profluvio ventris,
+in villa propria circa Sabinos, cui Titus filius
+ejus succedens, in utraque lingua disertissimus, regnavit
+annis 2, mensibus 2. Sub quo hi consules fuerunt.</item>
+          </list>
+</div2>
+<div2>
+          <head>TITUS VESPASIANUS VIII.</head>
+
+<pb n="1230C"/>
+<list>
+<item>Domitianus II et Rufus II.</item>
+<item>His coss. Titus amphitheatrum Romae aedificavit,
+et in dedicatione ejus quinque millia ferarum occidit.</item>
+<item>Domitianus III et Sabinus.</item>
+<item>His coss. Titus morbo periit in eadem villa qua
+pater [ <hi>Cusp.,</hi> eodem quo pater] ejus, anno aetat. 42.
+Qui ob insignem mansuetudinem deliciae humani generis
+appellatus est. Cui successit Domitianus frater
+Titi junior crudelissimus; qui imperavit annis 15,
+mensib. 5. Sub quo hi consules fuerunt.</item>
+          </list>
+</div2>
+<div2>
+          <head>FLAVIUS DOMITIANUS IX.</head>
+<list>
+<item>
+<pb n="1230D"/>Domitianus IV et Rufus III.</item>
+<item>His coss. Domitianus eunuchos fieri prohibuit.</item>
+<item>Domitianus V et Dolabella.</item>
+<item>Domitianus VI et Rufus IV.</item>
+<item>Flavius et Trajanus.</item>
+<item>Domitianus VII et Nerva.</item>
+<item>Trajanus II et Glabrio.</item>
+<item>His coss. primum Domitianus dominum et deum
+se appellari jussit.</item>
+<item>Domitianus VIII et Saturninus.</item>
+<item>Silvanus et Priscus.</item>
+<item>His coss. Quinctilianus ex Hispania primus Romae
+scholam publicam et salarium e fisco accepit, et claruit.</item>
+<item>Asprenas et Clemens.</item>
+          </list>
+
+<pb n="1231A"/>
+<list>
+<item>His coss. multa moenia et celeberrima Romae facta
+sunt, id est Capitolium [ <hi>Cusp.,</hi> in quibus Cap.], forum
+Transitorium, Divorum porticus, Iseum, Serapium,
+horrea piperataria, Vespasiani templum, Minervae
+Chalcidicae odaeum.</item>
+<item>Domitianus IX et Clemens II.</item>
+<item>His coss. insignissima Romae facta sunt, id est forum
+Trajani, thermae Trajanae, et Titianae, Senatus,
+ludus Matutinus, Meta aurea, Meta sudans, et
+Pantheon.</item>
+<item>Nerva II et Rufus.</item>
+<item>Fulvius et Vetus.</item>
+<item>Sabinus et Antoninus.</item>
+<item>Nerva III et Trajanus III.</item>
+<item>Senecio et Palma.</item>
+          </list>
+
+<pb n="1231B"/>
+<list>
+<item>Trajanus IV et Fronto.</item>
+<item>His coss. Apollonius Tyaneus philosophus insignis
+habetur. Domitianus occisus in palatio anno aetatis
+35. Cui Nerva succedens, regnat annum unum, menses
+4. Sub quo hi consules fuerunt.</item>
+          </list>
+</div2>
+<div2>
+          <head>NERVA COCCEIUS X.</head>
+<list>
+<item>Trajanus V et Orfitus.</item>
+<item>Senecio II et Sura.</item>
+<item>His coss. Nerva morbo periit in hortis Salustianis
+anno aetatis 72, cum jam Trajanum adoptasset in filium.
+Cui succedens imperavit annis 19, mensibus 6
+[ <hi>Cusp.,</hi> 4], diebus 15. Sub quo hi consules fuerunt.</item>
+          </list>
+</div2>
+<div2>
+          <head>D. TRAJANUS XI.</head>
+<list>
+<item>Trajanus VI et Maximus.</item>
+          </list>
+
+<pb n="1231C"/>
+<list>
+<item>Senecio III et Sura II.</item>
+<item>Urbanus et Marcellus.</item>
+<item>Candidus et Quadratus.</item>
+<item>His coss. Trajanus de Dacis et Scythis triumphavit.</item>
+<item>Commodus et Cerealis.</item>
+<item>His coss. Trajanus Hiberos, Sauromatas, Osroenos,
+Arabas, Bosphoranos, Colchos in foedus accepit.
+Seleuciam, Ctesiphontem et Babylonem occupavit
+et tenuit.</item>
+<item>Senecio IV et Sura III.</item>
+<item>His coss. Trajanus in mari Rubro classem instituit,
+ut per eam Indiae fines vastaret.</item>
+<item>Gallus et Bradua.</item>
+<item>Africanus et Crispinus.</item>
+          </list>
+
+<pb n="1231D"/>
+<list>
+<item>Crispinus II et Solenus.</item>
+<item>Piso et Rusticus.</item>
+<item>Trajanus VII et Africanus.</item>
+<item>Celsus et Crispinus.</item>
+<item>His coss. Plinius Secundus Novocomensis orator,
+et historicus insignis habetur, cujus ingenii plurima
+opera exstant.</item>
+<item>Asta et Piso.</item>
+<item>Messalla et Pedo.</item>
+<item>Aemilius et Vetus.</item>
+<item>Niger et Apronianus.</item>
+<item>His coss. Trajanus Armeniam, Assyriam et Mesopotamiam
+provincias fecit.</item>
+<item> <emph>388</emph> Clarus et Alexander.</item>
+<item>Hadrianus et Salinator.</item>
+          </list>
+
+<pb n="1232A"/>
+<list>
+<item>Hadrianus II et Rusticus.</item>
+<item>[ <hi>Cusp.,</hi> Servilius] Catilius et Fulvius.</item>
+<item>His coss. Trajanus apud Seleuciam Isauriae profluvio
+ventris exstinctus est, anno aetatis 63, mense
+9, die 4. Cujus ossa in urna aurea collecata sub columna
+fori quae [ <hi>Cusp.,</hi> quod] ejus nomine vocitatur,
+recondita sunt: cujus columnae altitudo in 140 pedes
+erigitur. Huic successit Hadrianus utraque lingua peritissimus,
+Italicae natus ex consobrina Trajani, qui
+regnavit annis 20, mensibus 10, diebus 19 [ <hi>Cusp.,</hi> 29].
+Sub quo hi consules fuerunt.</item>
+          </list>
+</div2>
+<div2>
+          <head>HADRIANUS XII.</head>
+          <p>
+<list>
+<item>Verus et Augur.</item>
+<item>His coss. Adrianus Alexandriam a Romanis subversam
+publicis instauravit expensis.</item>
+          </list>
+
+<pb n="1232B"/>His coss. Atheniensibus leges petentibus Hadrianus
+ex Draconis, et Solonis, reliquorumque libris
+<list>
+<item>Aviola et Pansa.</item>
+<item>His coss. Hadrianus reliqua tributorum urbibus
+relaxavit, chartis publicis [ <hi>Cusp.,</hi> publice] incensis,
+plurimos etiam ipsis tributis liberos fecit.</item>
+<item>Paternus et Torquatus.</item>
+<item>His coss. Plutarchus philosophus insignis habetur.</item>
+<item>Glabrio et Apronianus.</item>
+<item>His coss. Nicomediae et Nicaenae urbis plurimis
+terraemotu collapsis, Hadrianus ad instaurationem
+earum publicas largitur expensas.</item>
+<item>Asiaticus et Quintus</item>
+<item>Verus et Ambiguus.</item>
+          </list>
+
+<pb n="1232C"/>
+<list>
+<item>
+jura composuit.</item>
+<item>Gallicanus et Titianus.</item>
+<item>His coss. juxta Eleusinam civitatem in Cephiso
+fluvio Hadrianus pontem constravit.</item>
+<item>Torquatus et Libo.</item>
+<item>Celsus et Marcellinus.</item>
+<item>Pontianus et Rufinus [ <hi>Cusp.,</hi> Rufus].</item>
+<item>Augurinus et Sergianus.</item>
+<item>Hiberus et Silanus.</item>
+<item>His coss. Hadrianus a Christianorum persecutione
+cessavit, et pater patriae est appellatus.</item>
+<item>Sergianus II et Verus.</item>
+<item>Pompeianus et Atilianus.</item>
+<item>His coss. templum Romae et Veneris factum est,
+quod nunc Urbis appellatur.</item>
+          </list>
+
+<pb n="1232D"/>His coss. Hadrianus morbo intercutis aquae apud
+<list>
+<item>Pompeianus II et Commodus.</item>
+<item>His coss. Hadrianus cum insignes et plurimas
+aedes Athenis fecisset, agonem edidit, bibliothecamque
+miri operis exstruxit.</item>
+<item> L. [ <hi>Cusp.,</hi> Sergianus] Aelius et Balbinus.</item>
+<item>Camerinus et Niger.</item>
+<item>Antoninus et Praesens.</item>
+<item>Antoninus II et Praesens II.</item>
+<item>Severus et Sylvanus.</item>
+<item>His coss. Aelia civitas, id est Hierusalem, ab Aelio
+Hadriano condita est, et in fronte ejus portae qua
+Bethleem egredimur, sus sculptus in marmore, significans
+Romanae potestati subjacere Judaeos.</item>
+<item>Rufinus et Torquatus.</item>
+          </list>
+
+<pb n="1233A"/>
+<list>
+<item>
+Baias moritur, major sexagenario. Cui successit Antoninus
+Pius, qui regnavit annis 21 [ <hi>Cusp. addit,</hi> 
+cum liberis suis Aurelio et Lucio annis 22, mensibus
+3]. Sub quo hi consules fuerunt.</item>
+          </list>
+</p>
+        </div2>
+<div2>
+          <head>ANTONINUS PIUS XIII.</head>
+<list>
+<item>Torquatus II et Herodes.</item>
+<item>Aviola et Maximus.</item>
+<item>Antoninus III et Aurelius.</item>
+<item>Gratus et Seleucus.</item>
+<item>His coss. Justinus philosophus librum pro Christiana
+religione scriptum tradidit Antonino.</item>
+<item>Antoninus IV et Aurelius II.</item>
+<item>Largus et Messalianus.</item>
+<item>Torquatus III et Julianus.</item>
+<item>Orfitus et Priscus.</item>
+          </list>
+
+<pb n="1233B"/>
+<list>
+<item>Glabrio et Vetus.</item>
+<item>Gordianus et Maximus.</item>
+<item>Glabrio II et Homulus [ <hi>Cusp.,</hi> Romulus].</item>
+<item>Praesens et Rufus.</item>
+<item>Commodus et Lateranus.</item>
+<item>His coss. Apollonius stoicus, natione Chalcidicus,
+et Basilides Scythopolitanus, philosophi illustres
+habentur, qui [ <hi>Cusp.,</hi> Veri quoque] Caesaris praeceptores
+fuerunt.</item>
+<item>Verus et Sabinus.</item>
+<item>Silvanus et Augurinus.</item>
+<item>Barbatus et Regulus.</item>
+<item>Tertullus et Sacerdos.</item>
+<item>Quinctillus et Priscus.</item>
+<item>Verus II et Bradua.</item>
+          </list>
+
+<pb n="1233C"/>
+<list>
+<item>Antoninus V et Aurelius III.</item>
+<item> P.  C. Antonini V et Aurelii III.</item>
+<item>Hoc tempore Antoninus Pius apud Lorium villam
+suam duodecimo ab Urbe milliario moritur, anno
+vitae 77. Usque ad hoc tempus singuli Augusti fuerunt.
+Cui successerunt filii sui, id est Marcus Antoninus
+Verus, et Lucius Annius Antoninus Severus,
+qui regnaverunt ann. 19. Sub quibus hi consules
+fuerunt.</item>
+          </list>
+</div2>
+<div2>
+          <head>M. ANTONINUS VERUS XIV ET L. ANNIUS ANTONINUS SEVERUS.</head>
+          <p>
+His coss. Lucio Caesari Athenis sacrificanti ignis
+in coelo ab occidente in orientem [ <hi>Cusp.,</hi> ab oriente
+<list>
+<item>Duo Augusti coss.</item>
+<item>Rusticus et Aquilinus.</item>
+          </list>
+
+<pb n="1233D"/>
+<list>
+<item>
+ad occidentem] ferri visus est.</item>
+<item> L. Aelianus et Pastor.</item>
+<item>Macrinus et Celsus.</item>
+<item>His coss. Fronto orator insignis habetur, qui
+Marcum Antoninum Latinis litteris erudivit.</item>
+<item>Orfitus et Pudens.</item>
+<item>His coss. Lucius Caesar de Parthis cum fratre Antonino
+triumphavit.</item>
+<item>Pudens II et Pollio.</item>
+<item>Verus III et Quadratus.</item>
+<item>Apronianus et Paullus.</item>
+<item>Priscus et Apollinaris.</item>
+<item>Cethegus et Clarus.</item>
+<item>Severus et Herennianus.</item>
+          </list>
+
+<pb n="1234A"/>His coss. imperatores de hostibus triumphant, et
+pecuniam quae fisco debebatur, provinciis concedentes,
+tabulas debitorum in medio Romanae urbis foro
+<list>
+<item>His coss. Lucius Annius, Antoninus Severus anno
+regni undecimo inter Concordiam et Altinum apoplexi
+exstinctus est, sedens cum fratre in vehiculo.</item>
+<item>Orfitus et Maximus.</item>
+<item>Severus II et Pompeianus.</item>
+<item>Gallus et Flaccus.</item>
+<item>Piso et Julianus.</item>
+<item>Pollio et Aper.</item>
+<item> <emph>389</emph> Commodus et Quinctillus.</item>
+<item>His coss. Marcus Antoninus Verus imperator Commodum
+filium suum consortem regni facit.</item>
+<item>Orfitus et Rufus.</item>
+          </list>
+
+<pb n="1234B"/>
+<list>
+<item>
+incendio concremarunt, ac ne quid bonitatis deesset,
+severiores quasque leges novis constitutionibus temperarunt.</item>
+<item>Commodus II et Verus II.</item>
+<item>His coss. Antoninus Verus adeo in editione munerum
+magnificus fuit, ut centum simul leones exhibuerit.
+Qui post in Pannonia morbo [ <hi>Cusp.,</hi> repentino]
+periit. Commodus filius ejus a senatu Augustus
+est appellatus, qui regnavit annis 13. Sub quo hi
+consules fuerunt.</item>
+          </list>
+</p>
+        </div2>
+<div2>
+          <head>ANTONINUS COMMODUS XV.</head>
+<list>
+<item>Praesens et Gordianus.</item>
+<item>Commodus III et Byrrhus.</item>
+<item>Mamertinus et Rufus.</item>
+<item>Commodus IV et Victorinus.</item>
+          </list>
+
+<pb n="1234C"/>
+<list>
+<item>Marullus et Aelianus.</item>
+<item>His coss. Thermae Commodianae Romae factae sunt.</item>
+<item>Maternus et Bradua.</item>
+<item>Commodus V et Glabrio.</item>
+<item>Crispinus et Aelianus.</item>
+<item>Fuscianus et Silanus.</item>
+<item>Duo Silani.</item>
+<item>His coss. Commodus imperator, colossi capite
+sublato, suae imaginis caput jussit imponi.</item>
+<item>Commodus VI et Septimianus.</item>
+<item>Apronianus et Bradua.</item>
+<item>Commodus VII et Pertinax.</item>
+<item>His coss. Commodus strangulatur in domo Vestiliani.
+Cui successit Helvius Pertinax, qui regnavit
+mensibus 6. Sub quo hi consules fuerunt.</item>
+          </list>
+</div2>
+<div2>
+          <head>HELVIUS PERTINAX XVI.</head>
+
+<pb n="1234D"/>
+<list>
+<item>Falco et Clarus.</item>
+<item>His coss. Pertinax occiditur in palatio major
+septuagenario. Cui successit Severus, provincia Tripolitana
+natus oppido Lepti, solusque Afer imperator
+Romanus fuit, qui regnavit annis 18. Sub quo
+hi consules fuerunt.</item>
+          </list>
+</div2>
+<div2>
+          <head>SEVERUS XVII.</head>
+          <p>
+<list>
+<item>Severus et Albinus.</item>
+<item>Tertullus et Clemens.</item>
+<item>Dexter et Priscus.</item>
+<item>Lateranus et Ruffinus.</item>
+<item>Saturninus et Gallus.</item>
+          </list>
+
+<pb n="1235A"/>
+<list>
+<item>Annulinus et Fronto.</item>
+<item>His coss. Severus Parthos et Adiabenos superavit,
+Arabesque interiores ita cecidit, ut regionem eorum
+Romanam provinciam faceret. Ob quae Parthicus,
+Arabicus et Adiabenicus cognominatus est.</item>
+<item>Severus II et Victorinus.</item>
+<item>Fabianus et Mucianus.</item>
+<item>His coss. Thermae Severianae apud Antiochiam et
+Romae factae, et Septizonium instructum est.</item>
+<item>Severus III et Antoninus.</item>
+<item>Geta et Plautianus.</item>
+<item>Cilo et Libo.</item>
+<item>Antoninus II et Geta II.</item>
+<item>Albinus et Aelianus.</item>
+<item>Aper et Maximus.</item>
+          </list>
+
+<pb n="1235B"/>His coss. Severus imperator Eboraci in Britannia
+moritur. Cui successit Antoninus Caracalla Severi
+filius, qui regnavit annis 7. Sub quo hi consules
+<list>
+<item>His coss. Severus in Britannos bellum movit, ubi
+ut receptas provincias ab incursione barbarica faceret
+securiores, vallum per 132 [ <hi>Cusp.,</hi> 130] passuum
+millia a mari ad mare duxit.</item>
+<item>Antoninus III et Geta III.</item>
+<item>Pompeianus et Avitus.</item>
+<item>His coss. Tertullianus Afer Christianorum scriptor
+celeberrimus habetur.</item>
+<item>Faustinus et Rufus.</item>
+<item>His coss. Origenes scriptor Alexandriae studiis
+eruditur.</item>
+<item>Gentianus et Bassus.</item>
+          </list>
+
+<pb n="1235C"/>
+<list>
+<item>
+fuerunt.</item>
+          </list>
+</p>
+        </div2>
+<div2>
+          <head>ANTONINUS CARACALLA XVIII.</head>
+          <p>
+His coss. Antoninus interficitur inter Edessam et Carras,
+<list>
+<item>Duo Aspri.</item>
+<item>Antoninus IV [ <hi>Numerus 4 deest in editt. Niv. et
+Orry.</hi> ] et Balbinus.</item>
+<item>Messala et Sabinus.</item>
+<item>His coss. Antoninus Caracalla cognominatur propter
+genus vestis quod Romae erogaverat.</item>
+<item>Laetus et Caerealis.</item>
+<item>Sabinus II et Venustus.</item>
+<item>His coss. Antoninus Romae Thermas sui nominis
+aedificavit.</item>
+<item>Praesens et Extricatus.</item>
+<item>Antoninus et Adventus.</item>
+          </list>
+
+<pb n="1235D"/>
+<list>
+<item>
+anno aetatis 43. Cui successit Macrinus, praefecturam
+praetorianam gerens: regnavit autem annum unum.
+Sub quo hi consules fuerunt.</item>
+          </list>
+</p>
+        </div2>
+<div2>
+          <head>MACRINUS XIX.</head>
+<list>
+<item>Antoninus II et Sacerdos.</item>
+<item>His coss. Macrinus occiditur in Archelaide. Cui successit
+M. Aurelius Antoninus, qui regnavit annis 4.
+Sub quo hi consules fuerunt.</item>
+          </list>
+</div2>
+<div2>
+          <head>MARCUS AURELIUS ANTONINUS HELIOGABALUS XX.</head>
+<list>
+<item>Antoninus III et Camazon.</item>
+<item>Cratus et Seleucus.</item>
+<item>His coss. Heliogabalum templum Romae aedificatur.</item>
+<item>Alexander et Augustus</item>
+          </list>
+
+<pb n="1236A"/>
+<list>
+<item>His coss. in Palaestina Nicopolis, quae prius Emmaus
+vocabatur, urbs condita est.</item>
+<item>Maximus et Aelianus.</item>
+<item>His coss.  M. Aurelius Antoninus Romae occiditur
+tumultu militari. Cui successit Alexander Mammaeae
+filius, qui regnavit annis 13. Sub quo hi consules
+fuerunt.</item>
+          </list>
+</div2>
+<div2>
+          <head> <emph>390</emph> ALEXANDER MAMMAEAE XXI.</head>
+          <p>
+His coss. Ulpianus jurisconsultus assessor Alexandri
+<list>
+<item>Julianus et Crispinus.</item>
+<item>His coss. Alexander Xerxem regem Persarum,
+vicit.</item>
+<item>Fuscus et Dexter.</item>
+<item>Alexander II et Marcellus,</item>
+<item>Annianus et Maximus.</item>
+          </list>
+
+<pb n="1236B"/>
+<list>
+<item>
+insignissimus habetur.</item>
+<item>Albinus et Maximus.</item>
+<item>His coss. Thermae Neronianae Alexandrinae vocatae
+sunt.</item>
+<item>Modestus et Probus.</item>
+<item>Alexander III et Dio.</item>
+<item>Gratus et Seleucus.</item>
+<item>His coss. Origenes Alexandriae clarus habetur.</item>
+<item>Pompeianus et Felicianus.</item>
+<item>Lupus et Maximus.</item>
+<item>His coss. Alexander in matrem Mammaeam unice
+pius fuit, et ob hoc cunctis amabilis,</item>
+<item>Maximus et Paternus.</item>
+<item>Maximus II et Urbanus.</item>
+<item>Severus et Quinctianus.</item>
+          </list>
+
+<pb n="1236C"/>
+<list>
+<item>His coss. Alexander occiditur Moguntiaci tumultu
+militari. Cui successit Maximinus, regnans annis 3:
+primus omnium ex corpore militari imperator electus
+[ <hi>Cusp.,</hi> sine senatus auctoritate]. Sub quo hi
+consules fuerunt.</item>
+          </list>
+</p>
+        </div2>
+<div2>
+          <head>MAXIMINUS XXII.</head>
+<list>
+<item>Maximinus et Africanus.</item>
+<item>Perpetuus et Cornelianus.</item>
+<item>Pius et Proculus.</item>
+<item>His coss. Maxim. Aquileiae occiditur. Cui successit
+Gordianus, qui regnavit annis 6. Sub quo hi consules
+fuerunt.</item>
+          </list>
+</div2>
+<div2>
+          <head>GORDIANUS XXIII.</head>
+          <p>
+His coss. Gordianus admodum adolescens, Parthorum
+natione superata, cum victor reverteretur ad
+patriam, fraude Philippi praefecti praet. haud longe a
+Romano solo interfectus est. Gordiano milites tumulum
+aedificant supra Euphratem, ossibus ejus Romam
+revectis. Cui successit Philippus, qui regnavit annis 6
+<list>
+<item>
+<pb n="1236D"/>Gordianus et Aviola.</item>
+<item>Sabinus et Venustus.</item>
+<item>His coss. Gordiano Romam ingresso, Pupienus et
+Balbinus, qui imperium arripuerant, in palatio occisi
+sunt.</item>
+<item>Gordianus II et Pompeianus.</item>
+<item>Atticus et Praetextatus.</item>
+<item>Arrianus et Papus.</item>
+<item>Peregrinus et Aemilianus.</item>
+          </list>
+
+<pb n="1237A"/>
+<list>
+<item>
+[ <hi>Cusp.,</hi> 7]. Qui mox Philippum filium suum consortem
+regni facit, primusque omnium ex Romanis imperatoribus
+Christianus fuit. Sub quo hi consules fuerunt.</item>
+          </list>
+</p>
+        </div2>
+<div2>
+          <head>PHILIPPUS XXIV.</head>
+          <p>
+His coss. Millesimus annus urbis Romae expletus
+est, ob quam solemnitatem innumerabiles Philippus
+cum filio suo bestias in circo magno interfecit, ludosque
+in campo Martio theatrales tribus diebus ac
+noctibus populo pervigilante celebravit; quadraginta
+<list>
+<item>Philippus et Titianus.</item>
+<item>Praesens et Albinus.</item>
+<item>Philippus II et Philippus [ <hi>Cusp.,</hi> His coss. millesimus, <hi>etc., ut infra</hi> 
+].</item>
+<item>Philippus III et Philippus II.</item>
+<item>Aemilianus et Aquilinus.</item>
+          </list>
+
+<pb n="1237B"/>
+<list>
+<item>
+etiam missus natali Romanae urbis concurrerunt, et
+agon mille annorum actus. Philippus urbem nominis
+sui in Thracia construxit.</item>
+<item>Decius et Gratus.</item>
+<item>Decius II et Etruscus.</item>
+<item>His coss. Philippus senior Veronae, Romae vero
+junior occiditur. His successit Decius, qui regnavit
+anno 1, mensibus 3; quantum ad consulatum autem
+annum unum. Sub quo hi consules fuerunt.</item>
+          </list>
+</p>
+        </div2>
+<div2>
+          <head>DECIUS XXV.</head>
+          <p>
+His coss. Decius lavacra publica aedificavit, quae
+suo nomine appellari jussit. Decius cum filio suo in
+Abricio Thraciae loco a Gothis occiditur. Cui successit
+<list>
+<item>Gallus et Volusianus.</item>
+          </list>
+
+<pb n="1237C"/>
+<list>
+<item>
+Gallus cum Volusiano filio, qui regnaverunt annis
+2 et mensibus 4; quantum ad consulatum autem
+annis tantum duobus. Sub quibus hi consules fuerunt.</item>
+          </list>
+</p>
+        </div2>
+<div2>
+          <head>GALLUS ET VOLUSIANUS XXVI.</head>
+<list>
+<item>Volusianus II et Maximus.</item>
+<item>His coss. Novatianus apparuit.</item>
+<item>Valerianus et Gallienus.</item>
+<item>His coss. Gallus et Volusianus Interamnae interfecti
+sunt. Quibus successerunt Valerianus et Gallienus,
+qui regnaverunt annis 15. Sub quibus hi consules
+fuerunt.</item>
+          </list>
+</div2>
+<div2>
+          <head>VALERIANUS ET GALLIENUS XXVII.</head>
+          <p>
+<list>
+<item>Valerianus II et Gallienus.</item>
+<item>Maximus II et Glabrio.</item>
+          </list>
+
+<pb n="1237D"/>His coss. Graecia, Macedonia, Pontus, Asia depopulatae
+<list>
+<item>Valerianus III et Gallienus III.</item>
+<item>His coss. Cyprianus primum rhetor, deinde presbyter,
+ad extremum Carthaginensis episcopus martyrio
+coronatur.</item>
+<item>Tuscus et Bassus.</item>
+<item>His coss. Valerianus in Christianos persecutione
+commota, statim a Sapore Persarum rege capitur,
+ibique servitute miserabili consenescit.</item>
+<item>Aemilianus et Bassus.</item>
+<item>Secularis et Donatus.</item>
+<item>Gallienus IV et Gentianus.</item>
+<item>Gallienus V et Victorinus.</item>
+<item>Albinus et Maximus.</item>
+          </list>
+
+<pb n="1238A"/>
+<list>
+<item>
+per Gothos, aliasque provincias barbarorum
+quassavit irruptio.</item>
+<item>Gallienus VI et Saturninus.</item>
+<item>Valerianus et Lucillus.</item>
+<item>Gallienus VII et Sabinillus.</item>
+<item>Paternus et Arcesilaus.</item>
+<item>Paternus II et Marinianus.</item>
+<item>Claudius et Paternus.</item>
+<item>His coss. Mediolani occiditur Gallienus. Cui successit
+Claudius, qui regnavit anno uno, mensibus 9.
+Sub quo hi consules fuerunt.</item>
+          </list>
+</p>
+        </div2>
+<div2>
+          <head> <emph>391</emph> CLAUDIUS XXVIII.</head>
+          <p>
+His coss. Claudius barbaros vastantes repellit, et
+<list>
+<item>Antiochianus et Orfitus.</item>
+<item>Valerianus et Bassus.</item>
+          </list>
+
+<pb n="1238B"/>
+<list>
+<item>
+Syrmii moritur. Huic successit Quinctillus Claudii
+frater, a senatu Augustus appellatus, qui 17 imperii
+sui die Aquileiae occiditur. Post quem Aurelianus factus
+est imperator, qui regnavit annis 5, mensibus 6.
+Sub quo hi consules fuerunt.</item>
+          </list>
+</p>
+        </div2>
+<div2>
+          <head>AURELIANUS XXIX.</head>
+<list>
+<item>Quietus et Voldumianus.</item>
+<item>Tacitus et Placidianus.</item>
+<item>Aurelianus et Capitolinus.</item>
+<item>His coss. Aurelianum Romae triumphantem captivi
+Tetricus et Zenobia praecesserunt.</item>
+<item>Aurelianus II et Marcellus [ <hi>Cusp.,</hi> Marcellinus].</item>
+<item>His coss. Aurelianus templum Soli aedificat, Romam
+firmioribus muris vallat.</item>
+          </list>
+
+<pb n="1238C"/>
+<list>
+<item>Probus et Paulinus.</item>
+<item>Probus II et Paternus II.</item>
+<item>His coss. inter Constantinopolim et Heracleam Aurelianus
+occiditur. Cui successit Tacitus, qui regnavit
+menses 6. Sub quo hi consules fuerunt.</item>
+          </list>
+</div2>
+<div2>
+          <head>TACITUS XXX.</head>
+<list>
+<item>Probus III et Paternus III.</item>
+<item>His coss. Tacitus in Ponto occisus est, et obtinuit
+Florianus imperium diebus 84 [ <hi>Cusp.,</hi> 99]. Hoc
+quoque apud Tharsum interfecto, Probus factus est
+imperator, qui regnavit annis 6, mensibus 3. Sub
+quo hi consules fuerunt.</item>
+          </list>
+</div2>
+<div2>
+          <head>PROBUS XXXI.</head>
+          <p>
+His coss. Galliae, quae fuerant a barbaris occupatae,
+<list>
+<item>Messalla et Gratus.</item>
+          </list>
+
+<pb n="1238D"/>
+<list>
+<item>
+a Probo Romano restituuntur imperio.</item>
+<item>Probus IV et Tiberianus.</item>
+<item>Probus V et Victorinus.</item>
+<item>His coss. insana Manichaeorum haeresis exorta est
+in commune generis humani malum.</item>
+<item>Carus et Carinus.</item>
+<item>Carus II [ <hi>Cusp.,</hi> Carinux XI] et Numerianus.</item>
+<item>Diocletianus et Aristobolus.</item>
+<item>His coss. Probus apud Syrmium tumultu militari
+in turri quae vocatur Ferrata occiditur. Cui successit
+Carus cum filiis suis Carino et Numeriano, qui regnaverunt
+annis 2. Sub quibus hi consules fuerunt.</item>
+          </list>
+</p>
+        </div2>
+<div2>
+          <head>CARUS XXXII.</head>
+<list>
+<item>Maximus et Aquilinus.</item>
+          </list>
+
+<pb n="1239A"/>
+<list>
+<item>His coss. cum Carus devictis Parthis castra supra
+Tigridem posuisset, fulmine ictus interiit.</item>
+<item>Diocletianus II et Maximianus.</item>
+<item>His coss. Numerianus occiditur; Carinus apud
+Margum fluvium praelio victus interiit. Post quos
+Diocletianus Dalmata suscepit imperium. Qui regnavit
+ann. 20. Sub quo hi consules fuerunt.</item>
+          </list>
+</div2>
+<div2>
+          <head>DIOCLETIANUS XXXIII.</head>
+          <p>
+<list>
+<item>Maximianus II et Januarius.</item>
+<item>Bassus et Quinctianus.</item>
+<item>His coss. Diocletianus in consortium regni Herculium
+Maximianum assumit.</item>
+<item>Diocletianus III et Maximianus III.</item>
+<item>Tiberianus et Dion.</item>
+<item>Hannibalianus et Asclepiodotus.</item>
+          </list>
+
+<pb n="1239B"/>
+<list>
+<item>Diocletianus IV et Maximianus IV.</item>
+<item>Constantius et Maximus.</item>
+<item>His coss. Vandali et Halani transito Rheno Gallias
+intraverunt.</item>
+<item>Tuscus et Annulinus.</item>
+<item>Diocletianus V et Constantius II [ <hi>Cusp.,</hi> Maximianus
+V et Maximus II].</item>
+<item>Faustus et Gallus.</item>
+<item>His coss. primus Diocletianus adorari se jussit ut
+deum, et gemmas vestibus calceamentisque conseruit,
+cum ante eum omnes imperatores in modum
+judicum salutarentur, et tantum chlamydem purpuream
+a privato habitu plus haberent.</item>
+<item>Diocletianus VI et Maximianus V.</item>
+<item>Constantius III et Maximus III.</item>
+          </list>
+
+<pb n="1239C"/>His coss. Diocletianus Nicomediae, Maximianus Mediolani
+purpuram deposuerunt ob aetatis defectum.
+<list>
+<item>Titianus et Nepotianus.</item>
+<item>Constantius IV et Maximus IV.</item>
+<item>His coss. 60 millia Alemannorum caesa sunt.</item>
+<item>Diocletianus VII et Maximianus VI.</item>
+<item>Diocletianus VIII et Maximianus VII.</item>
+<item>Constantius V et Maximus V.</item>
+<item>Constantius VI et Maximus VI.</item>
+<item>His coss. Diocletianus et Maximianus Aug. insigni
+pompa Romae triumpharunt, antecedentibus currum
+eorum Narsei conjuge, sororibus, liberis et omni
+pompa [ <hi>Cusp.,</hi> praeda] qua Parthos exspoliaverant.</item>
+<item>Diocletianus IX et Constantinus.</item>
+<item>Diocletianus X et Maximus VII.</item>
+          </list>
+
+<pb n="1239D"/>
+<list>
+<item>
+Et creati sunt Constantius et Galerius. Sed Constantius
+tantum Augusti dignitate contentus, cum esset
+otiosus, anni ipsius ascribuntur filio ejus Constantino,
+qui natus dicitur ex Helena concubina; qui regnavit
+annos 30, menses 10. Sub quo hi consules fuerunt.</item>
+          </list>
+</p>
+        </div2>
+<div2>
+          <head>CONSTANTINUS ET GALERIUS XXXIV.</head>
+          <p>
+<list>
+<item>P. C. Diocletiani X et Maximi VII.</item>
+<item> II.  P.  C. Diocletiani X et Maximi VII.</item>
+<item>Maximus VIII et Licinius.</item>
+<item>Constantinus II et Licinius II.</item>
+<item>Constantinus III et Licinius III.</item>
+<item>Volusianus et Annianus.</item>
+<item>Constantinus IV et Licinius IV.</item>
+          </list>
+
+<pb n="1240A"/>
+<list>
+<item>Sabinus et Rufinus.</item>
+<item>Gallicanus [ <hi>Cusp.,</hi> Gallienus] et Bassus.</item>
+<item>Licinius V et Crispus.</item>
+<item>Constantinus V et Licinius Caesar.</item>
+<item>Constantinus VI et Constantinus Caesar.</item>
+<item>Crispus II et Constantinus Caesar II.</item>
+<item>Probianus et Julianus.</item>
+<item>Severus et Rufinus.</item>
+<item>Crispus III et Constantinus III.</item>
+<item>Paulinus et Julianus.</item>
+<item> <emph>392</emph> Constantinus VII et Constantinus IV.</item>
+<item>Constantinus V et Maximus.</item>
+<item>Januarius et Justus.</item>
+<item>His coss. vicennalia Constantini Nicomediae acta,
+et sequenti anno Romae edita.</item>
+          </list>
+
+<pb n="1240B"/>His coss. Constantinus imperator, dum bellum pararet
+<list>
+<item>Constantinus VIII et Constantinus VI.</item>
+<item>Constantinus VII et Symmachus.</item>
+<item>Bassus et Ablabius.</item>
+<item>Pacatianus et Hilarianus.</item>
+<item>His coss. civitas quae prius Byzantium dicta est mutato
+nomine a Constantino Constantinopolis dedicatur.</item>
+<item>Delmatius et Xenophilus.</item>
+<item>Optatus et Paullinus.</item>
+<item>Constantius et Albinus.</item>
+<item>Nepotianus et Facundus.</item>
+<item>Felicianus et Titianus.</item>
+<item>Ursus et Polemius.</item>
+<item>Constantius II et Constans.</item>
+          </list>
+
+<pb n="1240C"/>
+<list>
+<item>
+in Persas, in Acyrone villa publica, juxta Nicomediam
+moritur anno aetatis 66. Post quem tres
+liberi ejus, id est, Constantinus, Constantius et Constans,
+qui regnaverunt annis 24, mensibus 5, diebus
+23. Sub quibus hi consules fuerunt.</item>
+          </list>
+</p>
+        </div2>
+<div2>
+          <head>CONSTANTINUS, CONSTANTIUS ET CONSTANS XXXV.</head>
+          <p>
+<list>
+<item>Acyndinus et Proculus.</item>
+<item>Marcellinus et Probinus.</item>
+<item>Constantius III et Constans II.</item>
+<item>His coss. Constantinus bellum ratri constanti inferens,
+juxta Aquileiam Alsae occiditur.</item>
+<item>Placidus et Romulus.</item>
+<item>Leontius et Salustius.</item>
+<item>His coss. Franci a Constante perdomiti, in pacem
+recepti sunt.</item>
+          </list>
+
+<pb n="1240D"/>
+<list>
+<item>Constantius IV et Constans III.</item>
+<item>Amantius et Albinus.</item>
+<item> P.  C. Amantii et Albini.</item>
+<item>Rufinus et Eusebius.</item>
+<item>His coss. magnis reipublicae expensis in Seleucia
+Syriae portus efficitur.</item>
+<item>Philippus et Sallia.</item>
+<item>His coss. solis facta defectio.</item>
+<item>Limenius et Catullinus.</item>
+<item>Sergius et Nigrinianus.</item>
+<item>His coss. Constans, haud longe ab Hispania, in
+castro cui Helenae nomen est, interficitur, anno aetatis
+30 et imperii 13; et Constantius remansit in
+regno.</item>
+          </list>
+
+<pb n="1241A"/>His coss. Honoratus nomine [ <hi>Cusp.,</hi> ex praefecto
+<list>
+<item> P.  C. Sergii et Nigriniani.</item>
+<item>Constantius V et Constans Caesar.</item>
+<item>Constantius VI et Constans Caes. II.</item>
+<item>Constantius VII et Constans Caes. III.</item>
+<item>Arbetio et Lollianus.</item>
+<item>His coss. Victorinus rhetor et Donatus Grammaticus
+Romae insignes habentur.</item>
+<item>Constantius VIII Julianus Caesar.</item>
+<item>Constantius IX et Julianus Caesar II.</item>
+<item>His coss. magnae Alemannorum copiae apud Argentoratum
+oppidum Galliarum deletae sunt.</item>
+<item>Titianus et Caerealis.</item>
+<item>Eusebius et Hypatius.</item>
+<item>Constantius X et Julianus Caes. III.</item>
+          </list>
+
+<pb n="1241B"/>
+<list>
+<item>
+praetorio Galliarum], primus Constantinopoli praefectus
+urbi esse coepit.</item>
+<item>Taurus et Florentius.</item>
+<item>Mamertinus et Nevitta.</item>
+<item>His coss. Constantius Mopsocrenis inter Ciliciam
+Cappadociamque moritur, anno aetatis 46 [ <hi>Cusp.,</hi> 43].
+Cui successit Julianus, qui regnavit anno uno [ <hi>Cusp.,</hi> 
+mensibus 8]. Sub quo hi consules fuerunt</item>
+          </list>
+</p>
+        </div2>
+<div2>
+          <head>JULIANUS XXXVI.</head>
+<list>
+<item>Julianus IV et Salustius.</item>
+<item>His coss. Julianus post victoriam apud Persas occiditur,
+anno aetatis 32. Post quem sequenti die Jovianus
+ex primicerio domesticorum factus est imperator,
+qui regnavit mensibus 8. Sub quo hi consules
+fuerunt.</item>
+          </list>
+</div2>
+<div2>
+          <head>JOVIANUS XXXVII.</head>
+
+<pb n="1241C"/>
+<list>
+<item>Jovianus et Varronianus.</item>
+<item>His coss. Jovianus imp. moritur ann. 34. [ <hi>Cusp.,</hi> 
+33]. Post quem Valentinianus tribunus scutariorum
+apud Nicaeam Augustus appellatus, fratrem Valentem
+Constantinopoli in consortionem [ <hi>Cusp.,</hi> ad communionem]
+assumit imperii. Qui regnavit annis 14,
+mensibus 5. Sub quo hi consules fuerunt.</item>
+          </list>
+</div2>
+<div2>
+          <head>VALENTINIANUS XXXVIII.</head>
+          <p>
+<list>
+<item>Valentinianus et Valens.</item>
+<item>Gratianus et Dagalaiphus.</item>
+<item>Lupicinus et Jovinus.</item>
+<item>His coss. Gratianus Valentiniani filius Ambianis
+imperator factus est. Apud Atrebatas lana e coelo
+pluviae mixta defluxit.</item>
+          </list>
+
+<pb n="1241D"/>
+<list>
+<item>Valentinianus II et Valens II.</item>
+<item>Valentinianus N. P. et Victor.</item>
+<item>Valentinianus III et Valens III.</item>
+<item>Gratianus II et Probus.</item>
+<item>Modestus et Arintheus.</item>
+<item>Valentinianus IV et Valens IV.</item>
+<item>His coss. Saxones caesi. De Usone in regione
+Francorum Burgundionum 80 fere millia quot nunquam
+antea ad Rhenum descenderunt. Clearchus
+[ <hi>Cusp.,</hi> praefectus] urbi Constantinopoli necessariam
+aquam et quandiu civitas optabat induxit.</item>
+<item>Gratianus III et Equitius.</item>
+<item> P.  C. Gratiani III et Equitii.</item>
+<item>[ <hi>Cusp.,</hi> His coss. Valentinianus, <hi>etc., ut infra.</hi> ]</item>
+          </list>
+
+<pb n="1242A"/>His coss. a Gothis in Thracia Valentis trucidatur
+exercitus. Ipse quoque imperator, incensa domo
+ubi se occultaverat, igne combustus est. Cui successit
+in Oriente Theodosius Theodosii filius, quem sibi
+in consortium Gratianus ascivit. Gratianus itaque cum
+<list>
+<item>Valens V et Valentinianus.</item>
+<item>His coss. Valentinianus apoplexi Brigitione moritur.
+Post quem Gratianus assumpto in imperio Valentiniano
+fratre, cum patruo Valente regnat.</item>
+<item>Gratianus IV et Merobaudes.</item>
+<item>His coss. Alemannorum circiter 30 millia apud
+Argentariam oppidum Galliarum caesa. Gothi diffunduntur
+in Thracia.</item>
+<item>[ <hi>Cusp. addit.</hi> P. C. Gratiani IV et Merobaudis.]</item>
+<item>Valens VI et Valentinianus II.</item>
+          </list>
+
+<pb n="1242B"/>
+<list>
+<item>
+14 regnasset annis, cum Theodosio regnat annis 6.
+Sub quibus hi consules fuerunt.</item>
+          </list>
+</p>
+        </div2>
+<div2>
+          <head> <emph>393</emph> THEODOSIUS XXXIX.</head>
+          <p>
+His coss. Arcadius Theodosii imperatoris filius
+<list>
+<item>Ausonius et Olybrius.</item>
+<item>Gratianus V et Theodosius.</item>
+<item>His coss. Ambrosius episcopus de Christiana fide
+multa sublimiter scribit.</item>
+<item>Syagrius et Eucherius.</item>
+<item>His coss. Martinus episcopus Turonum, Galliae civitatis,
+clarus habetur.</item>
+<item>Antonius et Syagrius.</item>
+<item>His coss. Athalaricus rex Gothorum Constantinopolim
+venit, ibique vitam exegit.</item>
+<item>Merobaudes II et Saturninus.</item>
+          </list>
+
+<pb n="1242C"/>
+<list>
+<item>
+Augustus appellatur.</item>
+<item>Ricimer et Clearchus.</item>
+<item>His coss. Gratianus apud Lugdunum captus occiditur.
+Residui Valentinianus et Theodosius regnant
+annis 8. Sub quibus hi consules fuerunt.</item>
+          </list>
+</p>
+        </div2>
+<div2>
+          <head>VALENTINIANUS ET THEODOSIUS XL.</head>
+<list>
+<item>Arcadius et Bauto.</item>
+<item>His coss. Hieronymus presbyter in Bethleem positus,
+toto mundo mirabilis habetur.</item>
+<item>Honorius N. P. et Evodius.</item>
+<item>Valentinianus III et Eutropius.</item>
+<item>Theodosius II et Cynegius.</item>
+<item>Timasius et Promotus.</item>
+<item>Valentinianus IV et Neoterius.</item>
+          </list>
+
+<pb n="1242D"/>
+<list>
+<item>Tatianus et Symmachus.</item>
+<item>Arcadius II et Rufinus.</item>
+<item>His coss. Valentinianus vitae taedio apud Viennam
+laqueo periit. Theodosius cum jam per 14 annos
+regnasset, cum Arcadio et Honorio regnat annis 2.
+Sub quibus hi consules fuerunt.</item>
+          </list>
+</div2>
+<div2>
+          <head>THEODOSIUS, ARCADIUS ET HONORIUS XLI.</head>
+<list>
+<item>Theodosius III et Abundantius.</item>
+<item>Arcadius III et Honorius II.</item>
+<item>His coss. Joannes monachus gratia [ <hi>Cusp.,</hi> divina]
+praeditus Theodosium consulentem de eventu belli,
+quod adversum Eugenium movebat, victorem fore
+pronuntiat.</item>
+<item>Olybrius et Probinus.</item>
+          </list>
+
+<pb n="1243A"/>
+<list>
+<item>His coss. Theodosius Eugenium tyrannum vincit
+et perimit. Augustinus beati Ambrosii discipulus
+multa facundia doctrinaque excellens, Hippone regionis
+Africae episcopus ordinatur.</item>
+<item>Hoc tempore Claudianus poeta insignis habetur.
+Theodosius imperator Mediolani moritur. Post quem
+Arcadius, cum jam regnasset annis 12, cum fratre
+Honorio regnat ann. 13. Sub quibus hi consules
+fuerunt.</item>
+          </list>
+</div2>
+<div2>
+          <head>ARCADIUS XLII.</head>
+<list>
+<item>Arcadius IV et Honorius III.</item>
+<item>Caesarius et Atticus.</item>
+<item>Honorius IV et Eutychianus.</item>
+<item>Mallius et Theodorus.</item>
+          </list>
+
+<pb n="1243B"/>
+<list>
+<item>Stilico et Aurelianus.</item>
+<item>His coss. Gothi Halarico et Redagaiso regibus
+[ <hi>Cusp.,</hi> ducibus] ingrediuntur Italiam.</item>
+<item>Vincentius et Fravitta.</item>
+<item>Arcadius V et Honorius V.</item>
+<item>His coss. Polentiae Stiliconem cum exercitu Romano
+Gothi victum acie fugaverunt.</item>
+<item>Theodosius Aug. I et Rumoridus.</item>
+<item>Honorius VI et Aristenetus.</item>
+<item>Stilico II et Anthemius.</item>
+<item>Arcadius VI et Probus.</item>
+<item>His coss. Wandali et Alani trajecto Rheno Gallias
+intraverunt.</item>
+<item>Honorius VII et Theodosius II.</item>
+<item>Bassus et Philippus.</item>
+          </list>
+
+<pb n="1243C"/>
+<list>
+<item>His coss. Arcadius imperator Constantinopoli moritur.
+Honorius cum Theodosio fratris filio regnavit
+annis 15. Sub quibus hi consules fuerunt.</item>
+          </list>
+</div2>
+<div2>
+          <head>HONORIUS ET THEODOSIUS XLIII.</head>
+<list>
+<item>Honorius VIII et Theodosius III.</item>
+<item>His coss. Wandali Hispanias occupaverunt.</item>
+<item>Flavius Varari et Tertullus.</item>
+<item>His coss. Roma a Gothis Halarico duce capta est,
+ubi clementer usi victoria sunt.</item>
+<item>Theodosius Aug. IV cos.</item>
+<item>Honorius IX et Theodosius V.</item>
+<item>His coss. Gothi rege Ataulpho Gallias intraverunt.</item>
+<item>Lucianus [ <hi>Cusp.,</hi> Lucius] v. c. cos.</item>
+<item>His coss. Burgundiones partem Galliae Rheno tenuere
+cunjunctam.</item>
+          </list>
+
+<pb n="1243D"/>
+<list>
+<item>Constantius et Constans.</item>
+<item>Honorius X et Theodosius VI.</item>
+<item>Theodosius VII et Palladius.</item>
+<item>His coss. Gothi placati Constantio Placidiam reddiderunt,
+cujus nuptias promeretur.</item>
+<item>Honorius XI et Constantius II.</item>
+<item>Honorius XII et Theodosius VIII</item>
+<item>Monaxius et Plinta.</item>
+<item>Theodosius IX et Constantius III.</item>
+<item>His coss. Constantius ab Honorio in societatem
+regni recipitur.</item>
+<item>Agricola et Eustachius.</item>
+<item>His coss. Constantius imperator moritur.</item>
+<item>Honorius XIII et Theodosius X.</item>
+          </list>
+
+<pb n="1244A"/>
+<list>
+<item>His coss. exercitus ad Hispanias contra Wandalos
+missus est.</item>
+<item>Marianus et Asclepiodotus.</item>
+<item>His coss. Placidia Augusta a fratre Honorio ob
+suspicionem invitatorum hostium cum Honorio et
+Valentiniano filiis ad Orientem mittitur; Honorius
+moritur, et solus Theodosius Romanum imperium
+tenet annis 27. Sub quo hi consules fuerunt.</item>
+          </list>
+</div2>
+<div2>
+          <head>THEODOSIUS XLIV.</head>
+          <p>
+His coss. Joannem tyrannum Valentinianus imperator
+<list>
+<item>Castinus et Victor.</item>
+<item>His coss. Theodosius Valentinianum consobrinum</item>
+<item>Caesarem facit, et cum Augusta matre ad recipiendum
+Occidentale mittit imperium.</item>
+<item>Theodosius II et Valentinianus Caesar.</item>
+          </list>
+
+<pb n="1244B"/>
+<list>
+<item>
+exstinxit, Hunnosque, qui in Italia erant, Joannis
+praesidio, per Aetium mira felicitate dimovit.</item>
+<item>Theodosius XII et Valentinianus II.</item>
+<item> <emph>394</emph> Hierius et Ardabures.</item>
+<item>His coss. Bonifacio Africam tenenti infauste bellum
+geritur. Gens Wandalorum a Gothis exclusa, de
+Hispaniis ad Africam transit.</item>
+<item>Felix et Taurus.</item>
+<item>His coss. Aetius multis Francis caesis, quam occupaverant
+propinquam Rheno Galliarum partem recepit.</item>
+<item>Florentius et Dionysius.</item>
+<item>Theodosius XIII et Valentinianus III.</item>
+<item>Bassus et Antiochus.</item>
+<item>Aetius et Valerius.</item>
+          </list>
+
+<pb n="1244C"/>
+<list>
+<item>Theodosius XIV et Maximus.</item>
+<item>Aspar et Areobindas.</item>
+<item>Theodosius XV et Valentinianus IV.</item>
+<item>His coss. pax facta cum Wandalis, data eis ad habitandum
+Africae portione. Cumdicharium Burgundionum
+regem Aetius bello subegit, pacemque ei
+reddidit supplicanti: quem non multo post Hunni
+peremerunt.</item>
+<item>Isidorus et Senator.</item>
+<item>Aetius II et Sigisvultus.</item>
+<item>His coss. Aug. Valentinianus ad Theodosium principem
+Constantinopolim proficiscitur, filiamque
+ejus in matrimonium accipit.</item>
+<item>Theodosius XVI et Faustus.</item>
+<item>Theodosius XVII et Festus.</item>
+          </list>
+
+<pb n="1244D"/>
+<list>
+<item>His coss. bellum adversus Gothos Hunnis auxiliaribus
+geritur, et Litorius dux Romanus ab eis capitur.
+Ginsericus, de cujus amicitia nihil metuebatur,
+Carthaginem dolo pacis invadit.</item>
+<item>Valentinianus Aug. V et Anatolius.</item>
+<item>His coss. Ginsericus Siciliam graviter affligit.</item>
+<item>Cyrus v. c. cos.</item>
+<item>Hoc cos. Theodosius imperator bellum contra
+Wandalos inefficaciter movit.</item>
+<item>Dioscorus et Eudoxius.</item>
+<item>His cos. Hunni Thracias et Illyricum saeva populatione
+vastarunt; cum Ginserico ab Aug. Valentiniano
+pax confirmata, et certis spatiis Africa inter
+utrosque divisa est.</item>
+          </list>
+
+<pb n="1245A"/>
+<list>
+<item>Maximus II et Paternus.</item>
+<item>Theodosius XVIII et Albinus.</item>
+<item>His coss. Attila rex Hunnorum Bledam fratrem et
+consortem in regno suo perimit, ejusque populos
+sibi parere compellit.</item>
+<item>Valentinianus VI et Nonius.</item>
+<item>Aetius III et Symmachus.</item>
+<item>Callepius et Ardabures</item>
+<item>Postumianus et Zeno.</item>
+<item>Asterius et Protogenes.</item>
+<item>Valentinianus VII et Avienus.</item>
+<item>His coss. Theodosius moritur. Post quem Marcianus
+ascitus in imperium, qui regnavit ann. 7. Sub
+quo hi consules fuerunt.</item>
+          </list>
+</p>
+        </div2>
+<div2>
+          <head>MARCIANUS XLV.</head>
+          <p>
+His coss. Aetius patricius in palatio manu Valentiniani
+imp. exstinctus est. Boetius vero praefectus
+praet. amicis ejus circumstantibus interemptus
+<list>
+<item>
+<pb n="1245B"/>Marcianus Aug. et Adelphius.</item>
+<item>His coss. Romani Aetio duce Gothis auxiliaribus
+contra Attilam in campis Catalaunicis pugnaverunt:
+qui virtute Gothorum superatus abscessit.</item>
+<item>Herculanus et Asporatius.</item>
+<item>His coss. Attila redintegratis viribus Aquileiam
+magna vi dimicans introivit, cum quo a Valentiniano
+imperatore papa Leo directus pacem fecit.</item>
+<item>Opilio et Vincomalus.</item>
+<item>His coss. Attila in sedibus suis moritur fluxu sanguinis
+e naribus repente ac subito erumpente.</item>
+<item>Aetius et Studius.</item>
+          </list>
+
+<pb n="1245C"/>
+<list>
+<item>
+[ <hi>Cusp.,</hi> amicus ejus circumstantium gladiis interemptus].</item>
+<item>Valentinianus VIII et Anthemius.</item>
+<item>His coss. in campo Martio ab amicis Aetii Valentinianus
+occiditur. Post quem Maximus invasit imperium,
+qui intra duos menses a militibus exstinctus,
+in Tiberim projicitur. Eodem anno per Ginsericum
+omnibus opibus suis Roma vacuata est. Post Maximum
+Avitus in Galliis sumit imperium.</item>
+<item>Joannes et Varari.</item>
+<item>His coss. Placentiae deposuit Avitus imperium.</item>
+<item>Constantinus et Rufus.</item>
+<item>His coss. Marciano defuncto, Leo Orientis, Majorianus
+Italiae suscepit imperium. Sub quibus hi coss. fuerunt.</item>
+          </list>
+</p>
+        </div2>
+<div2>
+          <head>LEO XLVI.</head>
+          <p>
+
+<pb n="1245D"/>
+<list>
+<item>Leo Aug. et Majorianus Aug.</item>
+<item>His coss. Majorianus in Africam movit procinctum.</item>
+<item>Ricimer et Patricius.</item>
+<item>Magnus et Apollonius.</item>
+<item>Severinus et Dagalaiphus.</item>
+<item>His coss. Majorianus immissione Ricimeris exstinguitur.
+Cui Severum natione Lucanum Ravennae
+succedere fecit in regno.</item>
+<item>Leo Aug. II et Severus Aug.</item>
+<item>Basilius et Vibianus.</item>
+<item>Rusticus et Olybrius.</item>
+<item>His coss. rex Halanorum Beorgor apud Bergomum
+a patricio Ricimere peremptus est.</item>
+          </list>
+
+<pb n="1246A"/>His coss. Romanus patricius affectans imperium
+<list>
+<item>Herminericus et Basiliscus.</item>
+<item>His coss., ut dicitur, Ricimeris fraude Severus
+Romae in palatio veneno peremptus est.</item>
+<item>Leo Aug. III cos.</item>
+<item>Pusaeus et Joannes.</item>
+<item>His coss. Anthemius a Leone imp. ad Italiam
+mittitur, qui tertio ab Urbe milliario in loco Brontotas
+suscepit imperium.</item>
+<item>Anthemius Aug. II cos.</item>
+<item>Hoc cos. in Sicilia Marcellinus occiditur.</item>
+<item>Marcianus et Zeno.</item>
+<item>His coss. Ardaburius, imperium tentans, jussu Anthemii
+exsilio deportatur.</item>
+<item>Severus et Jordanes.</item>
+          </list>
+
+<pb n="1246B"/>
+<list>
+<item>
+capitaliter est punitus.</item>
+<item>Leo Aug. IV et Probianus.</item>
+<item>His coss. Constantinopoli affectata tyrannide a
+Leone principe Aspar occiditur.</item>
+<item>Festus et Marcianus.</item>
+<item>His coss. patricius Ricimer Romae facto imperatore
+Olybrio, Anthemium contra reverentiam principis
+et jus affinitatis, cum gravi clade civitatis exstinguit;
+qui non diutius peracto scelere gloriatus,
+post 40 dies defunctus est; Olybrius autem septimo
+imperii mense vitam peregit.</item>
+<item>Leo Aug. V cos.</item>
+<item>Hoc cos. Gundibato hortante Glicerius Ravennae
+sumpsit imperium. Eodem anno Leo nepotem suum
+Leonem consortem facit imperii.</item>
+          </list>
+
+<pb n="1246C"/>
+<list>
+<item> <emph>395</emph> Leo junior Aug. cos.</item>
+<item>Hoc cos. imperator Leo senior defunctus est, cui
+Zeno successit in imperio, qui regnavit annis 17. Sub
+quo hi coss. fuerunt. Eo etiam anno Romae Glicerio
+Nepos successit in regno.</item>
+          </list>
+</p>
+        </div2>
+<div2>
+          <head>ZENON XLVII.</head>
+          <p>
+<list>
+<item>P. C. Leonis Aug. junioris.</item>
+<item>Eodem anno Orestes, Nepote in Dalmatias fugato,
+filio suo Augustulo dedit imperium.</item>
+<item>Basiliscus II et Armatus.</item>
+<item>His coss. ab Odoacre Orestes et frater ejus Paulus
+exstincti sunt, nomenque regis Odoacer assumpsit,
+cum tamen nec purpura, nec regalibus uteretur insignibus.</item>
+<item> P.  C. Basilisci II et Armati.</item>
+          </list>
+
+<pb n="1246D"/>
+<list>
+<item>Illus v. c. cos.</item>
+<item>Zeno Aug. II cos.</item>
+<item>Basilius v. c. Jun. cos.</item>
+<item>Placidius v. c. cos.</item>
+<item>Hoc cos. Odoacer in Dalmatis Odivam vincit et perimit.</item>
+<item>Severinus v. c. cos.</item>
+<item>Faustus v. c. cos.</item>
+<item> D.  N. Theodericus et Venantius.</item>
+<item>Symmachus v. c. cos.</item>
+<item>Decius et Longinus.</item>
+<item>Boetius v. c. cos.</item>
+<item>Hoc cos. Odoacer Phaeba rege Rugorum victo
+captoque potitus est.</item>
+          </list>
+
+<pb n="1247A"/>Hoc cos. Odoacer cum Erulis egressus Ravenna,
+nocturnis horis ad pontem Candidium a D. N. rege
+Theoderico memorabili certamine superatur. Tunc
+<list>
+<item>Dinamius et Sifi<LACUNA/>
+            </item>
+<item>Probinus et Eusebius.</item>
+<item>His coss. felicissimus atque fortissimus D. N. rex
+Theodericus intravit Italiam. Cui Odoacer ad Isontium
+pugnam parans, victus cum tota gente fugatus
+est. Eodem anno repetito conflictu Veronae vincitur
+Odoacer.</item>
+<item>Faustus v. c. Jun. cos.</item>
+<item>Hoc cos. [ <hi>Cusp.,</hi> His coss.] ad Ducam Fluvium
+Odoacrem D.  N. Theodericus rex tertio certamine
+superavit, qui Ravennam fugiens, obsidetur inclusus.</item>
+<item>Olybrius v. c. Jun. cos.</item>
+          </list>
+
+<pb n="1247B"/>
+<list>
+<item>
+etiam Wandali pace suppliciter postulata, a Siciliae
+solita depraedatione cessarunt. Eodem anno Zeno occubuit
+Constantinopoli. Cui Anastasius in Orientali
+tuccessit imperio.</item>
+          </list>
+</p>
+        </div2>
+<div2>
+          <head>ANASTASIUS XLVIII.</head>
+          <p>
+<list>
+<item>Anastasius Aug. et Rufus.</item>
+<item>Albinus v. c. cos.</item>
+<item>Hoc cos.  D. N. rex Theodericus Ravennam ingressus,
+Odoacrem molientem sibi insidias interemit.</item>
+<item>Asterius et Praesidius.</item>
+<item>Viator v. c. cos.</item>
+<item>Paulus v. c. cos.</item>
+<item>Anastasius Aug. II cos.</item>
+<item>Paulinus et Joannes.</item>
+          </list>
+
+<pb n="1247C"/>His coss.  D. N. rex Theodericus aquam Ravennam
+perduxit; cujus formam [ <hi>Cusp.,</hi> forinas] sumptu proprio
+<list>
+<item>Joannes v. c. cos.</item>
+<item>Patricius et Hypatibus.</item>
+<item>Hoc anno D. N. rex Theodericus Romam cunctorum
+votis expetitus advenit, et senatum suum mira
+affabilitate tractans, Romanae plebi donavit annonas,
+atque admirandis moenibus [ <hi>Cusp.,</hi> xeniis] deputata
+per annos singulos maxima pecuniae quantitate
+subvenit. Sub cujus felici imperio plurimae renovantur
+urbes, munitissima castella conduntur, consurgunt
+admiranda palatia, magnisque ejus operibus
+an iqua miracula superantur.</item>
+<item>Avienus et Pompeius.</item>
+<item>Avienus Jun. et Probus.</item>
+          </list>
+
+<pb n="1247D"/>His coss. contra Francos a D. N. destinatur exercitus,
+<list>
+<item>
+instauravit, quae longis ante fuerat ad solum
+reducta temporibus.</item>
+<item>[ <hi>Hic forte amanuensium incuria omittuntur Dexecratus
+et Volusianus, quos caeteri omnes hoc anno fuisse
+consules asserunt.</hi> ]</item>
+<item>Cethaeus v. c. cos.</item>
+<item>Hoc cos. Virtute D. N. regis Theoderici victis Bulgaribus
+Syrmium recipit Italia.</item>
+<item>Theodorus et Sabinianus.</item>
+<item>Messalla et Areobinda.</item>
+<item>Anastasius Aug. III et Venantius.</item>
+<item>Venantius Junior [ <hi>Cusp.,</hi> 2] et Celer.</item>
+          </list>
+
+<pb n="1248A"/>
+<list>
+<item>
+qui Gallias Francorum depraedatione confusas,
+victis hostibus ac fugatis suo acquisivit imperio.</item>
+<item>Importunus v. c. cos.</item>
+<item>Boetius v. c. cos.</item>
+<item>Felix et Secundinus.</item>
+<item>Paulus et Muschianus.</item>
+<item>Probus et Clementinus.</item>
+<item>Senator v. c. cos.</item>
+<item>Me etiam cos. in vestrorum laude temporum adunato
+clero vel populo Romanae Ecclesiae rediit optata
+concordia.</item>
+<item>Florentinus et Anthemius.</item>
+<item>His coss.  D. N. rex Theodericus filiam suam Domnam
+Amalasuntam gloriosi viri D.  N. Eutharici matrimonio,
+Deo auspice, copulavit.</item>
+          </list>
+
+<pb n="1248B"/>Eo anno multa vidit Roma miracula editionibus
+singulis; stupente etiam Symmacho Orientis legato,
+divitias Gothis Romanisque donatas dignitates cessit.
+in curia: muneribus amphitheatralibus diversi generis
+feras, quas praesens aetas pro novitate miraretur,
+exhibuit. Cujus spectaculi voluptates etiam exquisitas
+Africa sub devotione transmisit. Cunctis itaque
+<list>
+<item>Petrus v. c. cos.</item>
+<item>Anastasius et Agapitus.</item>
+<item>Magnus v. c. cos. [ <hi>Hi coss. non inveniuntur in ed.
+Onuph. et posterioribus.</hi> ]</item>
+<item>Eo anno D.  N. Eutharicus Cillica mirabili gratia
+senatus et plebis ad edendum exceptus est feliciter
+consulatum.</item>
+<item> D.  N. Eutharicus Cillica et Justinus Aug. coss.</item>
+          </list>
+
+<pb n="1248C"/>
+<list>
+<item>
+eximia laude completis, tanto amore civibus Romanis
+insederat, ut ejus adhuc praesentiam desiderantibus
+Ravennam ad gloriosi patris remearet aspectus
+[ <hi>Cusp.,</hi> affatus], ubi iteratis editionibus tanta
+Gothis Romanisque dona largitus est, ut solus potuerit
+superare, quem Romae celebraverat consulatum.</item>
+          </list>
+
+</p>
+        </div2>
+      </div1>
+
+<div1>
+        <head>EPILOGUS.</head>
+<p>Igitur ut effusam annorum seriem auctorum testificatione
+digestam, sub brevitatis compendio redigamus:A diluvio usque ad Ninum Assyriorum regem <emph>396</emph> 
+<list>
+<item>Ab Adam usque ad diluvium, sicut ex Chronicis
+Eusebii et Hieronymi colligimus, anni sunt 2242.</item>
+          </list>
+
+<pb n="1248D"/>
+<list>
+<item>
+anni sunt 899.</item>
+<item>A Nino usque ad Latinum regem anni sunt 852.</item>
+<item>A Latino rege usque ad Romulum anni sunt 457.</item>
+<item>A Romulo usque ad Brutum et Tarquinium primos
+consules anni sunt 240 [ <hi>Cusp.,</hi> 242].</item>
+<item>A Bruto et Tarquinio usque ad consulatum vestrum,
+sicut ex Tito Livio et Aufidio Basso, et Paschali
+[ <hi>Bucherius putat supplendum</hi> Victorii canone]
+virorum clarorum auctoritate firmata collegimus, anni
+sunt 1031 [ <hi>Cusp.,</hi> 1270].</item>
+          </list>
+        </p>
+<p>Ac si totus ordo saeculorum usque ad consulatum
+vestrum colligitur, anni sunt 5721 [ <hi>Cusp., 5741; sed
+est error in numeris</hi> ].
+
+</p>
+      </div1>
+</body>
+  </text>
+</TEI>

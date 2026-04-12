@@ -1,0 +1,3279 @@
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+        schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+     <fileDesc>
+         <titleStmt>
+              <title>Martyrologium</title>
+              <author>Auctor incertus (Hieronymus Stridonensis?)<date/> </author>
+         </titleStmt>
+         <editionStmt>
+              <edition>early modern edition, no apparatus</edition>
+              <editor>Jacques-Paul Migne</editor>
+         </editionStmt>
+         <publicationStmt>
+                 <publisher>J. P. Migne</publisher>
+                 <pubPlace>Parisiis</pubPlace>
+                 <date>1846</date>
+              </publicationStmt>
+          <seriesStmt>
+           <title>Patrologia Latina, vol. 30</title>
+           <idno>AuInHiS.Martyr</idno>
+          </seriesStmt>
+          <notesStmt>
+  			<note/>
+ 		  <note>XML corrections by Jan Ctibor in 2023: isolated heads moved to corresponding divs</note>
+      </notesStmt>
+  		<sourceDesc>
+    		<p>Patrologia Latina</p>
+  		</sourceDesc>
+ 	</fileDesc>
+      <encodingDesc>
+         <projectDesc>
+        <p>this file was encoded in TEI xml for the University of Zurich's <emph>Corpus Corporum</emph> project (www.mlat.uzh.ch) by Ph. Roelli in 2019</p>
+      </projectDesc>
+          <editorialDecl>
+             <normalization>
+          <p>Classical Latin orthography</p>
+        </normalization>
+          </editorialDecl>
+      </encodingDesc>
+ 	  <profileDesc>
+		<creation>
+ 		<date/>
+  		</creation>
+  	  <langUsage>
+  		<language ident="lat">latin</language>
+  	  </langUsage>
+  	  <textClass>
+  		<keywords>
+ 		 <list>
+ 		  <item/>
+		  <item/>
+	  	 </list>
+  		</keywords>
+  		<keywords scheme="genre">
+  		 <list>
+   			<item/>
+  		</list>
+  		</keywords>
+  		<keywords scheme="period">
+ 		 <list>
+   			<item/>
+  		 </list>
+  		</keywords>
+ 	   </textClass>
+ 	</profileDesc>
+ </teiHeader>
+<text>
+ <body>	
+
+<note>
+        <div1>
+          <head>ADMONITIO DE SUBSEQUENTE MARTYROLOGIO.</head>
+<p> <hi>Supposititiis Hieronymi scriptis hoc nos ascensemus sane lectu dignum, et bonae prae caeteris frugis opusculum.
+Excepimus autem ex editione D. Lucae Dacherii, cujus etiam monitum describere hic satius duximus, quam nostris
+isthuc verbis admonere. Tantum, quas ille praetermiserat, duas epistolas hac super re, falsis Heliodori et Hieronymi
+nominibus inscriptas, adjunximus, ut ne quid deesset, quod proposito nostro intererat, et ad collectionem
+universam scriptionum, quae Hieronymo tametsi perperam attributae sunt, pertinebat. Consuli de his poterunt,
+quae Baronius capp. 5, 6 et 7 praefationis ad Romanum Martyrologium, satis erudite observavit. Caeterum praefatus
+ita est Dacherius:</hi> </p>
+<p> <hi>Vetustissimum Martyrologium, S. Hieronymo attributum reperi quidem in cod. Monasterii Corbeiensis scripto
+ab hinc circiter annos 600 (quod Hugo Menardus praelo inferendum paraverat): at nae ego tamquam germanum
+fetum integrumve eidem Doctori nolim asserere, cum plures ipso recentiores sanctos constet diversis temporibus
+tam a clericis quam a monachis pro libitu fuisse adjectos; potissime Patronos aliosque, qui anniversario cultu
+cujusque in ecclesiis celebrantur. Similes passa sunt accessiones Bedae, Usuardi, Adonis martyrologia; quapropter
+cogerentur identidem eruditi viri his ipsis martyrologiis fidem denegare, ni adjecta secernerent. Ego quoque
+ductus animo, complures (non tamen omnes) Hieronymo aetate posteriores, prout in mente venere, mutato charactere
+notari curavi, quod et ante me praestiterat plerisque in locis Menardus noster.</hi> Et paulo post: <hi>Quamquam
+non desunt scriptores, iique viri graves et optimae notae, qui Hieronymum conscripsisse Martyrologium, aut interpretem
+fuisse Eusebii, fidem faciant. Venerabilis Beda in Retract. in Acta Apost. c. 1 haec ait:</hi> Astipulatur et
+liber Martyrologii, qui Hieronymi nomine ac praefatione attitulatur: quamvis idem Hieronymus illius libri
+non auctor, sed interpres; Eusebius autem auctor exstitisse narretur. <hi>Idem Martyrologium laudat in c. 6
+Evangelii Marci, Walafridus Strabo in libris de rebus Eccles. c.</hi> 28: Hieronymus Martyrologium, secutus
+Eusebium Caesariensem, per anni circulum conscripsit, etc.</p>
+<p> <hi>Verum enimvero delectat excerpere, et Praefationi meae inserere, praecipua e Dissertatione v. c. Henrici
+Valesii</hi> de Martyrologio Romano, quod edidit Rosweydus, <hi>testimonia, tum propter singularem ejus doctrinam,
+diligentiamque, tum propter amicitiae usum, tum praesertim quod validis argumentis aperte demonstret, nullum
+hactenus Martyrologium nostro antiquius publicam prodiisse in lucem. Primum itaque probat Ecclesiam Romanam
+olim proprium ac peculiare nusquam habuisse Martyrologium, quo universa uteretur Ecclesia, ante illud quod
+jussu Xysti V pontif. maximi editum est, sed nobiliores Ecclesias suos semper fastos habuisse, in quibus et episcoporum
+nomina et martyrum, qui apud ipsos passi fuerant, natales dies erant praescripti. Deinde latius probat
+Martyrologium quod publici juris facimus, auctoritate potissimum Gregorii Magni, omnium censeri debere vetustissimum,
+ac veluti fontem caeterorum.</hi> Locus Gregorii, <hi>ait Valesius,</hi> ex Epistola ad Eulogium Alexand. Episcopum
+sic habet:  « Nos pene omnium Martyrum, distinctis per singulos dies passionibus, collecta in uno
+codice nomina habemus, atque quotidianis diebus in eorum veneratione missarum solemnia agimus, non
+tamen in eodem volumine quis qualiter sit passus indicatur, sed tantummodo locus passionis ponitur. Unde
+fit, ut multi ex diversis terris atque provinciis per dies (ut praedixi) singulos agnoscantur martyrio coronati.
+Sed haec habere vos beatissimos credimus. »  Nullum hic verbum de Romano Martyrologio, etc. Quare Martyrologium
+illud cujus ibi meminit Gregorius, non fuit proprium Ecclesiae Romanae, sed commune cum
+reliquis Occidentalibus. Hoc autem non aliud fuit eo tempore, quam Martyrologium B. Hieronymi. De hoc
+igitur intelligendus est Gregorii locus. Certe hoc B. Hieronymi Martyrologium in Italia atque in Occidentis
+partibus vulgo receptum fuisse, docet Cassiodorus in libro de divinis Lectionibus cap. 32. Ex quo colligitur
+Martyrologium illud licet falso nomen Hieronymi praeferat, tamen vetustissimum esse, ac paulo post obitum
+ipsius Hieronymi a nescio quo evulgatum. Legimus illud nuper, a viro doctissimo religiosissimoque D. L.
+D. ex bibliotheca S.-Germani nobis commodatum: simulque perspeximus, verba Gregorii Magni huic Martyrologio
+egregie convenire. Quod enim ait Gregorius, locum dumtaxat et diem passionis in eo volumine
+positum fuisse, id in illo B. Hieronymi Martyrologio perspicue deprehenditur. Deinde quod Gregorius addit,
+ « <hi>per dies singulos,</hi> »  notata illic fuisse multorum martyrum nomina, id etiam cernere licet in illo quod
+dixi Martyrologio, in quo nullus dies est sine martyrum turma, contra quam in Martyrologio Rosweydi.
+Quare locus Gregorii M. nullo modo accipi potest de Martyrologio illo quod pro vetere edidit Rosweydus:
+cum in illo Rosweydi Martyrologio unius fere martyris nomen singulis diebus ascriptum sit. <hi>Huc usque
+Valesius. Caetera quae ad nostrum propositum nequaquam faciunt, ne sim prolixior, atque adeo lectori taedium
+generem, praetermitto.</hi> </p>
+<p> <hi>Ex his omnibus liquet evidentissime, ut quidem sentio, illos haud leviter falli, qui autumant eo antiquiora esse
+martyrologia, quo breviora; scilicet in quibus unius aut alterius sancti nomen cuilibet diei assignatur. Id sane
+indubitatum forsitan esset si nunc martyrologia primi vel secundi Christiani saeculi haberemus. At cum in confesso
+sit apud omnes ante Eusebii tempora ullos fastos, ulla calendaria, ulla denique martyrologia nullibi gentium
+reperiri, fatendum est, ac certo tenendum, quod affirmat ex Gregorio Valesius, nempe illud vetustius censendum
+esse</hi> martyrologium, in quo multorum simul martyrum nomina per singulos anni dies descripta sint,
+addito passionis eorum loco.</p>
+<p> <hi>Postremo ut mendis quibusdam expurgarem martyrologium quod edo, subsidii nonnihil attulere folia in aere
+incisa (multo licet pluribus naevis quam noster codex aspergantur), quae ad me comitate singulari misit Antuerpia
+vir industrius et clarus Baltazar Moretus, Hieronymiani Martyrologii maximam partem complectentia, videlicet
+ab initio ad XII kal. Julias. Ea Saxonicos characteres, velut exstant in ms. unde desumpta sunt, referunt. Et
+hanc incidendi curam suscepisse parentem suum, ut bono publico consuleret, mihi asseruit Moretus, cum anno
+proxime elapso nostram Parisiis inviseret San-Germanensem bibliothecam.</hi> </p>
+<p> <hi>Praefationi finem imposueram, manumque e tabula sustuleram, cum menses Martyrologii, qui in praefatis foliis
+desiderantur a XII kal. Julias ad finem usque, R.  P. Joannes Bollandus S. J. presbyter, vir antiquae rei
+peritissimus, ac diligens indagator, e membranaceo codice exscriptos, ut ipsum litteris interpellaveram, transvehi
+ad me quanta potuit diligentia curavit. Verum quia Martyrologium prope totum jam typis erat impressum
+cum menses illos accepi, nonnisi perpaucas potui supplere lacunas.</hi> 
+</p>
+        </div1>
+      </note>
+
+<div1>
+        <head>EPISTOLA CHROMATII ET HELIODORI EPISCOPORUM AD BEATUM HIERONYMUM, DE OPERE MARTYROLOGII COLLIGENDO.</head>
+
+<pb n="0435A"/>
+<p>Domino sancto Patri Hieronymo, Chromatius et Heliodorus
+episcopi, in Domino salutem.</p>
+<p>Cum religiosissimus Augustus Theodosius Mediolani
+urbem esset ingressus, universosque Italiae episcopos
+ad se invitasset, et ob causam aliquantulorum
+episcoporum, qui ex Ariana faece suas animas inquinassent,
+inquireret: contigit et nostram parvitatem
+in eodem adesse concilio. In quo cum dicenda
+<pb n="0436A"/>
+dicta essent, et definienda definita, coepit Christianissimus
+princeps S. Gregorium Cordubensis Ecclesiae
+in eo praeferre antistitem, quod omni die, sive
+non jejunans, matutinas: sive jejunans, vespertinas
+explicans Missas, eorum martyrum, quorum natalitia
+essent, plurimorum nomina memoraret. Factumque
+est ut omnes statueremus ad tuam scribere charitatem,
+ut famosissimos feriales de archivio S. Eusebii
+Caesareae Palaestinae episcopi inquirens, martyrum
+ad nos dirigas festa: ut possimus hoc officium
+per tuam sanctam industriam melius perfectiusque
+ad honorem Dei martyribus exhibere.</p>
+<p>
+          <emph>
+            <pb n="0435"/> <hi>Hactenus illi. Sequitur Hieronymi nomine epistola hujusmodi inscriptionis titulo consignata.</hi> </emph>
+</p>
+</div1>
+
+<div1>
+        <head>BEATI HIERONYMI SUPER EO IPSO AD EOSDEM RESPONSIO.</head>
+
+<pb n="0435B"/>
+<p>Chromatio et Heliodoro sanctis episcopis, Hieronymus
+presbyter.</p>
+<p>Constat, Dominum nostrum Jesum Christum omni
+die martyrum suorum triumphos excipere, quorum
+passiones a sancto Eusebio Caesariensi episcopo
+scriptas reperimus. Nam Constantinus Augustus cum
+Caesaream fuisset ingressus, et diceret memorato antistiti,
+ut peteret aliqua beneficia Caesariensi Ecclesiae
+profutura, legitur, respondisse Eusebium: Opibus
+suis Ecclesiam ditatam, nulla petendi beneficia
+necessitate compelli: sibi tamen desiderium immobile
+exstitisse, ut quidquid in Republica Romana
+gestum sit erga sanctos Dei judices judicibus succedentes
+<pb n="0435C"/>
+in universo orbe Romano, sollicita perscrutatione,
+monumenta publica discutiendo, perquirerent;
+et qui martyrum, a quo judice, in qua provincia,
+vel civitate, qua die, quave perseverantia,
+passionis suae obtinuerunt palmam, de ipsis archivis
+sublata ipsi Eusebio, regio jussu, dirigerent. Unde
+factum est, ut idoneus relator existens, et ecclesiasticam
+historiam retexeret, et omnium pene martyrum
+provinciarum omnium Romanarum tropaea diligens
+historiographus declararet: quatenus omni die
+<pb n="0436B"/>
+sacrificium Deo offerentes, eorum nomina meminissent:
+studentes, qui die ipso, quo sacrificium offerretur,
+victores diaboli exstitissent, et martyrii sui
+triumpho pollentes, atque ovantes ad regem suum
+pervenissent Christum. Hac de causa singulorum
+mensium, singulorumque dierum festa conscripsimus,
+ut jubere dignabamini, perennem nostrae parvitatis
+memoriam fore credentes cum diebus per tot
+annorum spatia sancta sanctorum nomina fuerint
+festive celebrata. Et quoniam per singulos dies, diversarum
+provinciarum, diversarumque urbium
+plusquam octingentorum, et nongentorum martyrum
+sunt nomina nominata: ut nullus dies sit, qui non
+intra quingentorum numerum reperiri possit ascriptus,
+exempto die kalendarum Januariarum; considerans
+<pb n="0436C"/>
+inter innumerabiles turbas lectoris animum
+intra unum mensem posse lassescere: ne id eveniat,
+breviter et succincte eorum, qui sunt in amplissima
+festivitate in suis locis tantum prae omnibus memoratus
+sum, ut amputato fastidio, unus de omnibus
+sufficiat libellus ascriptus. Sane in prima parte libelli,
+omnium beatorum apostolorum festa conscripsimus,
+ut dies varii non videantur dividere, quos
+una dignitas apostolatus in coelesti gloria fecit esse
+sublimes.
+</p>
+      </div1>
+
+
+<div1>
+        <head>MARTYROLOGIUM VETUSTISSIMUM S. HIERONYMI PRESBYTERI NOMINE INSIGNITUM.</head>
+        <pb n="0435"/>
+        <head>FESTA APOSTOLORUM. <hi>In vicem Prooemii.</hi> </head>
+
+<pb n="0435D"/>
+<p> <hi>Tertio kal. Julii.</hi> Romae natalis apostolorum Petri
+et Pauli.</p>
+<p>II <hi>kal. Decembris.</hi> Natalis Andreae apostoli in civitate
+Patras provinciae Achaiae.</p>
+<p> <hi>kal. Maii.</hi> In civitate Hierapoli provinciae Asiae,
+depositio Philippi apostoli.</p>
+<p>XII <hi>kal. Januarii.</hi> Natalis Thomae apostoli, qui
+passus est in India.</p>
+<p>
+          <pb n="0436D"/>VI <hi>kal. Januarii.</hi> Ordinatio episcopatus S. Jacobi
+apostoli fratris Domini, qui ab apostolis primus ex
+Judaeis Hierosolymae est episcopus ordinatus. Et
+Assumptio S. Joannis evangelistae apud Ephesum
+civitatem cujus sepulcro manna scaturit.</p>
+<p>VII <hi>kal. Augusti.</hi> Natalis S. Jacobi apostoli, fratris
+Joannis evangelistae.</p>
+<p>IX <hi>kal. Sept.</hi> Natalis S. Bartholomaei apostoli, qui
+decollatus est in India citeriore pro Christo, jussu
+regis Astriagis.</p>
+<p>XI <hi>kal. Octob.</hi> Natalis S. Matthaei apostoli, et evangelistae,
+<pb n="0437A"/>
+qui pro Christi nomine passus est in Aethiopia,
+civitate Thartium.</p>
+<p>V <hi>kal. Novemb.</hi> Natalis apostolorum Simonis Chananaei,
+et Judae Zelotis, qui a templorum pontificibus
+occisi sunt in Susia, civitate magna apud Persidem.</p>
+</div1>
+
+<div1>
+        <head>INCIPIT MARTYROLOGIUM.</head>
+<p>VIII <hi>kal. Januarii.</hi> Bethlehem nativitas Salvatoris
+nostri Jesu Christi secundum carnem. Romae Juvini,
+Pastoris, Basilei, Victurinae, Achilei, Euticeti, Sinfroniani,
+Saturnini, Timedi, Ignatii, Cyriaci, Gagi,
+Januariae, Dativi. Et in coemeterio Aproniani, via
+Latina, Romae passio sanctae Eugeniae virginis, Syrmiae,
+et Anastasiae. Mediolani, Felicitatis. Et in
+Pergamio S. Saturnini. Constantinopoli, S. Anastasii.</p>
+<p>
+          <pb n="0437B"/>VII <hi>kal. Januarii.</hi> In urbe Hierosolymitana, villa
+Kafargamala, passio S. Stephani diaconi, martyris
+et apostoli, qui lapidatus est a Judaeis. Romae, depositio
+S. Dionysii, Heliae, Dorostoli. In Antiochia,
+Juliani, Martiani, Neandri, Januariae.</p>
+<p>VI <hi>kal. Januarii.</hi> Assumptio S. Joannis evangelistae
+apud Ephesum. Et ordinatio episcopatus S. Jacobi
+fratris Domini, qui ab apostolis primus ex Judaeis
+Hierosolymis est episcopus ordinatus, et tempore
+paschali martyrio coronatus.</p>
+<p>V <hi>kal. Januarii.</hi> Bethlehem, natalis sanctorum Infantium
+et Lactentium, qui sub Herode pro Christo
+passi sunt. Ancyrae Galatiae, Eutici Presbyteri, Domitiani
+diaconi. Et in Africa, Castori, Octavi, Victoris,
+<pb n="0437C"/>
+Gatae, Rogati, Eusebii, Probati, Januarii, Saturii,
+Catonis. Restitutae, Saturnini. Et in Thracia,
+Gaiani, Domitiae. Et in Edessa, translatio corporis
+S. Thomae apostoli.</p>
+<p>IV <hi>kal. Januarii.</hi> In Africa, Domitii, Victuri, Crescenti,
+Primiani, Libosi episcopi, Secundi, Saturnini,
+Honorati, Victuriae, Saturi, Felicis. Romae, Felicis,
+et Bonifacii episcopi de ordinatione.</p>
+<p>III <hi>kal. Januarii.</hi> In Alexandria, Mansueti, Securi,
+Donati, Honorati, Policliti, Appiandi, Sereni, Pauli,
+Stephani, Papiani, Cleti, Clementis. <hi>Turonis civitate,
+Perpetui episcopi et confessoris. Oia insula, S. Florentii.</hi> </p>
+<p>II <hi>kal. Jan.</hi> Carthagine, Donati, Coelestini, Saturnini.
+Bononiae, Gai, Sereni. Romae, Donati, Pauli,
+<pb n="0437D"/>
+Rogatae, Dominandae, Hilarinae. Et depositio S. Silvestri
+episcopi et confessoris. Retia, Hermetis Exorcistae.
+In provincia Sicilia, civitate Catana, Stephani,
+Potiani, Attali, Fabiani, Cornelii, Sexti, Floridi,
+Cottae, Quintiani, Minervini, sancti Sequentis, Amonis,
+Calendionis, Evelpisti, Exuperanti, Saturnini,
+Agnetis, Paulinae, Donatae, Nominandae, Rogati.
+Senonas civitate, passio S. Columbae virginis.</p>
+<div2>
+          <head>MENSIS JANUARIUS: Habet dies triginta. <hi>Littera Indictionis.</hi> </head>
+<p> <hi>Kal. Jan.</hi> Circumcisio Domini nostri Jesu Christi
+<pb n="0438A"/>
+secundum carnem. In Oriente, Stephani, Nicomediae,
+Euphrosini episcopi, Primiani, et aliorum novem.
+In Retia, Eventii, Hermetis. Bononiae, Gai,
+Heraclii. In Africa, Victoris, Felicis, Narcissi, Argiri,
+et aliorum quatuor, Papatis, Primiani, Saturnini.
+Item Saturnini, Victoris, Honorati, Leusi,
+Hermetis. Romae via Appia, coronae militum triginta.
+Bavennae, depositio sancti Severi confessoris. <hi>Augustiduno,
+depositio B. Agripini episcopi. In civitate
+Ruspensi, depositio Beati Fulgentii episcopi et confessoris.</hi> </p>
+<p>IV <hi>non. Jan.</hi> Antiochiae, Siridoni episcopi ejusdem
+loci. Stratonici, Macarii Abbatis, Saturi, Possessoris,
+Firmi, Maximiani, Acutionis, Timothei, Heresii.
+Arthaxa, Vitalis, Acutae, Tobiae. Et in Aethiopia,
+<pb n="0438B"/>
+Rutulae, Claudiae, Aurigae, Vitalis. Hierosolymae,
+Stephani.</p>
+<p>III <hi>non. Jan.</hi> In Hellesponto, civitate Parethia,
+Cyrici, Primi, Theugenis. Et civitate Tomis, Claudionis,
+Eugenii, Rodi, et trium fratrum Argei, Narcissi,
+et Marcellini pueri, Christianifili episcopi,
+Eugenti, Rodonis. In Africa, Lucidei, Martialis, Statuliani,
+Constantis, Possessoris, Hilarini, Pennicae,
+Firmi, Candidi, Rogatiani, Eugeniae, Acutae. Item
+Candidi. <hi>Parisiis, S. Genovefae virginis. Viennae,
+Beati Florentii episcopi et confessoris.</hi> </p>
+<p>II <hi>non. Jan.</hi> In Africa, Aquilini, Germini, Eugenti,
+Martiani, Quinti, Theodoti, Triphonis, in Oriente.
+Bononia civitate, Hermetis, Agei, Gai, Petri, Marci,
+Sereni, Senni, Anastasiae.</p>
+<p>
+            <pb n="0438C"/> <hi>Non. Jan.</hi> In Africa, Felicis, Secundi, Honori,
+Luciani, Candidi, Januarii, Coelesfori, Jocundi,
+Acuti, Petri, Marci, Sereni, Senni, Anastasiae.
+Hierosolymae, Simeonis prophetae, cum obtulit ei
+Jesum Christum Maria, et Joseph: et depositio
+ipsius prophetae. <hi>Antiochiae, depositio S. Simeonis
+monachi, et confessoris, qui in columna stetit.</hi> </p>
+<p>VIII <hi>idus Jan.</hi> Epiphania Domini nostri Jesu Christi.
+In Africa, Fori, Jocundi, Petri, Marci, Acuti,
+Januariae, Juli, Honori, Antonini. Item Fori. Apud
+Sirmium, Anastasiae. Antiochiae, passio sanctorum
+Juliani et Basilissae. In India, Celsi pueri, Juliani,
+Antonini. Et passio sanctae Faustae. <hi>In civitate Redonas,
+nativitas et ordinatio episcopatus, et transitus
+sancti Melani episcopi et confessoris, qui ibidem celebratur.</hi> </p>
+<p>
+            <pb n="0438D"/>VII <hi>idus Jan.</hi> In Nicomedia, Luciani presbyteri,
+qui in quatuor partes divisus est. In Militana civitate,
+natalis S. Poliocti, Candidae. In Heraclea civitate,
+Felicis et Januariae. In Graecia, civitate Policostini,
+Palladii, Candidae. Alio loco, Poliarti, Filoronis,
+Candidiani, Euthyci.</p>
+<p>VI <hi>idus Jan.</hi> In Graecia, Rustici, Phisei, Timothei,
+Jocundi, Ratitis, Luci, Petri, Flori, Anastasiae. Et
+alio loco, Sathei, Marci. In Gallia, civitate Belloacus,
+passio sanctorum Luciani, Mariani, et Juliani, martyrum. <hi>Augustiduno depositio B. Aegemonii episcopi.</hi> </p>
+<p>
+            <pb n="0439A"/>V <hi>idus Jan.</hi> In Africa, Epicteti, Jocundi, Quinti,
+Secundi, Saturnini, Vitalis. Item Quinti, Felicis,
+Artaxis, Fortunati, Rustici, Silli, Quieti, et aliorum
+septem, Martialis, Saturi. In Smyrna, Revocati,
+Firmi, Silli, Possessoris, Januarii, Saturnini, Saturi,</p>
+<p>IV <hi>idus Jan.</hi> In Africa, Revocati, Firmi, Nirthi,
+Possessoris, et aliorum duorum. Romae in coemeterio
+Calisti, via Appia, depositio Melciadis episcopi.
+In Africa, Saturi, Vitaliani, Felicitatis, Quinti, quorum
+gesta habet Artatius.</p>
+<p>III <hi>idus Jan.</hi> Alexandria, Petri, Severi, sancti
+Lucii confessoris, et Assolami, Quinti. In Africa,
+Philoromi, Ingenui, Quinti, Januarii, Saturnini,
+Vincentii. In Hispaniis, Augenti, Donati, Augustini,
+Salvii, Felicis. Item Felicis, Donati presbyteri,
+<pb n="0439B"/>
+Flori, Zemini, Pausalmi, Eugenti, Victoris, Stephani,
+et aliorum duodecim. Et depositio Hortensis
+episcopi.</p>
+<p> <hi>Pridie idus Jan.</hi> In Achaia, Cyriaci, Moscenti,
+Saturi. In Africa, Zotici, Castuli, Quinti, Rogati,
+Modesti, Ebiciani, Carotici, Castolini. In Aegypto,
+Philoromi, Zotici, Castuli, Petri, Aventini.</p>
+<p> <hi>Idus Jan.</hi> In Africa, Ingenui, Vincentii. Sattii,
+Felicitatis, Modesti. In Campania, Neapoli, Cyriaci,
+Cimini, Zotici, Erisi, Clereri, Felicis, Januarii. Romae,
+Secundae, Rogati. Via Lavicana, coronae militum
+quadraginta. Et alibi, Eos, Quomo, Eononis,
+Pictavis, depositio S. Hilarii episcopi et confessoris. <hi>Ambianis, inventio S. Firmini episcopi et confessoris.</hi> </p>
+<p>
+            <pb n="0439C"/>XIX <hi>kal. Febr.</hi> In Antiochia, Cleri diaconi de antiquis
+multis tormentis passi, et in mare mersi. In
+Africa, Pauli, Successi, Victurini, Saturi, Messoris,
+Gerontii, Lucriti, Januarii, Floridae, Teocosae. Nolae
+Campaniae, sancti Felicis. Et alibi, depositio Euphrasi
+episcopi.</p>
+<p>XVIII <hi>kal. Febr.</hi> In Aegypto, Chrisconi, Tyrsi,
+Leuci, Gaiani, Genonis, Menelampi. Et in Oriente,
+Cornelii, Calesti, et caeterorum. Antiochiae, Leceri
+Diaconi. Et alibi, depositio Abacuc prophetae. <hi>Remis
+depositio S. Remigii episcopi et confessoris. Pictavis
+dedicatio basilicae sancti Amantii.</hi> </p>
+<p>XVII <hi>kal. Febr.</hi> Romae via Salaria, in coemeterio
+Priscillae, depositio sancti Marcelli episcopi et confessoris.
+Via Appia, in coemeterio Calesti, passio
+<pb n="0439D"/>
+sanctae Marthae, Audeinae martyrum. Via Cornelia
+in coemeterio, militum novem, et aliorum tredecim,
+quorum nomina in libro vitae tenentur scripta. In
+Africa, Saturnini, Faustini, Flaviniani, et aliorum
+sex. <hi>Arelate, depositio sancti Honorati episcopi et
+confessoris.</hi> </p>
+<p>XVI <hi>kal. Febr.</hi> In Africa, Micae, Victoris, Mistriani,
+Salvii, Misiliani, Victoris, Thecosae, Fortunatae,
+Veneriae, Satae, Saturnini, Hostesiani, Leuci, Missuriani,
+Vincentii, Albae, Mossei, Ingenulae, Victuriae.
+In Oriente, Natalis, Rubentiae, et Marteri. In
+Aegypto, Thebaide, depositio Antonii monachi.
+Lingonis, passio sanctorum germanorum martyrum
+Speusippi, Helasipii, Melasippi, Leonellae, Meonis,
+<pb n="0440A"/>
+Junellae. Et depositio sancti Marcelli episcopi. <hi>In
+Gallia, civitate Bituricas, depositio sancti Sulpitii
+episcopi confessoris.</hi> </p>
+<p>XV <hi>kal. Febr.</hi> Dedicatio cathedrae sancti Petri
+apostoli, qua primo Romae sedit. In Ponto civitate
+Asiae, Moysei, Amonis, Micae, Asteri, Fortunati,
+Zenonis, Zosimi, Menelampi, Didali, Valentis. Et
+passio sancti Tyrsi cum sociis suis: Leuci et Gallinici.
+In Africa, Seonisi, Successi, Valentis, Feleriani,
+Pauli, Majuli, Luci, Victurini, Honorati,
+Saturnini, Floridae, Lurici, et aliorum quatuordecim.
+Et passio S. Priscae.</p>
+<p>XIV <hi>kal. Febr.</hi> In Africa, Quinti, Pauli, Geronti,
+Januarii, Saturnini, Successi, Germanae, Tertulli,
+et aliorum multorum. Tibiritani, Majuli, Victuriani,
+<pb n="0440B"/>
+Honorati, Fortunati, Julii, Lucii, Marcusii, Publii,
+Felicis, Gai, Vitalis, Cassiani, Victoris, Secundi,
+Primi, Hispani, Cacinari. Item Lucii, Saturninae,
+Floridae, Coelesticae, Molendionis. Hierosolymae,
+Marthae, et Mariae sororum Lazari. Carthagine, Pigariae,
+Piae, et aliorum triginta octo. Zosimi, Menelampi,
+Tyberiani, Fortunati. <hi>Lugduni, ordinatio
+episcopatus S. Nicetis.</hi> </p>
+<p>XIII <hi>kal. Febr.</hi> Romae in coemeterio, Fabiani episcopi,
+et passio sancti Sebastiani martyris. In coemeterio,
+Marii et Marthae uxoris ejus, Audifax, et Abacuc.
+Nicomediae, Leontii, Biti, Cyriaci, Ursi, Cendei,
+Felicis Coelidoniae, Martiae, Nicetii, Niveduni, Tyrsi,
+Quiriaci, Gellinici. <hi>Lugduno Galliae civitate, Clementis
+presbyteri.</hi> </p>
+<p>
+            <pb n="0440C"/>XII <hi>kal. Febr.</hi> Romae, passio sanctae Agnetis, virginis.
+Et natalis Felicis, Fructuosi, Celsionis, Felogicae,
+Caecilianae, Augurii, Martialis. Item Felicis,
+Viti, Candei, Florae, Leontii, Cyriaci, Faustaci.
+Nicomediae, Deustasi confessoris. In Africa, Solutoris,
+et Hermetis. In Hispania civitate Tarracone,
+passio sanctorum Fructuosi episcopi, Augoti, et
+Eologi diaconi, Saturnini, Quinti, Marini, Dacii,
+Satyri, Gaddiani, Caeleniani, Zabulii, Mammas,
+Vincentii, Rogati, Victoris, Repositae, Primi, Lucii,
+Majulini, Honorati, Marcusii, Secundi, Castini, Gagi,
+Coelestini, Ermis episcopi, et Publii. Item Leontii. <hi>Trecas, passio S. Patrocli martyris. Arvernis, depositio
+Beati Aviti episcopi.</hi> </p>
+<p>XI <hi>kal. Febr.</hi> In Hispaniis, civitate Valentia,
+<pb n="0440D"/>
+passio sancti Valerii episcopi, Vincentii diaconi et
+martyris, martyresque octodecim cum sociis eorum.
+Quintiliani, Cassiani, Matutini, Publii, Urbani,
+Martialis, Fausti, Pauli, Successi, Petri, Felicis,
+Januarii, Primitivi, Eboti, Optati, Caeciliani, Frontonis,
+Julii, Januarii, Luperci, Apodimi, Orionis,
+Mennonis, Hermetis, Januariae. Et in Africa, Quiri
+cum sociis suis, Gemelli, Saturi, Januarii, Felicis,
+Ticii, Flori, Orionis. Ad Gemellas, Clementis, Saturnini,
+Municipi.</p>
+<p>X <hi>kal. Febr.</hi> In Mauritania, civitate Neocaesaria,
+passio sancti Severiani, et Aquilae uxoris ejus, Belli,
+Munici, Castuli, Flori, Saturnini, Basillae, Anastasii
+martyris. Et alio loco, Cornelii exorcistae. In Ancyra
+<pb n="0441A"/>
+Galatiae, Donati, Castuli, Popicae, Demati cum suis
+omnibus. Et alio loco, passio sanctorum Eugenii,
+Emerentianae, et Macarii, Pulvii martyrum.</p>
+<p>IX <hi>kal. Febr.</hi> In Antiochia, passio S. Babylae episcopi
+cum tribus parvulis. Et in civitate Neocaesaria,
+Marduni, Eugenii. In Africa, Epiteti, Rupi. Carthagine,
+Geliei. Romae, Felicissimi cum sociis suis.</p>
+<p>VIII <hi>kal. Febr.</hi> Nicomediae, Biti. Romae, translatio
+sancti Pauli apostoli. Carthagine, Donati, Secundi,
+Papiae. In Africa, Epiteti, Publiani, Saturi. <hi>Et Praejecti
+martyris.</hi> </p>
+<p>VII <hi>kal. Febr.</hi> In Nicaea Smyrnae, passio sancti
+Polycarpi episcopi. In Campania, Picteolis, Arthematis,
+et Armatae, Donatae. In Laodicea, Arthemii,
+Fabiani, Sabini, Sidonis, Macarii. Ravennae,
+<pb n="0441B"/>
+Antemasii, Savini, Leodocii, Theogenis, et triginta
+sex martyrum, Bethlehem, dormitio S. Paulae.</p>
+<p>VI <hi>kal. Febr.</hi> In Africa, Donati, Dativi, Misuriani,
+Publii, Victoris, Quintilli, Publiani, Festi, Felicis,
+Vosonii, Processi, Veneriae, Marinae, Fortunati,
+Theosae, Egoditis, Secundae, Epictili, Vincentii,
+Rogati, Primi, Aurelii, Helarii, Perpetuae, Julianae,
+et aliorum quadraginta quatuor. Nicomediae, Leaci.
+In Apolonia, Gallinici, Lucii, Honorati, Marusi,
+Secundi, Casti, Gai, Coelestini. <hi>Sulpicii episcopi et
+confessoris. Et dedicatio basilicae sancti Victoris.</hi> </p>
+<p>V <hi>kal. Febr.</hi> Romae, sanctae Agnetis, Juliani,
+Telliani, Reotti, Teliptae, Vincentiae, Victorini,
+Secundi, Papecanti, Victoris, Aemiliani, et aliorum
+triginta quinque martyrum.</p>
+<p>
+            <pb n="0441C"/>IV <hi>kal. Febr.</hi> In Galba civitate, S. Pauli. In Africa
+Perusiae, Victoris, Honorati. In Tursia, Constanti,
+Hippolyti episcopi de antiquis. Treveris, depositio
+B. Valerii episcopi et confess.</p>
+<p>III <hi>kal. Febr.</hi> In Antiochia, passio sancti Hippolyti
+martyris. In Africa, Pelliani, Cleri, Felippiani,
+et aliorum centum viginti quatuor. <hi>Cald. monasterio,
+depositio Badechildis reginae. Corbei monasterio, dedicatio
+Basilicae sancti Joannis evangelistae.</hi> </p>
+<p> <hi>Pridie kal. Febr.</hi> In Alexandria, Tarsici, Zotici,
+Ammonii, Commini, Cyriaci, Gemini, Gelasi, Hippolyti,
+Ursini, Tyrsi. Et passio sanctorum martyrum
+Gallinici, et aliorum quindecim sacerdotum. In Africa,
+Victoris, Publii, Saturnini, et Polycarpi, Gai.</p>
+        </div2>
+<div2>
+          <head>MENSIS FEBRUARIUS. Habet dies XXVIII.</head>
+
+<pb n="0441D"/>
+<p> <hi>Kal. Febr.</hi> In Graecia, sanctorum Polycarpi episcopi,
+Poenis, Dionysii. Item Dionysii: item Poenis,
+et aliorum quindecim martyrum. In Africa, Publii,
+Saturnini, Mauriniani, Libosi, Vincentiae, et aliorum
+viginti quatuor. In Ravenna, Severi episcopi, Victoris,
+Luciani, Apollinaris, Helarii, Amoni, Zotici,
+Cyriaci. Item Severi confessoris. Et depositio Pieti
+presbyteri: et passio sanctorum Vindemialis, et
+Eugenii. <hi>In Scotia S. Brigidae virginis.</hi> </p>
+<p>
+            <pb n="0442A"/>IV <hi>non. Febr.</hi> Purificatio B. MARIAE, quando repraesentatus
+est JESUS in templo. In Africa, natalis
+Victoris, Marini, Honorati, Urbani, Hilari, Perpetuae,
+Julianae, Brivatulae, et aliorum septuaginta quatuor
+martyrum. Romae, foro Sinfronii, via Flaminia, miliario
+ab urbe centum septuaginta quatuor, Laurentii,
+Hippolyti. Et natalis S. Fortunati, Feliciani,
+Firmi, Candidi, Castulae, Secundae, Cappae, Rogatianae,
+Gai, Gregori, Felicitatis, Placidi. Item Victoris,
+Martialis, Corneliani, Salustii, Marici, Urbici,
+Pubis, Secundiani, Ingenui, Mustulae, Victuriae, Honoriae,
+Forosi, Pruni. Item Victoris, Natalis, Primi,
+Helarii, Rogatae, Saturnini. <hi>Aurelianis, depositio
+sancti Fusculi episcopi, et depositio Sicariae Deo sacratae,
+quae ibidem obiit.</hi> </p>
+<p>
+            <pb n="0442B"/>III <hi>non. Febr.</hi> In Africa, Felicis, Celerinae, Felicitatis. <hi>Vappingo, Depositio Eporteredi, Remedii.
+Lugduni, depositio B. Lupicini episcopi.</hi> </p>
+<p> <hi>Pridie non. Febr.</hi> Foro Simphronii, natalis Gemini,
+Gelari, Magni, Donatae, Aquilini, Gemini. Item
+Donatae, Themophili episcopi cum filia sua.</p>
+<p> <hi>Non. Febr.</hi> In Sicilia, Catana civitate, passio
+sanctae Agathae virginis, Saturi, Revocati, Gelasii,
+Felicis, Saturnini. In Oriente Patras civitate, ordinatio
+episcopatus sancti Andreae episcopi et martyris. <hi>Viennae, depositio Aviti episcopi et confessoris.</hi> </p>
+<p>VIII <hi>idus Febr.</hi> Romae via Appia in ejusdem coemeterio,
+passio Soteris virginis et martyris. In
+Achaia Saturnini. Revocatae, Victuriae. In Caesarea
+Cappadociae, passio sanctorum Dorotheae, et Theophili
+<pb n="0442C"/>
+Scholastici. Syracusiae, passio sanctae Luciae
+virginis, Antoliani, Saturnini. <hi>Elnone monasterio,
+depositio S. Amandi episcopi et confessoris. Attrebatis,
+depositio S. Vedasti episcopi et confessoris.</hi> </p>
+<p>VII <hi>idus Febr.</hi> In Britaniis, civitate Augusta natalis
+Auguli episcopi, Anatolii, Andreae, Ammonis, Statiani,
+Nepotiani, Saturnini, Lucii, Saturnae.</p>
+<p>VI <hi>idus Febr.</hi> In Armenia minore, Natalis Dionysii,
+Aemiliani, Sebastiani. Romae, depositio sancti
+Pauli episcopi. Et alibi, Lucii.</p>
+<p>V <hi>idus Febr.</hi> Suevo apud Cyprum, natalis Alexandri,
+Ammonis, Alexandriae, Pauli, Dionysii. Et ad
+Membras, Ammonis, Aemiliani, Lassae, Poemi,
+Didymi. Item Ammonis, et aliorum triginta quatuor.
+Et depositio Thomae. In Aegypto, Juliani, Plesei,
+<pb n="0442D"/>
+Thyrsi, Roni, Germani, Orfasi, Miliguti, Oridion,
+Agathon, Recumbi, Bastami, Armatae, Prothiorion,
+Coloti, Arati, Theoniae, Yppullusi, Saturnillae, Epitimi,
+Serapion, Liastinoni, Papiae, Pampiri, Dioscori,
+Erudii, Potanion, Petecon, Decomini, Dioscodi,
+Zotim, Ciriaci, Papiae. <hi>In Parrona, natalis Fursei
+confessoris.</hi> </p>
+<p>IV <hi>idus Febr.</hi> In Alexandria, passio Apollonis,
+Prothei, Orionis, Plavi, et aliorum viginti. Romae,
+Sotherie, Zotici, Jacinti, Hirenei, Dionysii. In Campania,
+<pb n="0443A"/>
+natalis Silvani episcopi, et confessoris. Bethlehem,
+sub Herode passio sanctorum Andreae,
+Apori. <hi>Sanctonas civitate, depositio Urbani episcopi
+et confessoris. Et Baldegundae abbatissae.</hi> </p>
+<p>III <hi>idus Feb.</hi> In Apamia, Poenis, Eofraxi, Armatae.
+In Campania, Basiliani, Amantii, Talici. In
+Africa, Victoris, Felicis, Januarii, Vitalis, Zotici,
+Ciriaci, Ammonis, Pelionici, Basilii, Germani. Romae,
+Sorotedis.</p>
+<p> <hi>Pridie idus Febr.</hi> In Africa, passio S. Domiani,
+Victuriae. Carthagine, Posinni, Modesti, Revocati.
+In Alexandria, Juliani, Victoris, Felicis, Secundi,
+Severiani, Carpori, Germi, Quiriaci, Ammonis,
+Pamphili, Dorotheae, Theophili. Item Juliani. In
+Italia, Donati, Heraclii, Vincentii, Susannae, Orbanae,
+<pb n="0443B"/>
+Donatae, Eulaliae. Et depositio sancti Simplicii
+episcopi.</p>
+<p> <hi>Idus Feb.</hi> In Nicomedia, passio S. Juliani. In
+Alexandria, Tulliani, Ammonis. Et alibi, natalis
+Dicenti, Simplicii. <hi>Lugduno, depositio B. Stephani
+episcopi.</hi> </p>
+<p>XVI <hi>kal. Martii.</hi> In Tuscia, Spoleto civitate, natalis
+Vitalis, Cyrion. Et Martiani, Vitalis. Interamne,
+via Flaminia ab urbe Roma milliario sexagesimo
+quarto, natalis S. Vincentii, Talici. In Licya, natalis
+sanctorum martyrum Germani, Juliani. In
+Alexandria, natalis sanctorum Basiani, Tonioni,
+Moseos, Basion, Dionysii, et Ermon, Arfasii. Item
+Dionysii episcopi, Paulis, Leviorii, Orfasii, Plebii.
+Item Dionysii episcopi, Amandei. In Militana civitate,
+<pb n="0443C"/>
+natalis S. Policti. In Heraclea natalis SS. Felicis,
+Januarii. In Graecia, Palladii, Candidiani, Poliarcti,
+Filerobis. Passamonas, Jonas, Ammonius. Toppi,
+Proditi, Praeconi, Moysei, Lectoris, Januarii. In
+civitate Spolisio, Vitalis, et militum nonaginta novem.
+In Africa, natalis Valentini. Interamne, militum
+quinquaginta quatuor. Via Flaminia, Atheni,
+Martiani, Thioni, Celerini, Magni. In Sicilia,
+Egias, Juliani, passio S. Sereni martyris. In Alexandria,
+Saturnini, Praeconii, Maximi.</p>
+<p>XV <hi>kal. Mart.</hi> In Antiochia, natalis Joseppi, Diaconi,
+Zenonis, Apollonis, Phoebi, Romani, Zosimi, Baradi,
+Rufini, Zosi presbyteri. Interamne, natalis
+sanctae Agapae virginis, Saturnini, Castulae, Magni,
+Lucii, Rogati, Joannis, et aliorum duodecim martyrum.
+<pb n="0443D"/>
+Barcinone in Hispaniis, passio sanctae Loquumfas.
+In Syria, Aventi, Sixti, Pompini, Gemelli,
+Victoris, Generosi. Item Victoris, Gemelliani,
+Coturni, Castuli, Januari, et depositio sancti Silvinii.</p>
+<p>XIV <hi>kal. Mart.</hi> In Britanniis, natalis sanctorum
+Faustini, Joventiae. Et alibi, Blesi, Donasi, Dionysii,
+Hierappi, Martialis, Nundinarii, Prosiani,
+Pauli, Gallonis, Honorii, Jocundi, Memii, Vincenti,
+<pb n="0444A"/>
+Fructuosi, Primi, Cicili, Fabiani, Pauli, Maximi,
+Urbani. In Hispania, Barcinone, passio. S. Cucufatis.
+In Africa, Maximi. Item Vincentii, Pauli, Honorati,
+Mart. Item Maximi. Item Pauli, Martialis,
+Terapi, Marci, Marpi. Nicomedia passio S. Julianae
+virginis, et Martyris. Item Marci, Martialis, Marcelli,
+Donati, Secundi, Marcopi, Lucellae. Item Secundi,
+Maximae, Sauli, Stupuris, Mustaci, Praesentis,
+Secundae, Junellae, et cum eis centum quinquaginta
+quatuor. Fisinari, Pamphili, Valentis diaconi,
+Seleuci, Profidi, Theophili, Juliani, cum
+Aegyptiis numero, quinque millium. Et alibi, depositio
+Setradii episcopi.</p>
+<p>XIII <hi>kal. Martii.</hi> In Africa civitate Concordiae, passio
+sanctorum Donati, Secundiani, Pamphili. In
+<pb n="0444B"/>
+Aquileia, Crisantiani, Eutici, Concordiae, Justae,
+Romoli, Saloni, Silvani, et aliorum octoginta quatuor,
+quorum nomina Deus scit. Et alibi, Januarii,
+Feliciani. Item Januarii, Donati, Casti. Item Donati,
+Victoris, Agapae, Donatianae, Guddinis, Dativi,
+Fortunionis, Marcellae, Quintiani, Juliae. Item Januarii,
+Crescenti, Coelestini Saturni, Giptonis,
+Felicitatis, Donatiani, victuriae, Emiliae, Bassulae,
+Saturi, Ebasi, Secundi, Felicis, Octaviani, Faustini,
+Albinae, Rogatianae, Victuris, Martii, Cetulae.
+Rutulae Silvani, Guovili.</p>
+<p>XII <hi>kal. Mart.</hi> In Africa, natalis sanctorum Rituli,
+Silvani, Clasici, Secundini, Fructuli, Damasi,
+Orion. Interrapis, Pauli, Maximi, Marcelli Marcobi,
+Martialis, Gemini, Romuli, Sivinae, Castici, Fructuli,
+<pb n="0444C"/>
+Januarii.</p>
+<p>XI <hi>kal. Mart.</hi> In Africa, natalis sanctorum Publii,
+Juliani, Marubi. Item Juliani, Barechei, Marcelli,
+Tulii, Lampasi, Majuli, Julii, Saturnini.</p>
+<p>X <hi>kal. Mart.</hi> Apud Cyprum, natalis Potaminae,
+Missis, Didymi, Jocundi, Flori. Romae via Appia,
+in coemeterio Calesti, depositio Gai episcopi. Et
+alibi, Victoris, Coronae, et aliorum decem.</p>
+<p>IX <hi>kal. Mart.</hi> In Africa, natalis sanctorum Viruli,
+Secundini, Servuli, Syrici, Felicis, Jocundi, Saturnini,
+Fortunati, et aliorum septemdecim. Et
+alibi, Victurini, Mappalici, Pusitini, Thedrae,
+Crispini, Petri, Secundolae, Dinaris, Rustici, Titi,
+Tumuli, Massedi, Justi, Securi. Item, Massedi,
+Gloriosi, Alciatoris. Item Justi, Amatoris, Secundae,
+<pb n="0444D"/>
+Syrici, Jocundi.</p>
+<p>VIII <hi>kal. Mart.</hi> Natalis cathedrae S. Petri apostoli,
+qua sedit apud Antiochiam. Nicomediae, natalis Teclae
+virginis discipulae S. Pauli apostoli. In Africa,
+natalis sanctorum Victurini, Nuceri, Palatini, Donati,
+Fortunae, et aliorum viginti novem. Romae via
+Tiburtina ad sanctum Laurentium, natalis sanctae
+Concordiae, Felicis, Syrmia, natalis S. Seneri, et
+aliorum septuaginta duo. Item Nicomedi, Euteri,
+<pb n="0445A"/>
+Palatini, Victorinae, Paulae, Emeritae, Antoninae,
+Dativae, Rogatiani, Antigae, Urbanae, Maximae,
+Marinae, Matronae, Peregrinae filiae, Secundolae,
+Justae, Castulae, Florenti, Victuriae, Marcellini,
+Castae, Donatulae, Libosae, Flaviani Mart. Item Donatae,
+Fortunati, Luciani, Amiae, Reginae, Cyriaci,
+Valerii, Gurgonii, Felicis.</p>
+<p>VII <hi>kal. Mart.</hi> In Pannoniis, Seneroti, Antigoni,
+Rutuli, Libii, Rogatiani. In Asia, Polycarpi episcopi,
+cum aliis duodecim martyribus. Smyrnae,
+SS. Erotis, Carpori, Geronti. In Africa, Grisgoni,
+Zenonis, Minandri, Cariniani, Arionis, Hippolyti,
+Diodori, Menelanti, Athrorae, Petri, Lambesis,
+Lucianae, Felicis, et aliorum triginta sex. In Asia,
+Cosconi, Synorus, Heruli, Zononis, Menalippi,
+<pb n="0445B"/>
+Sinertis, Syrici cum sociis.</p>
+<p>VI <hi>kal. Mart.</hi> Natalis Matthiae apostoli. In Caesarea
+Cappadociae, natalis sanctorum Eruli, Sergii. Romae,
+Absolonas in porto, Primitivae. Nicomediae, Editii,
+Palphetri, Luciani, Felicis, Urbani, Marthae,
+Crescentiae, Florentinae, Rotagulae, Donatulae. Item
+Donatulae, Marcellinae, Rommodi, Felicianae, Ninae,
+Casti, Jafferis, Tulliani, Juliani, Juliae, Innulae,
+Gahis, Exuppi, Daciani, Flaviani, Januarii, Securis,
+Diddi, Sellaris, Subitanae, Gemellianae, Fortunatae,
+Peregrinae, Victurici, Maxentii, Gegoli, Juliae.
+Item Luciani, Honorati, Flaviani, Felicis, Saturi,
+Felicissimi, Victoris, Mariae, Januariae, Rufiniani,
+Fortunati, Aurili, Rutili, Faustini. Nicomediae,
+natalis sanctorum martyrum Oceani presbyteri, Petri
+<pb n="0445C"/>
+Palatini, Aevitii. In Aegypto, natalis sanctorum
+Victorini, Victoris, Ninivitae, Nicophori, Claudiani,
+Dioscori, Sarapionis.</p>
+<p>V <hi>kal. Mart.</hi> In Africa, natalis sanctorum Donati,
+Justi, Rutili, Herenei, Pisioni, Aurili, Primosi,
+Ingenuae, et aliorum quadraginta quinque. Et alibi,
+Ingonae, Fortunatae, Pussinni, Herenei. Item Justi,
+Crescenti, Rogati, Aniani, Januariae, Luciosae. Item
+Fortunati, Victorini. In Pamphilia, natalis sanctorum
+Nestoris, et Castae, Claudiani.</p>
+<p>IV <hi>kal. Mart.</hi> Natalis sanctorum Alexandri, Nestoris,
+Theonis, Epion, Justi, Donativi, Ampliati,
+Ingenui, Epion, Anti, Fortunati, et aliorum viginti
+septem. In Alexandria, Felicis cum sociis suis.</p>
+<p>III <hi>kal. Mart.</hi> In Thessalonica, natalis sanctorum
+<pb n="0445D"/>
+Alexandri, Antigoni, Abundantii, Titiani, Magari,
+Severiani, Gaiani, Fortunionis, Januarii, Luciosae,
+Rutuli. In Africa, Dionysii, et aliorum triginta
+quatuor. In civitate Smyrna Asiae, natalis sanctorum
+Serviliani, Datiani, Leandri, Menelampi.</p>
+<p> <hi>Pridie kal. Mart.</hi> Natalis sanctorum Celeris, Pupilli,
+Cai, Serapionis, Justi Opoti, Claudiani, Theophili,
+Victurini, Saturnini, Euticiae, Astutae, Mustilae,
+Alexandri, Victuri, Secundillae, Nicofori,
+Diodori, Papiae, Macariae, Felicis, Eunuculi, Januarii,
+<pb n="0446A"/>
+Quintiani, Mansueti, Hermetis, Gittei, Donati,
+Serviliae, Veneriae, Basillae. Item Serviliae.
+Item Veneriae, Januariae, Sterculae, Silviani, Manirrae,
+Rufinae, Leandri.</p>
+        </div2>
+<div2>
+          <head>MENSIS MARTIUS. Habet dies XXXI.</head>
+<p> <hi>Kal. Martii.</hi> Natalis sanctorum Leonis, Donati,
+Abundantii, Adrusti, Carisii, Nicofori, Donatellae,
+et aliorum novem Mart. In Africa, Adriani, Victuri,
+Secundillae, Massiliae, Hermetis, Ghittei, Felicis,
+Eunuculi, Januarii cum aliis triginta quatuor. <hi>Andegavis
+civitate, depositio sancti Albini episcopi et
+confessoris.</hi> </p>
+<p>VI <hi>non. Mart.</hi> Jorgi, Herculi, Absolomi, Aerenei,
+Lucii, Primitivi, Secundulae, Januariae, Luciosae.</p>
+<p>
+            <pb n="0446B"/>V <hi>non. Mart.</hi> Felicis, Luciolae, Julii, Fortunati,
+Martiani, Martiae, Hierotis, Antigoni, Januarii, Tutellae,
+Gabiani, Quiri, Julii, Marini. Item Felicis,
+Floriani, Donati, Fortuni, Helbiani, Gagi, Paulae,
+Gajosae, Gallosae, Gallae, Lupicini. In Africa, Gajolae,
+Felicis, depositio reliquorum. Eremitae, Cellidoni.
+Item Felicis, Saviniani, Galegori. Item Emeriti.
+Item Felicis. Item Ecaeledoni. Item Julii, Felicis,
+Marini, Donatae, Nicefori, Charissimi, Claudiani,
+Papiae, Luciolae, Sabinianae, Junolae, Asterii, Phocii,
+Georgii, Isici, Sisinni, Casti, Basilisoli, Artilai, Antonii,
+Cyrici, Eutici, Gorgorii, Asclipii, Frunimii,
+Zosimi.</p>
+<p>IV <hi>non Mart.</hi> Natalis martyrum nongentorum.
+Romae depositio Julii episcopi. Roti, et aliorum triginta
+<pb n="0446C"/>
+novem; Archelai, Gai. Palatini in mare mersi,
+Asterii, Uranii, Sisinnii, Pauli, Philippi. Herifeli,
+Basilii, Tepicerii, Gregorii, Eurici, Victuri, Victurini,
+Marii, Honorati, Asclepidiani, Sisinnii, Felicis,
+Lucii, Gajosae, Fortunati. Item Lucii, Pelviani, Rustici,
+Fluriani, Donati, Helariani. Item Fortunati.
+Item Gaii, Pylici, Autonii, Fronimi, Asclipiadis,
+Fortunionis, Casti, Fortii, et aliorum novemdecim.
+Nicomediae, passio sanctorum Adriani cum allis triginta
+tribus.</p>
+<p>III <hi>non. Mart.</hi> In Africa, Adriani, Evoli, Eusebii,
+Juliani, Octavi. Antiochiae, passio sanctae Focae,
+Rustici, Herebi, Maris Palatini, et aliorum novem
+Mart. Antiochi, Victoris, Adriani Pamphili, Palati,
+Marti. In Antiochia, Saturnini, Justi, Lucosae, Siriae,
+<pb n="0446D"/>
+Saturnini, Martini, Petri, Cariathonis. Item, Saturnini,
+Martii, et aliorum duodecim martyrum, et
+Barbalabiae.</p>
+<p> <hi>Pridie non. Mart.</hi> Nicomediae, Victoris, Victorini,
+et Neocepoli, Papiae, Alexandri, Diodori, Claudiani,
+Carisii. Item Claudiani, Mercurii, Perpetuae, Felicitatis,
+Jocundi, Saturi. Nicomediae, Saturni, Cassii,
+Victoris cum aliis duobus Martyribus, Papiae, Nicophori.
+In Italia, Filagoniae, Victorini, Hianuli, Silvani,
+Fermiae. Item Saturi, Saturnini, Revocati,
+<pb n="0447A"/>
+Planfagoni. Italiae, Petronii, Diodori, Nigori, et Caristi,
+Donati, Vibiani.</p>
+<p> <hi>Non. Mart.</hi> Africa, Satiri, Revocati, Jocundi, Victurini,
+Saturnini, Servani, Rogati, Croci. In Antiochia,
+Leuci, Satiri, Taxis, Nestoris, Equini, Saturnini,
+Revocati, Secundili, Italici, Jocundi. In
+Mauritania, civitate Turbitanorum, passio sanctarum
+Perpetuae, et Felicitatis. In Thracia, Dandae: Leununculae,
+Secundi, Nestoris, Artaxi, Quinti. Item
+Secundi, Serri, Occatis. Item Dandae. In Africa,
+Sauri, Silvani, Rogati, Manili.</p>
+<p>VIII <hi>idus Mart.</hi> In Nicomedia, Quintili episcopi,
+Capitulini. In Africa, Rogatiani, Felicis. Item Rogati,
+Beromae, Eremae, Felicitatis, Urbani, Cyrilli
+episcopi, Silvani, et Manili, Datiani.</p>
+<p>
+            <pb n="0447B"/>VII <hi>idus Mart.</hi> In Armenia, Sebastiani, et quadraginta
+militum, Juliani, Ysici, Cyrilli. In Africa, Felicis,
+Philippi, Cede, Cedis, Cendei, Mariani, Rogati,
+Concessi, Juvenculae.</p>
+<p>VI <hi>idus Mart.</hi> In Nicaea, Gurgonii Palatini, Firmi.
+In Antiochia, Agapae virginis et martyris, Mariani
+Smyrnae, Phionis. In Persida, numero martyrum
+quadraginta septem. In Nicomedia, Palatini, Rustici,
+Pionis. In Alexandria, Eraclii, Zosimi, Alexandri et
+Gaioe.</p>
+<p>V <hi>idus Mart.</hi> In Carthagine, Heraclii, Zosimi,
+Alexandri, Philomi episcopi, Candidi, Valerii, Quirilli,
+Petronii, Gai, Martiani, Ysici, Piperionis, et
+aliorum quindecim, Rogati et Cendei. In Nicomedia,
+Eunuculi, Euchi, et Gurgoini, Firmi, Pauli, Fortunati.</p>
+<p>
+            <pb n="0447C"/>IV <hi>idus Mart.</hi> In Nicomedia, Egdoni presbyteri, et
+aliorum septem suffocatorum. In Alexandria, Zoni
+episcopi, Alexandri diaconi, Duni, Neonas Diaconi,
+Juli. In Africa, Joannis, et aliorum quadraginta quatuor.
+Et in Albua, Salviani, Andi, Minandi. Romae,
+depositio sancti Innocentii, Rasi episcopi, Juliani.
+In Nicomedia, Migdoni, Euticii. Item Migdoni, Maximi,
+Domnae virginis, Rugini, Marii. Petri, Smaragdi.
+Et Vingelosini, Hilarii, Mariae, Ner. . . . . Augini,
+Dorothei, Gurgoni, Matuli. In Alexandria, Orion
+diaconi, Cai. In Asia, Carpi, Petronii episcopi, Firmi,
+Pauli, Agatoni, Macedoni, Pacritiae, Modesti presbyteri,
+Domiciani presbyteri, Zosimi presbyteri, Eustasii
+presbyteri, Basilissae uxoris ejus, Felicionis,
+<pb n="0447D"/>
+Juviniani, Helarii, Concessi. Smyrnae, Pionis, Metrodi. <hi>Romae, depositio sancti Gregorii papae beatae
+memoriae.</hi> </p>
+<p>III <hi>idus Mart.</hi> In Nicomedia, Macedonii presbyteri,
+Matriciae uxoris illius, et Modestiae filiae Cionis presbyteri,
+Saturnini, Januarii, Salvii, Petronii, Modestini
+Zosimi, Eustasii presbyteri, et Basilissae uxoris
+ejus, Eppepodi diaconi cum aliis duobus. Geratilacus,
+Carpisti, Galatae, Domisiani, Hyromei, Lucetellae,
+Zeddonis presbyteri, et Patriciae uxoris ejus;
+Patyfrigiae. Item Basilissae, Claonis, Minervini. In
+Nicaea civitate, Teusete, et Horis filii ejus, Theodori,
+Nympodorae, Marci, Arabae: hi omnes igne concremati.
+Julii episcopi, Alexandri, Pionis, Mariae cum
+<pb n="0448A"/>
+aliis duobus, Dionis, Trabiae, Quartae, Misethei,
+Nymphadobae, Ariabae, Poenis, Partae, Victuriae,
+Victurini. In Thessalonica civitate, Alexandri, Dionysii.
+In Nicomedia, Eufrasiae, Domitiani, Macedoni,
+Patriciae, Lucii, Duonii. Item Domitiani, Scalervae,
+Pactae, Pioni, Fronimi, Callidi. Item Dioni, Severini,
+Petroni pueri, Salviani, Juliani, Felicis: Hilarii
+Concessi, Martialis.</p>
+<p> <hi>Pridie idus Mart.</hi> Eufrosii, Frunimi, Fortunionis.
+In Nicomedia, Felicissimi, Dativae, Frontini, Jocundi.
+In Africa, Dione, Alexandri, Petri, Mammeri,
+et Naboris Martyrum, Frontonis, Mariae. In Thessalonica,
+Eufrasii, Alexandri, Frunimi, Basilii. In
+Antiochia Nicomediae, Pionis.</p>
+<p> <hi>Idus Martias.</hi> In Cappadocia S. Longini martyris.
+<pb n="0448B"/>
+In Cappadocia Lucii Episcopi et martyris. Faustae,
+Silvii, Ingenuae Januarii, Carthagine, Pauli, Solutoris,
+et sancti Jacobi apostoli fratris Domini, Alexandri,
+Theofili, Theodoli, Petronii, Manili. Hierosolyma,
+Jacobi apostoli, Lucae evangelistae. <hi>Obiit Ratoldus
+abbas bonae memoriae.</hi> </p>
+<p>XVII <hi>kal. Aprilis.</hi> In Aquileia, Hilarii, Tasiani, Datiani,
+Juliani martyris. In Nicomedia, Castorii, Dionysii,
+Nonni, Sereni, Quiriaci, Milisae, Eugeniae, Juliani,
+Asclippiodi, Pionis; In Graecia, Cyriacae, Panpini,
+Cassionis. <hi>Natale sanctae Gertrudis.</hi> </p>
+<p>XVI <hi>kal. April.</hi> In Nicomedia, Dionysi, Januarii,
+Nonnae, Cyriacae, Victorinae, Mariae, Basil. . . . In
+Aquileia, Largi, Hilarii, Titiani, Caton, Dativi, Jocundi.
+Romae, Alexandri episcopi, Theodoli diaconi.
+<pb n="0448C"/> <hi>Depositio Patricii episcopi et confessoris.</hi> </p>
+<p>XV <hi>kal. April.</hi> In Alexandria, Collegii diaconi,
+Colloti diaconi, Pampoti, Minepti, Rogatiani, Quarti,
+Saturi, Quintasi, Marini, Jemsoli, Marti, Rogati,
+Samphroni, Aurili, Capelledi, Dionysi, Januarii,
+Victoris, Vogonupti, Samphori cum aliis novem
+martyribus, Mariae cum sociis suis. In Nicomedia,
+Aprilis, Servuli. In Campania, Quinti, Rogati, Ingenuae,
+Quartillae, Rogatae, Luciani, Aurili, Saturnini,
+Victoris et Mauri. In Mauritania, Currenti, Timothei,
+et Saldae, Feliciani, Jocundi.</p>
+<p>XIV <hi>kal. April.</hi> In Caesarea Cappadociae, Theodoli
+presbyteri. In Africa, Lucelli, Bassi, Fisciani, Pomeni,
+Joseri, Apolloni, Ammoni, Saturnini, Basiliae,
+et aliorum novem, Theodori episcopi, Gagi, Gadulini,
+<pb n="0448D"/>
+et depositio sancti Leonti episcopi, Sorenti,
+Quinti, Quintilli, Quartillae, Marci cum aliis novem;
+Florenti, et Vonocte.</p>
+<p>XIII <hi>kal. April.</hi> In Antiochia, sancti Josephi, Lucae. In
+Syria, Pauli, Cyrilli, Eugenii, Serapionis, Tigrini,
+Claudii, Exuperi, Victurini, Victurici, Domni.</p>
+<p>XII <hi>kal. April.</hi> In Alexandria, Serapionis monachi,
+Josephi, Volotiani, Philocali, Cotiani, Honis, Nonni,
+Lucii, Ammonii, Philocarpi, Amatoris. <hi>Et depositio
+Beati Benedicti abbatis.</hi> </p>
+<p>XI <hi>kal. April.</hi> In Narbona civitate natale sancti Pauli
+confessoris. In Africa, Saturnini, et aliorum novem.
+In Sebastia, Deeroni, Orionis, Ammonii.</p>
+<p>X <hi>kal. April.</hi> In Africa natale S. Fidelis. In Antiochia,
+<pb n="0449A"/>
+Theodori presbyteri. In Provincia, Carmillae, Pauli,
+Caesariae, Juliani, Juli. In civitate Caesaria, Agatii,
+Alexandri. Item Fidelis, Tyomoli, Dionysii. Item
+Dionysii, Rustici.</p>
+<p>IX <hi>kal. April.</hi> In Syria, Seluci. In Africa, Agapiti,
+Molai, Romuli, Physon, Alexandri, Diophy. In Africa,
+Rogati, Catulae, Uti, Victurini, Saturnini. Item
+Saturnini, Salitoris, Aprilis, Joseph.</p>
+<p>VIII <hi>kal. April.</hi> Hierosolyma, Dominus noster Jesus-Christus
+crucifixus est. Et Annuntiatio sanctae Mariae
+per angelum. Et passio S. Jacobi apostoli, qui
+et frater Domini, sicut in Actibus apostolorum continetur.
+In Nicomedia, natale Dulae, Victurini, Alexandri,
+Eufrasi, Castulae, Nicostrati, Lucellae, et quadringentorum
+martyrum, sanctae Theodolae, et depositio
+<pb n="0449B"/>
+Juvini Burgundionis.</p>
+<p>VII <hi>kal. April.</hi> Romae, in coemeterio ejusdem via Lavicana,
+natale sanctae Castulae, Syrmiae. In Syrmia,
+Munati presbyteri, Maximae uxoris ejus, Jocundi.
+In Sabastia civitate, Petri episcopi, Paulini.
+In Thracia, Sarmatiniae. In Heraclea, Martiani episcopi.
+In Celer . . . natale sancti Cassiani episcopi. In
+Antiochia, Timothei. Diogenis, Madiariae, Maximae,
+Theodori episcopi, Hirini diaconi, Syrapionis, Ammoni
+lectoris, Juliani. In Africa, Pictoris, Saturnini,
+Solutoris et aliorum quatuordecim.</p>
+<p>VI <hi>kal. April.</hi> Hierosolyma, Resurrectio Domini nostri
+Jesu Christi. In Africa, Romuli, Acuti, Marobi,
+Pinnari, Successi, Misiae, Matutinae, Donati, Saturnini.</p>
+<p>
+            <pb n="0449C"/>V <hi>kal. April.</hi> In Caesaria, Rogati, Alexandri, Dorothei,
+Audactae, Modesti. In Tarso Ciliciae, Castorii,
+Menelampi. <hi>Cavillonno, deposit. Gundibrammi Regis.</hi> </p>
+<p>IV <hi>kal. April.</hi> In Nicomedia, Pastoris, Victorini,
+Saturnini, Julianae, et aliorum quatuor martyrum.
+In Antiochia, Theodori presbyteri, Poentalis, Juliani,
+Achaci.</p>
+<p>III <hi>kal. April.</hi> In Thessalonica civitate, Domnini,
+Philippopoli, Acaci Palatini: et alibi Victoris: Marcellini,
+Satulli, Crusis, Agathoniae, Aquilae virginis,
+Saturnini, Eulaliae virginis. Philippopoli, Dativi,
+Pastoris. In Africa, Anesi, Felicis, Protidae, Corneliae,
+Valeriae . . .</p>
+        </div2>
+<div2>
+          <head>MENSIS APRILIS. Habet dies XXX. <hi>Litania indicenda.</hi> </head>
+
+<pb n="0449D"/>
+<p> <hi>Kal. April.</hi> In Armenia, natale sanctorum Fortuni,
+Quintiani, Victoris, Secundi. In Heraclea civitate,
+item Victoris, Chioniae, Agapae, Haerenei, Casti. In
+Thessalonica, natale sanctorum Ingenuae, Saturnini,
+Patrini, Dionysii, Panteri, Alexandri. In Aegypto,
+passio sanctorum Victoris, Stephani . . . <hi>Iganau monasterio,
+depositio Beati Walarici confessoris.</hi> </p>
+<p>IV <hi>non. Apr.</hi> In Africa sanctorum Amphiani, Victoris
+et aliorum quatuor martyrum. Et alibi, Marcelli,
+Satulli, Marcellini, Saturnini, Quiriaci, Reginae,
+Proculi, et aliorum quatuordecim. In Thessalonica
+Macedoniae, Theodoli, Agatophi, Martis, Publii, Valerii
+cum aliis tribus. Urbani, Juliani, Proculi, Gagi,
+<pb n="0450A"/>
+Agapiti, Dionysii, et aliorum: Gordonioni, Magni,
+Julii, Donati. <hi>Lugduno Galliae, depositio S. Niceti:
+et Luxovio monasterio, depositio Eustasii abbatis.</hi> </p>
+<p>III <hi>non. Apr.</hi> In Sicilia, natalis sanctorum Thomae,
+Evagri, Benignae, Christi, Aristi, Sinnidiae, Rufi, Patricii,
+Zosimi. Apud Taurominium in Sicilia, natalis
+sancti Prancati. In Moesia, Agathaemeriti de antiquis.
+In Caesaria Palaestinae, natalis Theodosiae virginis.
+In Nicomedia, Donati, et passio Amphiani martyris.
+In civitate Eumis, Evagri, Benigni.</p>
+<p>II <hi>non. Apr.</hi> In Thessalonica, natalis sanctorum
+Agathonis diaconi, Theodoli. Et alibi. Pauli, Matutini.
+Mediolano, Urbani, Saturnini, Quintiliani, Publii,
+Ingenii, Victoris. Successi, Juliani, et aliorum
+duorum, Palatini, Julii. <hi>Mediolano, depositio B. Ambrosii
+<pb n="0450B"/>
+episcopi et confessoris.</hi> </p>
+<p> <hi>Nonis Apr.</hi> In Nicomedia, natalis sancti Claudiani.
+In Aegypto, natalis sanctorum Martianae, Nicanoris,
+Apollonii. In Alexandria, natalis sanctorum
+Didymi presbyteri. Et alibi, Quinti, Panchrati, Successi.
+In Sicilia, natalis sancti Honorii magni. In
+Thessalonica, natalis sanctarum virginum Chioniae,
+Herenae, et Agapae. In Caesaria, Lictae, et natalis
+sancti Amphiani. In Cilicia, natalis sanctorum Taraci,
+Andronici, Probi. Et alibi Arulfi episcopi et
+confessoris.</p>
+<p>VIII <hi>idus Apr.</hi> In Nicomedia, Firmi, Henei episcopi,
+Himnari, Solutoris, Quiriaci, Moysi, Romani,
+Donati, Sixti, Victoris, Cagi, Satiri. Et in Syrmia,
+Rufinae, Moderatae, Romanae, Secundi cum aliis septem.
+<pb n="0450C"/>
+Florentini, Geminiani, Saturi. In Africa, natalis
+sanctorum Epiphanii episcopi, Donati, Sixti, Rufini,
+Modestae, et aliorum undecim. In Macedonia,
+Timothei, Diogenis. In Alexandria, natalis sancti
+Clusi presbyteri. Pentapoli, Timothei, Macariae, Martiae,
+Maximae. Libyae superioris, natalis Superiae,
+Theodori episcopi, Herenei diaconi, Serapionis,
+Ammoni lectoris, Summistae, Apricii, Victoris. Et
+alibi, natalis sanctae Marinae, et Teguliani, Urbani.</p>
+<p>VII <hi>idus Apr.</hi> In Antiochia Syriae, natalis sanctorum
+Timothei, Diogenis, Machariae, Maximae. Et
+alibi, Leusi presbyteri. Libya superiore, Copricae,
+Victoris, Donati. In Alexandria, natalis sancti Pelusii
+presbyteri.</p>
+<p>VI <hi>idus Apr.</hi> In Africa, natalis sanctorum Timori,
+<pb n="0450D"/>
+Moechari, Conexi, Maximi. Et alibi, Concessi, Salutoris,
+Pinnari, Ammoni, Successi, Donatae.</p>
+<p>V <hi>idus Apr.</hi> In Syrmia, natalis quatuor virginum,
+quarum nomina Deus scit. Et alibi, Demetri diaconi,
+Hilarii, Concessi, Mari. Syrmium, Fortunati, Donati
+et aliorum sex. <hi>Et natalis septem virginum canonicarum.
+In Ravenna, dedicatio oratorii sancti Policti.</hi> </p>
+<p>IV <hi>idus April.</hi> In Alexandria, Apollonis presbyteri,
+Gaiani, Hilarii, Donati, Concessi, Saturnini, Saturi.
+In Thracia, natalis Gaiani. In Africa martyrum septemdecim,
+quorum nomina Deus scit. Et alibi Pinnati,
+Successi, Marcelli. In Antiochia, natalis Sancti
+Theodori presbyteri.</p>
+<p>III <hi>idus April.</hi> In Mauritania, natalis Saloni,
+<pb n="0451A"/>
+Maximi, Helarii, Concessi cum caeteris sanctis, et
+Domnini episcopi. In Salona Dalmatiae, Domioni
+episcopi, et militum novem, et Dalmatae. In Africa,
+Fortunati, Donati, et aliorum ducentorum quadraginta.
+In Nicomedia, natalis sanctorum Eustoi presbyteri,
+Nestoris, Filoni, Caeremoniae. Lugduno Galliae,
+depositio Siagrii, et Patricii.</p>
+<p> <hi>Pridie idus April.</hi> In Asia, Pergamo, natalis sanctorum
+Carpi episcopi, Pauli, Isaach, Agathonis.
+Romae in coemeterio Calepodii, Lupicini. Via Aurelia,
+tertio milliario, depositio Julii episcopi. Et alibi,
+Agapiti, Bassi, Juliani, Felicis, Pauli, Mauri, Herculae,
+Verecundae, et aliorum numero quadraginta
+duo, Quarti, Saturnini, Secundi, Decimi, Darii.
+Item Secundi. Item Saturnini, Quinti, Dextri, Victoris,
+<pb n="0451B"/>
+Donati, Varici, Butti, Venusti, Titiani. Item
+Victoris, Sytillae, Luci, Justi, Orbanae. Item Orbanae,
+Marti, Januarii, Cittini, Paterni, Pacini, Putti, Murici,
+Optati. Item Victori, Migone, Demetri, Marci,
+Flaviani, Vitalis, Dinaliae, Clementiae, Victuriae, Feliciae,
+Maximae, Mustae. Item Marci, Honorati, Laurenti,
+Arburi, Crispini, Tertii, Quintulae, Restituti,
+Revocati, Paterni, Buttasi, Varici, Pauli, Optati,
+Speni, Valenti, Donati, Manili, Petri, Felicis, Proculi.
+Item Donati, Gemellae, Evanti, Lazari, Venusti,
+Fluvini, Rufini, Crispini, Naburi, Victorini,
+Donatulae, Victuris, Agutinae, et Tertiae, Mameri. In
+Capua, natalis sanctorum Cypriani, Musculae, Donatae,
+Novelli, Januarii, Silvani, Pluriani, Saturi,
+Julii. Et alibi, Primi, Chari, Cyrilli, Machari, Stilari,
+<pb n="0451C"/>
+Venusti. Item Venusti, Juliae, Felicis, Verecundae,
+cum aliis novem. Eocapi, Tertulae, Antoniae,
+Mustulae, Migini. Item Donastae. Et alibi, Euphimiae,
+Machari, Primi, et aliorum novem. <hi>In Vapingo
+civitate, depositio B. Constantini episcopi.</hi> </p>
+<p> <hi>Idus Aprilis.</hi> In Calcedona, natalis sanctae Euphemiae,
+et Evapiae, Secutoris. Et alibi, Januarii, Pauli,
+Passae, Caroli, Caritae, Arobi, Azatonicae, Decimi.
+Pergamo Asiae, Polycarpi episcopi, et Pauli diaconi.</p>
+<p>XVIII <hi>kal. Maii.</hi> Romae, via Appia in coemeterio
+Praetextati, natalis sanctorum Tiburtii, Valeriani,
+Maximi, Quiriaci, Optati, Pati, Saturnini, Martiae,
+Frontinae, Corniliae, Conditoris, Tituli. Interamne,
+Proculi, Valentini, Pruusduci, Laurini, Domninae
+virginis cum suis virginibus simul coronatae, et sancti
+<pb n="0451D"/>
+Valeriani. Et alibi Optati, Saturnini, Archilai,
+Simphronii, Frontini, Maximi, Decimae, Martiae,
+Corniliae. In Alexandria, Frontonis monachi.</p>
+<p>XVII <hi>kal. Maii.</hi> Piceno, in aureo monte Maronis,
+Messoris, Proclinae, Mositis, Jocundi. In Mesopotamia
+Arcelai, Cypriani, Comati, Vironicae, Acutae,
+Diogenis diaconi cum duobus fratribus. In Antiochia
+Syriae, Prosduci, Veronicae, et Dioninae filiae
+ejus. Octaviae, Potamiae, Prudenti, Foci, Syri. In
+Taudia Galliciae, Quoamali, Arcelai, Potami, Donatellae.
+In Hispaniis, Caesariae, passio sanctorum Luberci,
+Apomidi cum duobus fratribus, Martiani,
+Item Martiani, Felicis, Fausti, Fortunati, Silvani,
+Luciani. Gomali, Parcilai, Eonedis, Micae, Gallieni,
+<pb n="0452A"/>
+Faustini, Luciani . . . . . . episcopi et confessoris, ubi
+sunt conditae reliquiae sancti Joannis evangelistae. <hi>Et
+dedicatio altaris sancti Juliani martyris, qui Brivatae
+passus est.</hi> </p>
+<p>XVI <hi>kal. Maii.</hi> In Achaia, Corintho civitate, natalis
+sanctorum Calesti, Carissi, Leonidis, Lotae, Tertiae,
+Christianae, Gallae, Theodori, Carissi, omnium
+in mare mers. Caritonis, Coelestae cum aliis, Unicae,
+Galliniae, Moniciae, Nigiae. Et alibi, Martiani, Eniani,
+Felicis, Hermogenis, Vincentii, Tertii, Calesti. In
+Mauritania, natalis Basiliae. In Ponto, Insclacelli,
+Martialis, Felicis, Fortunati, Silvani, Luciani, Goamali,
+Parcilai, Leonedis, Micae, Gallieni, Martiani,
+Faustini, et Luciani, Jocundi.</p>
+<p>XV <hi>kal. Maii.</hi> In Antiochia, natalis sancti Petri
+<pb n="0452B"/>
+diaconi, et Hermogenis ministri, Petri, Fortunati,
+Martiani. In Africa, Buruci, Quinti, Mappalici, Victurici,
+Donati, Januarii, Macori, Galli, Theodori, Juliani
+presbyteri, et Meceoni, Migini, Diomedis, Filippiani.</p>
+<p>XIV <hi>kal. Maii.</hi> In Salona civitate, natalis sanctorum
+Septimi diaconi, Victurici. Et alibi, Hermogenis,
+Dionysii. In Africa, Victoris, Pamphili, Donati,
+Januarii, Micionis, Domni, Turemini, Syrici, Prisciani,
+Jocundi. Romae, sanctorum Eleutheri, et Anthiae
+matris ejus, Parthenii, Coloceri, Febi, Proculi,
+Apollonis, Fortunati, Crispini, Expediti, Mappalici,
+Victurini, et Gagi. <hi>Autissiodoro in Gallia, dedicatio
+altaris senioris Ecclesiae.</hi> </p>
+<p>XIII <hi>kal. Maii.</hi> In Militana civitate Armeniae, Hermogenis,
+<pb n="0452C"/>
+Gai, Rufi, Expediti, Aristonici, Galatae
+una die coronatorum. Militinae Armeniae, Rufi, Hilari,
+Aristonici, Fortunati, Donati, Gagi, Majulini.
+In Africa Sereciani, Donati, Heladii. Item Sereciani,
+et Hermogenis cum aliis duobus. Gaucoliberi, natalis
+S. Vincentii.</p>
+<p>XII <hi>kal. Maii.</hi> In Africa, natalis sanctorum Serviani,
+Arajaci, Silvaniani, Fortunati, Joannis, Oracii,
+Donati, Martiae, Gemae, Comeliae, Geminae, Corniliae,
+Fortunati, Vincentiae. Romae, depositio sancti
+Victoris episcopi, Felicis, Alexandri, Papiae. Everduno,
+depositio sancti Marcellini episcopi, et confessoris,
+Silviani, Tiriaci, Donati, Quinti. Autisiodero
+civitate, depositio sancti Martini presbyteri et
+confessoris.</p>
+<p>
+            <pb n="0452D"/>XI <hi>kal. Maii.</hi> In Alexandria natalis sanctorum Fortunati,
+Aratoris presbyteri, Felicis filii, Vitalis in
+carcere quiescentis. Romae, in coemeterio Calesti
+via Appia natalis sanctorum Valeriani, Maximi, Tiburtii,
+Donati. Et in Terracina Campaniae, natalis
+sancti Amphelici, Jocundi. Et alibi Victoris, Papiae,
+Felicis. Et alibi depositio Aprunculi episcopi.</p>
+<p>X <hi>kal. Maii.</hi> In Africa, Silviani. Civitate Hierapoli,
+natalis sancti Philippi apostoli. Romae in coemeterio
+Calesti, via Appia, depositio Gai papae, Primoli
+Tierdiani. Lugduno Galliae, passio sancti Epolidi.
+Et alibi, Leonidis, Aratoris, Quiriaci, Basiliae. <hi>In
+Senonis civitate, depositio Leonis episcopi.</hi> </p>
+<p>IX <hi>kal. Maii.</hi> In Africa, natalis sanctorum Catulini,
+<pb n="0453A"/>
+Saturnini, Ghori, Felicis, Theonae, Theodori, Victorini,
+Venusti, Victuri, Nabori, Soluti, Pleni, Silvii,
+Felicis, Vitalis, Theodori, Faustini, Valerii, Ursi.
+Romae, Naboris. Item Silvii. Item Vitalis. Item Felicis,
+Nonnae. In Alexandria, Coronae, Valentia civitate
+in Gallia, natalis Felicis Presbyteri, Fortunati
+diaconi, Achilei diaconi, et commemoratio Georgii
+martyris.</p>
+<p>VIII <hi>kal. Maii.</hi> In Alexandria, natalis sanctorum
+Coronae virginis, Victoris, Zoticiae, Fortuni, Donati,
+Felicis, Saturnini, Secundi, Silviani. Item Silviani,
+Rufinae, Liberalis, Meturi, Toniti, Firiani, Barachi,
+Nabori, Fusci, Naventi, Sarani, Fortuni. Item
+Donati, Floriani, Theoni presbyteri. In Africa,
+natalis sanctorum Faustini, Victurini, Saluni,
+<pb n="0453B"/>
+Theonae, Valeriae, Fortuni, Publi, Foriani, Memmeri,
+Fausti, Martiae, Saubaciae, Theudestiae, Valeriani,
+Urbani, Herus, Luci, Victuris. Et in hoc die,
+Sydrach, Misach, Abdenago, iterato nomine, qui et
+Ananias, Azarias, et Misahel, in Babylonia ab igne
+ardenti liberati sunt: benedictus Deus. In Lugduno
+Galliae, passio sanctorum Alexandri cum aliis numero
+triginta quatuor: Et dedicatio cryptae, ubi corpora
+eorum requiescunt.</p>
+<p>VII <hi>kal. Maii.</hi> In Syracusa civitate Siciliae, natalis
+sanctorum Evodii, Hermogenis: passio S. Georgii,
+Calestae. In Africa, Nubilis, Marcae, Hermenphi, Fortunati,
+Jocundi. <hi>Lugduno, depositio Beati Rustici
+episcopi. Letania major.</hi> </p>
+<p>VI <hi>kal. Maii.</hi> In Axiopoli, Aurelii. In Antiochia,
+<pb n="0453C"/>
+Leonidis, Vendei, Marii. In Africa, Julii, Victuri,
+Syrici, Honorati, Felicis, Pauli, Maximi, Victoris,
+Simplici, Pollionis, Viti, Calendini, Apolloni, Martianae,
+Felicissimae, et Herniae, Martiani, Lictissimi,
+Fimiae, Felicis, Germani, Feliciae, Evasiae, Gemellinae
+cum sociis eorum, Silvani. <hi>Centulo monasterio in
+Gallia, depositio sancti Richarii.</hi> </p>
+<p>V <hi>kal. Maii.</hi> In civitate Tarso Ciliciae, natalis sancti
+Castori, Germani. In Nicomedia, Anthimi episcopi,
+Stephani episcopi, Antonii presbyteri. In Lydia,
+Genesi, Sodalis, Zotici, Marini, Zetoni, Helpidii,
+Euthicii, Lupicini. In Armenia, civitate Militana,
+Heremitis, Hilpidii, Eppei presbyteri, Hermogenis.
+Et alibi, Mauri, et capti Diaconi, Husandi, Priani,
+Cypri. In Aegypto, Nicomediae, Victoris, Maximi,
+<pb n="0453D"/>
+Martiani, Pauli, Germani cum aliis sex, Gemellinae,
+Lactissimae, Feliciae, Germanae, Felicis, Evantiae,
+Victurini, Nicofori, Dioscori, Papiae, Serapionis,
+Joannis, Julii. In Antiochia, Thimiae, Mauri, Arri
+diaconi, Genonsi, Sodalis.</p>
+<p>IV <hi>kal. Maii.</hi> In Pannonia, Eusebi Episcopi, et
+Vitalis, Pollionis. In Alexandria, Victorini. In Tarso
+Ciliciae, Malinae cum aliis centum septuaginta,
+<pb n="0454A"/>
+Afrosi, Carilippi presbyteri, Agapi Lecturis, Eusebi
+eunuchi. In Africa, Provinciae Diomediae, natalis
+sanctorum Manilii, Donati, Maurili, Luciani, Victorini,
+Niciae virginis, et aliorum ducentorum octoginta
+trium. In Betorive civitate, depositio S. Euse
+presbyteri.</p>
+<p>III <hi>kal. Maii.</hi> In Alexandria, natalis S. Germani
+presbyteri, Prosduci diaconi. In Nicomedia, Prudentii,
+Martialis, Sabatii, Eodomoni, Bareli. Item
+Germani, Filicosi, Budenti, Urbani, et Pigatae, Silvani,
+Joci. In Africa, Gtacti, et aliorum sex martyrum.
+Et Perusio Tusciae, Valentini, Martiani, Bononi,
+Vitalis, Augusti, Victurini, Manili, Metronae
+virginis, Maculi, Megini. In Alexandria, Pudenti,
+Martiani, Filocusae, Theodosiae virginis, Padis cum
+<pb n="0454B"/>
+aliis duobus.</p>
+<p> <hi>Pridie kal. Maii.</hi> In Alexandria, Dorothei presbyteri,
+Rodociani diaconi, Victoris, Terenti, Martini,
+Majoricae. Item Victoris, Claudi, Silvani, Demetrii,
+Julii, Secundini episcopi, Meriti, Honori. Item Silvani,
+Saturnini, Affiodi, Dugdi, Pastoris episcopi,
+Secundiani, Concordiae, Mariani, Jacobi, Floriani,
+Gabri, Gaiani, Postumi, Momini, Quintiani, Cassi,
+Fasili, Florenti, Demetri, Gadudi, Crispini. Item
+Crispini, Donati, Zenonis, Pomodiani diaconi cum
+aliis viginti quatuor, Secundiani episcopi, Alexandri
+diaconi, Bubati, Saturi, Diotri, Ropodiani, Nomensis.
+Romae depositio Quirini, Secundini. In Afrodiris,
+Rodociani diaconi, Terenti, Marini presbyteri,
+Dagari, cum aliis duodecim, Meturi, Clementis,
+<pb n="0454C"/>
+Lucini, Telesfori, Primosi, Saturnini, Emiliani,
+Majoricae, Saturnini, depositio Polocronii episcopi.</p>
+        </div2>
+<div2>
+          <head>MENSIS MAIUS. Habet dies XXXI.</head>
+<p> <hi>Kal. Maii,</hi> initium Praedicationis Domini nostri
+Jesu Christi. In Asia Hierapoli, natalis sanctorum
+Philippi Apostoli, et Jacobi, Quintiani Heleotheri,
+Gai, Alexandri, Saturnini. Et alibi, Apollonii, Euphemii.
+Interamna, milliario sexagesimo quarto, Proculi,
+Pelesti, Agapiti, et militum triginta trium, et
+natalis Matthaei, et Jacobi apostolorum. In Oriente,
+Quintini. In Hierosolyma, natalis S. Judae, sive Quiriaci
+episcopi. Emeritae, natalis sancti Saturnini. In
+Tolosa natalis Orientii episcopi. Autisiodero, depositio
+<pb n="0454D"/>
+S. Amatoris episcopi. Bigorra civitate, depositio
+S. Justini episcopi magni, Isici, Phoci, Ambianis
+civitate, natalis sanctorum Agii, et Acioli martyrum. <hi>Agauno, passio Sigismundi regis.</hi> </p>
+<p>VI <hi>non. Maii.</hi> Germani, Coelestini, Felicis, Cetini,
+Urbani, Privati. In Alexandria, Saturnini cum Eopoli
+socio suo. In Armenia civitate Militana, Helpidii,
+et Hermogenis, Lupi. In Alexandria, Germani,
+<pb n="0455A"/>
+Coelestini, Sanctini. <hi>Autisiodero, Translatio corporum
+sanctorum confessorum Optati episcopi, Memorii
+presbyteri, Sanctini presbyteri.</hi> </p>
+<p>V <hi>non. Maii.</hi> Hierosolymae, Inventio sanctae crucis
+Domini nostri Jesu Christi ab Helena regina, post
+Passionem Domini anno ducentesimo trigesimo tertio,
+regnante Constantino imperatore, illuminata
+civitas. Et natalis sancti Hermogenis. Romae, natalis
+sancti Eventii, Alexandri, Theodoli, Fortunati,
+natalis Arboni: In Africa, Mariani, Saturnini, Rufinae,
+Fortunionis, Fortunati. <hi>Autisiodero, translatio
+corporum sanctorum confessorum Eusebii presbyteri,
+Aviti diaconi.</hi> </p>
+<p>IV <hi>non. Maii.</hi> In Nicomedia, Antoniae, Justi. In
+Africa, natalis Coelestini, Felicis, Urbani, Romani,
+<pb n="0455B"/>
+Bellici, Martialis, Mittuni presbyteri, Floriani, Petri.
+Et alibi Loguorgue. In Caesaria, natalis sancti Silvini,
+Vibiani. In Alexandria quadraginta martyrum,
+Nestori, Mitton, Antonini. <hi>Autisiodero, depositio et
+translatio corporis sancti Corcodemi diaconi, et confessoris
+in basilica sancti Amatoris.</hi> </p>
+<p>III <hi>non. Maii.</hi> Eutimi diaconi et Martyris. In Thessalonica,
+natalis sancti Herenei, Peregrini et Herenae.
+In Africa, Gregorii, Arcelai, Felicissimae, et
+passio sancti Trifonis. In Alexandria, Petivi. Vienna,
+depositio Nectarii, et Niceti episcopi. Autisiodero
+passio sancti Juviniani lectoris. <hi>Arelato, depositio
+sancti Hilarii episcopi.</hi> </p>
+<p> <hi>Pridie non. Maii.</hi> Natalis sancti Joannis apostoli
+et evangelistae ante portam Latinam in ferventis olei
+<pb n="0455C"/>
+dolium missi. In Persida, natalis S. Matthaei apostoli
+et Evangelistae. In Galatia civitate, natalis Beatissimi
+Gerontii confessoris. In Africa, natalis sanctorum
+Secundiani episcopi, Jacobi, Mariani, Concordiae,
+et Marinae, Heliodori, Saturnini, Silvani.
+Mediolano, Victoris, Felicis. Item Victoris, Caricae,
+Aufidiae, Judith, Emeriae. Item Victoris, Acutae,
+Faustini, Helarianae, Victuriani, Saturnini, Gavini,
+Aedenti, Fortunati, Victuriae, Primi, Gaiani, Valentinae;
+Portumi, Justini, Majorici, Venusti, Massi,
+Processae, Secundiani, Inportuni, Quintiani, Petri,
+Tassicassirici, Veneriae, Bonifaciae, Quinti, Florini,
+Victorini, Memoriae, Gaudulae. Item Victorini, Crispini,
+Possinnae, Labori, Massilae. Item Haiani, Faseri,
+Maxenti, Ninae, Virtuniae, Valeriae, Tironii,
+<pb n="0455D"/>
+Matronae, Citini cum sociis eorum, et reliquis sanctis.
+Florione, Herenei, Fortunati, Faustini, Gavini, Herenti,
+Pappalici, Primi, Cassi, Secundi, Celerini,
+Hieremiae, Flavi, Gaiani cum aliis viginti. Magropi,
+Marcellini, Maximi, Bafrofiti, Augustiani, Niciti,
+cum aliis septuaginta sex. Item Gaiani cum aliis
+septuaginta duobus martyribus. Autisiodero, depositio
+sancti Valerii episcopi.</p>
+<p> <hi>Non. Maii.</hi> In Nicomedia, natalis sanctorum Flavii
+episcopi, Agustini episcopi. Item Agustini. Trium
+fratrum, Marcellini, Macrobii, Euthicii. In Africa,
+Celerini, Maximi, Victuri episcopi, Pontenellae, et
+<pb n="0456A"/>
+aliorum multorum. Item Agustini, Gaiani, Victuri,
+Maximi, Celerini, Frontini, Quinti, Flaviae, Martialis,
+Privatiani, Septiminae, Dextri, Quintae, Ornesi,
+Donati, Octaviani. Item Donati, Mariani, Navigi,
+Pulveri, Rogatae, Victori, Secundi, Caecili, Donatae,
+Saturnini. Item Donati, Juli, Navidae, Felicis,
+Fortunati, Crescenti, Sapi, Rogatiani, Donati, Gallici,
+Justiani, Vitalici, Rogatiani, Donati, Gallici,
+Lucellae, Honorati, Feliciae, Savinae, Salti, Simplici,
+Flaviae, Alexi, Catulae, Januariae, Euticiae,
+Victuriae, Peculiaris, Germani, Ercolae, Rogatae,
+Marcellae, Odemari; Avidae, Saturninae, Felicis,
+Victuri, Processi, Promoli, Donatae, Castulae, Secundiani,
+Donatae, Martialis, Rogatae, Fortunati,
+Tunidi, Crescenti, Germani, Victuriae, Palatini, Epaphroditi,
+<pb n="0456B"/>
+Marcellini, Floridiani, Faustini Episcopi.
+Item Eutici cum aliis quadraginta quinque. In civitate
+Diospoli, passio sancti Georgii. <hi>Augustiduno
+depositio B. Placidi presbyteri.</hi> </p>
+<p>VIII <hi>idus Maii.</hi> Mediolano, Victoris, Eutici . . . atiae, Fortunati, Saturnini. Constantinopoli, Agati militis,
+Maximi Presbyteri. Antis diaconi, Arestini, Marini,
+Tampi, Victuriae, Stertiae, Agatae, Floridae, Luci,
+Donati, Victuris, Flaviae, Joannis, Ninae, Casti, Gai,
+Fori, Maximi, Felicis, Martiani: Famosae, Honestae,
+Nigri, Baptizii, Rustici, Processi, Secundi, Militi,
+Feliciae, Maximae, Dativae, Tuianae, Secundolae, Dativae
+Gundini, Tertuli, Coelestini, Faustini, Januarii.
+Item Victuris, Zetulae, Scialae, Fortuni, Rogati,
+Faustini, Canerii, Barachi, Siddini. Item Ninae, Tidi,
+<pb n="0456C"/>
+Mittuni, Syrici, Rogati, Donatae, Bacci. Item Gadderi,
+Breuri, Donatae, Spici, Rogati, Saturnini,
+Gaudiosae, Vitalis, Caeciliae, Gallae, Januariae, Seneri,
+Rogati, Matronicae, Agusticiae, Saturnini, Rufi, Faustini,
+Victoris, Cittini, Zaderi, Antiqui. Item Ninae,
+Saturi. In Aegypto, Victoris, Stephani, Januarii. In
+Sanconico, depositio sancti Martini, Juliani, Autisiodero,
+depositio Heladii episcopi. <hi>Corbeia monasterio,
+translatio corporis sancti Gentiani martyris.</hi> </p>
+<p>VII <hi>idus Maii.</hi> In Axiopoli, Quirilli, Quindei, Zenoni,
+Tarso, Ciliciae, Afrodisi, Jocundi, Firmi, Mediolano,
+apostolorum Joannis, Andreae, et Thomae,
+in Basilica ad portam Romanam. In Persida, Martyrum
+trecentorum decem. Constantinopoli, natalis
+sancti Timothei. Romae via Latina, Gordiani, Primuli,
+<pb n="0456D"/>
+natalis S. Beati confessoris.</p>
+<p>VI <hi>idus Maii.</hi> Romae via Latina, in coemeterio ejusdem,
+natalis Gordiani, Julii. In coemeterio Praetextati
+Romae, natalis sancti Epimachi, Majoris confessoris,
+Quarti, et Quinti, et Probatae, Moecae, Petri,
+Januarii, Fortunionis, Teclae, Axiopoli, Cyrilli,
+Cendis, Dionii, Accisi, Crispionii, Zenonis, Afrodisi,
+Privati, Giddini, Petri, Saturnini, Dativi, Fortuni,
+Lucellea, Maximae, Mattonae, Mutaci, Cicili,
+Victuri, Januari, Sacusae, Bonosae, Victurinae, Majuli,
+Constantiae, Maximae, Januarii, Gemini, Samini,
+Peregrinae, Eri, Senteri, Marulli, Felicis, Indici,
+<pb n="0457A"/>
+Reflenti, Tinni, Felioni, Tuinti, Seleuci, Zetulae,
+Januariae, Fortunati, Tedetiae, Tonati, Rogatae, Paulinae,
+Januari, Ninae, Honori, Candediae, Secundi,
+Saturnini, Donati, Salutoris, Felicis, Marci, Nappoli,
+Coddei, Dati, Naso, Mosi, Satuli, Victuris, Masuti,
+Malchi, Severi, Martiani, Fortuni, Saturi,
+Quintali, Fidelis, Severioli, Quinti, Fausti, Donati,
+Excruati, Birici, Septimi, Lucini, Restituti, Dativi,
+Januariae, Ninae, Felicis, Saticae, Marcellae, Tulae,
+Matronae, Lucusae, Victuriae, Feliciae, Jocundae, Gloriosae,
+Rogatinae, Victurinae, Juliae, Primae, Fortunati,
+Mariae, Rogatae, Monni, Jacobi, Septimiae,
+Maurelli, Incidi, Tuni, Felicionis, Seleugi, Honorati,
+Saturni, Lucini, Zeberiae, Venusti, Saturnini, Quintulae.
+Item Cyrilli, Dionysii. Et alibi depositio Juvenalis,
+et Job prophetae.</p>
+<p>
+            <pb n="0457B"/>V <hi>idus Maii.</hi> In Sirmia, natalis sancti Montani. In
+Africa, Majuli, Victorini, Fortunati, Septimi, Julii,
+Crispi, Januariae, Primuli, Manili, Nerei. Item Manilis,
+Victuriae, Fortunati, Januari, Jocundi, Syppiani,
+Aepimini. Via Salaria, milliario vigesimo secundo,
+natalis sancti Anthimi. In Asia, natalis sanctorum
+Demetrii, Taddei, et depositio Nepotiani. <hi>Viennae,
+depositio Mamerti, et Mamertini Episcoporum.</hi> </p>
+<p>IV <hi>idus Maii.</hi> Romae, natalis sanctorum Nerei, et
+Achillei fratrum. Et alibi, natalis sancti Pancratii,
+Gradi et Soteris Virginis, Joannis, Achillis Moysei,
+Afroditi, cum aliis numero quingenti quatuor, quorum
+nomina Deus scit, Alexandri, Moisitis, Julii. In
+Africa, Prancati.</p>
+<p>
+            <pb n="0457C"/>III <hi>idus Maii.</hi> In Alexandria, natalis sanctorum
+Afrodisii, Agrippae, Savini, Grifi, Lucii, Cyrillae,
+Cridulae, cum aliis duobus, Juvini. <hi>Trajecto porto in
+Gallia, depositio sancti Servacii episcopi et confessoris.</hi> 
+In Palaestina, Taraci, Probi, et Andronici. In
+Polentia, passio sancti Victoris et Saturnini. In
+Alexandria, Agrippae, Veris, Cyrilli, Savini, Maximi,
+Credili, Gagi, et depositio Sebastiani episcopi. <hi>In
+civitate Autisiodero, depositio, et translatio sancti
+Marcelliani episcopi.</hi> </p>
+<p> <hi>Pridie idus Maii.</hi> In Syria, Victoris, et Coronae,
+qui simul passi sunt. In Africa natalis sancti Secundiani,
+Quarti, Victoriani, Januarii, Medion, Alexandri,
+Afraniani, Maximini, Proculi, Audacti, Adeodati.
+In Asia, sancti Maximini. Mediolano, Victoris,
+<pb n="0457D"/>
+Timoris, Felicis, Rustici, et sanctorum trecentorum
+quatuor martyrum, qui cum S. Cyriaco passi sunt. <hi>Arvernis, dedicatio ecclesiae S. Agriculae.</hi> </p>
+<p> <hi>Idus Maii.</hi> In Syrmia, Timothei, et alibi septem
+virginum, Alexandri, Digni, Chr . . . In Sardinia,
+Simplicii. In portu Romano, Praestabilis, Victoris,
+Cyrici, Jani, Eracli. Mediolano, Victoris. Lampsaco,
+passio sanctorum Petri et Andreae, Pauli, et Dionysii,
+Julii. <hi>Augustiduno, Retici episcopi.</hi> </p>
+<p>XVII <hi>kal. Junii.</hi> In Isauria sanctorum Aquilini, Victoriani,
+Heraclii, Paulini, Minermi. In civitate Piceno,
+Ausomi, Florentii, Diocletiani, Meminii, Justi.
+In civitate Epheso, Mengenis, Gaioni, Juvini. In
+civitate Corthosa, Vincentii, Nideruni, Hereli, Pauli,
+Mineri, Aquili. Item Pauli, Monorgi, Gai. In Autisiodero,
+<pb n="0458A"/>
+vico Caiaco, passio sancti Peregrini episcopi
+primi civitatis ipsius. <hi>Tricassino, passio S. Fidoli
+presbyteri et confessoris.</hi> </p>
+<p>XVI <hi>kal. Junii.</hi> In Alexandria, Victoris, Basiliae,
+Silvani. In Roma, Parthinii, Gallicori, Eponi, Liberii
+episcopi. Neveduno, Heraclii, Pauli, Minerii,
+Agulini, Victoris, Arthemii, Calcori.</p>
+<p>XV <hi>kal. Jun.</hi> In Alexandria, Potamonis presbyteri,
+Hortasii, Serapionis, Panteri, Dioscori, Pami,
+Pentecon diaconi, Cenron, Dativi, Luci, Maximae,
+Hermon lectoris cum aliis quatuor martyribus. In
+Aegypto, Dioscori lectoris, qui multa passus est.
+Constantinopoli, Effuci, Serapionis, Bustasi presbyteri,
+Patamon, Panteri, Peteclondi, Eran lectoris,
+Dativi, Martiani, Luciosi, Lucianae, Eginae. Et alibi
+<pb n="0458B"/>
+natalis sanctorum Cassi, Victoris, Juliani.</p>
+<p>XIV <hi>kal. Jun.</hi> Romae, natalis sanctorum Caloceri,
+Parteini eunuchorum, et uxorum eorum. Hi sub
+Decio imperatore occisi, et requiescunt in coemeterio
+juxta viam Appiam. In coemeterio Calesti, via
+Appia, Paterni, Galicori, Indi, Seleuci, Felicis, Elonici,
+Christi, Calonicae, Juliae. Item Urbani, Ingenuae,
+Saturni. In Alexandria, natalis sancti Areni
+diaconi. In Caesaria Cappadociae, natalis sancti Poliochi.
+In Africa natalis sanctorum Quinti, Primuli,
+Salusti, Fortunati, duorum Donatorum, Primi, Indicae,
+Lugustae, Rogatae, Urbanae, Romanae. In Getulia,
+natalis sanctorum Emeli, Baseli, Praetextatae,
+Basiliae, Parthimi.</p>
+<p>XIII <hi>kal. Jun.</hi> In Africa, natalis sanctorum Victoriae,
+<pb n="0458C"/>
+Marcellosae, Salsae. Romae, via Salaria, Basilissae,
+Aurei, Nustiae, Nemavi, Baudeli martyris. Et
+alibi natalis sanctorum germanorum, Gervasii, Protasii,
+et depositio Vellesi et Fausti episcoporum.</p>
+<p>XII <hi>kal. Jun.</hi> In Mauritania, Timothei, Poli, Eutici,
+diaconi. In Provincia Caesaria, Epoli, Eutici, Jocundi.
+In Africa, natalis sanctorum Maurellae,
+Quinti, Primuli, Salusti, Fortunati, Nirillae, Primi.
+In Caesaria Cappadociae, Polieucti, Victuri, Donati,
+Quinti. In Britannia, natalis Timothei diaconi. Et
+alibi Matthaei apostoli. In civitate Autisiodero, depositio
+beati Valis presbyteri, et confessoris.</p>
+<p>XI <hi>kal. Jun.</hi> Romae, natalis sanctorum Faustini,
+Timothei, Venusti, Casti, Emili, Gotti, Rogati,
+Maxenti, Felicis, Januarii, Concessi, Albini, Rogatiani.
+<pb n="0458D"/>
+Item Casti. Item Plassi. In Corsica insula,
+passio S. Juliae virginis et martyris. In Caesaria
+Cappadociae, natalis S. Poliocti.</p>
+<p>X <hi>kal. Jun.</hi> Spanis, natalis sanctorum Epictiti,
+Aptonii, Basilii episcopi. Item Aptonii, Jocundi. In
+Africa, Quinti, Luci, et passio sancti Desiderii episcopi,
+Juliani, Felicis, Montanae, Januariae, Emiliae,
+Nonnae, Alemeridi, Asti, Basilei Episcopi, Victuri,
+Firmi, Montani, Juliani, Victurici, Fideli, Donati,
+Niciae, Fausti, Timothei, Silvani, Foci. <hi>In civitate
+Autisiodero, depositio et translatio S. Helenae virginis.</hi> </p>
+<p>IX <hi>kal. Jun.</hi> In Histria, natalis sanctorum Zebelli,
+Servuli, Secundini. In Africa, natalis sancti
+Saturnini, et aliorum sex martyrum. In portu Romano,
+natalis sancti Vincentii. In Syria, Zoeli, Saturi,
+<pb n="0459A"/>
+Timini, Saturnini, Servili, Felicis, Silvani,
+Fortuni. Item Zoeli, Striae, et Diocli, Maximini. In
+Gallia, civitate Namnetis, natalis sanctorum Rogatiani,
+Donatiani germanorum.</p>
+<p>VIII <hi>kal. Jun.</hi> In solo Tusciae, civitate Blera, natalis
+sanctorum Sententiatae, Vicentii et sanctae Julianae.
+Mediolano, depositio Dionysii episcopi, Polegrati,
+et aliorum quatuor coronatorum, Vincentii,
+Joannis, Marii. In Oriente, Eusebii. Via Nomentana
+milliario nono, natalis Urbani episcopi. In coemeterio
+Praetextati, Dorostoli. In Africa, Fabiani, Septimi,
+Julii. In Epheso, Joannis Apostoli, Saturnini.
+Tomuni, Victuri, Istiali, Victuriae, Flavii, et depositio
+S. Marcelli.</p>
+<p>VII <hi>kal. Jun.</hi> Natalis sancti Aeraclii, Pauli, Mindinae,
+<pb n="0459B"/>
+Jocundi. In Africa, item Pauli, Anteon, Quadrati,
+Rufini, Valeriae, Magni. In civitate Tuscia,
+natalis sanctorum Felicissimi, Eracli, Paulini, Menedinae,
+Saturi, Victuri, Saturnini, Maurini. Item
+Saturi, Fortunati, Thomedi. In territorio Autisioderensi,
+loco Quotiaco, passio S. Prisci martyris
+cum innumera multitudine.</p>
+<p>VI <hi>kal. Jun.</hi> In Alexandria, natalis sanctorum
+Aquili presbyteri, evangelii, et aliorum quatuordecim.
+In Tomis, Eliae, Luciani, Zotici, Martialis,
+Victuri, et Maurinae, Servuli. In Africa, natalis
+sanctorum Sacci, Julii, Vaamae, Carpiae. In Sardinia,
+Salutiani, Eutrici, Crescentini, Titiani, Quinti, Stabuli.</p>
+<p>V <hi>kal. Jun.</hi> Pamphilia, Zetuli, Primi, Nonni,
+Euresi, Julii. In Africa, Portuni, Ariminie, Secundini.
+<pb n="0459C"/>
+In Sardinia, Emili, Felicis, Primiani, Luciani,
+Jocundiani, Lucii. Romae, via Nomentana milliario
+tertio decimo, natalis sanctorum Epicati, Eustasi,
+Victiae, Castulae. Item Epicati, Octubri, Uroriae,
+Vippiapili, Homini, Marcili, Ciconiae, Maximi, Filomini,
+Aviciae, Commieni, Martiani, Flumini, Mariani,
+Castulae cum aliis novem. <hi>In civitate Parisiis,
+depositio S. Germani episcopi et confessoris.</hi> </p>
+<p>IV <hi>kal. Jun.</hi> In Ciballis, natalis S. Pollionis lectoris
+et martyris. In Nicomedia, sancti Cyrili. In
+Africa, natalis sanctorum Primi, Aaccidiae, Passimoni,
+et aliorum centum quinquaginta trium. Treveris,
+depositio Maximini episcopi de antiquis. Romae
+via Aurelia, natalis sancti Restituti martyris.
+Via Tiburtina, septem germanorum. In Hispaniis,
+<pb n="0459D"/>
+natalis sancti Gentii. Antiochiae, Sicimodi, Bassi,
+Venusti, Victuri, Pullieni. In Caesaria Cappadociae,
+Carelli, Primuli, Finodi, Venusti, Tredentei, Jocundi.
+In Anaunia sanctorum Sisinni, et Alexandri
+martyris, Romae, natalis sanctae Petronillae, Alexandri,
+Martyrii.</p>
+<p>III <hi>kal. Jun.</hi> In Antiochia, natalis sanctorum
+Sici, Palatini Turribus Sardiniae, natalis sanctorum
+Gabini, Crispoli. In Nicomedia natalis multorum
+sanctorum.</p>
+<p> <hi>Pridie kal. Jun.</hi> In Aquileia, natalis sanctorum
+Canti, Cantiani, Proti, Crisogoni, et Cantianillae.
+<pb n="0460A"/>
+Carthagine, Dacianae. Turribus Sardiniae, Crescentiani,
+Memmii. In civitate Syrta, Daciani. Romae via
+Aurelia, natalis sanctorum Processi, Martiniani,
+Frimini. Natalis sanctorum Gaulieni, Germani, Victuri,
+Silvani, Thelesfori, Victurini, Donati, Istiali,
+Terti, Rogati. Item Germani. Item Silvani, Honori,
+Ciliciae, Tertulae. Lantae, Victuriae, Fortunati, Maximae,
+Rogatae, Pauliciae, Agapiae, Castulae, Amellae.
+Item Tertulae, Lupi, Justi, Teclae, Firmi. In Antiochia,
+Paulini et Isici.</p>
+        </div2>
+<div2>
+          <head>MENSIS JUNIUS. Habet dies XXX.</head>
+<p> <hi>Kal. Junii.</hi> Litania indicenda. In Thessalonica, Octavi.
+<pb n="0460B"/>
+In Antiochia, Zosimi, et Teclae virginis. In Africa,
+Crispini. Romae, Juvenci, Cyriaci, Nicomedis martyris,
+Exuperanti, Eracliae. In Thessalonica, Luciae virginis,
+et Auceiae regis Barbari, Rogati, Germani, Silvani,
+Bullodi, Ceciliae, Tertuli, Lantae, Victuriae, Gai,
+Fortunati, Maximi, Rogatae, Paulinae, Agapiae, Castulae,
+Coteusae, Novellae, Agapae, Carrae, Urariae, Bublasae,
+Fortunati, Martini, Saturnini, Baiani, Rogatiani,
+Honorati. Item Martiani, Saturnini, Pontini, Pauli,
+Petronii, Rutiliae, Quietiae, Januariae, Novelli. Item
+Januariae, Sosiae, Fedosae, Victurinae, Matronae, Castulae,
+Rogatiani, Quinti, Marci, Geminae. Item Pauli,
+Martialis, Mituni, Verici, Cassi. Item Saturnini, Felicis.
+Item Martiani. Item . . . Rogati, Jannis. Item Fortunati,
+Martiani, Saulis, Casti. Item Januarii, Donati,
+<pb n="0460C"/>
+Hortensi. Item Saturnini, Martini, Malchi, Silvani,
+Quinti, Feliciae, Sillesae. Item Januariae, Fortunatae,
+Victuriae, Mariae, Primae, Gemellinae, Faustini.
+Item Novellae, Donatellae, Getuli, Barici, Urbani,
+Romani, Primiae, Tertulae. Item Castae, Maximae.
+Item Orbani, Optatae, Matronae, Melosae, Metuni,
+Melosi, Secundi, Gemellinae. Item Urbani, Saturnini,
+Juli, Surdidae, Silvanae, Rufinae, Ninae, Sepaci,
+Vincenti, Prisci, Hilari, Felicis, Castulae, Arabi, Publi,
+cum aliis centum viginti, Lupi, cum aliis duodecim,
+Catulini, . . . . . Blosi, Martiani, Haiani, Marcelliani,
+Fledi. Item Marcelliani, Casti, Marci, Majuri,
+Proculi, Pagati, Tertii, Silissae, Festulae, Majosae,
+Timothei, Marcellinae, Rutili, Germani, Joannis,
+cum aliis nonaginta. Vienna, Claudii episcopi.</p>
+<p>
+            <pb n="0460D"/>IV <hi>non. Junias.</hi> Romae Marcellini presbyteri, et
+Petri exorcistae, et Marcellini presbyteri, Tomati,
+Rogati, cum aliis quadraginta duobus, Secundi,
+Maximae, Martiani, Silvini, Flaviani, Pauli, Petri,
+Victuriae, Matronae, Faustae, Extricatae, Antoninae,
+Saturninae, Donatae, Reductae, Maximae. Item
+Saturnini, Pauli, Juliae, Florentini, Fortunati,
+Maximae, Urbanae, Felicissimae, Justae, Flaviae,
+Matronae, Martiae, Valentinae, Fortunati, Venustae,
+Donatae, Mariae, Gallicae, Tertuli, Vatalicae,
+Evantii. Item Juliae, Sammatae, Possinnae. Item
+Saturninae, Concordiae. Item Donatae, Felicis,
+<pb n="0461A"/>
+Valentini, Januariae, Mastillae, Luci. Item Martae,
+Marcellae, Proci, Datulae, Victuriae, Joviani. Item
+Maximae, Felicis, Tertulae, Castulinae, Gaudoli,
+Modiani, Justi, Saturi. Item Saturi, Felicis,
+Donatae, Januari, Fortunati, Saturnini. Item Juliae,
+Ninae, Honoriae, Donatae, Calponiae, Extricatae,
+Felicis, Saturnini, Donatae, Cenoni, Primosi,
+Secundi, Januariae, Rogatae, Fausti, Fontei, Tertuli,
+Paulae, Rogatae. Item Secundae, Januariae, Martialis,
+Felicis. Item Felicis, Fortunatae, Januariae, Adjutori,
+Fortunati, Nomitiae, Paulae, Rogatae, Victuriae,
+Donati, Mavori, Pussi, Primae, Urbani, Tuvini,
+Januarii, Sintionis, Juliae, Martianae, Nondinari,
+Casti, Dati, Florentinae, Victuriae, Piscinae,
+Castulae, Saturnini, Victuriani, Fortunati, Ninae,
+<pb n="0461B"/>
+Nundinae, Saturninae, Caeciliae, Marinae, Luciosae,
+Feliciae, Maximae, Primae, Forminae, Evasi, Seldini,
+Tertii, Fusci, Marcellinae, Justae, Evasiae, Sarmiciae,
+Rudiliae, Mariae, Salpurniae, Castulae, Castuli. Item
+Saturnini, cum aliis sexaginta septem, Juviniani,
+Saturnini, Oratii, Latinae, Sabinae, et depositio Macellini,
+Jocundi, Julii. In civitate Caesaria, Thamati,
+Honorati, Seleuci, Porfiri, Phamfili, Palestini, Rogatae.
+In Campania, Herasmi episcopi. Lugduno
+Galliae, quadraginta, et sex martyrum, hoc est, Rogatiani
+episcopi, Zachariae presbyteri, Vethi, Macharii,
+Asclipiaditi, Silvii, Primi, Ulpii, Vitalis,
+Commini, Octobris, Philomini, Gemini, Juliae, Albinae,
+Gratae, Miliani, Potamiae, Pompeiae, Rodiani,
+Blissi, Quartae, Maternae, Hilpis diaconi, Maturi,
+<pb n="0461C"/>
+Atbi, Alexandri, Potici, Blandini, Justi: Hi sunt,
+qui in carcere spiritum reddiderunt: Aristei, Cornili,
+Zosimi, Titi, Julii, Zotici, Apolloni, Germiniani,
+Juliae, Ausoniae. Item Emeliae, Jamnicae, Pompeiae,
+Domnae, Amiliae, Justae, Tiophimae, Antoniae,
+Ninae. Lugduno, Vincentii, Ninae, Prisci, Sepace,
+Hilari, Felicis, Castulae, Epagati, Ameliae, Donati.
+Et alibi, depositio Barbaruni presbyteri, Humati,
+Evasi, Honoratae, Vincentiae. Romae, martyrum quadraginta
+octo.</p>
+<p>III <hi>non. Jun.</hi> In Africa, Quirini, Abidiani, Gai,
+Donati, Nepori, Papozinci, Januariae, Demetriae, et
+aliorum centum quadraginta septem; sanctae Julianae
+virginis et martyris. Apud Arecium civitatem
+Tusciae, Laurentii. Natalis sancti Thomae apostoli,
+<pb n="0461D"/>
+Romae, Marcelli, Avidi, Gai, Donati, Mefomi, Passemi,
+Saturni, Januarii, Victuriae, Viriani, Donati,
+Urbani, Felicis, Veneriae, Rogatianae, Fortunati,
+Extricati, Victurinae, Gorgoniae, Togae, Felicitatis,
+Valeriae, Priscae, Paulae, Fortunati, Donati, Victuriae,
+Senerei, Cassiani, Quinti, Zetulae, Victurini,
+Silvani, Gagiae, Rogatiani, Aurili, Aproni, Nabori,
+Quinti, Metuanae, Libosi, Emeriti, Sexuti, Fructi,
+Severi, Secundi. Item Januari, Flori, Tyturii, Donatae,
+Januariae, Severae, Honoratae, Saturnini, Victuriae,
+Fortunatae, Publi, Romani, Petri, Veriani,
+Apronii cum aliis octoginta quatuor. Emaritae,
+Septimini, Saturnini, Amasii, Orasi, Luciani. <hi>Aurelianis
+civitate, depositio sancti Leifardi episcopi.</hi> </p>
+<p>
+            <pb n="0462A"/> <hi>Pridie non. Jun.</hi> Neveduno civitate, Zotici, Attali,
+Eutici, Amasi, Quirini, Juliae, Saturnini, Gadduni,
+Ninitae, Fortunioni, et aliorum viginti octo,
+Cypriani episcopi, Ebusti, Rustici, Silvii. In Sabaria
+civitate, Quirini. Romae natalis sancti Pieti,
+Arecii, Daciani. In Sicilia, natalis sanctorum Expergenti,
+Christae, Italii, Philippi, Eustici, Rustici,
+Rustuli, Juliae, Saturninae, Jejaconi, Maenae, Fortuni,
+Crescentiae, Jocundiani. In Sabaria civitate,
+Rustuli, cum aliis duobus.</p>
+<p> <hi>Non. Jun.</hi> In Aegypto, Martiani, Nigrandi, et
+Apollonii, Feliculae, Joci. In Africa, Evasi, Privati,
+Romae milliario septimo, Filoculae, Felicitatis,
+Pappiae, Gregorii, Gai, Rutiani, Saturnini, Rogatae,
+Hetari, Victuri, Mustuli, Ingeni, Secundi, Mauri,
+<pb n="0462B"/>
+Urbici, Secundiani, Castulae, Candidae, Primae, Felicianae,
+Fortunatae, Martiali, Juliani, Nicandri,
+Sacri. In Istria, Zoli, Saturi, Timini, Saturni, Servilii,
+Felicis, Silvani, Fortunati, Mammeri: <hi>Corbeia,
+translatio corporis sancti Praecordii confessoris.
+Et depositio sancti Bonifacii archiepiscopi.</hi> </p>
+<p>VIII <hi>idus Jun.</hi> Neveduno, Amantii, Lucii, Alexandri,
+Alexandriae, Donatae, Peregriae. Passio sanctorum
+martyrum Vincentii episcopi, et Benigni diaconi.
+In Africa, Zotici, Camasi, Philippi, Attali.
+Gratianopoli, depositio Caerati episcopi. <hi>Et alibi depositio
+B. Claudii episcopi.</hi> </p>
+<p>VII <hi>idus Jun.</hi> In Byzantio civitate, Pauli, Fortunati,
+Marci, Primosi, Achaci monachi. In Africa,
+Victuri, Evasi, Privati, Januarii, Donatae, Spissinae,
+<pb n="0462C"/>
+Quirilli. In Caesaria Cappadociae, Luciani martyris.</p>
+<p>VI <hi>idus Jun.</hi> In Aegypto, natalis Martiani, Jocundi.
+In Caesaria Palaestinae, natalis Eristi. In civitate
+Dorostero, natalis sancti Marci, Lucii. In Nicomedia,
+natalis Vitici, Nestori, Carolapidis, et Marinae,
+Foci in Sardinia, natalis S. Salustiani, Silvianiani.
+In Caesaria, Dorostoli, Martiae, Mutianae,
+Helianae, Luciani, Zotici. In Africa, Januariae, Donatae,
+Spesinae, Julii. In Nicomedia, Eustili episcopi. <hi>In Gallia, civitate Suessionis, depositio S. Medardi
+episcopi et confessoris. Rotomago civitate, depositio
+S. Geldardi episcopi et confessoris.</hi> </p>
+<p>V <hi>idus Jun.</hi> In Alexandria, Maximi presbyteri, Diomedis,
+Amantii, Muciani, Alexandri, Januari. Romae
+militum tredecim. In Gallia, Pompeiaco, passio S.
+<pb n="0462D"/>
+Vincentii Martyris. Nomentana civitate, passio sanctorum
+Primi et Feliciani martyrum.</p>
+<p>IV <hi>idus Jun.</hi> Romae, natalis Basilidis, Auris, Rogati,
+Januarii, Cassiani, Victuri, Martini, et aliorum. In
+Hispaniis Crispoli. In Nicomedia natalis sancti Zachariae
+martyris. <hi>Autissiodoro, depositio Censuri episcopi.</hi> </p>
+<p>III <hi>idus Jun.</hi> Romae, natalis sanctae Basillae, et sanctorum
+Crispoti, Restituli. Et alibi, Translatio corporis
+Fortunati episcopi. In Aquileia Emeritae,
+Acreti, Victoriani, Victoris.</p>
+<p> <hi>Pridie idus Jun.</hi> Romae, natalis Aurili, Luci, militum
+quinque, Cirini, Naboris, et Nazarii, Tripoli,
+Macidaletis, Zaboni, Aurili, Donatellae, Secundae.</p>
+<p>
+            <pb n="0463A"/> <hi>Idus Jun.</hi> In Africa, Luciani, Fortunati, Crescentiani,
+et Teclae virginis. In Persida, natalis S. Bartholomaei
+apostoli. Romae milliario septimo, Feliculi,
+Januarii, Silvani.</p>
+<p>XVIII <hi>kal. Julias.</hi> In papia civitate, natalis sancti
+Antigoni, Afri. In Africa, Quintiani, Theodoli, Festivae,
+Cancianillae, et Canciani. In Aquileia, natalis
+S. Proti, Jacincti. Suessionis civitate, passio sanctorum
+Rufini et Valeri martyrum. <hi>In civitate Aurelianis,
+translatio corporis S. Aniani episcopi.</hi> </p>
+<p>XVII <hi>kal. Jul.</hi> In Dorostoro, natalis sancti Ysici,
+Felicis, Lupi. In Aquileia, Cantiani, Proti, Clementis.
+In Constantinopoli, natalis sanctorum Nuci, Migetiae
+e Mingini. In civitate Barbaria, Gaiani, Joviani,
+Philippi. In Lucania, Viti, Candidi, Cantiani, Cantianillae,
+<pb n="0463B"/>
+Proti, Grisoni, Arteon, Quintiani, Theodoli,
+Jocundi, Silvii. In Lucania, natalis sanctorum Viti,
+Modesti, Crescentiae.</p>
+<p>XVI <hi>kal. Jul.</hi> In Africa, natalis sanctorum Diogenis,
+Micae, Valeriae, Martiae. In Sicilia civitate, Saturnini,
+Cendei. In Antiochia, Cyrici, Juliae matris
+ejus, et cum eis quadringentorum martyrum. <hi>In civitate
+Namnetis, natalis S. Similiani.</hi> </p>
+<p>XV <hi>kal. Jul.</hi> Romae, Quiriaci, Blasti, Nicandri. Enedorostoli,
+Isici, Aquilae, Canti, Cantiani, Cantianellae,
+Proti. Alexandriae, Dioscori, et Marini martyrum,
+Romae . . . . . ogeni, Aquileia, Cyriae, Muscae, Valeriani,
+Mariae. <hi>In Aurelianis civitate, Aviti presbyteri.</hi> </p>
+<p>XIV <hi>kal. Jul.</hi> In Africa, Martiae, Emeli, Felicis.
+Romae, Marci, Marcelliani, . . . . . . Pauli, Cyriaci.
+<pb n="0463C"/>
+Ravenna, natalis sanctorum Martheri, Felicis, Emeli,
+Crispini. In Alexandria, natalis sanctae Marinae,
+Theoni.</p>
+<p>XIII <hi>kal. Jul.</hi> In Mediolano civitate, natalis sanctorum
+Nazarii, Gervasii, Protasi, et Celsi pueri, martyrum,
+Romae Hippolyti, Honorii, Evoli, Petri, Valeriae,
+Marcelli, Vitalis, Ursicini.</p>
+<p>XII <hi>kal. Jul.</hi> In Tomis civitate, Pauli, Cyriaci,
+Paulae, Feliciani. Thomae, Felicis, Emeli, Vitalis,
+Crispini, Martyriae.</p>
+<p>XI <hi>kal. Jul.</hi> Saturnini, Quiriaci, Apollinaris, Bellici,.
+. . . Crisini, Primi. Januariae. In Sicilia, Rufini,
+et Martiae. In Caesaria Cappadociae, depositio
+sancti Eusebii episcopi, Hipericli, Saturninae, Stutiae,
+Ineriae.</p>
+<p>
+            <pb n="0463D"/>X <hi>kal. Jul.</hi> In Antiochia, sanctorum Gandalici, Juliani,
+Grapi, et sanctorum martyrum nongentorum
+tredecim; quorum nomina habentur in libro vitae. In
+Persida, natalis S. Jacobi Alfaei apostoli. In Alexandria,
+natalis S. Rufi martyris. In Britannia, Albani
+martyris, cum alii nongentis septuaginta et octo. <hi>In
+Nola civitate, natalis S. Paulini episcopi et confessoris.
+Et alibi depositio sanctae memoriae Niceti Episc.</hi> </p>
+<p>IX <hi>kal. Jul.</hi> In Nicomedia, Aviti, Cinzami, Lectoris,
+Aritionis, Amirati, Alici, Capitonis, et aliorum.
+. . . XXVIII.</p>
+<p>VIII <hi>kal. Jul.</hi> In Provincia Palaestina, natalis S.
+Joannis Baptistae et Prophetae. In Epheso, S. Joannis
+apostoli evangelistae. Romae, Festi, Luceiae cum
+<pb n="0464A"/>
+aliis viginti duobus, <hi>Augustiduno, depositio S. Simplicii
+episcopi.</hi> </p>
+<p>VII <hi>kal. Jul.</hi> Thessalonica, Lanitani, Thesaulonicae,
+Bigati, germanorum, Luceiae virginis, et Auceiae regis.
+Eodem die, natalis Vigilii martyris, et sociorum
+ejus.</p>
+<p>VI <hi>kal. Jul.</hi> Romae, Joannis, et Pauli. In Africa,
+Gaudentii, Felicis, Agapiti, Emeritae. In Alexandria,
+Agathoni, . . . . iceiae virginis, et Diogenis.</p>
+<p>V <hi>kal. Jul.</hi> Romae, milliario nono, Crispi, Crispiniani,
+Felicis, Spinellae, et septem germanorum. In
+Hispania, Crescentis, Juliani, . . . inesi, Primitivi,
+Justini, Tacthei, Eugenii, Novatiani, Clementis, Marcellini,
+Zebdini, Felicis, Hinusti, Zoenii, Marcelli,
+Italicae, Lelii, Capitonis, . . . . ini Tuechii, Silvani.
+<pb n="0464B"/>
+Eodem die, natalis sanctorum martyrum, Justi, et
+Clementis atque Octaviani pontificis. <hi>Ambianis, Inventio
+sanctorum corporum Fusciani, Victorici, atque
+Gentiani martyrum. Oia insula, translatio corporis S.
+Florentii.</hi> </p>
+<p>IV <hi>kal. Jul.</hi> In Africa, Sabiani, Felicis, Elaphi, Venusti,
+Eunuchi, Crescenti, Alexandri, Theoni, Arionis,
+Ploenis, Astefri, Apolloni, Amphimonii, Philosisi,
+Melvii, Dionysii, . . . . unus, Pannus, Plebicus,
+Dioscori, Tribani, Capitulini, Nicae, Gurdini. In Alexandria,
+sanctorum Sereni, Theodori, Pastusi, Titiri,
+Dionysinae, Passimi, Plesici, . . . . astae, Ambeniari,
+Dioscori, Orion, Treban, Captulini, Orion, Seneri,
+Plutarci, Herenei episcopi, Heracli, Heroti, Potamini,
+Marcelli, Basilidi, Leonidi, Pamboni, Orio,
+<pb n="0464C"/>
+Panuberi, Tilinae, Nonnicae, Sinidi, Memmii, Juli.
+Lugduno Galliae, Herenei episcopi, cum aliis sex,
+Leonidis, Plutarci, Sereni, Pontaminae, Marcelli. <hi>Romae, Leonis papae.</hi> </p>
+<p>III <hi>kal. Jul.</hi> Romae, natalis sanctorum Petri, et
+Pauli apostolorum, et aliorum nongentorum octoginta
+et septem martyrum. Et dedicatio baptisterii
+antiqui.</p>
+<p> <hi>Pridie kal. Jul.</hi> Romae, natalis sanctorum Timothei,
+Italiae, Gelati, Zoil, Italicae, Cursici presbyteri,
+Leonis subdiaconi. In Agrippina, Asclivi, Pamphilii,
+Lemovicas, depositio S. Martialis episcopi.</p>
+        </div2>
+<div2>
+          <head>MENSIS JULIUS Habet dies XXXI.</head>
+<p>
+            <pb n="0464D"/> <hi>Kal. Jul.</hi> Litania indicitur. In Nicomedia, Zoeli
+martyris. Romae. Gaii papae, et natalis sanctorum
+Luceiae virginis, et Auceiae regis, cum aliis octo. In
+eadem urbe Esici, Processi, Marinae, Antoni, Sereni,
+Victoris. In Mesopotamia, Zoeli cum aliis sex:
+Orion cum aliis octo. Et aliorum ducentorum sexaginta
+octo. In Antiochia, Severiani, Zeli, Epasi. In
+monte Or, depositio Aaron pontificis. Et depositio
+Primi, Idoni cum aliis. Augustiduno, depositio beati
+Leontii episcopi. In Persida, passio sanctorum apostolorum
+Simonis Chananaei, et Judae Zelotis, <hi>Egolisma
+civitate, depositio beati Eparci episcopi. Cinomannico
+Anisola monasterio, depositio S.  P. Karilefi
+presbyteri et confessoris.</hi> </p>
+<p>
+            <pb n="0465A"/>VI <hi>nonas Julias.</hi> Romae, Damasi, et militum duorum,
+Processi, Martiniani, Calesti. Et natale Eutici.
+Et depositio Meltiadis papae, Hisici. Amidae, Amigradinae,
+Arixi, Jocundianillae. Turonis civitate, sanctae
+Monegundae.</p>
+<p>V <hi>non. Jul.</hi> In Edessa Mesopotamiae, natalis et
+translatio corporis S. Thomae apostoli, qui passus
+est in India. In Alexandria, Triphonis, Menelai, Cirionis,
+Cyrilli, . . . . forferis, Aprici, Juli, Christi,
+Juliani, Hecracli, Eologi, Emerionis, Cyrionis, Horestis.
+In Tarso, Severi, Helionis, Stracei, Montani,
+Adriani, . . . sici, Germani, Partheni, Pauli. Constantinopoli,
+Eufemiae, Acaci, Ammonis, Thomae, Tripon,
+Menelai, Cerialis, Baraclae, Eologi, Cioniae, Juliani,
+Demetri, Horestis, Heliodori, Strategi, Aminidi,
+<pb n="0465B"/>
+Jocundi, Martyri, Ammi, Sustrati, Timothei,
+Chionii, Cyriani.</p>
+<p>IV <hi>non. Jul.</hi> In Africa, Jocundiani in altum missi,
+et martyris. In Syrmia, Sabatiae, Innocentii cum aliis
+XIX. <hi>In Gallia Turonis, ordinatio episcopatus, et translatio
+corporis S. Martini episc. et conf. et dedicatio
+basilicae ipsius. Beturino, natalis sancti Lauriani episcopi
+et confessoris.</hi> </p>
+<p>III <hi>non. Jul.</hi> In Sicilia, Agatoni, Triphonis, Justi.
+Et in Tomis, Stratonis, Theodoti, Meronae, Rodefiae,
+Secundi, Thomi, Magrini. Item Theodoti. In Alexandria,
+natalis S. Arpotis confessoris.</p>
+<p> <hi>Pridie non.</hi> Jul. In Alexandria, Artoti, Zeti, Pallati,
+Philippi, Severi, Juliani. In Syrica, Neveduno,
+Zotici, Amandi, Artetis. Augustiduno, depositio Legontii
+<pb n="0465C"/>
+episcopi et confessoris. <hi>Depositio S. Goaris
+presbyteri et confessoris.</hi> Et Octavae apostolorum Petri
+et Pauli.</p>
+<p> <hi>Non. Jul.</hi> In Alexandria, Parthenii, Eraclei. Eudomoni,
+Helei, Apolloniae, Novi, Publicum aliis decem
+et novem. Et alibi, Parthemi, Animasi, Pyvidui
+cum aliis septem. Et alibi, Alexandri, Parthimi.</p>
+<p>VIII <hi>idus Jul.</hi> In Nicaea, Sustrati, Speri, Eracli.
+In Syrmia, Sanctorum Perenti, Caecyriae. In Caesaria
+Cappadociae, Procobi, Quarti, Felicis. In Sicilia,
+Prancati. In Taurominio, Seperi, Corneliani cum aliis
+sexaginta. In Nicaea, Pladi, Emmi, Senatoris, Alphi,
+Severi, Honorati, Eucoli, Elenti, Straton, Arthemi,
+Eudomoni, Heliae, Novasi, Apolivi cum aliis octodecim.
+In Heraclea, Joannis, Apri, Anteoloci, Glieteri,
+<pb n="0465D"/>
+Perenti, Stratonis. Et alibi, Agresti, Primoli.</p>
+<p>VII <hi>idus.</hi> Mediolano, Mochi. In tomis sanctorum
+Zenoni, Minae, Vitalis, Rufinae, Evangeli, Urisi,
+Agnetis, Cyrili episcopi igni traditi. In Sicilia, Feliciani.
+Romae, natalis virginum Florianae, Faustinae,
+Anatoliae, et Fraterni episcopi.</p>
+<p>VI <hi>idus Jul.</hi> Romae, Priscillae, et natalis sanctorum
+septem germanorum, id est, Felicis, Philippi, Vitalis,
+Martialis, Alexandri, Silani, Januarii, et militum
+quatuor, Rufinae, Secundae, Lucini. In Sabinis, Anatoliae,
+Victuriae. In civitate Tomis, Martiani, Domni,
+Tromedi, Joannis, Sesini, Aurilianidis, Emiliani, et
+aliorum triginta sex. In Alexandria, Leontii, Mauricii,
+Meliti, Achillei, Daneli, Corioni, Attoni, Zesoni,
+<pb n="0466A"/>
+Eustasi, Actavi, Aniceti, Theodori, Christi,
+Candidi, Gorgonii, Arcelai, Cyrini, Eufrodisi, Gelani,
+Autici, Azeli, Attenei, Gagi, Sisionae, Auxenti,
+Valentini, Droditi, Faustasi, Aureli, Gorgodiani, Cyrion,
+Coroli, Nostini, Sisinnae, Castrini, Apolloni. In
+Antiochia, Maximi, Rodogi, Vironici, Domninae, Maximae,
+Diogenis, Machari, Timothei, Zorchei, Isici,
+Moenis. In Africa, sanctorum Januarii, Marinae, Naboris,
+et Felicis. Et alibi, militum duodecim. In Armenia,
+civitate Nicopoli, Milionis, Diomedis, Antonii,
+Anitici, Theodoli, Cessi, Gaiani, Clerici, Sisinnae,
+Nigdoni, Theodoti, Cyrilli.</p>
+<p>V <hi>idus Jul.</hi> In Africa, Mariani, et Januarii, Juliani.
+In Armenia, civitate Nicopoli, Januarii, Pelagiae.
+Romae, sanctorum Stephani, Leontii, Mauricii,
+<pb n="0466B"/>
+Domni, Militonis, Achillei, Danilae, Diomedis,
+Cyrici, Antoni, Jason, Joannis, Eustasi, Octavi,
+Emiliani, Sisinni, Anici, Theodoli, Cessi, Candidiani.
+Item Archelai, Gurgonii, Cyrini, Afrodisi,
+Gaiani, Clerici, Antoni, Gagi, Auxenti, Valentini,
+Flavii, Nicaoni, Theodori, Faustasi, Aureli, Gordiani,
+Cyrioni, Cyrilli, Castri, Sancti, Eutichii, Majuli,
+Silvii. In Syrmia, sancti Martiani. Antiochia,
+Prodixae, Veronicae, Speciosae. In Mauritania, Martiani.
+In Alexandria, Eutici. <hi>Et beatae memoriae Benedicti
+abbatis.</hi> </p>
+<p>IV <hi>idus Jul.</hi> In Aquileia, Fortunati, Armageri. In
+Sicilia, natalis Naboris, Felicis, Eustasi, Antonii.
+Mediolano, Naboris, Felicis, Primitivi, Julii. In Caesaria,
+sancti Divi, Corninsi. <hi>Lugduno Galliae, depositio
+<pb n="0466C"/>
+Viventioli episcopi.</hi> </p>
+<p>III <hi>idus Jul.</hi> In Alexandria, Seraponis, Tropiimei,
+Melei, Evangelii, et Propoli, Attali, Gelonis, Menei
+presbyteri, Tropimiae virginis, Macrobii.</p>
+<p> <hi>Pridie idus Jul.</hi> In Africa, Donati. In Alexandria,
+Anthioti, Marii. Dagiona, Menesidei, Namoris, Petrigumni.
+Et alibi sancti Foci episcopi, et confessoris.
+Lugduno Galliae, natalis S. Justi episcopi et confessoris,
+Amici episcopi et confessoris.</p>
+<p> <hi>Idus Jul.</hi> In Alexandria, natalis sanctorum Philippi,
+Zenonis, Nasei, et decem infantium. In Syrmia,
+natalis sanctorum Agrippini, Secundi, Maximi,
+Fortunati, Martialis. Jacobi episcopi Nisibini, qui in
+corpore multa passus est, et multa signa fecit, et
+arcam Noe solus vidit in monte, nullus alius vidit,
+<pb n="0466D"/>
+qui cum eo erant, nec permissum est videre. In
+portu Romano, hoc est, in Hiscla, natalis sanctorum
+Eutropii, Zosimi, et Bonosae sororis ejus. In
+Africa civitate Carthagine, natalis sanctorum, Catholini
+diaconi, et reliquorum martyrum, qui requiescunt
+in basilica sanctae Faustae: Januariae, Florentii,
+Pullutanae, Juliae simul, et Justae. <hi>Corbeia
+monasterio, exceptio reliquiarum sancti Dionysii, et
+sociorum ejus.</hi> </p>
+<p>XVII <hi>kal. Aug.</hi> In civitate Ostia, natalis S. Hilarini.
+Mediolano, natalis sancti Macharii. In Antiochia,
+natalis sanctorum Theodosae, Eustasi, Dionysi,
+Theodoti, Maximi. In Caesaria, natalis sanctorum
+<pb n="0467A"/>
+Pauli, et S. Mammetis, Floridae. Et alibi, natalis
+sanctorum Valentini, Theoni, Diocletis.</p>
+<p>XVI <hi>kal. Aug.</hi> In Africa, natalis sanctorum Aquilini,
+Speraae, Chindini, Bituri, Azardi, Menelampi,
+Zosimi. Mediolano, natalis sancti Marcelli, Justini,
+Nonni. Carthagine, natalis sanctorum Generosae, Januariae,
+et Scillitanorum. Et alibi, natalis sanctae
+Mammae. In Asia, Nazarii, Veturii, Januarii, Secundae,
+Donatae, Bessiae, Maximi, Pauli, Aquilini, Felicitatis,
+Cutato, Titianae, Bessae, Syrianae, Entati,
+Justini, <hi>Autisiodero, depositio Beati Theodosii episcopi.</hi> </p>
+<p>XV <hi>kal. Aug.</hi> Romae, via Tiburtina, milliario nono,
+natalis S. Symphorosae matris septem germanorum,
+quae cum ipsis est passa, quorum nomina haec sunt,
+Petrus, Marcellianus, Januarius, Dionysius, Simphronius,
+<pb n="0467B"/>
+Clemens, Germanus: Hirenei, Magni. In
+Dorostoro, natalis sanctorum Emiliani, Bassi,
+Maximi, Pauli, Secundae, Donatae, Marini, Justi. In
+Africa, natalis sanctorum Aquilini, Sperati, Civini,
+Felicis, Crescentiani, Lactati, Nazarii, Verusae, Generosae.
+Item, Januarii, Titiani, Hessae, et Falvei
+Episcopi, Jocundi.</p>
+<p>XIV <hi>kal. Aug.</hi> In Alexandria, natalis sanctae Sisinnae.
+In Antiochia, sanctorum Macharii, Lampadii,
+Luciani, Philippi, Petri, Torquati, Tinnini, Joci.
+Constantinopoli, natalis sanctae Dariae. In Hispaniis,
+natalis sanctae Justae. Lugduno Galliae, natalis sancti
+Rustici presbyteri et confessoris.</p>
+<p>XIII <hi>kal. Aug.</hi> In Africa, natalis sanctorum Sabini,
+Luciani, Petri, Amabilis, Nonnae, Savoi,
+<pb n="0467C"/>
+Agrippiani, Medatuli, Respectati cum aliis viginti
+tribus. In Thebaida, natalis sancti Victoris, Sylvani.
+In Damasco, natalis sanctorum Sabini . . . . Maximi,
+Juliani, Magrobii, Cassi, Pauli cum aliis decem. In
+Corintho, natalis sanctorum Cyriaci, Donati, Tertii,
+Appiae, Felicis, Neratiae, Fructi, Celsi, Theodoli,
+Calori, Parthemi, Spectati, Victoris, Maximi, Pastori,
+Nestitae, Pauli, Romani, Valeriani, Emili,
+Cassi, Magni. Romae, Passeriae, Macrinae, Nestitae,
+Saturi, Amirini, Emili. Et alibi, Secundi. <hi>Corbeia
+monasterio, dedicatio basilicae Beati Stephani protomartyris.</hi> </p>
+<p>XII <hi>kal. Aug.</hi> In Africa, sanctorum Victoris, Stercorii,
+Emiliani, Hugali, Suphi, Montani. In civitate
+Cesena, natalis sanctorum Adriani, Heli, Victorii,
+<pb n="0467D"/>
+Patrocli, Caesarianae, Adrianitis, Dimeli, Felicis,
+Auribi, Typogratis, Fausti, Theodoti, Juliani. In
+Gallia, Massilia civitate, natalis sanctorum Victoris,
+Alexandri, Deoteri, Feliciani, et Longini. Et natalis
+sanctae Praxedis virginis.</p>
+<p>XI <hi>kal. Aug.</hi> Natalis sanctorum Cyrilli, Andreae,
+Tebelli, Auri, . . . Sylvani, Donati. Et in Ancyra Galatiae,
+natalis sancti Platonis, et Militanorum, Andreae,
+Eliani, Ajobosi. <hi>Depositio Wandregisili abbatis
+et confessoris.</hi> </p>
+<p>X <hi>kal. Aug.</hi> Romae, via Tiburtina, milliario nono
+decimo, natalis sancti Vincentii martyris. Ravenna,
+
+<pb n="0468A"/>
+natalis sancti Apollinaris. In Laodicea Phrygiae, natalis
+sanctorum Minisei, Tisici. Via Accula, natalis
+sanctae Privatae, Alexandrini.</p>
+<p>IX <hi>kal. Aug.</hi> In Amiternina civitate milliario octogesimo
+tertio ab urbe Roma, via Salaria, natalis
+sancti Victorini martyris. In Armenia civitate, natalis
+sanctorum Sabbatiae, Theozoni, Victoris, Militaris,
+Emeritae cum fratribus duobus, Statiani, Capitonis,
+Silvani, Stercati, Athenoginae, Daritonis. In
+Tyro civitate, natalis sanctae Christinae virginis.</p>
+<p>VIII <hi>kal. Aug.</hi> Natalis sancti Jacobi apostoli. In
+portu urbis Romae, natalis sancti Aconti, Nonni, Jacobi,
+Agathoni, Donativi, Suavi. Et alibi, natalis
+Stercorii, Clementis, Juliani, Cariathonis, Emeriti,
+Stercei, Suticiani. In Sicilia, civitate Samon, Christofori,
+<pb n="0468B"/>
+martyris. In Hispania, Barcillona civitate,
+passio sancti Cucusatis martyris.</p>
+<p>VII <hi>kal. Aug.</hi> In Laodicea Frigiae, natalis sanctorum
+Joviani, Juliani, Emili, Felicis, Martiani, Maximae,
+Saturninae, Gloriosae, Emili. Et natalis sanctorum
+Mutianae, Laudaiae.</p>
+<p>VI <hi>kal. Aug.</hi> In Nola civitate, natalis sancti Felicis
+de ordinatione episcopatus. In Nicomedia, natalis
+sanctorum Juliae, Jocundae, Januariae. In Sicilia, natalis
+sancti Simonis. <hi>In Autisiodero civitate, depositio
+sancti Etherii episcopi et confessoris.</hi> </p>
+<p>V <hi>kal. Aug.</hi> In Laodicia civitate Frigiae, natalis
+sanctorum Theophili, Auxentii, Prudentii, Philippi,
+Alexandri, Zotici, Bissiae, Secundae, Macharii. Et
+alibi, natale sanctorum Septimiae, Augustae virginis,
+<pb n="0468C"/>
+Celsae, Nazarii. In Nicomedia, natalis sanctarum
+Juliae, Secundae, Januariae. Et natalis Pantaleonis,
+et Sansonis episcopi, Silvani. Mediolano, natalis
+sanctorum Gervasii, Protasii, Nazarii et Celsi
+pueri. <hi>Corbeia monasterio, dedicatio basilicae sancti
+Petri apostoli.</hi> </p>
+<p>IV <hi>kal. Aug.</hi> Romae, via Portuensi, natalis sanctorum
+Abseodi, Rufi, Abdi, Pontiani, Niceti. Via Portuensi
+inibi, ejusdem milliario septimo, natalis sanctorum
+Simplicii, Faustini, Beatricis, Magni, Donatae.
+In Africa, natalis Felicis, Niticae, Postinianiae, Philippi.
+Et alibi, natalis sanctorum Anastasiae, Philippi, Saturnini,
+Calesti, Patruinae, Pelagiae, Jocundini. <hi>Aurelianis
+civitate, depositio beati Prosperi episcopi.
+Trecas civitate, depositio sancti Lupi episcopi confessoris.</hi> </p>
+<p>
+            <pb n="0468D"/>III <hi>kal. Aug.</hi> In coemeterio Pontiani ad ursum pilatum,
+natalis sanctorum Abdon et Sennis. In
+Africa, natalis sanctorum Maximae, Secundae, Donatellae,
+Rufi, Prisci, Paternicae, Septimiae, Optionis,
+Amoni, Justi, Juliae, Poatamiae, Abdis, Acenei.
+Item, Maximae, Hospis, Donatulae, Silvani, Magnili. <hi>Autisiodero civitate, depositio beati Ursi episcopi.</hi> </p>
+<p> <hi>Pridie kalend. Augusti.</hi> In Africa, civitate Cinnada,
+natalis sanctorum Democriti, Secundi, Dionysii,
+Tyrsi. <hi>Autisiodero, sancti Germani episcopi et
+<pb n="0469A"/>
+confessoris; Augustiduno, dedicatio ecclesiae senioris,
+et translatio multorum sanctorum martyrum.</hi> </p>
+        </div2>
+<div2>
+          <head>MENSIS AUGUSTUS Habet dies XXXI.</head>
+<p> <hi>Kal. Aug.</hi> Litania indicenda. In Antiochia, passio
+sanctorum Machabaeorum septem fratrum cum matre
+sua, qui passi sunt sub Antiocho rege. Romae,
+dedicatio primae ecclesiae, et a beato Petro apostolo
+constructae, et consecratae. In Arabia, civitate Philadelphia,
+synodus martyrum celebratur: et natalis
+sanctorum Cyrilli, Aquilae, Petri, Domitiani, Rufi,
+Minandri una die coronatorum. Romae, milliario
+trigesimo ab urbe, natalis sanctorum Secundinis,
+Donatulae, Secundulae, Maximae, Justae, Menandri, . . .
+<pb n="0469B"/>
+funi, Silvani, Donati. In Italia, Vercellis civitate,
+depositio sancti Eusebii episcopi et confessoris.
+In Hispaniis, Gerunda civitate, natalis sancti Felicis
+martyris. In Gallia, civitate Bituricas, Beati Arceladi
+episcopi. In territorio Parisiacensi, in ipso loco
+qui dicitur Lupera, passio sancti Justini martyris.</p>
+<p>IV <hi>non. Aug.</hi> Romae in coemeterio Calisti, sancti
+Stephani martyris. In Antiochia, natalis reliquiarum
+Stephani protomartyris et diaconi, qui Hierosolymis
+est translatus ex revelatione Luciani presbyteri. In
+Caesaria Mauritaniae, Theodotae, et septem filiorum
+ejus. Et in Italia, civitate Romana, natalis sanctorum
+Felicis et sancti Niceti. Nicomedia, natalis martyrum
+numero septem cum sociis eorum.</p>
+<p>III <hi>non. Aug.</hi> Sancti Metropoli episcopi, et Hermeli
+<pb n="0469C"/>
+martyris. In Constantinopoli, natalis sancti
+Achillei, Justi. Et natalis sanctae . . . ddenis martyris.
+Romae, natalis sanctorum Drogenis et Stephani. Hierosolymis,
+inventio corporis beatissimi primi martyris,
+et sanctorum Gamalielis, Nicodemi, et Abibonis. <hi>In Augustiduno, depositio Eufronii episcopi et
+confessoris.</hi> </p>
+<p> <hi>Pridie non. Augusti.</hi> Romae, via Tiburtina, in coemeterio,
+natalis sanctorum martyrum Crescentianae,
+et Justae. Et natalis sancti Secincti. In Nicomedia,
+natalis sanctorum Segae, et Bartholomaei martyris. <hi>Lugduno Galliae, adventus corporis sancti Julii de
+eremo.</hi> </p>
+<p> <hi>Nonis Aug.</hi> Natalis sanctorum Herenti, Heracli,
+Dassi, sive Bassi. Axiopoli, Herenei, Herocli, Dassi.
+<pb n="0469D"/>
+Romae, dedicatio ecclesiae sanctae Mariae. In civitate
+Augusta, passio sanctae Afrae. Augustiduno, natalis
+S. Cassiani episcopi. Catalaunis civitate, natalis sancti
+Memmi episcopi et confessoris. Et alibi, natalis
+sanctorum Floriani, et Filistinae martyrum.</p>
+<p>VIII <hi>idus Aug.</hi> Romae, in coemeterio Calesti, via
+Appia, natalis Sixti episcopi, et Felicissimi, Agapiti,
+Donatiani, Fausti, Praetextati, Laurentii, Hippolyti,
+et militum centum sexaginta duorum. Et passio sanctae
+Afrae.</p>
+<p>VII <hi>idus Aug.</hi> In Antiochia, natalis sanctorum
+Symphronii, Veneriae, et aliorum septem germanorum.
+In Tuscia, civitate Arecia, natalis sancti
+Donati episcopi et confessoris. Mediolano, natalis
+<pb n="0470A"/>
+S. Faustini martyris. Romae, passio martyrum numero
+viginti quinque. In Provincia Retia, civitate
+Augusta, natalis sanctorum Afri, et Veneriae.</p>
+<p>VI <hi>idus Aug.</hi> Romae, natalis sanctorum Secundini,
+Severiani, Carpofori, Victorini, et Albini. Et in via
+Salaria, Ostensi, Crescentiani, Largi, Memmiae, Julianae,
+Cyriacitis, et Smaragdi, Secundini, Albini,
+Victuriani, Faustini, Donatae, Felicis, Silvani. In
+Nicomedia, natalis sanctorum Nazari, Julianae, Agapae
+virginum, Euticiani, Corintonis, Diomedis, Metrodorae
+virginis, Justae. Philadelphiae, natalis
+S. Leonidis, Agapiti.</p>
+<p>V <hi>idus Aug.</hi> In Oriente, natalis sanctorum Firmi,
+Rustici, Primi, Crescentiani, Largi, Tyberiani, Amii,
+Tiberiani, Theodoti, Nemediani, Laudaci, Juliani,
+<pb n="0470B"/>
+Polycarpi, Primi, Xysti, Agatopi, et aliorum numero
+undecim, Felicissimi, Carpophori, Zemaragdi
+cum aliis decem et novem. In Alexandria, natalis
+sanctorum Antonini, et Onion, Tiburtini, Valeriani,
+Dionysii, Felicis, Euticiani, Gagi, Melciadis, Stephani,
+Urbani, Luci, Mamon, Sactiri, Nimidi, Ladici,
+Juliani, Polycarpi, Magni, Sylvani. Romae in coemeterio,
+depositio Dionysii episcopi. Et in Colonia,
+natalis sanctorum Viriani, Marcellini, Secundini,
+Xysti, Urbe Lemovicas, S. Martini Brivatensis.</p>
+<p>IV <hi>idus Aug.</hi> Romae, via Tiburtina, natalis sancti
+Laurentii archidiaconi, et martyris. In via Appia,
+Felicissimi. Et alibi Crescentiani, Nerei, Jacenti,
+Januarii, Exuperati, Cyrilli, Quinti, Germani, Gemini,
+Quiriaci, Eugenii. Item Eugenii, Pastori, Lucellae,
+<pb n="0470C"/>
+Pontiani, Crispinae, Innocentii, Terentiae, Eleucippi,
+Sidori, Agapae, Christi, Euticiae, Cyriacae.
+Item, Eleucippi cum aliis sex Innocentibus, qui una
+die coronati sunt. Sevi, Crescentiae cum aliis triginta
+quorum nomina habentur in libro vitae. In Epheso,
+natalis septem dormientium.</p>
+<p>III <hi>idus Aug.</hi> Natalis S. Tiburtii, et natalis sanctae
+Susannae. In Nicopoli, passio multorum martyrum,
+quorum nomina Deus scit: et passio S. Cassiani.
+Ebrocas, natalis S. Taurini episcopi et confessoris. <hi>Cameraco civitate in Gallia, natalis S. Gaugerici episcopi
+et confessoris.</hi> </p>
+<p>II <hi>idus Aug.</hi> In Sicilia, civitate Cathenas, natalis
+sanctorum Eupoli, Vereciae, Veneriae. Et Syria, vico
+Gamarato, sanctorum, Macharii, Juliani. Romae,
+<pb n="0470D"/>
+natalis sanctorum Chrysanthi et Dariae, et qui cum
+eis passi sunt, Claudii, Elariae, Jasonis, Mauri, et
+militum octoginta sex. Et in Istria, natalis S. Juliani
+cum sociis suis.</p>
+<p>Idus Aug. Romae, natalis sanctorum Hippolyti
+martyris, Pontiani episcopi, Cornelii, Cassiani, Calesti
+cum sociis eorum. Synnada Phrygiae, natalis
+S. Antonii episcopi. Lugduno Galliae, natalis sancti
+Anoci episcopi. <hi>Pictavis, depositio sanctae Radegundae
+reginae. Ebrocas civitate, natalis sancti Landulphi
+episcopi et confessoris.</hi> </p>
+<p>XIX <hi>kal. Sept.</hi> Gendara Syriae, natalis S. Fortunati
+martyris. In Africa, natalis S. Demetrii. Et alibi
+Eutici, Pauli, Horacli, Possessori, Parmi, Dissei,
+<pb n="0471A"/>
+Hermae, Prospolmi, Prosalami, Bermiae, Heracli
+cum tribus. In Aquileia, natalis sanctorum Felicis,
+Fortunatae, Vincentiae, Vindirasiri natalis sanctorum
+Eusebii, Tituli, Conditoris, Prospolami, Casti,
+Candidi.</p>
+<p>XVIII <hi>kal. Sept.</hi> In Nicomedia, natalis sanctorum
+Stratonis, Philippi, et Euticiani; et <hi>Assumptio sanctae
+Mariae matris Domini nostri.</hi> </p>
+<p>XVII <hi>kal. Sept.</hi> In Alexandria, natalis sanctorum
+Orionis, Emeli, Anati, Justini, Luci. In Persida, natalis
+S. Tyrsi cum sociis suis.</p>
+<p>XVI <hi>kal. Sept.</hi> In Caesaria Cappadociae, natalis
+S. Mammetis Monachi. In Nicomedia Bithyniae, natalis
+sanctae Euphemiae virginis, Macharii. In Alexandria,
+natalis S. Orionis. Item Mammetis, Emeldisei,
+<pb n="0471B"/>
+Mammitae cum sociis suis, Juliani.</p>
+<p>XV <hi>kal. Sept.</hi> Praenestina civitate, milliario ab urbe
+trigesimo tertio, natalis sancti Agapiti. Et in
+Ponto, Amecia civitate, natalis sanctorum Pontimi,
+Philantiae, Helianae virginis, Martianae virginis,
+et Lancianae. In Africa, natalis sanctorum Massae,
+Candidae, Dissei, Amaciae, Potomi, Martyrii, Agapiti,
+Eziaci cum sociis suis.</p>
+<p>XIV <hi>kal. Sept.</hi> Ponto in Amacia civitate, natalis
+sanctorum Filionis, Rufini, Leonti, Theodoli, Cyrilli,
+Zelasi, Timothei, Gaddae, Romoli, Silvii. In
+Alexandria, natalis S. Orionis cum sociis. Et in Hierosolyma,
+apparitio sanctae crucis. In Bitorivo, vico
+Vellauno, depositio sancti Mariani confessoris. Et
+natalis sancti Magni martyris.</p>
+<p>
+            <pb n="0471C"/>XIII <hi>kal. Sept.</hi> In Lucania, natalis sanctorum Valentiani,
+Leontii. In Alexandria, natalis sancti Dioscori.
+In Synnada civitate, sanctorum Pistiarci, Diomadis,
+Agativi, Zeli, Pamphili, Coloni Conf. In Turonico,
+Cainone castro, depositio sancti Maximi confessoris. <hi>Et depositio sancti Filiberti.</hi> </p>
+<p>XII <hi>kal. Sept.</hi> In Hispaniis, natalis sanctorum Julii,
+et Julianii, Vincentii, Auguri, Eulodi. In portu
+Romano, natalis sancti Hippolyti martyris. In Sardinia,
+natalis sancti Luxurii, Trajani, Quadrati episcopi,
+Primi. In Alexandria, natalis sanctorum Pisti,
+Sevi. Item, Quadrati. Sindofagiae, natalis sanctorum
+Arthosii, Diomedis, Zotici, Azatangeli, Moysei. In
+Lucana provincia, natalis sanctorum Valentini,
+Leontii. In Caballitano, vico Mimmati, passio sancti
+<pb n="0471D"/>
+Privati martyris.</p>
+<p>XI <hi>kal. Sept.</hi> Romae, via Ostiense, in coemeterio
+ejusdem, natalis sancti Timothei discipuli Pauli
+apostoli. Et in portu Romano, peregrinorum martyrum,
+et natalis sanctorum Martialis, Aureli, Epicteti,
+Saturnini, Aprilis, et Felicis cum sociis eorum,
+Justi et Julii. In Ponto, Neocaesaria, natalis sanctorum
+Nectavi, Sevi. In Antiochia, natalis sancti Marini.
+Augustiduno civitate, natalis sanctorum Minervi
+<pb n="0472A"/>
+et Emiliani cum filiis octo, et sancti Symphroniani
+martyris.</p>
+<p>X <hi>kal. Sept.</hi> In Aquileia, natalis sanctorum Fortunati,
+Hermogenis, Xysti, Martialis, Hermogerati,
+Justi, Gerati. Romae, natalis sanctorum Abundantii,
+Innocentii, Mirerendini, Magnili. In portu urbis
+Romae, natalis sancti Hippolyti, qui dicitur Nunnus,
+cum sociis suis. In Ostia, natalis sanctorum Quiriaci,
+Archelai. In provincia Ciliciae, natalis sanctorum
+Agiae, Claudii, Asterii, Neonis, Domnini cum sociis
+eorum. Lugduno Galliae, natalis sanctorum Minervii,
+Eleazari cum filiis octo martyribus. Remis civitate,
+natalis sanctorum Timothei, et Apollinaris.
+Augustiduno, depositio Flaviani episcopi. Arvenis,
+natalis sancti Sidonii cum sociis suis. <hi>Augustiduno
+<pb n="0472B"/>
+depositio Flaviani episcopi.</hi> </p>
+<p>IX <hi>kal. Sept.</hi> In Antiochia, natalis sanctorum Zenobii,
+Capitolini, Emeritae, Italicae, Juviani, Julii.
+In India, natalis sancti Bartholomaei apostoli. Romae,
+natalis sancti Genesii martyris. Neverno civitate,
+depositio Patricii abbatis. <hi>In Rothomago civitate,
+depositio sancti Audoeni episcopi et confessoris.
+In territorio ejusdem, vico Luperciaco, depositio sancti
+Gyldardi presbyteri et confessoris. Et in territorio
+ipsius civitatis, depositio sancti Eptati presbyteri et
+confessoris.</hi> </p>
+<p>VIII <hi>kal. Sept.</hi> In provincia Syriae, natalis sancti
+Juliani. In Capua, civitate Campaniae, natalis sanctorum
+Rufini, Eutici cum sociis eorum. Arelato, natalis
+sanctorum Genesii martyris, Julii, Hermetis,
+<pb n="0472C"/>
+Joviani. In Hispania, natalis sanctorum martyrum
+Justi et Pastoris germanorum.</p>
+<p>VII <hi>kal. Sept.</hi> Civitate Salona, natalis sancti Anastasii
+martyris, . . . . sia civitate, sanctorum Poeclani,
+Mercurii martyrum. Romae in coemeterio, natalis
+sanctorum Basillae, Maximiliani, Quinti martyrum.
+Via Praenestina, militum viginti quinque. Arelato
+civitate, natalis sanctorum Sevi, Victoris, Primi.
+Item Victoris. <hi>Autisiodero civitate, depositio sancti
+Eleutheri episcopi cum sociis suis confessoribus.</hi> </p>
+<p>VI <hi>kal. Sept.</hi> In Antiochia, natalis sanctorum Sabasti,
+Alexandri abbatum, Emeritae. In Lucania,
+Polentia civitate, natalis sanctorum Felicis, Aronti,
+Sabiniani, Honorati. Et in Capua, natalis sanctorum
+Rufi, Magni. Romae, natalis sanctorum Hermetis,
+<pb n="0472D"/>
+et Basillae, Julii. Constantinopoli, natalis sanctorum
+Olii, et Stephani Mart. In Tomis civitate, natalis
+sanctorum Marcellini, Tribuni, et Mannis uxoris
+ejus, cum filiis ejus Joanne et Serapione:
+Elerici, et Petri militis. Et alibi quadraginta martyrum,
+qui de Graeco in Latinum translati sunt. <hi>Arelato
+civitate, depositio sancti Caesarii episcopi et confessoris.
+Augustiduno, natalis sancti Syagrii episcopi.</hi> </p>
+<p>V <hi>kal. Sept.</hi> Romae, via Salaria vetere, in coemeterio,
+<pb n="0473A"/>
+natalis sanctorum Hermetis, Basillei, Heliae,
+Stephani diaconi, Pollionis. In Alexandria, natalis
+sanctorum Polieni, Serapionis, Justillae. Constantinopoli,
+depositio sancti Alexandri episcopi, et Viviani
+episcopi. In territorio Arvernis urbis, vico
+Brivate, natalis sancti Juliani martyris. Santonas
+civitate, depositio sancti Viviani episcopi et confessoris. <hi>In Africa, civitate Hippone regio, depositio
+sancti Augustini episcopi et confessoris.</hi> </p>
+<p>IV <hi>kal. Sept.</hi> Pausatio sancti Helisei prophetae,
+discipuli sancti Eliae prophetae. In Syrmia, natalis
+sanctae Basilissae virginis. In Antiochia Syriae, natalis
+sanctorum Niceae, Pauli. Romae, via Ostense,
+natalis sanctorum Felicis, Candidae virginis, Foriciae,
+Adausiae, Gemellinae cum sociis eorum. Passio
+<pb n="0473B"/>
+sanctae Sabinae martyris.</p>
+<p>III <hi>kal. Sept.</hi> Romae, natalis sanctae Gaudentiae,
+virginis cum reliquis tribus. In Provincia Palaestinae
+civitate Sabastia, passio sancti Joannis Baptistae. Et
+alibi, natalis sanctorum nongentorum martyrum, qui
+eadem die passi sunt.</p>
+<p> <hi>Pridie kal. Sept.</hi> Treveris, depositio sancti Pauli
+episcopi et confessoris: hic in exsilio requievit. Ancyra
+Galatiae, natalis sanctorum Gaiani, Luciani,
+Rufini, Vincentii, Silvani, Vitalicae, Antiquirae, Emelini,
+Florentini, Justae, Juliae Antinei, Maximi.
+Item, Vitalicae. Et deposito sancti Elladii episcopi,
+Syrgi, Florentini cum sanctis sociis eorum. <hi>Autisiodero,
+depositio sancti Optati episcopi et confessoris.</hi> </p>
+        </div2>
+<div2>
+          <head>MENSIS SEPTEMBER. Habet dies XXX.</head>
+
+<pb n="0473C"/>
+<p> <hi>Kal. Septembris.</hi> Litania indicenda. In Capua Aquaria,
+natalis sancti Prisci martyris, Magnilis. In Tuderdana
+Tusciae, natalis sanctorum Terentiani episcopi,
+Felicis, Donati, Silvani. In villa Her, Donati.
+In Apulia, Syracusa, natalis sanctorum Evoti, Hermogenis,
+Calestae, Juliani. In Africa, civitate Toniz,
+natalis sanctorum Tusciae, Dubitati, Valentii, Donatae.
+In Carthagine, natalis sanctorum Fortunati,
+Donati, Felicis. Et alibi, natalis sanctorum Martini
+episcopi, Sisinni, Amavis. Cinomanis civitate, depositio
+sancti Victoris episcopi. Ambianis civitate, depositio
+sancti Firmini episcopi et confessoris. <hi>Egidii
+abbatis.</hi> </p>
+<p>
+            <pb n="0473D"/>IV <hi>non. Sept.</hi> In Nicomedia, natalis sanctorum
+Zenonis, Gorgonii, Monolappi, Theodotae, cum filiis
+suis: et Cosconi. In partibus Apamiae, natalis sanctorum
+Antonii, et Antonini Mart. In Carthagine,
+natalis sanctorum Dubitati, Tusciae, Valentini. In
+Sicilia, natalis sanctorum Eupli, Josephi, Felicis,
+Secunduli, Iulli. In Alexandria, natalis sancti Theodori
+martyris. In Antiochia, natalis sancti Timothei
+martyris. Lugduno Galliae, depositio sancti Justi, et
+dedicatio basilicae ipsius sancti. <hi>Stabulaus sancti
+Remacli episcopi et confessoris. Corbeia monasterio,
+dedicatio basilicae sancti Martini pontificis.</hi> </p>
+<p>III <hi>non. Sept.</hi> In Alexandria, natalis sancti Aristonippi.
+Et in regione Apamiae, provincia Syriae,
+<pb n="0474A"/>
+natalis sancti Antonii pueri, Aresti episcopi. In
+Aquileia, ingressio reliquiarum sanctorum Andreae
+apostoli, Lucae, Joannis evangelistarum. Et alibi,
+natalis sanctorum Euphemiae, Syrici, Aritoni cum
+sociis eorum.</p>
+<p> <hi>Pridie non. Sept.</hi> In Ancyra Galatiae, natalis sanctorum
+Rufini, Silvani, Marcelli, Gaiani, Helpidi,
+Antonini, Eustici, Maximi, Eusebii. Item, Gaiani, Vitalicae,
+Gaison, Magni, Casti, Saturnini, Donati,
+Eleusi cum sociis eorum. Romae, in coemeterio Maximi,
+via Salaria, depositio Bonifacii episcopi. Ad
+sanctam Felicitatem, natalis sanctorum Magni, Casti,
+Saturnini, Firmini. In Gallia, civitate Cabillone,
+natalis sancti Marcelli martyris. Treveris, depositio
+sancti Paulini episcopi.</p>
+<p>
+            <pb n="0474B"/> <hi>Non. Sept.</hi> In portu Romano, natalis sanctorum
+Daurini, Heroi, Heraliani, Aristosi. Et passio sanctorum
+Thothahelis, et sororis ejus nomine Bebeae.
+In Capua Campaniae, natalis sanctorum Quinti, Arconti,
+Donati, Magni, Januarii. In Alexandria, natalis
+sanctorum Memfidi, Sturninae. Depositio Beati Ingenui
+cum sociis suis, quorum nomina Deus scit. In
+Aegypto, natalis sanctorum Taurini, Nemosati Saturnini;
+Arapolloni. In Gallia, civitate Vesontione,
+natalis sanctorum Ferreoli, et Ferucionis cum sociis
+eorum.</p>
+<p>VIII <hi>idus Sept.</hi> Romae, via Salaria, milliario ab
+urbe natalis sancti Eleutherii episcopi. In territorio
+Cappadociae, civitate Readden, natalis sancti Cottidi
+cum sociis suis.</p>
+<p>
+            <pb n="0474C"/>VII <hi>idus Sept.</hi> Benevento civitate, natalis sanctorum
+Senoti, Januarii, Fisti, Acuti, Desiderii. Et
+passio sancti Anastasii cum sociis suis. Arelato civitate,
+depositio sancti Augustalis episcopi. Aurelianis
+civitate, depositio sancti Evortii episcopi et confessoris.
+Augustiduno civitate, loco qui dicitur
+Alisia, natalis sanctae Reginae martyris. <hi>In territorio
+Parisiorum, vico Noviento, depositio Beati Clodoaldi
+regis, postea presbyteri et confessoris.</hi> </p>
+<p>VI <hi>idus Sept.</hi> Nativitas sanctae Mariae matris Domini
+nostri Jesu Christi secundum carnem. Et passio
+sancti Adriani martyris. In Alexandria, natalis sanctorum
+Ammoini, Justi, Serapionis, Pii. Item Pii,
+Theophili, Neoteri, et aliorum viginti duorum, Nemesi,
+Arioni, Ammon. Passio sancti Petri, Sabini,
+<pb n="0474D"/>
+Demetrici cum aliis quadraginta; Didymi, Mitisori,
+Paneti, Achilli, Isidori, Serapionis, Magitae, Orosei,
+Silvani, Arepionis, et aliorum septingentorum quatuor.
+Item Denetri, Severi, cum aliis undecim. Item
+Severi cum aliis quadraginta. In ea die collectio
+multorum martyrum corporum. In Antiochia, natalis
+sanctorum Timothei, Faustiniani.</p>
+<p>V <hi>idus Sept.</hi> Romae, via Lavicana, inter duas lauros,
+natalis sancti Gorgonii. Et in Sabinis, milliario
+ab urbe, natalis sanctorum Hyacinthi, Alexandri,
+Tiburtii, Juvini, Silvani. In Caesaria Cappadociae
+natalis sanctorum Donati, Eleassi, Fortunati, Ammonii.
+In Parthis, natalis sanctorum Marci, Libra
+tis, Julii.</p>
+<p>
+            <pb n="0475A"/>IV <hi>idus Sept.</hi> In Caesaria Cappadociae, natalis sanctorum
+Eupliae, Alexandri, Cirosici, Hisici, Alapon,
+Silvani, cum aliis quinque. In Alexandria, natalis
+sanctorum Nemesi, Ammonis, Originis, Herosi, et
+aliorum octingentorum sex; Didymi, Meresori, Panepsi,
+Achillei, Niceti. Item Ammonis, Orosi, Silvani,
+Oripion, Nimi, Sini, et aliorum novem, Panemodi,
+Niceti, Silvini. Romae, depositio Beati Hilari
+papae. In Africa, natalis sanctorum martyrum Doletatuli,
+Tusciae, Magari, Valentini.</p>
+<p>III <hi>idus Sept.</hi> Romae, via Salaria veteri, in coemeterio
+Basillae, natalis sanctorum Proti, et Jacincti,
+Didymi. In portu urbis Romae, natalis sanctorum
+Ingenui, et Hippolyti martyrum. In Alexandria, natalis
+sanctorum Syri, et Serapionis. In Apulia, natalis
+<pb n="0475B"/>
+sanctorum Felicis, et Donati, Julii. <hi>Lugduno
+Galliae, depositio sancti Patientis episcopi.</hi> </p>
+<p> <hi>Pridie idus Sept.</hi> In Sicilia, civitate Cathenas, natalis
+sanctorum Eupli, et Serapionis episcopi, Magni.
+Romae, natalis sanctorum Proti, Sanctini, Hippolyti.
+Nicomediae, natalis Ammonis lectoris. In Asia,
+natalis sancti Diofoli, Matronae, Teclae virginis,
+Heracliae. Et alibi, depositio Eusebii episcopi. <hi>Lugduni
+Galliae, depositio beati sacerdotis episcopi et confessoris.</hi> 
+Augustiduno, depositio beati Evanti episcopi
+et confessoris.</p>
+<p> <hi>Idus Sept.</hi> In Apulia, natalis sanctorum Felicissimi,
+et Secundini, Justini, Constantinopoli, depositio
+sancti Joannis episcopi. In Alexandria, natalis
+sancti Theodoli episcopi. In Antiochia, natalis sanctorum
+<pb n="0475C"/>
+Timothei, Theodori. In Turonis civitate,
+depositio sancti Lidorii episcopi. Andegavis civitate,
+depositio Beati Maurilionis episcopi. <hi>Augustiduno,
+depositio beati Nectarii episcopi.</hi> </p>
+<p>XVIII <hi>kal. Oct.</hi> Exaltatio sanctae crucis. Romae, via
+Appia, in coemeterio Calesti, natalis sanctorum Cornelii
+episcopi et confessoris. In Africa, civitate Carthagine,
+natalis sancti Cypriani episcopi, et Felicis,
+Honori, Demetrii, Zeti. Et alibi, depositio Eparci
+episcopi.</p>
+<p>XVII <hi>kal. Oct.</hi> In Alexandria, natalis sanctorum
+trium fratrum, Cyrini, Leontii, Serapionis, Croci. In
+Ancyra Galatiae, natalis sanctorum Seleuci, et Valerii.
+In Tomis civitate, natalis sanctorum Stratorii, Valerii,
+Merobi, et Gordiani, et Nicomedis martyris. In
+<pb n="0475D"/>
+Nicomedia, natalis sanctorum Areii, Archeon. Et in
+Nuceria Campaniae, natalis S. Constantii. In Anquira,
+depositio Pauli episcopi. Et in territorio Cabillonensi,
+castro Ternocio, natalis sancti Valeriani
+martyris. Lugduno Galliae, depositio Albini episcopi. <hi>Natalis S. Aicadri abbatis.</hi> </p>
+<p>XVI <hi>kal. Oct.</hi> Calcedone, natalis sanctae Euphemiae
+virginis. Romae, natalis sanctorum Victoris, Felicis,
+Alexandri, Papiae, Magni. In via Nomentana ad Cap. 
+<pb n="0476A"/>
+in coemeterio Martae, natalis sancti Emerentiani. Et
+natalis sanctorum Pafies, Felicis, Victoris, Sperati,
+Navini, Chorinti, Secundae, Donati, Generosae. Item
+Secundae, Lupati. In Nuceria, Prisciani, Maximi.
+Romae, passio sanctae Caeciliae virginis, Saluti, Tyrsi.</p>
+<p>XV <hi>kal. Oct.</hi> In Neveduno, natalis sanctorum Valeriani,
+Magrini, Gurdiani. In Nuceria, natalis
+sanctorum Constantii, Sunctini. Chalcedone Bithyniae,
+natalis sanctorum Euphemiae, Saleosi. Suiportio,
+depositio, sancti Pauli episcopi, Macrobi, Gaudiani,
+Isici mart. <hi>In Gallia, vico qui dicitur Leodius,
+passio sancti Landeberti episcopi et martyris.</hi> </p>
+<p>XIV <hi>kal. Oct.</hi> In Alexandria, natalis sancti Throphimi.
+Et in Nicomedia, natalis sanctorum Oceani,
+Xysti, Medaci. In Mediolano, depositio sancti Eustorgii
+<pb n="0476B"/>
+episcopi, Satyri.</p>
+<p>XIII <hi>kal. Octob.</hi> In Alexandria, natalis sanctorum
+Demetrii, Palei, Nilipaci, Madielii, Castoris, Saturini,
+Caeti episcopi, Casti, Julii. In Neapoli, natalis
+sanctorum Januarii et Aniceti. Et in Synnada Phrygiae,
+natalis sancti Trophi. Vienna civitate, natalis
+sancti Ferreoli et dedicatio Basilicae ipsius, et translatio
+multorum corporum, cum capite sancti Juliani
+martyris de Brivate sub altare posito. In civitate
+Treviris, depositio Militi episcopi. Et alibi, natalis
+sanctorum Trogi episcopi, et Pii diaconi, Capilei,
+Nili, Paterni, Musci, cum aliis centum quinquaginta.
+In territorio Biturino, vico Vellauno, natalis sancti
+Mariani. In Nuceria, Hermei, Beati episcopi, Felicis,
+Constantiae, Privati, Euphemiae, Sygonae. <hi>In territorio
+<pb n="0476C"/>
+Lingonis civitate, in monasterio Segestro, S.
+Sigonis presbyteri et confessoris.</hi> </p>
+<p>XII <hi>kal. Oct.</hi> Synnada Phrygiae, natalis sanctorum
+Dormidoni, Dorothei, Privati, Felicis, Constantiae.
+Item Felicis. In Nuceria, natalis sanctorum Felicis,
+et Constantiae, qui passi sunt sub Nerone.</p>
+<p>XI <hi>kal. Oct.</hi> In Persida, civitate Tarrium, natalis
+sancti Matthei evangelistae. Piralice civitate, natalis
+sancti evangelistae Lucae. Mediolano, natalis sancti
+Victoris. <hi>Corbeia monasterio, dedicatio basilicae Domni
+Albini et Marcellini episcoporum.</hi> </p>
+<p>X <hi>kal. Oct.</hi> Romae, via Salaria vetere, in coemeterio
+ejusdem, natalis sanctae Basillae. Sidunis civitate,
+in loco qui dicitur Agaunus, natalis sanctorum
+Mauricii, Exuperii, Candidi, Victoris, Innocentii,
+<pb n="0476D"/>
+Vitalis cum sociis sex millibus quingentis octoginta
+quinque, . . . <hi>Autisiodero, adventus et exceptio
+corporis sancti Germani episcopi et confessoris ab
+Italia.</hi> </p>
+<p>IX <hi>kal. Oct.</hi> In Seleucia, natalis sanctae Teclae martyris.
+Et in Alexandria, natalis sancti Marci evangelistae.
+Romae, depositio sancti Liberii episcopi.</p>
+<p>VIII <hi>kal. Oct.</hi> Machironta castello, Conceptio sancti
+Joannis Baptistae. Et alibi, natalis sanctorum Julii,
+<pb n="0477A"/>
+Christophori, Laurentii, Martialis, Victoris, Gargili,
+Marci, Nobilis, Victoriae, Secundolae, Faustinae, Valeriae,
+Celerinae, Donatulae. In Augustiduno civitate,
+vico-Sediloco, natalis sanctorum Andocii, Tyrsi, Aprilis,
+et Felicis martyrum: Lucrosae. Lugduno, depositio
+sancti Lupi episcopi et confessoris. Arvernis,
+depositio sancti Rustici episcopi.</p>
+<p>VII <hi>kal. Oct.</hi> In Asia, natalis sanctorum Eucarpi,
+et Bardonis cum aliis viginti. In Gallia, Ambianis civitate,
+passio S. Firmini episcopi, et martyris. Et
+alibi, depositio sancti Marci.</p>
+<p>VI <hi>kal. Oct.</hi> Romae, via Appia, in coemeterio Calesti,
+depositio S. Eusebii episcopi et confessoris. Et
+in Albano, natalis S. Senatoris. Et alibi, natalis S.
+Migigno, Naboris, Faustini. Et in Sardinia, natalis
+<pb n="0477B"/>
+sancti Luxuri martyris. <hi>Arvernis, depositio Apollinaris
+episcopi et confessoris.</hi> </p>
+<p>V <hi>kal. Oct.</hi> In Caesaria Cappadociae, natalis sancti
+Eleutherii. In Tarso Ciliciae, natalis sanctorum Taraci,
+Probi, et Andronici, Justini. Aducia civitate,
+natalis sanctorum Cosmi et Damiani martyrum. In
+Epheso, natalis sancti Timothei, discipuli Pauli
+apostoli. In territorio Augustiduno civitate, sancti
+Florentini, Sylvani, Firmi.</p>
+<p>IV <hi>kal. Oct.</hi> In Africa, natalis sanctorum Laurentii,
+Faustini, et Victuriae, Candidae, Valeriae, Donatae,
+Levae, Fuciosae, Gagili, Placidi, et aliorum multorum,
+Longini, Victuriae, Prisciniani. Romae, natalis
+sancti Stactei. Genua civitate, depositio Salonii
+episcopi et confessoris. <hi>Autisiodero, depositio sancti
+<pb n="0477C"/>
+Alodi episcopi et confessoris.</hi> </p>
+<p>III <hi>kal. Oct.</hi> In Thracia, Eurici, Plauti, Planciti,
+Ambuti, Aracliae, Thraciae, Donatae, Romae, militum
+sexaginta octo. <hi>Dedicatio basilicae Archangeli Michaelis
+in monte qui dicitur Garganus.</hi> Et alibi, Januarii,
+Sosii, Ampuni, Celedoni, Justini, Autisiodero, depositio
+Fraterni episcopi et confessoris.</p>
+<p> <hi>Pridie kal. Oct.</hi> In Placentina civitate, natalis
+sancti Antonini martyris. In Mediolano, translatio
+corporis sancti Victoris martyris. <hi>Bethlehem civitate,
+depositio S. Hieronymi presbyteri.</hi> </p>
+        </div2>
+<div2>
+          <head>MENSIS OCTOBRIS. Habet Dies XXXI.</head>
+<p> <hi>Kal. Oct.</hi> Litania indicenda. Prisci, Faustini mart.
+<pb n="0477D"/>
+Alexandri, Eopropi, Saturnini, Spei, Primi, Donati.
+Item Dignae, Paffico, Prepi. In Tomis Julii. <hi>Autisiodero,
+depositio Germani episcopi. Remis civitatis, sancti
+Remigii. Treveri, sancti Niceti.</hi> </p>
+<p>VI <hi>non. Oct.</hi> In Nicomedia, Eleutherii. In Antiochia,
+Primi, Quirilli, Pitini. Romae, natalis sancti
+Eusebii, et alibi, Leonis, Gaiani, Secundi. Item Secundi,
+Platonis. Longi. <hi>In Gallia, passio sancti Leodegarii
+episcopi et martyris.</hi> </p>
+<p>V <hi>non. Oct.</hi> Antiochia, Theogeni. Africa, Victoris,
+Urbani, Sapargi. Et alibi, Felicis, Amponi,
+Casti.</p>
+<p>
+            <pb n="0478A"/>IV <hi>non. Oct.</hi> In Aegypto, Marci, et Martiani martyrum.
+In Africa, Marcisi, Restituti, Julii. Et alibi,
+sancti Dasii, alibique Marcelli episcopi. Autisiodero,
+depositio sancti Marsi presbyteri et confessoris.</p>
+<p>III <hi>non. Oct.</hi> In Sicilia, Placiti, Eutici, et aliorum
+triginta. Et alibi, Barici, Victorini, Fausti, Pelagii.
+Valentia civitate, depositio Apollonaris episcopi et
+confessoris. Autisiodero, depositio sanctorum germanorum
+Firmati diaconi, et Flavianae Deo sacratae
+virginis,</p>
+<p> <hi>Pridie non. Oct.</hi> Capua, natalis sanctorum Marcelli,
+Casti, Emeli, Saturnini, Donatelli. Romae, Balbinae,
+et depositio sancti Marci episcopi, Juliani. In
+Africa, Rogati, Saturnini, Januarii, Faustini, Martialis.
+In Apulia, Casti, Emeli, Saturnini, Ammonii
+<pb n="0478B"/>
+presbyteri. Agenno civitate, natalis sanctae Fidis
+virginis et martyris. <hi>In civitate Autisiodero, depositio
+sancti Romani episcopi.</hi> </p>
+<p>IX <hi>idus Oct.</hi> Romae, via Appia, depositio sanctorum
+martyrum Apulei, et Marcelli episcopi, et Marci
+episcopi et confessoris. In Capua Campaniae,
+Quarti, et Marcellini. Et alibi, sanctae Juliae, Syrgi,
+Bacci, et natalis sancti Matthaei evangelistae. Bituricas
+civitate, sancti Augustini presbyteri et confessoris.</p>
+<p>VIII <hi>idus Oct.</hi> In Antiochia, Dionysii episcopi, Januarii,
+Faustini mart. Martialis, Privati, Eraclii,
+Juliani, Pelagiae.</p>
+<p>VII <hi>idus Oct.</hi> In civitate Laodicia Phrygiae, natalis
+sancti Theodoli. Et alibi, Attici, Ludduli, Septimi, Juli.
+<pb n="0478C"/>
+Colonia Agrippina civitate, natalis sanctorum trecentorum
+septemdecim martyrum. In provincia Creta,
+civitate Augusta, natalis sanctae Afrae martyris. In
+civitate Vienna, multorum martyrum. Parisius, natalis
+sanctorum Dionysii episcopi, Rustici presbyteri,
+Eleutherii diaconi. <hi>In Centulo monasterio, translatio
+corporis Richarii confessoris.</hi> Romae, Marcelli,
+Genuini, Novii, Justi. Inter duas lauros, sanctae
+Primivae, Custi, Julii. In Cilicia, Taraci, Probi, et
+Andronici. <hi>In Centulo monasterio, depositio corporis
+B. Richari confessoris. Corbeia monasterio, depositio
+Theofridis abbatis.</hi> </p>
+<p>VI <hi>idus Oct.</hi> In Africa, Aeraclii, Dionysii, Septimae,
+Secundae, Salsae. Et alibi, Caiti, Quintasi, Septimi,
+Venusti, Beati, Secundi, Donati, Sereni, Crescenti,
+<pb n="0478D"/>
+Taraci, Probi, Andronici, Niceti. Natalis Firmini,
+Heracli, Cassi, Eusebi, Florenti, Victoris. Agrippinae,
+Mallusti cum aliis trecentis triginta martyribus.
+Eodem die natalis sancti Cerbonii confessoris
+in Populonio.</p>
+<p>V <hi>idus Oct.</hi> In Acerno Siciliae, sancti Athanasii
+presbyteri, Ampodi, Placidi, Fausti, Januarii, Martialis,
+Marcelli, Juviniani, Antiochia, sancti Eraclii.
+Eodem die sancti Nicasii, et aliorum martyrum.</p>
+<p>IV <hi>idus Oct.</hi> In provincia Syriae, sanctorum Evagri,
+Prosiriae. In Aegypto, Eustasii presbyteri. In
+Campania, natalis sanctorum Eucaristi, Fortunati.
+<pb n="0479A"/>
+In Ravenna, via Laurentina, natalis sancti Edicti,
+Romae, Calesti, Saturi. Bituricas, sancti Opionis.</p>
+<p>III <hi>idus Oct.</hi> In Hispaniis, Corduba civitate, Fausti,
+Martiae. In Chalcedonia, natalis sancti Adriani.
+Item Fausti, Januarii, Marcelli. In Alexandria,
+Athanasii episcopi et confessoris.</p>
+<p>II <hi>idus Oct.</hi> Romae, via Aurelia, in coemeterio Calapodii,
+Calesti episcopi, Saturi. In Cappadocia, Lupranpodi,
+Modesti, Luciani, Saturnini, Simplici, Saturi,
+Placidi. Cordoba civitate, Lupi, Aureliae, Maximi. <hi>Lugduni Galliae, translatio corporis sancti justi
+episcopi et confessoris.</hi> </p>
+<p> <hi>Idus Oct.</hi> Colonia civitate, natalis sanctorum
+Maurorum de militibus: In Capua, Luplili. Via Aurelia,
+in coemeterio ejusdem, sanctae Fortunatae.</p>
+<p>
+            <pb n="0479B"/>XVII <hi>kal. Nov.</hi> In Baiis, sancti Suffi martyris. In
+Africa, Cecrae, et aliorum pariter passorum ducentorum
+septuaginta: Merii, Aufidi, Saturnini, Nerei.</p>
+<p>XVI <hi>kal. Nov.</hi> Nicomedia, Alexandri. In Mauritania,
+Nini, Victuriae, Nobilitani, Mauritani, Luci, Citini,
+Criscentiani, Rufiani, Donati, Defensoris, Rustitiani,
+Serviliani, Sacrati, Veneriae, Januarii, Mustulae,
+Quintasi, Memmae, Primae, Donatae, Severiae,
+Victuriae, Basillae, Magnili.</p>
+<p>XV <hi>kal. Nov.</hi> In Oriente, translatio corporis sancti
+Lucae evangelistae. In Nicomedia, Lucae, Victurinae,
+Justini. In Axiopoli, Hermetis, et Taxis, Julii. Et
+juxta portum Romanum, passio S. Agnetis virginis.
+In Campania civitate Puteolis, Januarii, Felicis, et
+depositio Justi pueri. In Africa, Lucii, Victoris, Dasi,
+<pb n="0479C"/>
+Leuci, Victorici, Beresi episcopi, Victricis, Faustini,
+Martialis. <hi>Ebrocas civitate, natalis S. Aquilini
+episcopi et confessoris.</hi> </p>
+<p>XIV <hi>kal. Nov.</hi> In Ostia, Austerii presbyteri, Neapoli,
+Sussi, Januarii, Festi, Desiderii. In coemeterio
+Puteolis, Prosculi, Prosduci, et Nicae matris ejus.
+Domnae virginis, Asti, Buiti. In Antiochia Syriae, natalis
+sanctorum Pelagii, Beronici, Pelagiae, et aliorum
+quadraginta octo martyrum.</p>
+<p>XIII <hi>kal. Nov.</hi> In Puteolis civitate, Dasii, Anosinimi,
+Januarii, Dorothei, Susimii, Januariae. In Nicomedia,
+Eusticis, Promachi, Lucii, Marcellini, Berniaci.
+Item Susimi, Januarii, Julii. Agenno civitate,
+sancti Caprasii martyris.</p>
+<p>XII <hi>kal. Nov.</hi> In Nicomedia, Dasii, Zotici, Gai
+<pb n="0479D"/>
+cum duodecim millibus martyribus. In Africa, Modesti,
+Eutici, Materi, Dissei. In Nicaea Bithyniae,
+Afrigis, Macharii, Dicei, Proculi. Neapoli, Modesti,
+et aliorum octoginta quatuor. Puteolis Campaniae,
+Proculi, Euticis, Macharii, Donatellae. Lugduno
+Galliae, Viatoris pueri, discipuli sancti Justi episcopi.</p>
+<p>XI <hi>kal. Nov.</hi> In Adrianopoli Thraciae, Philippi
+episcopi. Eusebii et Hermetis, Severi. In Portu,
+sancti Valerii martyris. In Thracia, item Severi. Et
+alibi, passio sancti Leugati.</p>
+<p>X <hi>kal. Nov.</hi> In Adrianopoli, Severi, Dorothei. In
+Caesaria Cappadociae, Seuresi, Magni, Justi. In Gallia,
+depositio sancti Gratiani martyris.</p>
+<p>IX <hi>kal. Nov.</hi> In Nicomedia, Severi, Vitalis, Felicis,
+<pb n="0480A"/>
+Rogati, Paperi, Victuriae, Flaviani, Victoris. Hierapoli
+Phrygiae, Claudiani, Eutheri, Flavini, Justi, et
+Victoris.</p>
+<p>VIII <hi>kal. Nov.</hi> Romae, Maximi, et aliorum centum
+viginti militum, quorum nomina Deus scit. In Gavalis,
+depositio Beati Hilarii episcopi et confessoris.
+In Africa Saturnini, Claudiani, Primivi, Flaviani,
+Zotici. In Sardinia, Savini, Saturi, Asteri, Chari.
+Suessionis civitate, natalis sanctorum Crispini et
+Crispiniani martyrum; Claudiani, Rogati, Papari,
+Felicis, et Vitalis. <hi>Sanctonas, translatio corporis
+S. Vibiani confessoris et episcopi.</hi> </p>
+<p>VII <hi>kal. Nov.</hi> In Nicomedia, sanctorum Luciani,
+Mardiani, Florii, Eraclii, Tuti.</p>
+<p>VI <hi>kal. Nov.</hi> In Africa, sanctorum Saturnini, Flavii.
+<pb n="0480B"/>
+In Phrygia, Tarsi, Polycarpi, Gai, Eumini, Nocomini,
+Longi, Diodori, Metrobi, Euminae, Tuti.
+Romae, Mariani, Lucii, Viveti. In Sardinia, Poti.
+Januarii, Tarrei, Comuinae, et sancti Florentii.</p>
+<p>V <hi>kal. Nov.</hi> In Antiochia Syriae, Marandi, Marianae,
+Arcelludi. In Carthagine, sancti Sufronisaeni. Et
+alibi, sanctorum apostolorum Simonis Chananaei, et
+Judae Zelotis. Amaranti, Quinti, et Justi, Lucii.</p>
+<p>IV <hi>kal. Nov.</hi> In Lucania, Sacincti . . . . Quinti, Felicianae,
+et Lucianae martyrum.</p>
+<p>III <hi>kal. Nov.</hi> In Nicomedia, Januarii, Calendionis,
+Martialis, Germani, Marci, Theophili, Eusebii. Et
+in Africa, Passio sanctorum numero centum viginti
+martyrum. Item, Felicis, Quinti, Lucae, Luciani,
+Victoris, Vitalis, Donati, Petri, Marii, Januarii, Firiae,
+<pb n="0480C"/>
+Hermetis, Urbani, Attiti. Et passio sancti Feliciani
+cum sociis suis. In Antiochia, Januarii, Martiani,
+Nazarii, Gervasii, Protasii, et Celsi pueri. <hi>Tolosae translatio corporis sancti Saturnini, episcopi
+et martyris.</hi> </p>
+<p> <hi>Pridie kal. Nov.</hi> In Africa, Clacovii, Juliani, Fortunati,
+Silvani, Calendionis, Bonifaciae, Castae, . . . .
+Gallicae, Agapi, Victuriae, Felicis, Simoni, Donati,
+Rusticiani, Fortunati, Romani, Silvani, Mimmi,
+Angelafi, Nuncini, Felicissimi, et aliorum viginti
+novem, Valerii, Vincenti. In Hispania, Januarii. In
+Macedonia, Vitalis. Petri, Crescenti, Alterini, Victorini.
+Item Petri, Mar . . . , Mammari, Saturnini, Vigilantii,
+Nuncini. Magnili. In Nicomedia, Philippi,
+et Calendionis. Augusta Viromandorum in Gallia,
+<pb n="0480D"/>
+sancti Quintini.</p>
+        </div2>
+<div2>
+          <head>MENSIS NOVEMBER. Habet dies XXX.</head>
+<p> <hi>Kal. Novemb.</hi> Litania indicenda. <hi>Festivitas omnium
+sanctorum.</hi> Petri, Mammerti, Saturnini, Magni.
+Et passio Eustachii martyris cum uxore et filiis. In
+Macedonia, Basilis, Jacobi, et sancti Joannis evangelistae.
+In Terracina, natalis sanctorum Meldegasi,
+Juliani, Victoris, Felicis, Sati, Perseveranti, Octaviae,
+Cessiae, Eristei, Saturnini, Simplicii, Primi,
+Cesarii, Magni, Justi. In Caesaria, natalis sancti Macedonii.
+Et alibi, natalis sanctorum Januarii, Petri,
+Crescentis, Victurini, et aliorum martyrum. Castro
+Divione, passio sancti Benigni presbyteri et martyris,
+<pb n="0481A"/>
+et sancti Melanti. Augustiduno, depositio sancti
+Primi episcopi. <hi>Bajocas civitate, sancti Vigorio episcopi
+et confessoris. Sitio monasterio, depositio sancti
+Audomari episcopi et confessoris. Pictavis civitate, dedicatio
+basilicae S. Hilarii episcopi et confessoris.</hi> </p>
+<p>III <hi>non. Novemb.</hi> Dedicatio basilicae sancti Andreae
+Apostoli. In Caesaria Cappadociae, natalis sanctorum
+Germani, Theophili, Caesarii, Egrili, Vitalis. Et alibi,
+passio sanctae Agriculae virginis et martyris. Item,
+Felicis, Crescenti.</p>
+<p> <hi>Pridie non. Novemb.</hi> In Africa, natalis sanctorum
+Primi Caesarii, Gregorii, Porphyrii, Saturi, Amanti,
+Publii, Sacundae, Victorinae, Perpetuae, Victoris,
+Quarti. In Nicaea, natalis sancti Domnini. <hi>Augustiduno,
+depositio Proculi episcopi. Rothenis civitate, depositio
+<pb n="0481B"/>
+sancti Amantii episcopi et confessoris.</hi> Bituricas, depositio
+sancti Lusoris pueri, et confessoris.</p>
+<p> <hi>Non. Novemb.</hi> In Caesaria Cappadociae, natalis
+sanctorum Domnini, Caesarii, Epiphanii, Gregorii,
+Appini, Saturnini, Amantii, Publii, Mart. In Campania,
+natalis sanctorum Marciae et Secundae. Capua
+civitate, natalis sanctorum Evrasi, et Quarti, Joci,
+Ludi.</p>
+<p>VIII <hi>idus Nov.</hi> In Nicomedia, natalis sanctorum
+Adriani, Juliae, et Eusebiae. In Africa, natalis sanctorum
+Donati, Pauli, Balsami, Domnini, Primae, Duliae,
+Fortunatae, Januariae, Quartae. Et in Toniza
+Africa, natalis sancti Felicis. Et in Phrygia, natalis
+sanctorum Januarii, Attici, Barici, Mammari, Venericini,
+et Veneriae. <hi>Regidona, natalis sancti Melani
+<pb n="0481C"/>
+episcopi et confessoris.</hi> </p>
+<p>VII <hi>idus Nov.</hi> In Nicomedia, natalis sancti Eusebii,
+Pobisi, Eustasii, Marii, Primi, Juliae, Januariae, Rogatianae,
+Optati, Adriani. Et in Africa, natalis sanctorum
+Rogati, Donati, Primae, Juliae.</p>
+<p>VI <hi>idus Novemb.</hi> Romae, natalis sanctorum Simplicii,
+Sympronii, Claudii, Custori, Nicostrati, et
+Sanctorum quatuor coronatorum, Severi, Severiani,
+Carpophori, Victorini. In Africa, natalis sanctorum
+Primi, Macharii, Justi, Amaranti, et aliorum nonaginta
+quatuor. Et in Nicomedia, natalis sanctorum
+Damiani, Eusebii, Calesti, Eustasii, et Marii, Magni.</p>
+<p>V <hi>idus Nov.</hi> In Nicomedia, natalis sanctorum Damiani,
+Donati, Restituti, Victorini, Salutaris, Crescentis,
+Demetrii, Nemesii et Exuorgii, Eusebii. Romae,
+<pb n="0481D"/>
+natalis sanctorum Clementis, Symphronii. In
+Hispaniis, natalis sanctorum Fausti, Januarii, Martialis
+mart.</p>
+<p>IV <hi>idus Nov.</hi> In Antiochia, natalis sanctorum
+Primi, Macharii, Diaconi, Eustasi, et sociorum ejus,
+Januarii, Candidiani. In Africa, natalis sanctorum
+Saturnini, Donati, Anniboniae et aliorum septemdecim.
+Romae, depositio sancti Leonis episcopi. <hi>In civitate
+Aurelianis, depositio beati Monotoris episcopi et
+confessoris.</hi> </p>
+<p>III <hi>idus Nov.</hi> Ravenna natalis sanctorum Valentini,
+Feliciani, Octavi, Felicis, Januarii, Eurundini,
+Victorini, Felicis, Nisei, Juliani, Vincenti, Januari,
+Giddini, Bonifaciae martyris, Minaci, Domni, Firmae,
+<pb n="0482A"/>
+Mariae, Felicitatis, Feliciae, Innocentiae, Fortunati,
+Principiae, Domnicellae, Clementini, Januariae,
+Victuriae, Juliani. Alexandria Metropoli, natalis
+sancti Menae martyris. Turonis civitate, depositio
+sancti Martini episcopi et confessoris. <hi>Lugduno Galliae,
+depositio Verani episcopi.</hi> </p>
+<p> <hi>Pridie idus Nov.</hi> In Africa, natalis sanctorum Auruli,
+Publii, Vincenti. In Caesaria Cappadociae, natalis
+sanctorum Germani, Theophili, Caesarii, et
+sancti Eusebii.</p>
+<p> <hi>Idus Nov.</hi> In Thracia, natalis sanctorum Aedicti,
+Eutici, Felicis, Hermogeni, et Agiestis martyrum.
+Et in Caesaria Cappadociae, natalis sanctorum Antonii,
+Gebennae, Germani, Mannicae, Adriani cum
+sociis suis. Ravenna civitate, natalis sanctorum Valentini,
+<pb n="0482B"/>
+Solutoris, et Victoris. Et alibi, depositio
+sancti Jacobi Apostoli. <hi>Rotenas civitate, depositio
+sancti Amantii episcopi et confessoris. Turonis civitate,
+depositio sancti Bricci episcopi et confessoris.</hi> </p>
+<div3>
+            <head>XVIII.</head>
+            <p>
+ <hi>kal. Decembris.</hi> In Eraclea civitate Thraciae,
+natalis sanctorum Clementis, Clementini, Theodotae,
+Philomini, et aliorum multorum. Et ipsa die, natalis
+sancti Eraclii.
+</p>
+            <p>XVII <hi>kal. Decem.</hi> In Africa, sanctorum Secundi,
+Fidentiani, Varici, Martialis, Africa civitate, natalis
+sanctorum Siddini, Saturnini, Servi, Calendionis,
+Galani, Primi. Genui, Secundae, Theodoti, Demetri,
+Parentis, Saturae, Firmi. In Antiochia, natalis sanctorum
+Donati, Restituti, Valerianae, Fructuosi cum
+aliis duodecim. <hi>Depositio sancti Machuti episcopi.</hi> </p>
+<p>
+              <pb n="0482C"/>XVI <hi>kal. Dec.</hi> In Africa, natalis sanctorum Rufiani,
+Marci, Valerii, Victoris, Pauli, Honorati, Donati,
+Barici, Vitalis, Januarii, Justi. Et alibi, natalis sanctorum
+Fidentiani, Martialis, Donati, Valeriani,
+Poetiani. Et natalis sanctorum Nerei, Pauli, Adriani,
+Secundiani, Martialis, Victoris, Victori, Anteconi,
+Auriliani, Marcelli, Marianae, Secundi, Frontoni,
+Majulini. In Antiochia, Augustini, Justae, Auricae,
+Pontiae, Fructuosae, Matrondae, Fructae, Vincentiae,
+Marci, Aruspici, Mariae, Fistae, Fortunae, Felicitatis,
+Silvani. Et in Capua, natalis sanctorum Vitalis, Januarii,
+Justi, Augustiani, et Justae. <hi>Lugduno Galliae,
+depositio sancti Eucherii episcopi et confessoris.</hi> </p>
+<p>XV <hi>kal. Decemb.</hi> In Capua civitate, natalis sanctorum
+Augustini, Eusurii, Felicitatis. In Nicomedia,
+<pb n="0482D"/>
+natalis S. Ammoni. In Asia, natalis sanctorum Phileae,
+Matronae, Teclae virginis. In civitate Hierapoli,
+natalis sanctorum Victoris et Alphei, Romulae. Romae
+trans Tiberim, natalis S. Cecilii. In Nicomedia,
+natalis S. Ammonii. In Asia, sanctorum Diobidis, et
+Didae. Et in Heraclea civitate, natalis sanctorum
+Gregoriae, Victoris, Gemmi. In Caesaria, natalis
+sanctorum Theodotae, Alphaei, Zachaei, Romani.
+Carthagine Africae, Dubitati, Tusci, Valentii, S. Calendionis,
+Montani. <hi>Aurelianis civitate, depositio
+Aniani episcopi et confessoris.</hi> </p>
+<p>XIV <hi>kal. Decemb.</hi> In Antiochia civitate, Romani
+monachi, Baralae, et Hesychi mart. In Hispania,
+Corduba civitate, Asciclae martyris. In Caesaria,
+<pb n="0483A"/>
+Bonuli, Victoris, Proximi, Luciani, Cartherii, et
+Martiani. In Heraclea, item Carthaerii, et aliorum
+quadraginta.</p>
+<p>XIII <hi>kal. Decem.</hi> In Caesaria, Maximi, Mutiani,
+Neoseri, Tobis, Januarii, Vitalis, Carterii, Martiani,
+Dicenti, Zephori. In Haeraclea, sanctae Mulieris
+cum sex suis quadraginta. Augustiduno,
+Simplicii episcopi.</p>
+<p>XII <hi>kal. Decemb.</hi> In Heraclea, Bassi, Dionysii,
+Orionis, et Daffi. In Caesaria, Agapiti. In civitate
+Missana, in Sicilia, Ampheli, Cai. In Hispaniis,
+Maximi presbyteri, Calendionis, Marci, Victoris,
+Felicis, et Misini, Fausti, Crispini. In Antiochia,
+Basilii, et Dionysii, Rusticii. Taurinis civitate Octavi,
+Solutoris, Adventoris, et Agapae virginis, Basillei,
+<pb n="0483B"/>
+Saturnini, Emeriti, Secundi.</p>
+<p>XI <hi>kal. Decemb.</hi> Antiochia, Basilei, et Auxilii,
+Saturnini, Zeppheri, et Matronae, Basilicae, Carali,
+Eutichis, Calendionis, Evelpisti. Romae, natalis S.
+Clementis confessoris. In civitate Austis, Demetrii,
+Honorii, Maximi, Quintiani, Sisinni, Stasi, Tuti,
+Stephani, Pion, Heraclii, Macedonii, Veri, Theodoli.</p>
+<p>X <hi>kal. Decemb.</hi> Romae, Caeciliae virginis, Valeriani,
+Tiburtii, Maximi. Alexandria, Felicis, Demetrii,
+Zeti. Et in Africa, Chrysogoni, Cleti, Verociani.
+Item, Demetrii. Item, Zeti. In Cappadocia,
+Longini, Euthici, Leonti, et Faustiniani. <hi>Augustiduno,
+Pragmati episcopi.</hi> </p>
+<p>IX <hi>kal. Decemb.</hi> Romae, Maximi, natalis S. Clementis
+<pb n="0483C"/>
+episcopi et martyris, Chrysogoni, S. Felicitatis,
+Maximi. Et Cedecas, S. Marci episcopi. In
+Caesaria Cappadociae, Verociani, et Euticis. In
+Alexandria, natalis S. episcopi. In Tuscia, S.
+Musculae, Felicis, Vitalis, Martiani, Bonifatiani.
+Bituricas, S. Fateri presbyteri. <hi>In Italia, monasterio
+Bobio, depositio sancti Columbani abbatis. In
+Gallia, vico Sarcingo, depositio sancti Trudonis presbyteri
+et confessoris.</hi> </p>
+<p>VIII <hi>kal. Decem.</hi> In Aquileia civitate, sancti Chrysogoni,
+Eleutheri, et Maximi. Et in oppido ejusdem,
+Antiroditi episcopi. In Africa, Mammeri, Saturi, Rogati,
+Donati, et aliorum viginti. In Perusia Tusciae,
+S. Felicissimi.</p>
+<p>VII <hi>kal. Decem.</hi> Luciani, Martiani, Claudiani, Cypriani,
+<pb n="0483D"/>
+Martialis, Petri, Felicis, Vitalis, Juliani, Victoris,
+Januarii, Donati, Quiriaci.</p>
+<p>VI <hi>kal. Decem.</hi> Romae, sanctorum Siricii episcopi,
+et Saturnini. In Aquileia, Valeriani episcopi et confessoris,
+Ammonii, Sereni, Romanae. In Alexandria,
+Petri. In Africa, Monae, Melisi, Berinae, Victorinae,
+et Marcellini. Augustiduno, depositio S.
+Amatoris episcopi.</p>
+<p>V <hi>kal. Decem.</hi> In Nicomedia, Marcelli, Petri, Numeri,
+Sereni, Melisi, Victorini. In Gallia, civitate
+Bononia, Agriculae, et Vitalis, Magni, Julii. In Mediolano,
+Lucae, Andreae, Joannis, Severi, Euphemiae.
+In civitate Regiensi, depositio S. Maximi
+episcopi.</p>
+<p>
+              <pb n="0484A"/>IV <hi>kal. Decem.</hi> In Syria, Trophimi, Theodoli, Expeccasi,
+Eucherii, Eusebii, Julii.</p>
+<p>III <hi>kal. Decem.</hi> Romae, Arosonis, Saturnini, Chrysanthi,
+Dariae, Mauri, et aliorum septuaginta duorum.
+In Gallia, civitate Tolosa, natalis Saturnini
+episcopi et martyris.</p>
+<p> <hi>Pridie kal. Decem.</hi> In Provincia Achaia, civitate.
+Patras, natalis S. Andreae apostoli et martyris. In
+Nicomedia, sanctorum Carionis, Tironis. Et in Antiochia,
+Domini, Merolae. In Mediolano, S. Ambrosii
+episcopi de perceptione baptismi. Romae,
+sancti Castuli, et Euprepetis, Saturnini Chrysanti,
+et Mauri, Centuli, Theodoli, et Januarii.</p>
+          </div3>
+        </div2>
+<div2>
+          <head>MENSIS DECEMBER. Habet dies XXXI.</head>
+
+<pb n="0484B"/>
+<p> <hi>Kal. Decembris.</hi> Litania indicenda, Romae, sanctae
+Candidae, Amboni, Filati, Lucii, Matronae, Justini.
+In Africa, Victori, Rogati, Mammari, Alequatae,
+Quintasiae, et natalis sancti Cassiani, Klenpimini,
+Donati, Saturnini, Fortunati, Luciani, et Optati. <hi>In Gallia, civitate Noviomo, S. Eligii episcopi et
+confessoris.</hi> </p>
+<p>IV <hi>non. Decemb.</hi> Romae, natalis S. Primenti, Pontiani,
+Pimini, Juveniani. In Mauritania, Severi,
+Securi, Januarii, Victorini, Fortunati, Meggini,
+Debbuchi, Victurini, Clemeni, Pontiani, Candidae,
+Mammariae, Agnetis, Donatae, Primae, Victuriae,
+Secundae, Septimiae, Maximae, Donatae, Saturninae.</p>
+<p>
+            <pb n="0484C"/>III <hi>non. Decemb.</hi> In Oriente, Merobii, Claudici,
+Felicis. In Nicomedia, Umbuci. Item, Felicis,
+Victorici, Julii. In Africa, Crispini, Magnae, Joannis,
+Stephani, Victoris, Martini, Saviniani. In Bononia,
+sanctae Agriculae, et Intingi, Cassiani, Crispini.</p>
+<p>II <hi>non. Dec.</hi> Heraclea, Christiani, Pudenti, Migini,
+Victuri. Et in Laodicia Metropoli, Felicis, Merobii,
+Faladi, Umbuni.</p>
+<p> <hi>Non. Dec.</hi> Natalis S. Crispini. In Africa, Humili,
+Felicis, Julii, Patomiae. Item, Crispini,
+Heracli, Missae, Victoris, Trophimi, Eucarpioni,
+et aliorum novem, Sanctorum Candori,
+Nanfamoni, Pauli, Marci, Jussi, Privati, Fulgentii,
+Matronae, Feladi, S. Mariae, S. Amantii,
+<pb n="0484D"/>
+episcopi.</p>
+<p>VIII <hi>idus Dec.</hi> In Africa, Zeloti, Fortunati, Gai,
+Hermogenis et Rogatiani.</p>
+<p>VII <hi>idus Dec.</hi> Antiochia, Polycarpi, Theodori, et
+Sapici, Severini, Secundini, Victorini, Clementis, et
+Primae. Passio S. Savini episcopi.</p>
+<p>VI <hi>idus Dec.</hi> Eusebii episcopi, Usanni presbyteri,
+Successi episcopi.</p>
+<p>V <hi>idus Dec.</hi> In Africa, Petri, Successi, Basini,
+Victoris, Tonini, Porphyrii, Urbani, Januariae, Malani,
+Pascenti. Item Urbani, Januariae, Malani, Pascenti.
+Item Urbani, Bonifacii, et aliorum viginti
+trium. In Antiochia, Geronti, Polintiae, Silvani,
+Valentiae, Valentinae, Mariae, Donatae, Victuriae,
+<pb n="0485A"/>
+Agnillae, Juventiae, Rogatae, Hermogenis, Felicis,
+Luticiani, Flaviani.</p>
+<p>IV <hi>idus Dec.</hi> Victori, Consenti, Adriani, Heraclii,
+Erumenti, Pudenti, Migini, Victuriani, Pauli,
+Urbani, Marci, Cirinici, Caeciliae, Orbanellae, Crispinae,
+Polentiae, Privatae, Vibianellae, Cyriaci, Julii.
+Romae, depositio Damasi Papae; Germani, Eludi,
+Evangeli, Thrasonis, Mauri. Et in civitate Arvernis,
+Agriculae, et Vitalis martyrum. In Hispania, civitate
+Emerita, passio S. Eulaliae virginis.</p>
+<p>III <hi>idus Dec.</hi> Romae, S. Eulaliae, Thrasonis, Pontiani,
+Capitulini, et aliorum multorum sine numero.
+In Alexandria, Sammoni. Et Emeritae, Urbani.
+In Hispaniis, Euticiani. In Antiochia, Secundiani,
+Secundi, Zosimi, Pauli, et Kyriaci, Justi. Ambianis
+<pb n="0485B"/>
+civitate, natalis Victorici, Fusciani, et Gentiani
+martyrum. Et alibi, natalis S. Mariae, et aliorum
+multorum.</p>
+<p> <hi>Pridie idus Dec.</hi> Hermogenis, Donatae, et aliorum
+viginti duo.</p>
+<p> <hi>Idus Dec.</hi> Ravenna civitate, Ursionis, et Leocadii
+Confessoris, et Valentini Martyris. Syracusa civitate
+Siciliae, natalis S. Luciae Virginis, et S. Sicensi,
+Saturnini, Casti, Pauli, Felicis, Quintiliani,
+Modesti, Victorini, Januarii, Getdini, Feliciani,
+Stercorii, Feliciae, Donatae, Valeriae, Colonicae, Saturnini,
+Urbanae, Maritimi, Victuriae, Simpliciae, et
+Securi, Dativi.</p>
+<p>XIX <hi>kal. Januarii.</hi> In Antiochia, Drusi, et sociorum
+ejus numero trium, Zosimi, et S. Luciae virginis.
+<pb n="0485C"/>
+Lugduno Galliae, S. Victoris episcopi et confessoris.
+Vienna, Lupicini episcopi. Remis, natalis
+S. Nicasii episcopi, et Sacrepi, Aspediae, Theodoli.</p>
+<p>XVIII <hi>kal. Jan.</hi> In Africa, Faustini, Lucii, Candidae,
+Materi, Marci, Januarii, Victori, Caeciliani,
+Maximi, Marciae, Machaoniae, Victuriae, Secundae,
+Primae, Saturninae, Machrosae, Ninae, Restitutae, et
+aliorum undecim. In Ascalone, Heliae, Candidi. <hi>Aurelianis
+civitate, Maximi presbyteri et confessoris.</hi> </p>
+<p>XVII <hi>kal. Jan.</hi> Ravenna, Valentini, Navalis, Agriculae,
+Concordii, Justini. <hi>Arelato, dedicatio basilicae
+et altaris S. Genesii martyris.</hi> </p>
+<p>XVI <hi>kal. Jan.</hi> In Africa, Victoris, Victoriani, Adjutoris,
+<pb n="0486A"/>
+Quarti, Honorati, Simplicii, Ampamovi, Felicis,
+Vincenti, et aliorum triginta novem simul. Et
+Octori, Quinti, Donati, Victoriae, Dioscori, Justiniani.</p>
+<p>XV <hi>kal. Jan.</hi> Laodicia civitate, Theotini, Basiliani.
+In Africa, Quinti, Simplici, Pompini, Artifae, Chresti,
+Digni, Datuli, Urbani, Martyri, Honorati, Evasi,
+Victurini, Salvatoris, Terturini, Victuriae, Caeciliani,
+Septimi, Rustici, Bessae, Viciniani, Honorati,
+Lucaniae, Reductulae, Victuriae, Privatulae, Caeciliae,
+Saturnini, Phamonis, Felicis, Vincenti, Aresti,
+Musci, Siddini, Adjutoris. Romae, Luciae Martyris,
+et Auceiae Regis, simul et Antonini, Erenei, Papeusae,
+Apolliniae, Apamiae, Poenicis, Cussevarionis,
+Papissei, Saturii, Satarii. Passio S. Afrae Virginis,
+<pb n="0486B"/>
+Victuris, Basiliani, Honorati, cum aliis viginti duobus
+martyribus.</p>
+<p>XIV <hi>kal. Jan.</hi> In Nicaea civitate Bithyniae, Zosimi,
+Pauli, Secundi, Cyriaci. Et alibi, sanctorum Anastasii,
+et Siddini episcoporum, Chrysanthi, et Dariae
+martyrum. <hi>Autisiodero, beati Gregorii papae.</hi> </p>
+<p>XIII <hi>kal. Jan.</hi> In Thracia, civitate Gildoba, Julii,
+natalis Teclae, et sancti Libertini, Zosimi.</p>
+<p>XII <hi>kal. Jan.</hi> In Mesopotamia, natalis, et translatio
+sancti Thomae apostoli, qui translatus est ab India,
+cujus passio ibidem celebratur. In Heraclea, sancti
+Passini. Romae, depositio sancti Innocentii, et passio
+sanctorum Focae, Florii, Honorati episcopi et confessoris.</p>
+<p>XI <hi>kal. Jan.</hi> In Antiochia, sancti Basilei, Serapionis.
+<pb n="0486C"/>
+Romae, via Lavicana, inter duas lauros, natalis
+sanctorum triginta Martyrum una die coronatorum.
+Et Ostiae, natalis sanctorum Demetrii, Honorati. Et
+alibi, natalis sanctorum Felicis, Joannis. Romae, via
+Salense, depositio sancti Felicis, et passio sanctae
+Theodosiae, virginis, et Didymi monachi.</p>
+<p>X <hi>kal. Jan.</hi> Depositio sanctae Victoriae, Romae, sub
+Decio, quae cum esset desponsata viro pagano, et
+rel . . . . .</p>
+<p> <hi>Caetera legi non potuerunt in ms. utpote a tineis corrosa;
+scilicet ab hac die ad</hi> VIII <hi>kal. Jan. a qua incipit
+hocce Martyrologium.</hi> 
+
+</p>
+        </div2>
+      </div1>
+</body>
+  </text>
+</TEI>

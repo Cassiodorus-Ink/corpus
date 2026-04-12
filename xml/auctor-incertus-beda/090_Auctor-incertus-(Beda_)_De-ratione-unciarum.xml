@@ -1,0 +1,197 @@
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+        schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+     <fileDesc>
+         <titleStmt>
+              <title>De ratione unciarum</title>
+              <author>Auctor incertus (Beda?)<date/> </author>
+         </titleStmt>
+         <editionStmt>
+              <edition>early modern edition, no apparatus</edition>
+              <editor>Jacques-Paul Migne</editor>
+         </editionStmt>
+         <publicationStmt>
+                 <publisher>J. P. Migne</publisher>
+                 <pubPlace>Parisiis</pubPlace>
+                 <date>1850</date>
+              </publicationStmt>
+          <seriesStmt>
+           <title>Patrologia Latina, vol. 90</title>
+           <idno>AuInBe.DeRaUn</idno>
+          </seriesStmt>
+          <notesStmt>
+  			<note/>
+ 		  </notesStmt>
+  		<sourceDesc>
+    		<p>Patrologia Latina</p>
+  		</sourceDesc>
+ 	</fileDesc>
+      <encodingDesc>
+         <projectDesc>
+        <p>this file was encoded in TEI xml for the University of Zurich's <emph>Corpus Corporum</emph> project (www.mlat.uzh.ch) by Ph. Roelli in 2019</p>
+      </projectDesc>
+          <editorialDecl>
+             <normalization>
+          <p>Classical Latin orthography</p>
+        </normalization>
+          </editorialDecl>
+      </encodingDesc>
+ 	  <profileDesc>
+		<creation>
+ 		<date/>
+  		</creation>
+  	  <langUsage>
+  		<language ident="lat">latin</language>
+  	  </langUsage>
+  	  <textClass>
+  		<keywords>
+ 		 <list>
+ 		  <item/>
+		  <item/>
+	  	 </list>
+  		</keywords>
+  		<keywords scheme="genre">
+  		 <list>
+   			<item/>
+  		</list>
+  		</keywords>
+  		<keywords scheme="period">
+ 		 <list>
+   			<item/>
+  		 </list>
+  		</keywords>
+ 	   </textClass>
+ 	</profileDesc>
+ </teiHeader>
+<text>
+ <body>	
+<div1>
+        <head>De ratione unciarum</head>
+<p>
+          <pb n="0699A"/>Unciarum quoque divisionem nosse, quae non minus
+temporibus rebusve aliis quam nummis est apta,
+computandis, non ignobilis inventio est. Quibus quia
+et dispersae passim historiae, et ipsa sacra Scriptura
+utitur, nomina pariter et figuras eorum, paucis affigere
+curavimus: a libra incipiens, quae dicta est
+quasi libera, quod liberaliter pondera adaequat; nam
+neque amicum, neque inimicum, nemini favet, nisi
+justitiae.</p>
+</div1>
+
+<div1>
+        <head> <hi>Divisio per uncias.</hi> </head>
+<p>Libra, as, sive assis, est unciarum duodecim, et signatur
+ita: X, vel Ib.</p>
+<p>Deunx, sive labus, unciarum est undecim, et signatur
+ita:  , vel  .</p>
+<p>Decunx, vel dextans, est unciarum decem, et notatur
+<pb n="0699B"/>
+sic:  , vel  .</p>
+<p>Dodrans, sive doras, est unciarum novem, et signatur
+ita:  , vel  .</p>
+<p>Bes, sive bisse, aut besse, est unciarum octo, et notatur
+ita:  , vel  .</p>
+<p>Septunx, sive Septuns, est unciarum septem, et figuratur
+ita:  , vel  .</p>
+<p>Semis, sive semissis, aut sextus, unciarum sex, et
+notatur sic:  , vel S.</p>
+<p>Quinquunx, sive quincuns, unciarum quinque et sic
+denotatur:  .</p>
+<p>Triens, sive treas, est unciarum quatuor, et sic pingitur: 
+.</p>
+<p>Quadrans, sive quadras, est unciarum tres, et delineatur
+sic:  .</p>
+<p>
+          <pb n="0699C"/>Sextans, sive sextas, sunt unciae duae, et notatur
+ita:  .</p>
+<p>Sexcunx, sive sescuncia, est uncia una et semis, dicitur
+etiam sesquiuncia; sic notatur:  .
+</p>
+      </div1>
+
+<div1>
+        <head> <hi>Divisio per scrupulos.</hi> </head>
+<p>Uncia est viginti quatuor scrupulorum, et notatur
+sic: <foreign xml:lang="greek">ξ,</foreign> vel  .</p>
+<p>Semuncia est duodecim scrupulorum, tertia pars unciae,
+et sic denotatur:  .</p>
+<p>Sextulae duae est octo scrupulorum, et formatur
+ita:  .</p>
+<p>Sicilicus est sex scrupulorum, et sic notatur C.</p>
+<p>Sextula, sive sescla, est quatuor scrupulorum, et sic
+formatur:  , aut  , vel  .</p>
+<p>
+          <pb n="0699D"/>Dimidium sextulae, est duorum scrupulorum, et sic
+depingitur:  .</p>
+<p>Scrupulus, sive scripulus, habet sex siliquas, et ita
+notatur:  , vel  .</p>
+<p>Sicilicus, in Sicilia primo inventus.</p>
+<p>Silliqua, genus est farris.</p>
+<p>Haec (inquam) ponderum vocabula, vel characteres,
+non modo ad pecuniam mensurandam, verum ad
+quaevis corpora, sive tempora demetienda conveniunt.
+<pb n="0700A"/>
+Unde et ratio vel mos obtinuit ut in cantione
+computorum, pueri unum et duo, saepius asse et
+dipondio mutentur; item tressis, quartussis, quintussis,
+sextussis, septussis, et caetera hujusmodi,
+quasi tres asses, quatuor asses profertur, et in eumdem
+modum sequentia numerorum quam plurima.
+Sive igitur horam unam, sive diem integrum, sive
+mensem, sive annum, seu certe aliud aliquod majus
+minusve temporis spatium in duodecim partiri vis,
+ipsa duodecima pars uncia est; reliquas undecim
+deuncem appellant. Si in sex partire vis, sexta pars
+sextans; quinque reliquae dextans, vel (ut alii) distas
+vocantur. Si in quatuor, quarta pars quadrantis
+nomen obtinet; residuae tres dodrantis nomen accipiunt.
+Et hujus disciplinae regula solvitur, quod plerosque
+<pb n="0700B"/>
+turbat imperitos, quia Philippus in expositione
+beati Job aestum maris Oceani quotidie bis venire
+describens, adjunxerit hunc aequinoctialis horae
+dodrante transmisso, tardius sine intermissione, sive
+die venire, sive nocte. Porro si per tria quid dividere
+cupis, tertiam partem trientem, duas residuas
+bissem nuncupabis. Si per duo, dimidium semis appellatur
+(duodecima autem pars assis sive librae, est
+uncia, quae habet scrupulos viginti quatuor et sextulas
+sex, ac siliquas centum et quadraginta quatuor;
+scripulus est brevis lapillus). Sic et caetera
+quae verbo melius colloquentis quam scribentis stylo
+disci pariter et doceri queunt. Item de corporibus,
+sive milliarium, sive stadium, sive jugerum, sive
+perticam, sive etiam cubitum, pedemve aut palmum
+<pb n="0700C"/>
+partiri opus habes, praefata ratione facies. Denique
+et in Exodo, dimidium cubiti semis appellatur, narrante
+Mose, quod habuerit arca testamenti duos
+semis cubitos longitudinis, et cubitum ac semissem
+altitudinis. Et in Evangelio, quarta pars totius mundani
+corporis, id est terra, mystice quadrantis nomine
+censetur, cum mittendo in poenam peccatori
+dicitur: Non exies inde, donec reddas novissimum
+quadrantem, id est donec luas terrena peccata, ut
+beatus Augustinus exponit: Hoc enim (inquit) peccator
+audivit, Terra es, et in terram ibis. Quarta
+siquidem pars distinctorum membrorum hujus mundi,
+et novissima terra invenitur, ut incipias a coelo,
+secundum aerem numeres, aquam tertiam, quartam
+terram. Qui etiam in expositione ubi scriptum est:
+<pb n="0700D"/>
+Erat autem Parasceve Paschae, hora quasi sexta,
+hujusce disciplinae meminit, dicens: Non jam plena
+erat sexta, sed quasi sexta, id est peracta quinta, et
+aliquid de sexta esse coeperat; nunquam autem isti
+dicerent quinta et quadrans, aut quinta et triens,
+aut quinta et semis, aut aliquid hujusmodi, si non hae
+partes apud divinos auctores vulgatae invenirentur.
+
+</p>
+      </div1>
+</body>
+  </text>
+</TEI>

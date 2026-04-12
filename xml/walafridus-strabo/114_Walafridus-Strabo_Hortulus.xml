@@ -1,0 +1,682 @@
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+        schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+     <fileDesc>
+         <titleStmt>
+              <title>Hortulus</title>
+              <author ref="http://viaf.org/viaf/47555113">Walafridus Strabo<date>808-849</date>
+        </author>
+         </titleStmt>
+         <editionStmt>
+              <edition>early modern edition, no apparatus</edition>
+              <editor>Jacques-Paul Migne</editor>
+         </editionStmt>
+         <publicationStmt>
+                 <publisher>J. P. Migne</publisher>
+                 <pubPlace>Parisiis</pubPlace>
+                 <date>1852</date>
+              </publicationStmt>
+          <seriesStmt>
+           <title>Patrologia Latina, vol. 114</title>
+           <idno>WalStr.Hortul</idno>
+          </seriesStmt>
+          <notesStmt>
+  			<note/>
+ 		  </notesStmt>
+  		<sourceDesc>
+    		<p>Patrologia Latina</p>
+  		</sourceDesc>
+ 	</fileDesc>
+      <encodingDesc>
+         <projectDesc>
+        <p>this file was encoded in TEI xml for the University of Zurich's <emph>Corpus Corporum</emph> project (www.mlat.uzh.ch) by Ph. Roelli in 2019</p>
+      </projectDesc>
+          <editorialDecl>
+             <normalization>
+          <p>Classical Latin orthography</p>
+        </normalization>
+          </editorialDecl>
+      </encodingDesc>
+ 	  <profileDesc>
+		<creation>
+ 		<date/>
+  		</creation>
+  	  <langUsage>
+  		<language ident="lat">latin</language>
+  	  </langUsage>
+  	  <textClass>
+  		<keywords>
+ 		 <list>
+ 		  <item/>
+		  <item/>
+	  	 </list>
+  		</keywords>
+  		<keywords scheme="genre">
+  		 <list>
+   			<item/>
+  		</list>
+  		</keywords>
+  		<keywords scheme="period">
+ 		 <list>
+   			<item/>
+  		 </list>
+  		</keywords>
+ 	   </textClass>
+ 	</profileDesc>
+ </teiHeader>
+<text>
+ <body>	
+
+<div1>
+        <head>CANISIUS LECTORI.</head>
+<p>
+          <pb n="1119"/>Etsi Hortulus iste Strabi jam olim fuit evulgatus, hic tamen denuo publicare libuit, ut poemata Strabi,
+quoad fieri potest, tandem unum in corpus colligantur. Utinam sancti Galli Vitam ab eodem carmine scriptam
+addere licuisset! Sed absterruit nos codex vitiosissime exaratus, ex quo te non magis expedias quam ex
+turbatis vento foliis Sibyllae. Ut autem noveris quis sit iste Grimaldus, cui Hortulum hunc Strabus consecrat,
+placet ascribere quae de illo notavit R.  P. Jodocus Metzlerus, monasterii S. Galli professus. Ait ergo:
+Grimaldum archicapellanum suum, clericum saecularem, Ludovicus, Austrasiae rex, in locum Engelberti
+<pb n="1121"/>
+defuncti abbatis substituit anno Domini 841, ut habet ms. Chronicon, vel, ut alii, 842. Hic abbas admodum
+bene monasterio praefuit. Non tam in temporalium quam regularium divinarumque rerum cura, etc.
+Excitavit Grimaldus oratorium S. Othmari, et eo corpus illius de ecclesia S. Galli per Salomonem episcopum
+Constantiensem transtulit anno Domini 867, die VIII Kalend. Octob., indict. 1. Ab hoc abbate in monasterium
+receptus est S. Notkerus parvulus; sub eodemque empti sunt et scripti multi optimi libri magnis
+sumptibus. Erant item interior monachorum, et exterior saecularium in monasterio celeberrimae scholae,
+in quibus et principum et nobilium filii accurate instituebantur. Obiit anno 872, cum praefuisset annis
+triginta uno. Et sepultus est, ut colligo ex sequenti epitaphio, in templo S. Othmari; aliud enim condidisse
+non legitur. Epitaphium hoc est:
+<l>Hic. manet interius divinae legis amator</l>
+<l>Grimuualdus humilis, templum hoc qui condere jussit.</l>
+        </p>
+</div1>
+
+<div1>
+        <head>PRAEFATIO AUCTORIS.</head>
+
+<pb n="1121A"/>
+<l>Plurima tranquillae cum sint insignia vitae,</l>
+<l>Non minimum est, si quis Pestanae deditus arti,</l>
+<l>Noverit obsceni curas tractare Priapi.</l> 
+<l>Ruris enim quaecunque datur possessio, seu sit</l>
+<l>Putris arenoso qua torpet glarea tractu,</l>
+<l>Seu pingui mollita graves uligine fetus,</l>
+<l>Collibus erectis alte sita, sive jacenti</l>
+<l>Planitie facilis clivo, seu vallibus horrens;</l>
+<l>Non negat ingenuos olerum progignere fructus:</l>
+<l>Si modo non tua cura gravi compressa veterno,</l>
+<l>Multiplices olitoris opes contemnere stultis</l>
+<l>Ausibus assuescit, callosasque aere diurno</l>
+<l>Detrectat fuscare manus, et stercora plenis</l>
+<l>Vitat in arenti disponere pulvere quallis.</l> 
+<l>
+<pb n="1121B"/>Haec non sola mihi patefecit opinio famae</l>
+<l>Vulgaris, quaesita libris nec lectio priscis,</l>
+<l>Sed labor et studium, quibus otia longa dierum</l>
+<l>Postposui, expertum rebus docuere probatis.</l> 
+</div1>
+
+<div1>
+        <head>I. CULTURAE INITIUM.</head>
+<l>Bruma senectutis vernacula totius anni</l>
+<l>Venter, et ampliflui consumptrix saeva laboris,</l>
+<l>Veris ubi adventu terrarum pulsa sub imas</l>
+<l>Delituit latebras, vestigiaque horrida avarae</l>
+<l>Ver hiemis reduci rerum delere pararet</l>
+<l>Stemmate, et antiquo languentia rura nitori</l>
+<l>Reddere, ver orbis primum caput et decus anni:</l>
+<l>Purior aura diem cum jam reserare serenum</l>
+<l>Inciperet, zephyroque herbae floresque secuti</l>
+<l>
+<pb n="1121C"/>Tenuia porrigerent radicis acumina, caeco</l>
+<l>Tenuia porrigerent radicis acumina, caeco</l>
+<l>Tecta diu gremio, canasque exosa pruinas;</l>
+<l>Cum sylvae foliis, montes quoque gramine pingui,</l>
+<l>Prataque conspicuis vernarent laeta virectis:</l>
+<l>Atriolum, quod pro foribus mihi parva patenti</l>
+<l>Area vestibulo solis convertit ad ortum,</l>
+<l>Urticae implerunt, campique per aequora parvi</l>
+<l>Illita ferventi creverunt tela veneno.</l> 
+<l>Quid facerem? tam spissus erat radicibus infra</l>
+<l>Ordo catenatis, virides ut texere lentis</l>
+<l>Viminibus crates stabuli solet arte magister:</l>
+<l>Ungula cornipedum si (quando humore nocetur</l>
+<l>Collecto) putres imitatur marcida fungos.</l> 
+<l>Ergo moras rumpens Saturni dente latentes</l>
+<l>Aggredior glebas, torpentiaque arva, revulsis</l>
+<l>
+<pb n="1122A"/>Sponte renascentum complexibus urticarum</l>
+<l>Erigo, et umbricolis habitata cubilia talpis</l>
+<l>Diruo, lumbricos revocans in luminis oras.</l> 
+<l>Inde Noti coquitur flabris solisque calore</l>
+<l>Areola, et lignis ne diffluat obsita quadris</l>
+<l>Altius a plano modicum resupina levatur;</l>
+<l>Tota minutatim rastris contunditur uncis,</l>
+<l>Et pinguis fermenta fimi superinsinuatur.</l> 
+<l>Seminibus quaedam tentamus oluscula, quaedam</l>
+<l>Stirpibus antiquis priscae revocare juventae.</l> 
+<l>Denique vernali interdum conspergitur imbre</l>
+<l>Parva seges, tenuesque fovet praeblanda vicissim</l>
+<l>Luna comas. Rursus si quando sicca negabant</l>
+<l>Tempora roris opem, culturae impulsus amore</l>
+<l>(Quippe siti metuens graciles torpescere fibras),</l>
+<l>
+<pb n="1122B"/>Flumina pura cadis inferre capacibus acri</l>
+<l>Curavi studio, et propriis infundere palmis</l>
+<l>Guttatim, ne forte velocior impetus undas</l>
+<l>Ingereret nimias, et semina jacta moveret.</l> 
+<l>Nec mora germinibus vestitur tota tenellis</l>
+<l>Areola, et quanquam illius pars ista sub alto</l>
+<l>Arescat tecto, pluviarum et muneris expers</l>
+<l>Squalleat aerei: pars illa perennibus umbris</l>
+<l>Diffugiat solem: pars haec, quia celsior, ignei</l>
+<l>Sideris accessum lateris neget obice duri:</l>
+<l>Non tamen ulla sibi fuerant quae credita pridem,</l>
+<l>Spe sine crementi pigro sub cespite clausit.</l> 
+<l>Quin potius quae sicca fere, translata subactis</l>
+<l>Suscepit scrobibus, redivivo plena virore</l>
+<l>Restituit, reparans numeroso semina fructu.</l> 
+<l>
+<pb n="1122C"/>Nunc opus ingeniis, docili nunc pectore et ore</l>
+<l>Nomina quo possim viresque attingere tantae</l>
+<l>Messis, ut ingenti res parvae ornentur honore.</l> 
+</div1>
+
+<div1>
+        <head>II. SALVIA.</head>
+<l>Elelifagus prima praefulget honore locorum,</l>
+<l>Dulcis odore, gravis virtute, atque utilis haustu.</l> 
+<l>Pluribus haec hominum morbis prodesse reperta,</l>
+<l>Perpetuo viridi meruit gaudere juventa.</l> 
+<l>Sed tolerat civile malum: nam saeva parentem</l>
+<l>Progenies florum, fuerit ni dempta, perurit,</l>
+<l>Et facit antiquos defungier invida ramos.</l> 
+</div1>
+
+<div1>
+        <head>III. RUTA</head>
+<l>Hoc nemus umbriferum pingit viridissima rutae</l>
+<l>Silvula caeruleae, foliis quae praedita parvis</l>
+<l>
+<pb n="1123A"/>Umbellas jaculata breves, spiramina venti</l>
+<l>Et radios Phoebi caules transmittit ad imos,</l>
+<l>Attactuque graves leni dispergit odores.</l> 
+<l>Haec cum multiplici vigeat virtute medelae,</l>
+<l>Dicitur occultis apprime obstare venenis,</l>
+<l>Toxicaque invasis incommoda pellere fibris.</l> 
+</div1>
+
+<div1>
+        <head>IV. ABROTONUM.</head>
+<l>Nec minus Abrotoni promptum est mirarier alte</l>
+<l>Pubentis frutices, et quas inspicat aristas</l>
+<l>Ramorum ubertas, tenues imitata capillos.</l> 
+<l>Hujus odoratum lento cum vimine crinem</l>
+<l>Paeoniis carptum prodest miscere medelis</l>
+<l>Febribus obstat enim, telum fugat, adjuvat artus</l>
+<l>Quos incerta premit furtivae injuria guttae.</l> 
+<l>Praeterea tot habet vires quot fila comarum.</l> 
+</div1>
+
+<div1>
+        <head>V. CUCURBITA</head>
+
+<pb n="1123B"/>
+<l> Haud secus altipetax, semente cucurbita vili</l>
+<l>Assurgens, parmis foliorum suscitat umbras</l>
+<l>Ingentes, crebrisque jacit retinacula ramis:</l>
+<l>Ac velut ulmum hedera implicuit cum frontibus altam,</l>
+<l>Ruris abusque sinu toti sua brachia circum</l>
+<l>Laxa dedit ligno, summumque secuta cacumen</l>
+<l>Corticis occuluit viridi tutamine rugas:</l>
+<l>Aut arbustivum vitis genus, arbore cum se</l>
+<l>Explicuit quavis, ramorumque alta corymbis</l>
+<l>Vestiit, et propria sursum se sponte levavit:</l>
+<l>Visitur ergo rubens aliena in sede racemus</l>
+<l>Dependere, premit tabulata virentia Bacchus,</l>
+<l>Pampinus et frondes discernit latior altas.</l> 
+<l>
+<pb n="1123C"/>Sic mea sic fragili de stirpe cucurbita surgens</l>
+<l>Diligit appositas, sua sustentacula, furcas,</l>
+<l>Atque amplexa suas uncis tenet unguibus alnos</l>
+<l>Ne vero insano divelli turbine possit,</l>
+<l>Quot generat nodos, tot jam retinacula trudit.</l> 
+<l>Et quoniam duplicem producunt singula funem,</l>
+<l>Undique fulturam dextra laevaque prehendunt.</l> 
+<l>Et velut in fusum nentes cum pensa puellae</l>
+<l>Mollia trajiciunt, spirisque ingentibus omnem</l>
+<l>Filorum seriem pulchros metantur in orbes,</l>
+<l>Sic vaga tortilibus stringunt amenta catenis</l>
+<l>Scalarum, teretes involvuntque illico virgas,</l>
+<l>Viribus et discunt alienis tecta cavarum</l>
+<l>Ardua porticuum volucri superare natatu.</l> 
+<l>Jam quis poma queat ramis pendentia passim</l>
+<l>
+<pb n="1123D"/>Mirari digne? quae non minus undique certis</l>
+<l>Sunt formata viis, quam si tornatile lignum</l>
+<l>Inspicias medio rasum, quod mymphure constat.</l> 
+<l>Illa quidem, gracili primum demissa flagello,</l>
+<l>Oblongo tenuique ferunt ingentia collo</l>
+<l>Corpora: tum vastum laxatur in ilia pondus,</l>
+<l>Totum venter habet, totum alvus, et intus aluntur</l>
+<l>Multa cavernoso sejunctim carcere grana,</l>
+<l>Quae tibi consimilem possunt promittere messem.</l> 
+<l>Ipsis quin etiam teneri sub tempore fructus</l>
+<l>Ante humor quam clausa latens per viscera sero</l>
+<l>
+<pb n="1124A"/>Autumni adventu rarescat, et arida circum</l>
+<l>Restiterit cutis, inter opes transire ciborum</l>
+<l>Saepe videmus, et ardenti sartagine pinguem</l>
+<l>Combibere arvinam, et placidum segmenta saporem</l>
+<l>Ebria multoties mensis praestare secundis.</l> 
+<l>Si vero aestivi sinitur spiramina solis</l>
+<l>Cum genitrice pati, et matura falce recidi,</l>
+<l>Idem fetus in assiduos formarier usus</l>
+<l>Vasorum poterit, vasto dum viscera ventre</l>
+<l>Egerimus, facili radentes ilia torno.</l> 
+<l>Nonnunquam hac ingens sextarius abditur alvo,</l>
+<l>Clauditur aut potior mensurae portio plenae</l>
+<l>Amphora, quae piceo linitur dum glutine, servat</l>
+<l>Incorrupta diu generosi dona Lyaei.</l> 
+</div1>
+
+<div1>
+        <head>VI. PEPONES.</head>
+<l>
+<pb n="1124B"/>Hoc simul in spatio, campo quo figitur imis</l>
+<l>Haec tam laeta seges, vili quam carmine pinxi,</l>
+<l>Visitur alterius vitis genus acre, per aequor</l>
+<l>Serpere pulvereum, et fructus nutrire rotundos</l>
+<l>Pomorum. Haec species terrae super arida vulgo</l>
+<l>Tecta jacens, crementa capit pulcherrima, donec</l>
+<l>Solibus aestivis flavos intincta colores</l>
+<l>Messoris calathos matura fruge replerit.</l> 
+<l>Tum videas aliis oblongo stemmate ventrem</l>
+<l>Demissum, nucis aut ovi versatilis instar:</l>
+<l>Vel qualis manibus quondam suspensa supinis</l>
+<l>Lucet, agens circum lomenti bulla salivam</l>
+<l>Ante recens maceratur aquis quam spuma refusis,</l>
+<l>Dum lentescit adhuc digitis luctantibus, et se</l>
+<l>Alternis vicibus, studioque fricantibus uno</l>
+<l>
+<pb n="1124C"/>Inter utramque manum, parvo fit parvus hiatu</l>
+<l>Exitus: huc stricto lenis meat ore Noti vis,</l>
+<l>Distenditque cavum vitrea sub imagine pondus,</l>
+<l>Et centrum medio confingit labile fundo,</l>
+<l>Undique conveniat cameri quo inflexio tecti.</l> 
+<l>Ergo calybs hujus penetrat dum viscera pomi,</l>
+<l>Elicit humoris largos cum semine rivos</l>
+<l>Multiplici: tum deinde cavum per plurima tergus</l>
+<l>Frusta manu spargens hortorum laetus opimas</l>
+<l>Delicias conviva capit, candorque saporque</l>
+<l>Oblectant fauces: nec duros illa molares</l>
+<l>Esca stupere facit, facili sed mansa voratu</l>
+<l>Vi naturali frigus per viscera nutrit.</l> 
+</div1>
+
+<div1>
+        <head>VII. ABSYNTHIUM.</head>
+<l>Proximus absynthi frutices locus erigit acris,</l>
+<l>
+<pb n="1124D"/>Herbarum matrem simulantes vimine lento.</l> 
+<l>In foliis color est alius, ramisque odor alter</l>
+<l>Puberibus, longeque saporis amarior haustus.</l> 
+<l>Ferventem domuisse sitim, depellere febres</l>
+<l>Hoc solet auxilium clara virtute probatum.</l> 
+<l>Si tibi praeterea caput acri forte dolore</l>
+<l>Pulsetur subito, vel si vertigo fatiget,</l>
+<l>Hujus opem rimare, coquens frondentis amaram</l>
+<l>Absynthi silvam, tum jura lebete capaci</l>
+<l>Effunde, et capitis perfunde cacumina summi.</l> 
+<l>Quo postquam ablueris graciles humore capillos,</l>
+<l>
+<pb n="1125A"/>Devinctas frondes superimposuisse memento.</l> 
+<l>Tum mollis fotos constringat fascia crines,</l>
+<l>Et post non multas elapsi temporis horas</l>
+<l>Hoc inter reliquas ejus mirabere vires.</l> 
+</div1>
+
+<div1>
+        <head>VIII. MARRUBIUM.</head>
+<l>Quid referam juxta positi nimiumque potentis</l>
+<l>Marrubii non vile genus, licet acrius ora</l>
+<l>Mordeat, et longe gustum disjungat odore.</l> 
+<l>Dulce enim olet, non dulce sapit, sed pectoris aegros</l>
+<l>Comprimit angores, tristi dum sumitur haustu,</l>
+<l>Praecipue talis caleat si potus ab igni,</l>
+<l>Et coenam cyathis cogatur claudere crebris,</l>
+<l>Si quando infensae quaesita venena novercae</l>
+<l>Potibus immiscent, dapibusve aconita dolosis</l>
+<l>Tristitia confundunt, extemplo sumpta salubris</l>
+<l>
+<pb n="1125B"/>Potio marrubii suspecta pericula pressat.</l> 
+</div1>
+
+<div1>
+        <head>IX. FENICULUM.</head>
+<l>Nec marathri taceatur honor, quod stipite forti</l>
+<l>Tollitur, et late ramorum brachia tendit;</l>
+<l>Dulce satis gustu, dulcem satis addit odorem.</l> 
+<l>Hoc oculis quos umbra premit prodesse loquuntur.</l> 
+<l>Hujus item semen, fetae cum lacte capellae</l>
+<l>Absumptum, ventris fertur mollire tumorem,</l>
+<l>Cunctantisque moras dissolvere protinus alvi</l>
+<l>Praeterea radix marathri, commixta liquori</l>
+<l>Lenaeo, tussim percepta repellit anhelam.</l> 
+</div1>
+
+<div1>
+        <head>X. GLADIOLA.</head>
+<l>Te neque transierim Latiae cui libera linguae</l>
+<l>Nomine digladii nomen facundia finxit.</l> 
+<l>
+<pb n="1125C"/>Tu mihi purpurei progignis floris honorem,</l>
+<l>Prima aestate gerens violae jucunda nigellae</l>
+<l>Munera, vel qualis mensa sub Apollinis alta</l>
+<l>Investis pueri pro morte recens Hyacinthus</l>
+<l>Exiit, et regis signavit vertice nomen.</l> 
+<l>Radicis ramenta tuae siccata fluenti</l>
+<l>Diluimus contusa mero, saevumque dolorem</l>
+<l>Vesicae premimus tali, non secius, arte.</l> 
+<l>Pignore, fullo, tuo, lini candentia texta</l>
+<l>Efficit ut rigeant, dulcesque imitentur odores.</l> 
+</div1>
+
+<div1>
+        <head>XI. LIBISTICUM.</head>
+<l>Inter odoratam memorare libistica silvam</l>
+<l>Fortia suadet amor parvi diffusior horti.</l> 
+<l>Hoc germen succo quamvis et odore gemellis</l>
+<l>
+<pb n="1125D"/>Orbibus efficere et tenebras inferre putetur,</l>
+<l>Semina saepe tamen quaesitis addere curis</l>
+<l>Parva solent, famamque aliena laude mereri.</l> 
+</div1>
+
+<div1>
+        <head>XII. CAEREFOLIUM.</head>
+<l>Quae tot bellorum, tot famosissima rerum</l>
+<l>Magnarum monumenta sacro pia conficis ore,</l>
+<l>Exiles, Erato, non dedignare meorum</l>
+<l>Divitias olerum versu perstringere mecum.</l> 
+<l>Infirmis divisa licet Macedonia ramis</l>
+<l>Spargitur, et crebris ignobile semen aristis</l>
+<l>Sufficit, illa tamen, toto reparabilis anno,</l>
+<l>Pauperiem largo solatur munere plebis</l>
+<l>
+<pb n="1126A"/>Indignae, nec non restringere sanguinis undas</l>
+<l>Corpore diffusas, facili solet obvia gustu.</l> 
+<l>Illa quoque infesto venter dum forte dolore</l>
+<l>Turbatur, fomenta super non irrita ducit,</l>
+<l>Puleium sibimet frondesque papaveris addens.</l> 
+</div1>
+
+<div1>
+        <head>XIII. LILIUM.</head>
+<l>Lilia quo versu candentia, carmine quove</l>
+<l>Jejunae macies satis efferat arida musae?</l> 
+<l>Quorum candor habet nivei simulacra nitoris.</l> 
+<l>Dulcis odor, silvas imitatur flore Sabaeas.</l> 
+<l>Non Parius candore lapis, non nardus odore</l>
+<l>Lilia nostra premit: nec non si perfidus anguis</l>
+<l>Ingenitis collecta dolis serit ore venena</l>
+<l>Pestifero, caecum per vulnus ad intima mortem</l>
+<l>Corde feram mittens, pistillo lilia praesta</l>
+<l>
+<pb n="1126B"/>Commacerare gravi, succosque haurire falerno.</l> 
+<l>Si quod contusum est summo liventis in ore</l>
+<l>Ponatur punctim, tum jam dignoscere vires</l>
+<l>Magnificas hujusce datur medicaminis ultro.</l> 
+<l>Haec et jam laxis prodest contusio membris.</l> 
+</div1>
+
+<div1>
+        <head>XIV. PAPAVER.</head>
+<l>Et cereale quidem nugarum in parte papaver</l>
+<l>Hac memorare placet, quod raptae moesta puellae</l>
+<l>Mater ut immensis optata oblivia mentem</l>
+<l>Exuerent curis, fertur Latona vorasse.</l> 
+<l>Hoc simul auxilio carbunculus, ater ab imo</l>
+<l>Pectore qui ructus nimium convolvit amaros</l>
+<l>Oris adusque fores, reprimi persaepe videtur.</l> 
+<l>Hujus ad alta caput, granorum semine fetum</l>
+<l>
+<pb n="1126C"/>Protento fragilique solet se tollere collo,</l>
+<l>Inque modum mali, regio cui Punica nomen</l>
+<l>Indidit, unius patulo sub pellis amictu</l>
+<l>Grana celebrandae virtutis plurima claudit.</l> 
+<l>Deque sono mandentis habet formabile nomen.</l> 
+</div1>
+
+<div1>
+        <head>XV. SCLAREA.</head>
+<l>Hic umbrosa novos inter sclarea virores,</l>
+<l>Stipite praevalido assurgens, ramosque comasque</l>
+<l>Altius extollit: quae quamvis rarius ulli</l>
+<l>Quaesita auxilio, medicorum pene putetur</l>
+<l>Effugisse manus, dulci tamen indita caldae</l>
+<l>Et vires et odorati fermenta saporis</l>
+<l>Praestat, eam juxta hortensis non extima costi</l>
+<l>Silva latet, stomachique moras ventremque salubri</l>
+<l>
+<pb n="1126D"/>Provocat auxilio, radicis munere coctae.</l> 
+</div1>
+
+<div1>
+        <head>XVI. MENTHA.</head>
+<l>Nec mihi defuerit vulgaris copia menthae</l>
+<l>Multa per et genera et species diversa coloresque</l>
+<l>Et vires: hujus quoddam genus utile vocem</l>
+<l>Raucisonam claro rursus redhibere canori</l>
+<l>Posse putant, ejus succos si fauce vorarit</l>
+<l>Jejuna, quem crebra premens raucedo fatigat.</l> 
+<l>Est aliud praepingue genus hujusce frutecti,</l>
+<l>Quod jam non parvi diffundat germinis umbras,</l>
+<l>Celsa ebuli sed more petens, a stipite forti</l>
+<l>Undique majores foliorum porrigat alas,</l>
+<l>
+<pb n="1127A"/>Quis odor alter inest, pauloque immitior haustus.</l> 
+<l>Sed si qui vires, species, et nomina menthae</l>
+<l>Ad plenum memorare potest, sciat ille necesse est</l>
+<l>Aut quot Erythreo volitent in gurgite pisces,</l>
+<l>Lemnius aut altum quot in aera Mulciber ire</l>
+<l>Scintillas vastis videat fornacibus Aetnae.</l> 
+</div1>
+
+<div1>
+        <head>XVII. PULEIUM.</head>
+<l>Non patitur cunctas angustia carminis hujus</l>
+<l>Pulei virtutes celeri comprendere versu.</l> 
+<l>Hoc apud Indorum tanti constare peritos</l>
+<l>Fertur, apud Gallos quanti valet Indica nigri</l>
+<l>Congeries piperis, quis jam dubitare sinetur</l>
+<l>Hac herba plures leniri posse labores?</l> 
+<l>Quam pretiis inhianter emit ditissima tantis</l>
+<l>Gens, hebenoque auroque fluens, et mira volenti</l>
+<l>
+<pb n="1127B"/>Quaeque ferens mundo, o magni laudanda Tonantis</l>
+<l>Virtus et ratio, nullis quae munera terris</l>
+<l>Larga suae non pandit opis, quae rara sub isto</l>
+<l>Axe videre soles, aliis in partibus horum</l>
+<l>Copia tanta jacet, quantam vilissima tecum</l>
+<l>Efficiunt: rursus quaedam quae spreta videntur</l>
+<l>Forte tibi, magno mercantur ditia regna,</l>
+<l>Altera ut alterius potiatur fenore tellus,</l>
+<l>Orbis et in toto per partes una domus sit.</l> 
+<l>Puleium quam decoctum curabit amice</l>
+<l>Et potu et fotu stomachum (mihi crede) morantem.</l> 
+<l>Dum canimus quae certa gravi ratione tenemus</l>
+<l>Quaedam audita, et jam vero miscere cothurn</l>
+<l>Fas ususque sinit: ramum conjungito pulei</l>
+<l>
+<pb n="1127C"/>Auriculae, ne forte caput turbaverit aestus</l>
+<l>Solis in aerio si te perflarit aperto.</l> 
+<l>Quod nisi me currens deponere vela Thalia</l>
+<l>Cogeret, ac tandem portus intrare moneret,</l>
+<l>Hinc tibi multiplices poteram decerpere flores.</l> 
+</div1>
+
+<div1>
+        <head>XVIII. APIUM.</head>
+<l>Quamvis in nostris apium vilesceret nortis,</l>
+<l>Et solito id multi prodesse sapore notarent,</l>
+<l>Plura tamen propriis medicamina viribus, acri</l>
+<l>Exhibet auxilio, cujus si trista capessas</l>
+<l>Semina, torquentes urinae frangere tricas</l>
+<l>Dicitur, ipsum etiam tenero cum germine mansum</l>
+<l>Concoquit errantes stomachi penetralibus escas.</l> 
+<l>Corporis hunc regem turbans si nausea vexet,</l>
+<l>Mox apium lympha tristique bibatur aceto,</l>
+<l>
+<pb n="1127D"/>Passio tum celeri cedet devicta medelae.</l> 
+</div1>
+
+<div1>
+        <head>XIX. BETTONICA.</head>
+<l>Montibus et silvis, pratis et vallibus imis</l>
+<l>Bettonicae pretiosa licet collectio cunctis</l>
+<l>Pene locis superet passim, tamen hanc quoque noster</l>
+<l>Hortus habet, cultaque docet mansuescere terra.</l> 
+<l>Haec tantum meruit generali nomine laudis,</l>
+<l>Ut si quid mea Musa velit superaddere, tandem</l>
+<l>Mole operis devicta sui, jam sentiat, illa</l>
+<l>Utilitate minus quidquid deprompserit esse.</l> 
+<l>Hanc viridem si forte tuos coneris in usus</l>
+<l>Carpere, siccatamve hiemi deponere pigrae,</l>
+<l>Turbida sive tuas oblectant pocula fauces,</l>
+<l>Seu potius longo tibi defecata labore</l>
+<l>
+<pb n="1128A"/>Dona placent, hujus virtus mirabilis herbae</l>
+<l>Omnia sufficiet, quam quosdam pendere tanti</l>
+<l>Novimus, ut contra, totum si injuria corpus</l>
+<l>Impetit interius, muniri viribus ejus</l>
+<l>Sese posse rati, soleant haurire diebus</l>
+<l>Continuis hoc acre genus medicaminis almi.</l> 
+<l>Praeterea caput infesto si vulnere fractum</l>
+<l>Tabuerit, tum crebra terens imponito sacrae</l>
+<l>Tegmina bettonicae, statim mirabere vires</l>
+<l>Illius in solidum fuerit dum clausa cicatrix.</l> 
+</div1>
+
+<div1>
+        <head>XX. AGRIMONIA.</head>
+<l>Hic quoque sarcocolam, campos quae plurima passim</l>
+<l>Vestit, et effetis silvarum inventa sub umbris</l>
+<l>Nascitur, ordinibus facile est discernere pulchris.</l> 
+<l>Haec praeter varium latae virtutis honorem,</l>
+<l>
+<pb n="1128B"/>Trita domat ventris praedirum et pota dolorem.</l> 
+<l>Si quae forte chalybs infensus vulnera membris</l>
+<l>Indiderit nostris, hujus tentare jubemur</l>
+<l>Auxilium, partique imponere tonsa patenti</l>
+<l>Germina, maturum nacturi hac arte vigorem</l>
+<l>Si tamen addatur mordens cataplasmati acetum.</l> 
+</div1>
+
+<div1>
+        <head>XXI. AMBROSIA.</head>
+<l>Haud procul ambrosiam vulgo quam dicere mos est</l>
+<l>Erigitur, laudata quidem; sed an ista sit illa</l>
+<l>Cujus in antiquis creberrima mentio libris</l>
+<l>Fit dubium est multis. Medici tamen arte suapte</l>
+<l>Hanc utcunque colunt, tantumque haec sanguinis hausta</l>
+<l>Absumit, quantum potus ingesserit alvo.</l> 
+</div1>
+
+<div1>
+        <head>XXII. NEPETA.</head>
+<l>
+<pb n="1128C"/>Herbarum in numero, quas hortulus ille recenti</l>
+<l>Semper prole creat, nepetae non segnior exit</l>
+<l>Surculus, urticam foliis simulantibus, alto</l>
+<l>Vertice pergratum late largitus odorem.</l> 
+<l>Haec variis olim morborum accommoda curis,</l>
+<l>Non extrema alias inter decernitur herbas.</l> 
+<l>Hujus enim succus, roseo commistus olivo,</l>
+<l>Efficit unguentum, laesae quod vulnera carnis</l>
+<l>Atque cicatricum deformia signa novarum</l>
+<l>Posse abolere aiunt, prisco reparare nitori,</l>
+<l>Et revocare pilos plagae quos forte recentis</l>
+<l>Pestis hiulca tulit sanie taboque perosos.</l> 
+</div1>
+
+<div1>
+        <head>XXIII. RAPHANUS.</head>
+<l>Hinc raphanum radice potens, satoque comarum</l>
+<l>Tegmine sublatum, extremus facit ordo videri</l>
+<l>
+<pb n="1128D"/>Cujus amara satis, quatienti viscera tussim,</l>
+<l>Mansa premit radix, triti quoque seminis haustus</l>
+<l>Ejusdem vitio pestis persaepe medetur.</l> 
+</div1>
+
+<div1>
+        <head>XXIV. ROSA.</head>
+<l>Jam nisi me fessum via longior indupediret,</l>
+<l>Scrupeus atque novi tereretur carminis ordo,</l>
+<l>Debueram viburna rosae pretiosa metallo</l>
+<l>Pactoli et niveis Arabum circumdare gemmis.</l> 
+<l>Haec, quia non Tyrio Germania tingitur ostro</l>
+<l>Lata nec ardenti se Gallia murice jactat,</l>
+<l>Lutea purpureis reparat crementa quotannis,</l>
+<l>Ubertum floris, tantum qui protinus omnes</l>
+<l>Herbarum vicisse comas, virtute et odore</l>
+<l>Dicitur, ut merito florum flos esse feratur.</l> 
+<l>
+<pb n="1129A"/>Inficit hic oleum proprio de nomine dictum,</l>
+<l>Quod quam saepe fiat mortalibus utile curis,</l>
+<l>Nec meminisse potest hominum, nec dicere quisquam.</l> 
+<l>Huic famosa suos opponunt lilia flores,</l>
+<l>Longius horum et jam spirans odor imbuit auras.</l> 
+<l>Sed si quis nivei candentia germina fructus</l>
+<l>Triverit, aspersi mirabitur illicet omnem</l>
+<l>Nectaris ille fidem celeri periise meatu.</l> 
+<l rend="indent">Hoc quia virginitas fama subnixa beata</l>
+<l>Flore nitet, quam si nullus labor exagitarit</l>
+<l>Sordis, et illiciti non fregerit ardor amoris,</l>
+<l>Flagrat odore suo. Porro si gloria pessum</l>
+<l>Integritatis eat, fateor, mutabit odorem.</l> 
+<l>Haec duo namque probabilium genera inclyta florum</l>
+<l>Ecclesiae summas signant per saecula palmas</l>
+<l>
+<pb n="1129B"/>Sanguine martyrii carpunt quae dona rosarum,</l>
+<l>Liliaque in fidei gestant candore nitentis.</l> 
+<l>O mater virgo, fecundo germine mater,</l>
+<l>Virga fide intacta, sponsi de nomine sponsa,</l>
+<l>Sponsa, columba, domus, regina, fidelis amica,</l>
+<l>Bello carpe rosas, laeta arripe lilia pace,</l>
+<l>Flos tibi sceptrigero venit generamine Jesse,</l>
+<l>
+<pb n="1130A"/>Unicus antiquae reparator stirpis et auctor.</l> 
+<l>Lilia qui verbis vitaque dicavit amoena,</l>
+<l>Morte rosas tingens, pacemque et praelia membris</l>
+<l>Liquit in orbe suis, virtutem amplexus utramque,</l>
+<l>Praemiaque ambobus servans aeterna triumphis.</l> 
+</div1>
+
+<div1>
+        <head>DICATIO OPUSCULI.</head>
+<l>Haec tibi servitii munuscula vilia parvi</l>
+<l>Strabo tuus, Grimalde pater doctissime, servus</l>
+<l>Pectore devoto, nullius ponderis offert.</l> 
+<l>Ut cum conseptu viridis consederis horti</l>
+<l>Super opacatas frondenti germine malos,</l>
+<l>Persicus imparibus crines ubi dividit umbris,</l>
+<l>Dum tibi cana legunt tenera lanugine poma</l>
+<l>Ludentes pueri, schola laetabunda tuorum,</l>
+<l>Atque volis ingentia mala capacibus indunt;</l>
+<l>
+<pb n="1130B"/>Grandia conantes includere corpora palmis:</l>
+<l>Quo moneare habeas nostri pater alme laboris</l>
+<l>Dum relegis quae dedo volens, interque legendum</l>
+<l>Ut vitiosa seces deposco, placentia firmes.</l> 
+<l>Te Deus aeterna faciat virtute virentem,</l>
+<l>Immarcescibilis palmam contingere vitae;</l>
+<l>Hoc Pater, hoc Natus, hoc Spiritus annuat almus.</l> 
+
+</div1>
+</body>
+  </text>
+</TEI>

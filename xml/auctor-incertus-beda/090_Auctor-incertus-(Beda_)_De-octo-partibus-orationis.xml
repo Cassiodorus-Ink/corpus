@@ -1,0 +1,926 @@
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+        schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+     <fileDesc>
+         <titleStmt>
+              <title>De octo partibus orationis</title>
+              <author>Auctor incertus (Beda?)<date/> </author>
+         </titleStmt>
+         <editionStmt>
+              <edition>early modern edition, no apparatus</edition>
+              <editor>Jacques-Paul Migne</editor>
+         </editionStmt>
+         <publicationStmt>
+                 <publisher>J. P. Migne</publisher>
+                 <pubPlace>Parisiis</pubPlace>
+                 <date>1850</date>
+              </publicationStmt>
+          <seriesStmt>
+           <title>Patrologia Latina, vol. 90</title>
+           <idno>AuInBe.DeOcPaO</idno>
+          </seriesStmt>
+          <notesStmt>
+  			<note/>
+ 		  </notesStmt>
+  		<sourceDesc>
+    		<p>Patrologia Latina</p>
+  		</sourceDesc>
+ 	</fileDesc>
+      <encodingDesc>
+         <projectDesc>
+        <p>this file was encoded in TEI xml for the University of Zurich's <emph>Corpus Corporum</emph> project (www.mlat.uzh.ch) by Ph. Roelli in 2019</p>
+      </projectDesc>
+          <editorialDecl>
+             <normalization>
+          <p>Classical Latin orthography</p>
+        </normalization>
+          </editorialDecl>
+      </encodingDesc>
+ 	  <profileDesc>
+		<creation>
+ 		<date/>
+  		</creation>
+  	  <langUsage>
+  		<language ident="lat">latin</language>
+  	  </langUsage>
+  	  <textClass>
+  		<keywords>
+ 		 <list>
+ 		  <item/>
+		  <item/>
+	  	 </list>
+  		</keywords>
+  		<keywords scheme="genre">
+  		 <list>
+   			<item/>
+  		</list>
+  		</keywords>
+  		<keywords scheme="period">
+ 		 <list>
+   			<item/>
+  		 </list>
+  		</keywords>
+ 	   </textClass>
+ 	</profileDesc>
+ </teiHeader>
+<text>
+ <body>	
+<div1>
+        <head>De octo partibus orationis</head>
+<p>
+          <pb n="0631C"/>Partes orationis sunt octo. Nomen, pronomen,
+verbum, adverbium, participium, conjunctio, praepositio,
+interjectio. Ex his duae sunt principales partes
+orationis, nomen, verbum. Latini articulum non
+adnumerant, Graeci interjectionem. Multi plures,
+multi pauciores partes orationis putant; verum ex
+his omnibus tres sunt, quae sex casibus inflectuntur:
+nomen, pronomen et participium. Nomen est pars
+orationis, cum casu corpus aut rem proprie communiterve
+significans. Proprie, ut <hi>Roma, Tiberis;</hi> 
+communiter, ut <hi>urbs, flumen.</hi> Nomini accidunt sex:
+qualitas, comparatio, genus, numerus, figura et casus.
+Nomen, unius nominis appellatio, multarum
+vocabulum est rerum, sed modo nomina generaliter
+dicimus. Qualitas nominum bipartita est; aut enim
+propria sunt nomina, aut appellativa. Propriorum
+<pb n="0631D"/>
+nominum, secundum Latinos, quatuor sunt species:
+praenomen, nomen, cognomen, agnomen, ut <hi>Publius
+Cornelius Scipio Africanus.</hi> Communia praenomina
+aut singulis litteris notantur, ut <hi>C. Caesar, L. Catilina,</hi> 
+aut binis, ut <hi>Gn. Pompeius,</hi> aut trinis, ut, <hi>Sex. Roscius.</hi> 
+ Appellativorum multae sunt species;
+alia enim sunt corporalia, ut <hi>pietas, justitia, dignitas;</hi> 
+alia sunt primae positionis, ut <hi>mons, schola;</hi> 
+alia derivativa, ut <hi>Montanus, scholasticus;</hi> alia diminutiva,
+ut, <hi>monticulus.</hi> Diminutivorum nominum tres
+sunt gradus, quorum forma quo magis minuitur,
+crescit saepe numerus syllabarum. Sunt etiam quaedam
+diminutiva, quorum origo non cernitur, ut <hi>fabula, macula, tabula, vinculum.</hi> 
+ Sunt nomina tota
+Graecae declinationis, ut <hi>Temesto, Calypso, Pan.</hi> 
+Sunt tota conversa in Latinam regulam: <hi>Polydectes,
+Pollux, Odysseus, Ulysses.</hi> Sunt inter Graecam Latinamque
+formam, quae netha appellantur, ut <hi>Achilles,
+Agamemnon.</hi> Sunt alia nomina quae una appellatione
+<pb n="0632C"/>
+plura signant, ut <hi>nepos, acies, aries.</hi> Sunt etiam alia
+synonyma vel polyonymata, ut <hi>terra, humus, tellus,
+ensis, mucro, gladius.</hi> Alia patronymica, ut <hi>Pelides,
+Atrides.</hi> Haec et ab avis et patribus saepe fiunt. In his
+quae Graeca sunt, sive mascula, sive femina fuerint,
+Graecam magis servabimus regulam. Alia horum
+mascula, aut in <hi>des</hi> exeunt, ut <hi>Atrides,</hi> ab Atreo,
+aut in <hi>lius,</hi> ut <hi>Pelius,</hi> a Peleo; aut in <hi>ion,</hi> ut <hi>Nereion,</hi> 
+a Nereo. Feminina autem in <hi>is</hi> exeunt, ut <hi>Atreis;</hi> 
+ aut in <hi>as,</hi> ut <hi>Pelias;</hi> aut in <hi>ne,</hi> ut <hi>Nerine.</hi> 
+Sunt alia thetica, id est possessiva, quae in <hi>ius</hi> 
+exeunt, ut <hi>Evandrius ensis, Agamemnoniae, Mycenae;</hi> 
+alia mediae significationis, et adjecta nominibus, ut, <hi>magnus, fortis.</hi> 
+ Dicimus enim, magnus vir, fortis exercitus.
+Haec etiam epitheta dicuntur. Alia qualitatis,
+ut <hi>bonus, malus;</hi> alia quantitatis, ut <hi>magnus, parvus;</hi> 
+<pb n="0632D"/>
+alia gentis, ut <hi>Graecus, Hispanus;</hi> alia patriae, ut <hi>Thebanus, Romanus;</hi> 
+ alia numeri, ut, <hi>unus, duo;</hi> alia
+ordinis, ut <hi>primus, secundus.</hi> Sed <hi>primus</hi> de multis;
+de duobus <hi>prior</hi> dicitur; sicut et de duobus <hi>alterum</hi> 
+dicimus; ita de multis <hi>alium.</hi> Sunt alia ad aliquid
+dicta, ut <hi>pater, frater;</hi> sunt alia ad aliquid quodammodo
+se habentia, ut <hi>dexter, sinister.</hi> Haec et comparativum
+gradum admittunt, ut <hi>dexterior, sinisterior.</hi> 
+Sunt alia generalia, ut <hi>corpus;</hi> alia specialia,
+ut <hi>lapis, homo, lignum;</hi> alia facta de verbo, ut <hi>doctor,
+factor, lector;</hi> alia similia participiis, ut <hi>demens,
+sapiens, potens;</hi> alia verbis similia, ut <hi>comedo, palpo,
+contemplator, speculator.</hi> </p>
+<p>Comparationis gradus sunt tres: positivus, comparativus,
+et superlativus. Positivus, ut <hi>fortis;</hi> comparativus,
+ut <hi>fortior;</hi> superlativus, ut <hi>fortissimus.</hi> 
+Sed comparativus gradus generis est semper communis.
+Comparantur autem nomina quae aut qualitatem
+aut quantitatem significant, sed non omnia
+<pb n="0633A"/>
+nomina per omnes gradus exeunt. Alias enim positivus
+tantum invenitur, ut <hi>mediocris;</hi> alias positivus
+et comparativus tantum, ut <hi>senex, senior, juvenis
+juvenior;</hi> alias positivus et superlativus, ut <hi>pius,
+piissimus.</hi> Nam pro secundo gradu, <hi>magis</hi> adverbium
+ponitur, ut <hi>magis pius;</hi> alias comparativus et superlativus,
+ut <hi>ulterior, ultimus;</hi> alias superlativus tantum,
+ut <hi>novissimus.</hi> Extra hanc formam sunt, ut <hi>bonus</hi> 
+ et <hi>malus,</hi> et <hi>magnus.</hi> Dicimus enim, <hi>bonus,
+melior, optimus; malus, pejor, pessimus; magnus, major,
+maximus.</hi> Comparatio nominum proprie in comparativo
+et superlativo gradu est constituta. Nam
+positivus perfectus et absolutus est. Saepe autem
+comparativus gradus praeponitur superlativo, ut, <hi>stultior stultissimo,</hi> 
+ et <hi>major maximo.</hi> Saepe minus
+positivo significat, quamvis recipiat comparationem,
+ut <hi>mare Ponticum dulcius quam caetera maria.</hi> Saepe
+idem pro positivo positus minus positivo significat, et
+nulli comparatur, ut:
+<l>
+<pb n="0633B"/>Jam senior, sed cruda Deo viridisque senectus.</l> 
+Sunt nomina significatione diminutiva, intellectu
+comparativa, ut, <hi>grandiusculus, majusculus, minusculus.</hi> 
+Comparativo <hi>tam,</hi> aut <hi>minus,</hi> aut <hi>minime,</hi> aut <hi>magis,</hi> 
+ aut <hi>maxime</hi> addici non oportet; addicuntur
+autem positivo tantum. Dicimus enim <hi>tam malus,
+minus bonus, minus malus, magis bonus, magis malus,
+maxime bonus, maxime malus.</hi> Comparativus gradus
+ablativo casui adjungitur, utriusque numeri; sed tum
+utimur, cum aliquem vel alieno, vel suo gradui comparamus,
+ut: <hi>Hector fortior Diomede, vel audacior
+Trojanis fuit;</hi> aut dicimus, <hi>fortior hic quam ille.</hi> Supertativus
+autem tantum genitivo plurali adjungitur;
+sed nunc hoc utimur, cum aliquem suo gradui comparamus,
+ut: <hi>Hector fortissimus Trojanorum fuit.</hi> 
+Plerumque superlativus pro positivo ponitur, et nulli
+comparatur, ut <hi>Jupiter optimus maximus.</hi> Interdum
+comparativus nominativo adjungitur, ut <hi>doctior hic
+quam ille.</hi> Genera nominum sunt quatuor: masculinum,
+<pb n="0633C"/>
+femininum, neutrum, commune. Masculinum
+est cui numero singulari, casu nominativo, pronomen
+vel articulus praeponitur <hi>hic,</hi> ut, <hi>hic magister.</hi> 
+Femininum est cui numero singulari, casu nominativo,
+pronomen vel articulus praeponitur <hi>haec,</hi> ut, <hi>haec musa.</hi> 
+ Neutrum est cui numero singulari, casu
+nominativo, pronomen vel articulus praeponitur <hi>hoc,</hi> 
+ut, <hi>hoc scamnum.</hi> Commune est quod simul masculinum
+femininumque significat, ut, <hi>hic</hi> et <hi>haec sacerdos.</hi> 
+Sed ex his vel principalia, vel sola genera duo sunt:
+masculinum et femininum, nam neutrum de utroque
+nascitur. Est etiam trium generum commune,
+quod omne dicitur: ut, <hi>hic</hi> et <hi>haec</hi> et <hi>hoc felix.</hi> Est
+epicoenum, id est promiscuum, quod sub una significatione
+marem et feminam comprehendit, ut <hi>passer</hi> 
+et <hi>aquila.</hi> Sunt praeterea alia sono masculina, intellectu
+feminina, ut <hi>eunuchus comaedia, Orestes tragaedia,
+Centauris navis;</hi> alia sono feminina, intellectu
+masculina, ut, <hi>Fenestella scriptor, Aquila orator;</hi> alia
+sono neutra, intellectu feminina, ut <hi>Phronesium,
+<pb n="0633D"/>
+Glycerium, Sophronium,</hi> quae mulieres sunt; alia
+sono feminina, intellectu neutra, ut <hi>poema, stemma;</hi> 
+alia sono masculina, intellectu neutra, ut <hi>pelagus,
+vulgus.</hi> Sunt praeterea nomina in singulari numero
+alterius generis, et in plurali alterius; ut, <hi>balneum,
+tartarus, coelum, porrum, caepe, formanium.</hi> Sunt item
+nomina incerti generis, inter masculinum et femininum,
+ut <hi>cortex, radix, silex, finis, stirps, pinus, pampinus,
+dies.</hi> Sunt incerti generis, inter masculinum
+et neutrum, ut <hi>frenus, clypeus, vulgus, specus.</hi> Sunt
+nomina incerti generis inter femininum et neutrum,
+ut <hi>buxus, pyrus, prunus, malus,</hi> sed neutro genere
+fructum, feminino ipsas arbores dicimus saepe. Sunt
+etiam genera nominum fixa, sunt mobilia. Fixa sunt,
+quae in alterum genus flecti non possunt, ut <hi>pater,
+mater, frater, soror.</hi> Mobilia autem, aut propria
+sunt, et duo genera ex se faciunt, ut <hi>Caius, Caia,
+Martius, Martia;</hi> aut appellativa sunt, et tria genera
+faciunt, ut <hi>bonus, bona, bonum; malus, mala, malum.</hi> 
+Sunt item alia nec in eorum fixa, nec in eorum mobilia,
+<pb n="0634A"/>
+ut <hi>draco dracaena, leo leaena, gallus, gallina, rex,
+regina.</hi> Sunt diminutiva, quae non servant genera,
+quae ex nominibus primae positionis receperunt, ut, <hi>scutum, scutella, pistrinum, pistrilla, canis, canicula,
+rana, ranunculus, statua, statiuncula.</hi> 
+ Nomen in <hi>a</hi> vocalem
+desinens, nominativo casu, numero singulari,
+aut masculinum est, ut <hi>Agrippa;</hi> aut femininum, ut <hi>Martia;</hi> 
+ aut neutrum, ut <hi>toreuma,</hi> sed tum Graecum
+est; aut commune, ut <hi>advena;</hi> aut epicoenum, ut <hi>aquila.</hi> 
+ Nomen in <hi>e</hi> vocalem desinens in nominativo
+casu, numero singulari, aut femininum est, ut <hi>Euterpe;</hi> 
+aut neutrum, ut <hi>sedile.</hi> Nomen in <hi>i</hi> vocalem
+desinens nominativo casu, numero singulari, aut neutrum
+Graecum est, ut <hi>gummi, sinapi;</hi> aut trium generum,
+ut <hi>abdolon,</hi> ut <hi>frugi, nihili.</hi> Nomen in <hi>o</hi> vocalem
+desinens nominativo casu, numero singulari, aut masculinum
+est, ut <hi>Scipio;</hi> aut femininum, ut <hi>Juno,</hi> aut
+commune, ut <hi>pumilio.</hi> Nomen in <hi>u</hi> vocalem desinens
+nominativo casu, numero singulari tantum neutrum
+est, ut <hi>cornu, genu, gelu.</hi> Sed haec nomina, et quae in
+<pb n="0634B"/>
+consonantes desinunt, diversas regulas et multiplices
+habent. Numeri sunt duo: singularis et pluralis. Singularis,
+ut <hi>hic sapiens;</hi> pluralis, ut <hi>hi sapientes.</hi> Est et dualis
+numerus, qui singulariter enuntiari non potest, <hi>hi ambo, hi duo.</hi> 
+ Sunt etiam nomina numero communia, <hi>ut res, nubes, dies.</hi> 
+ Sunt semper singularia generis
+masculini, ut <hi>Publius, sanguis.</hi> Sunt semper
+pluralia, ut <hi>manes, Quirites.</hi> Sunt semper singularia
+generis feminini, ut <hi>pax, lux.</hi> Sunt semper pluralia,
+ut <hi>Kalendae, nundinae, feriae, nuptiae, quadrigae.</hi> Sunt
+semper singularia generis neutri, ut <hi>pus, virus, aurum,
+argentum, oleum, ferrum, triticum;</hi> haec et fere
+caetera, quae ad mensuram pondusve referuntur,
+quaeque, multa consuetudine, <hi>arma, Florialia, Saturnalia.</hi> 
+Sunt quaedam positione singularia, intellectu
+pluralia, ut <hi>populus, concio, plebs.</hi> Sunt quaedam
+positione pluralia, intellectu singularia, ut <hi>Athenae,
+Thebae, Cumae.</hi> Figurae nominibus accidunt duae:
+simplex et composita. Simplex, ut <hi>doctus, potens;</hi> 
+<pb n="0634C"/>
+composita, ut <hi>indoctus, impotens.</hi> Componuntur autem
+nomina modis quatuor: ex duobus integris, ut <hi>suburbanus;</hi> 
+ ex duobus corruptis, ut <hi>efficax, municeps;</hi> 
+ex integro et corrupto, ut <hi>ineptus, insulsus;</hi> 
+ex corrupto et integro, ut, <hi>nugigerulus.</hi> Componuntur
+etiam ex pluribus, ut <hi>inexpugnabilis, imperterritus.</hi> 
+In declinatione compositorum nominum animadvertere
+debemus quod ea quae ex duobus nominativis
+composita fuerint per omnes casus ex utraque parte
+declinari possunt, ut <hi>eques Romanus, praetor urbanus.</hi> 
+Quae ex nominativo et quolibet alio casu composita
+fuerint ea parte declinari tantum qua fuerit nominativus
+casus, ut <hi>praefectus equitum,</hi> vel <hi>senatus consultum.</hi> 
+Providendum est autem, ne ea nomina componamus
+quae aut composita sunt, aut componi omnino
+non possunt. Casus nominum sunt sex: nominativus,
+genitivus, dativus, accusativus, vocativus,
+ablativus. Ex his duo recti appellantur, Nominativus
+et vocativus, reliqui autem obliqui. Ablativum
+<pb n="0634D"/>
+Graeci non habent: hunc quidam Latinum, nonnulli
+sextum casum appellant. Est autem nominativus,
+ut, <hi>hic Cato;</hi> genitivus, <hi>hujus Catonis;</hi> dativus, <hi>huic
+Catoni;</hi> accusativus, <hi>hunc Catonem;</hi> vocativus, <hi>o
+Cato;</hi> ablativus, <hi>ab hoc Catone.</hi> Quidam etiam assumunt
+septimum casum, qui est ablativo similis, sed
+sine praepositione, ut sit ablativus casus <hi>ab oratore
+venio,</hi> septimus casus <hi>oratore magistro utor.</hi> Sunt autem
+formae casuales sex, e quibus sunt nomina alia
+monoptota, alia diptota, alia triptota, alia tetraptota,
+alia pentaptota, alia hexaptota. Sunt praeterea haec
+aptota, quae neque per casus, neque per numeros
+declinantur, ut <hi>frugi, nihili, nequam, fas, nefas, nugas.</hi> 
+In qua forma sunt etiam nomina numerorum, a
+quatuor usque ad centum. Nam ab uno usque ad
+tres, per omnes casus numeri declinantur. Item a
+ducentis, et deinceps, praeter mille. Sunt nomina
+quorum nominativus in usu non est, ut si quis dicat <hi>hunc laterem, . . .</hi> 
+ vel <hi>ab hac dictione.</hi> Item per caeteros
+casus nomina multa deficiunt, ut <hi>sponte, tabo.</hi> Sunt
+<pb n="0635A"/>
+praeterea nomina, quorum alia genitivum casum
+trahunt, ut <hi>ignarus belli, securus armorum;</hi> alia dativum,
+ut <hi>inimicus malis, congruus paribus;</hi> alia accusativum,
+sed figurate, ut <hi>exosus bella, praescius futura;</hi> 
+alia ablativum, ut <hi>secundus a Romulo, alter a
+Sylla;</hi> alia septimum casum, ut <hi>dignus munere, mactus
+virtute.</hi> Omnia nomina ablativo, numero singulari,
+quinque litteris vocalibus terminantur, sed ea
+duntaxat quae non sunt aptota; in illis enim regula
+non tenetur. Quaecunque nomina ablativo singulari
+a vocali fuerint terminata, genitivum pluralem in <hi>rum</hi> 
+ syllabam mittunt, dativum et ablativum in <hi>is,</hi> 
+ut, <hi>ab hac musa, harum musarum, his musis.</hi> Necesse
+est autem contra hanc regulam ut declinentur
+haec nomina in quibus genera discernentia sunt, ut <hi>ab hac dea, harum dearum, his</hi> 
+ et <hi>ab his deabus,</hi> ne si <hi>diis</hi> 
+ dixerimus, deos, non deas significare videamur.</p>
+<p>Quaecunque nomina ablativo casu singulari <hi>e</hi> littera
+correpta fuerint terminata, genitivum pluralem
+in <hi>um</hi> syllabam mittunt, dativum et ablativum in
+<pb n="0635B"/> <hi>bus,</hi> 
+ ut <hi>ab hoc pariete, horum parietum,</hi> et <hi>ab his parietibus.</hi> 
+Contra hanc regulam invenimus, ut <hi>ab hoc
+vase, horum vasorum, his vasis.</hi> Si vero <hi>e</hi> producta
+fuerint terminata, genitivum pluralem in <hi>rum</hi> syllabam
+mittunt, dativum et ablativum in <hi>bus,</hi> ut, <hi>ab hac
+re, harum rerum, his</hi> et <hi>ab his rebus.</hi> Sed haec regula
+feminini generis putatur. Quaecunque nomina ablativo
+casu singulari, <hi>i</hi> littera fuerint terminata, genitivum
+pluralem in <hi>ium</hi> mittunt, et dativum et ablativum
+in <hi>bus,</hi> ut <hi>ab hac puppi, harum puppium, his</hi> et <hi>ab his puppibus.</hi> 
+ Hujusmodi nomina casum accusativum
+pluralem, propter differentiam, melius in <hi>is</hi> 
+quam in <hi>es</hi> terminant, ut <hi>has puppis, navis, clavis,
+puppim, navim, clavim;</hi> non <hi>puppem, navem, clavem.</hi> 
+Horum autem nominum quae genitivo casu plurali, <hi>ium</hi> 
+ syllabam exire possunt, trina regula
+est: prima eorum quae nominativo casu singulari <hi>ns</hi> 
+ litteris terminantur, ut <hi>mons, montium;</hi> altera
+eorum quae ablativo casu singulari <hi>e</hi> correpta finitur,
+<pb n="0635C"/>
+et feminina sunt, ut <hi>ab hac caede, harum caedium, his</hi> 
+et <hi>ab his caedibus;</hi> tertia eorum quae ablativo casu
+singulari, <hi>i</hi> littera terminantur, ut <hi>ab hac resti, harum
+restium, his</hi> et <hi>ab his restibus.</hi> Sed haec regula
+etiam accusativum singularem interdum syllabam
+per <hi>im</hi> litteram terminat, ut <hi>hanc restim,</hi> et <hi>hanc
+puppim:</hi> horum multa cernimus consuetudine commutata.
+Quaecunque nomina ablativo casu singulari <hi>o</hi> 
+ littera fuerint terminata, genitivum pluralem in <hi>rum</hi> 
+ syllabam mittunt, dativum et ablativum in <hi>is,</hi> ut <hi>ab hoc docto, horum doctorum, his</hi> 
+ et <hi>ab his doctis.</hi> Contra
+hanc regulam invenimus, ut <hi>ab hac domo, harum
+domorum, his</hi> et <hi>ab his domibus;</hi> et <hi>ab hoc jugere,
+horum jugerum, his</hi> et <hi>ab his jugeribus.</hi> Sed scire debemus
+multa quosdam veteres aliter declinasse, ut <hi>ab hac
+domu, harum domuum, his</hi> et <hi>ab his domibus,</hi> et <hi>ab hoc
+jugere, horum jugerum,</hi> et <hi>ab his jugeribus.</hi> Verum meminerimus
+euphoniam in dictionibus plus interdum
+valere quam analogiam vel regulas praeceptorum.
+Quaecunque nomina ablativo casu in <hi>u</hi> littera fuerint
+<pb n="0635D"/>
+terminata, genitivum pluralem in <hi>um</hi> syllabam mittunt;
+geminata <hi>u</hi> littera, dativum et ablativum in <hi>bus,</hi> 
+ ut <hi>ab hoc fluctu, horum fluctuum, his</hi> et <hi>ab his
+fluctibus;</hi> nam nihil necesse est retinere <hi>u</hi> litteram,
+et <hi>fluctubus</hi> dicere, cum <hi>artubus</hi> necessitate dicamus,
+ne quis nos artes non artus significare velle existimet.
+In hanc regulam non eveniunt, ut dictum est,
+aptota nomina, ut <hi>fas, nefas, nihili;</hi> non veniunt
+tantum pluralia, ut <hi>Saturnalia, Vulcanalia, compedalia;</hi> 
+non veniunt quae a Graecis sumpsimus, ut <hi>emblema, epigramma, stemma, poema;</hi> 
+ nam hujus
+formae nomina etiam veteres feminino genere declinabant.
+In his regulam analogia vel ex collatione
+positorum nominum, vel ex diminutione cognoscitur.
+Meminerimus haec Graeca nomina ad Graecam formam
+declinari, etsi illa nonnulli ad Latinos casus nituntur
+inflectere. Duodecim litteris omnia nomina Latina,
+casu nominativo singulari terminantur, vocalibus
+quinque, semivocalibus sex, muta una: <hi>a, e, i,
+<pb n="0636A"/>
+o, u, l, m, n, r, s, x, t: a,</hi> ut <hi>tabula; e,</hi> ut <hi>sedile;
+i,</hi> ut <hi>frugi; o,</hi> ut <hi>ratio; u,</hi> ut <hi>genu; l,</hi> ut <hi>mel; m,</hi> ut <hi>scamnum; n,</hi> 
+ ut <hi>flumen; r,</hi> ut <hi>arbor; s,</hi> ut <hi>flos; x,</hi> 
+ut nox; <hi>t,</hi> ut <hi>caput;</hi> adjiciunt quidam <hi>c,</hi> ut <hi>lac, halec.</hi> </p>
+<p>Pronomen est pars orationis quae pro nomine posita,
+tantumdem pene significat, personamque interdum
+recipit. Pronomini accidunt sex: qualitas, genus,
+numerus, figura, persona, casus. Qualitas pronominum
+duplex est: aut enim finita sunt pronomina,
+aut infinita. Finita sunt quae recipiunt personas,
+ut <hi>ego, tu, ille;</hi> infinita sunt, quae non recipiunt
+personas, ut <hi>quis, quae, quod.</hi> Sunt etiam
+pronomina minus quam finita, ut <hi>ipse, iste.</hi> Sunt
+praepositiva, ut <hi>quis, hic.</hi> Sunt subjunctiva, ut <hi>is,
+idem.</hi> Sunt alia gentis, ut <hi>cujas, nostras, cujatis, nostratis;</hi> 
+alia ordinis, ut <hi>quotus, totus;</hi> alia numeri, ut <hi>quot, tot;</hi> 
+ alia ad aliquid dicta infinita, ut <hi>cujus, cuja,
+cujum;</hi> alia ad aliquid dicta finita, ut <hi>meus, tuus,
+suus:</hi> haec etiam possessiva dicuntur. Sunt item alia
+qualitatis, ut, <hi>qualis, talis;</hi> alia quantitatis, ut,
+<pb n="0636B"/> <hi>quantus, tantus.</hi> 
+ Sunt alia demonstrativa, quae rem
+praesentem notant, ut <hi>hic</hi> et <hi>haec</hi> et <hi>hoc;</hi> alia relativa,
+quae rem absentem significant ut, <hi>is, ea, id.</hi> 
+Sunt alia magis demonstrativa, ut <hi>eccum, eccam, ellum,
+ellam.</hi> Genera pronominibus, ita ut nominibus
+accidunt omnia. Masculinum, ut <hi>quis;</hi> femininum, ut <hi>quae;</hi> 
+ neutrum, ut <hi>quod;</hi> commune, ut <hi>qualis, talis.</hi> 
+Sunt etiam trium generum ut <hi>ego, tu, ille.</hi> Numerus
+accidit pronominibus uterque. Singularis, ut <hi>iste;</hi> pluralis,
+ut <hi>ista.</hi> Sunt etiam numero communia, ut <hi>qui</hi> et <hi>quae.</hi> 
+ Dicimus enim, <hi>qui vir, qui viri; quae mulier, quae
+mulieres.</hi> Sunt pronomina tota singularia ut <hi>meus, tuus;</hi> 
+tota pluralia, ut <hi>noster, vester.</hi> Figura etiam in pronominibus
+duplex est; aut enim simplicia sunt pronomina,
+ut <hi>quis;</hi> aut composita, ut <hi>quisquis.</hi> Nam
+composita pronomina secundum formam nominis ex
+ea parte declinantur qua pronomen finitur casus
+nominativi; cujus rei exempla sunt, ut <hi>quisquis,
+quispiam, aliquis, quisnam;</hi> nam <hi>idem,</hi> quod constat ex
+<pb n="0636C"/>
+duobus corruptis, cum producitur, masculinum pronomen
+est, cum corripitur, adverbium loci. Personae
+pronominibus finitis accidunt tres: prima, ut <hi>ego;</hi> 
+ secunda, ut <hi>tu; tertia,</hi> ut <hi>ille.</hi> Sed haec prima
+persona et secunda generis sunt communis; et prima
+persona in hoc pronomine, cum est numeri singularis,
+non habet nominativum casum, pluralem habet.
+Casus item pronominum sex sunt, quemadmodum
+nominum: nominativus, ut <hi>hic;</hi> genitivus, ut <hi>hujus;</hi> 
+dativus, ut <hi>huic;</hi> accusativus, ut <hi>hunc;</hi> vocativus, <hi>o;</hi> 
+ ablativus, <hi>ab hoc.</hi> Sunt pronomina quae non per
+omnes casus declinantur, ut <hi>eccum, ecca, ellum,</hi> et <hi>cujus, cuja, cujum, cujatis, nostratis.</hi> 
+ Sunt etiam sine
+nominativo et vocativo, ut <hi>sui, sibi, se, a se:</hi> haec
+non sunt numeri communis. Sunt item sine nominativo,
+ut <hi>ego, mei,</hi> vel <hi>mis, mihi, me, a me.</hi> Nullum
+autem pronomen recipit comparationem, quamvis
+qualitatem et quantitatem significent. Inter pronomina
+et articulos hoc interest, quod pronomina ea
+putantur, quae cum sola sunt, vicem nominis complent,
+<pb n="0636D"/>
+ut <hi>quis, ille, iste.</hi> Articuli vero cum pronominibus
+aut nominibus aut participiis adjunguntur;
+ut <hi>hic, hujus, huic, hunc, o, ab hoc;</hi> et pluraliter, <hi>hi, horum, his, hos, ab his.</hi> 
+ Haec eadem pronomina
+articulis, et pro demonstratione ponuntur, ut <hi>neuter,
+uter, omnis, alter, nullus, alius, ambo, uterque.</hi> 
+Sunt qui nomina, sunt qui pronomina existimant;
+ideo quod articuli in declinatione non indigent.</p>
+<p>Verbum est pars orationis, cum tempore et persona,
+sine casu, aut agere aliquid, aut pati, aut neutrum
+significans. Verbo accidunt septem: qualitas,
+conjugatio, genus, numerus, figura, tempus, persona.
+Qualitas verborum in modis et in formis est. Modi
+autem, ut multi existimant, septem: indicativus,
+qui est pronuntiativus, ut <hi>lego.</hi> Imperativus, ut <hi>lege.</hi> 
+Promissivus, ut <hi>legam;</hi> sed nos hunc modum non
+accipimus. Optativus, ut <hi>utinam legerem.</hi> Conjunctivus,
+ut <hi>cum legam.</hi> Infinitivus, ut <hi>legere.</hi> Impersonalis,
+ut <hi>legitur;</hi> sed hunc quidam modum pro genere
+<pb n="0637A"/>
+ac significatione verbi accipiunt. Impersonalis
+cujus verba in <hi>tur</hi> exeunt, aut in <hi>it,</hi> aut in <hi>et.</hi> Sed
+quae in <hi>tur</hi> et in <hi>it</hi> exeunt, haec ab indicativo oriuntur,
+ut <hi>lego, legitur, contingo, contigit.</hi> Quae in <hi>et</hi> 
+exeunt duas formas habent, quia enim ab indicativo
+oriuntur; <hi>misereor, miseret;</hi> alia a se oriuntur, ut <hi>taedet, pudet, poenitet;</hi> 
+ quamvis veteres dixerunt <hi>pudeo,
+taedeo.</hi> Qualitas verborum etiam in formis est
+constituta, quas formas alii verborum generibus, id
+est, significationibus miscent. Formae igitur Latinae
+sunt quatuor: nam et his Graeca lingua deficit. Perfecta,
+meditativa inchoativa, frequentativa. Perfecta,
+ut <hi>lego.</hi> Meditativa, ut <hi>lecturio.</hi> Frequentativa, ut <hi>lectito.</hi> 
+ Inchoativa, ut <hi>fervesco, calesco;</hi> sed frequentativa
+semper primae conjugationis sunt; inchoativa
+verba non per omnia tempora declinantur, quia
+quae inchoantur, praeteritum tempus non habent, quia
+oriuntur a neutralibus verbis. Sunt etiam frequentativa
+de nomine venientia, ut <hi>patricat, crocitat.</hi> Sunt
+<pb n="0637B"/>
+quasi diminutiva, quae a perfecta forma veniunt,
+ut <hi>sorbillo, sigillo.</hi> Sunt autem sine origine perfectae
+formae, ut <hi>potisso, vacillo;</hi> et frequentativa saepe in
+tres gradus deducunt verbum, ut <hi>curro, curso, cursito;</hi> 
+saepe in duos tantum, ut <hi>nolo, nolito.</hi> Sunt verba inchoativis
+similia, quae inchoativa non esse, tempore
+praenoscimus, ut <hi>compesco, compescui.</hi> Sunt item
+alia inchoativa, quae perfecta veniunt, ut <hi>horreo,
+horresco.</hi> Sunt quae originem non habent, ut <hi>consuesco,
+quiesco.</hi> Conjugationes verbis accidunt tres:
+prima, in <hi>a;</hi> secunda, in <hi>e,</hi> tertia, in <hi>i.</hi> Prima est
+quae in indicativo modo, tempore praesenti, numero
+singulari, secunda persona, verbo activo et neutrali <hi>a</hi> 
+ productam amat, aut novissimam litteram passivo,
+communi et deponenti, aut novissimam syllabam, ut <hi>voco, vocas, vocor, vocaris;</hi> 
+ et futurum tempus ejusdem
+modi, in <hi>bo</hi> et in <hi>bor</hi> syllabam mittit, ut <hi>voco,
+vocabo, vocor, vocabor.</hi> Secunda est, quae in indicativo
+modo, tempore praesenti, numero singulari, secunda
+persona, verbo activo et neutrali <hi>e</hi> productam
+<pb n="0637C"/>
+habet, aut novissimam litteram, passivo, communi
+et deponenti, aut novissimam syllabam, ut <hi>moneo,
+mones, moneor, moneris;</hi> et futurum tempus ejusdem
+modi, in <hi>bo</hi> et in <hi>bor</hi> syllabam mittit, ut <hi>moneo,
+monebo, moneor, monebor.</hi> Tertia est quae in indicativo
+modo, tempore praesenti, numero singulari, secunda
+persona, verbo activo et neutrali, <hi>i</hi> litteram
+interdum productam, interdum correptam habet,
+aut novissimam litteram passivo, communi et deponenti <hi>e</hi> 
+ correptam habet, aut <hi>i</hi> productam, aut novissimam
+syllabam, ut <hi>lego, legis, legor, legeris; ausdio,
+audis, audior, audiris;</hi> et futurum tempus ejusdem
+modi in <hi>am</hi> syllabam mittit, vel in <hi>ar,</hi> ut <hi>lego,
+legam, legor, legar; audio, audiam, audior, audiar;</hi> 
+et altera species tertiae conjugationis quae <hi>i</hi> producta
+enuntiatur, hanc nonnulli quartam esse conjugationem
+putant; quod futurum tempus in <hi>am</hi> et
+in <hi>bo,</hi> in <hi>ar</hi> et in <hi>bor</hi> mittit rite syllabam; ut <hi>servio,
+serviam, servibo; vincio, vincis, vinciam, vincibo, vincior,
+<pb n="0637D"/>
+vinciris, vinciar, vincibor:</hi> quod quidam refutantes
+negant in <hi>bo</hi> et in <hi>bor</hi> rite exire posse tertiam conjugationem,
+nisi in eo verbo, quod prima persona
+indicativi modi, temporis praesentis, numeri singularis, <hi>e</hi> 
+ aut <hi>o</hi> habuerint, ut <hi>eo, queo, eam, queam,
+ibo, quibo;</hi> et passivo, <hi>queor, quear, quibor,</hi> et si qua
+sunt similia. Genera verborum, quae ab aliis significationes
+dicuntur, quinque sunt: activa, passiva, neutra,
+communia, deponentia. Activa sunt quae <hi>o</hi> littera
+terminantur, et accepta <hi>r</hi> faciunt ex se passiva, ut <hi>lego, legor.</hi> 
+ Passiva sunt quae in <hi>r</hi> littera terminantur,
+et ea amissa, redeunt in activa, ut <hi>legor, lego.</hi> 
+Neutra sunt, quae <hi>o</hi> littera terminantur, et accepta <hi>r</hi> 
+littera, Latina non sunt, ut <hi>sto, curro.</hi> Sunt etiam
+neutra, quae <hi>i</hi> littera terminantur, ut <hi>odi, novi, coepi,
+memini.</hi> Sunt item quae <hi>um</hi> syllaba desinunt, ut <hi>sum,
+prosum;</hi> item quae in <hi>et</hi> exeunt, et impersonalia dicuntur,
+ut <hi>pudet, poenitet, taedet;</hi> sed haec et similia
+defectiva existimanda sunt. Sunt praeterea neutro
+<pb n="0638A"/>
+passiva, ut <hi>audeo, ausus sum, gaudeo, gavisus sum,
+soleo, solitus sum.</hi> Deponentia sunt, quae <hi>r</hi> littera
+terminantur, et ea amissa, Latina non sunt, ut <hi>conficior,
+convertor.</hi> Communia sunt, quae <hi>r</hi> littera terminantur,
+et in duas formas cadunt, agentis et patientis,
+ut <hi>scrutor, criminor.</hi> Dicimus enim, <hi>scrutor te,</hi> 
+et <hi>scrutor a te; criminor te, criminor a te.</hi> Sunt verba
+extra hanc regulam, quae inaequalia dicuntur, ut <hi>soleo,
+facio, fio, fido, audeo, gaudeo, vescor, feror, medeor,
+edo, volo, nolo.</hi> Sunt quae non rite declinari
+possunt, ut <hi>cedo, ave, faxo, is, infit, inquam, quaeso,
+aio.</hi> Sunt item monosyllaba, quae etiam contra regulam
+producta sunt, ut <hi>sto, do, flo.</hi> Similiter verba
+incertae significationis, <hi>tondeo, lavo, fabrico, punio,
+numero, munio, partior, populor, assentior, adulor,
+luctor, auguror;</hi> haec enim omnia verba in <hi>o</hi> et in <hi>r</hi> 
+litteras finiuntur, et his verbis tempora participiorum
+accidunt pene omnia. Sunt item verba quae
+componere possunt, ut <hi>pono, traho, repono, retraho.</hi> 
+<pb n="0638B"/>
+Sunt quae non possumus, ut <hi>aio, quaeso.</hi> Numeri verbis
+accidunt duo: singularis et pluralis. Singularis,
+ut <hi>lego;</hi> pluralis, ut <hi>legimus.</hi> Item secundum quosdam
+dualis, ut <hi>legere.</hi> Figurae verborum duae sunt;
+aut enim simplicia sunt verba, ut <hi>scribo;</hi> aut <hi>composita,</hi> 
+ut <hi>describo.</hi> Componuntur et verba quatuor
+modis, ut caeterae partes orationis, ut <hi>repono,
+sufficio, reficio, incipio, suspendo.</hi> Sunt verba composita
+quae simplicia fieri possunt, ut <hi>repono, distraho;</hi> 
+sunt quae non possunt, ut <hi>suspicio, compleo.</hi> 
+Tempora verbis accidunt tria: praesens, praeteritum,
+et futurum. Praesens, ut <hi>lego;</hi> praeteritum, ut <hi>legi;</hi> 
+futurum, ut <hi>legam,</hi> sed praeteriti temporis differentiae
+sunt tres: imperfecta, perfecta, plusquam perfecta.
+Imperfecta, ut <hi>legebam;</hi> perfecta, ut <hi>legi;</hi> plusquam
+perfecta, ut <hi>legeram.</hi> Ergo in declinatione verborum
+numeramus: praesens, praeteritum imperfectum,
+praeteritum perfectum, praeteritum plusquam perfectum
+et futurum, Personae verbis accidunt tres:
+prima, secunda, tertia. Prima est, quae dicit, ut <hi>lego.</hi> 
+<pb n="0638C"/>
+Secunda, cui dicitur, ut <hi>legis.</hi> Tertia, de qua dicitur,
+ut <hi>legit.</hi> Sed prima persona non indiget casu,
+sed admittit plerumque nominativum, ut <hi>verberor
+innocens, servio liber.</hi> Secunda persona trahit
+nominativum, ut <hi>verberaris innocens, servis liber.</hi> 
+Tertia persona trahit nominativum, ut <hi>verberatur
+innocens, servit liber.</hi> Quinetiam verba impersonalia
+quae in <hi>tur</hi> exeunt, casui serviunt dativo et ablativo,
+ut <hi>geritur a te,</hi> vel <hi>illi; licitur mihi, tibi, illi.</hi> Quae in <hi>it</hi> 
+ exeunt, casui deserviunt dativo, ut <hi>contingit mihi,
+tibi, illi;</hi> quae in <hi>el</hi> exeunt, ea modo accusativo casui
+serviunt, ut <hi>libet mihi, tibi, illi; decet me, te, illum.</hi> 
+Sunt verba praeterea quorum alia genitivi casus formulam
+servant, ut <hi>misereor mei, tui, sui; reminiscor
+mei, tui, sui;</hi> alia dativo, ut <hi>maledico tibi, suadeo tibi;</hi> 
+alia accusativi, ut <hi>accuso illum, invoco istum;</hi> alia
+ablativi, ut <hi>discedo ab illo; avertar ab illo;</hi> alia septimi
+casus, ut <hi>fruor te, potior auro.</hi> Communia verba
+indicativi temporis, primae personae aut <hi>e,</hi> aut <hi>i,</hi> aut
+<pb n="0638D"/> <hi>u,</hi> 
+ aut <hi>o,</hi> habent. Si autem vocalem aut <hi>o</hi> litteram
+non habuerint, exceptis <hi>f k</hi> et <hi>q,</hi> caeteras omnes Latinas
+accipiunt consonantes: <hi>e,</hi> ut <hi>sedeo; i,</hi> ut <hi>inanio;
+u,</hi> ut <hi>ruo; b, bibo; c, voco; d, vado; g, lego;
+h, traho; l, pello; m, amo; n, cano; p, scalpo; r,
+curro; s, lasso; t, plecto; x, nexo.</hi> In his accidunt <hi>i</hi> 
+et <hi>u,</hi> pro consonantibus, ut <hi>adjuvo;</hi> nam <hi>triumpho,</hi> 
+per <hi>p</hi> et <hi>h</hi> scribitur. <hi>Ko</hi> litterae non praeponitur.
+Item <hi>q, f, m, n, o,</hi> litterae praeponi non potest.
+Sunt verba defectiva alia per modos, ut <hi>cedo;</hi> alia
+per formas, ut <hi>facesso;</hi> alia per conjugationem, ut <hi>adsum;</hi> 
+ alia per genera, ut <hi>audeo;</hi> alia per numeros,
+ut <hi>saxo;</hi> alia per figuras, ut <hi>impleo;</hi> alia per <hi>tempora,</hi> 
+ut <hi>sero;</hi> alia per per personas, ut <hi>cedo, edo,
+facesso, adsum, soleo, faxo.</hi> Verba quoque impersonalia
+cum per omnes modos declinari possunt, inveniuntur
+quaedam defectiva, ut <hi>libet, miseret.</hi> </p>
+<p>Adverbium, est pars orationis, quae adjecta verbo
+significationem ejus aut complet, aut minuit, ut <hi>jam
+<pb n="0639A"/>
+faciam,</hi> vel, <hi>non faciam.</hi> Adverbia aut a se nascuntur,
+ut <hi>heri, hodie,</hi> aut ab aliis partibus orationis veniunt.
+Veniunt aut a nomine appellativo, ut <hi>doctus,
+docte,</hi> a proprio nomine, ut <hi>Tullianus, Tulliane;</hi> a
+pronomine, ut <hi>meatim, tuatim;</hi> a verbo, ut <hi>cursim,
+strictim;</hi> a nomine et verbo, ut <hi>pedetentim;</hi> a participio,
+ut <hi>indulgens, indulgenter.</hi> A nomine venientia
+aut in <hi>a</hi> exeunt, ut <hi>una;</hi> aut in <hi>e</hi> productam, ut <hi>docte;</hi> 
+aut in correptam, ut <hi>rite;</hi> aut in <hi>i,</hi> ut <hi>vesperi:</hi> aut in <hi>o</hi> 
+productam, ut <hi>falso:</hi> aut in <hi>o</hi> correptam, ut <hi>modo;</hi> 
+aut in <hi>u, noctu;</hi> aut in <hi>el,</hi> ut <hi>semel;</hi> aut in <hi>m,</hi> ut <hi>strictim:</hi> 
+aut in <hi>r,</hi> ut <hi>breviter;</hi> aut in <hi>s,</hi> ut <hi>funditus.</hi> Adverbia
+quae in <hi>e</hi> exeunt produci debent, praeter illa
+quae aut non comparantur, ut <hi>rite,</hi> aut comparationis
+regulam non servant, ut <hi>bene, male;</hi> faciunt
+enim, <hi>bene, melius, optime; male, pejus, pessime;</hi> aut
+ea quae a nomine verbove veniunt, ut <hi>impune, saepe,
+caeterum, facile</hi> et <hi>difficile.</hi> Quaedam adverbia ponuntur,
+quae nomina potius dicenda sunt esse pro adverbiis
+posita, ut est, <hi>torvum clamat, horrendum
+<pb n="0639B"/>
+resonat</hi> Ergo adverbia quae in <hi>e</hi> productam exeunt
+ab eo nomine veniunt quod dativo casu <hi>o</hi> littera
+terminatur; ut <hi>huic docto, docte.</hi> Quae in <hi>r</hi> exeunt, ab
+eo nomine veniunt quod dativo casu in <hi>i</hi> litteram terminantur,
+ut <hi>huic agili, agiliter.</hi> Contra hanc regulam
+multa saepius usurpavit auctoritas; nam, ut diximus,
+quaedam in dativo casu permanent, et adverbia
+faciunt, ut <hi>falso, sedulo;</hi> quaedam multa contra
+faciunt, ut <hi>huic duro,</hi> non <hi>dure,</hi> sed <hi>duriter.</hi> Adverbio
+accidunt tria significatio, comparatio, et figura.
+Significatio adverbiorum in hoc cernitur, quia sunt
+adverbia loci, ut <hi>hic;</hi> temporis, ut <hi>hodie, nuper;</hi> numeri,
+ut <hi>semel, bis;</hi> negandi, ut <hi>non;</hi> affirmandi,
+ut <hi>etiam, quin;</hi> demonstrandi, ut <hi>en, ecce;</hi> optandi, ut <hi>utinam;</hi> 
+ hortandi, ut <hi>eia;</hi> ordinis, ut <hi>deinde;</hi> interrogandi,
+ut <hi>cur, quamobrem;</hi> similitudinis, ut <hi>quasi,
+ceu;</hi> qualitatis ut <hi>docte, pulchre;</hi> quantitatis, ut <hi>parum,
+multum;</hi> dubitandi, ut <hi>forsitan, fortasse;</hi> personalia,
+ut <hi>mecum, tecum, nobiscum, vobiscum;</hi> vocandi,
+<pb n="0639C"/>
+ut <hi>heus;</hi> respondendi, ut <hi>hem;</hi> separandi, ut <hi>seorsum;</hi> 
+jurandi, ut <hi>aedepol; Castor, hercle, medius fidius;</hi> 
+eligendi, ut <hi>potius, imo,</hi> congregandi, ut <hi>simul, una,
+pariter;</hi> prohibendi, ut <hi>ne;</hi> eventus, ut <hi>forte</hi> aut <hi>fortuitu;</hi> 
+comparandi, ut <hi>magis, tam.</hi> Sunt etiam infinita,
+ut <hi>ubi;</hi> quaedam finita, ut <hi>hic, modo.</hi> Adverbia loci
+duas formas habent: in loco et ad locum. In loco, ut <hi>intus, foris;</hi> 
+ ad locum, ut <hi>intro, foras.</hi> Dicimus enim <hi>intus sum, foris sum, intro eo.</hi> 
+ Adjiciunt quidam de
+loco, ut <hi>intus exeo, foris venio.</hi> Adjiciunt etiam quidam
+per locum, ut <hi>hac, illac, istac, heus</hi> et <hi>heu.</hi> Interjectiones
+multi non adverbia putaverunt, ideo quia
+non semper haec subsequuntur verbum. Comparatio
+accidit adverbio, quia hic quoque comparationis
+gradus sunt tres: positivus, ut <hi>docte,</hi> comparativus,
+ut <hi>doctius,</hi> superlativus ut <hi>doctissime.</hi> Et
+cum adverbia quoque sunt, quae per omnes gradus
+ire non possunt, ideo his ad augendam significationem
+pro comparativo et superlativo, <hi>magis</hi> et <hi>maxime</hi> 
+ conjungimus, ad minuendum, <hi>minus</hi> et <hi>minime.</hi> 
+<pb n="0639D"/>
+Quemadmodum enim comparantur, ita et diminuuntur
+adverbia a positivo, ut <hi>primum, primule,
+longe, longule.</hi> A comparativo, ut <hi>melius, meliuscule,
+longiuscule.</hi> A superlativo vel nulla exempla, vel rara
+sunt. Figurae adverbiorum duae sunt: aut enim simplicia
+sunt adverbia, ut <hi>docte, prudenter,</hi> aut composita,
+ut <hi>indocte, imprudenter.</hi> Componuntur etiam
+adverbia modis quatuor. Sunt autem multae dictiones
+dubiae inter adverbia et nomen et pronomen, et verbum
+et participium, et conjunctionem et praepositionem,
+ut <hi>falso, quo, pone, profecto, cum, propter, heu.</hi> 
+Quaedam autem horum accentu discernimus, quaedam
+sensu. Sunt adverbia loci, quae imprudentes putant
+nomina: in loco, ut <hi>Romae</hi> sum; de loco, ut Ro <hi>ma
+venio,</hi> ad locum, ut <hi>Romam vado.</hi> His praepositio
+non apponitur, quae provinciis, locis, regionibusve
+adjici solent; ideo, quia de significatione nominis non
+recedunt, ut, <hi>de Africa venio, Siciliam pergo, in Italia
+sum.</hi> Praeponitur separatim adverbiis <hi>non applicabiliter,</hi> 
+<pb n="0640A"/>
+quamvis legimus <hi>derepente, desursum, desubito,
+exinde et abusque,</hi> et <hi>dehinc.</hi> Sed haec tanquam unam
+partem orationis sub uno accentu pronuntiabimus.</p>
+<p>Participium est pars orationis, dicta quod partem
+capit nominis, et partem verbi; recipit enim a nomine
+genera et casus, a verbo tempora et significationes,
+ab utroque numerum et figuram. Participio
+accidunt sex: genus, casus, tempus, significatio,
+numerus et figura. Genera participiis accidunt quatuor:
+masculinum, ut <hi>lectus;</hi> femininum, ut lecta;
+neutrum, ut <hi>lectum;</hi> commune, ut <hi>legens.</hi> Casus
+totidem sunt participiorum quot nominum; nam
+per omnes casus etiam participia declinantur. Tempora
+participiis accidunt tria: praesens, praeteritum
+et futurum, ut <hi>luctans, luctatus, luctaturus.</hi> Significationes
+participiorum a generibus verborum sumuntur.
+Veniunt enim participia a verbo activo duo,
+praesentis temporis et futuri, ut <hi>legens, lecturus.</hi> A
+passivo duo, praeteriti temporis et futuri, ut <hi>lectus,
+legendus.</hi> A neutro duo, praesentis temporis et futuri:
+<pb n="0640B"/>
+ut <hi>stans, staturus.</hi> A deponenti tria: praesens,
+praeteritum et futurum, ut <hi>luctans, luctatus</hi> et <hi>luctaturus.</hi> 
+A communi quatuor: praesens, praeteritum
+et duo futura, ut <hi>criminans, criminatus, criminaturus</hi> 
+et <hi>criminandus.</hi> Inchoativa participia praesentis temporis
+sunt tantum, ut <hi>horrescens, calescens, tepescens.</hi> 
+Defectiva interdum alicujus temporis sunt, ut <hi>soleo,
+soles, solitus;</hi> interdum nullius, ut ab eo verbo quod
+est <hi>memini</hi> nullum participium reperitur. Interdum
+a non defectivo verbo, participia defectiva sunt, ut
+ab eo verbo quod est <hi>studeo, studens,</hi> futurum tempus
+non habet. Ab impersonali verbo participia nisi
+usurpata fuerint, non veniunt. Numerus participiis
+accidit uterque: singularis, ut <hi>hic legens;</hi> pluralis,
+ut <hi>hi legentes.</hi> Item figura participiorum duplex est:
+aut enim simplicia sunt participia, ut <hi>scribens;</hi> aut
+composita, ut <hi>describens.</hi> Componi etiam participia
+quatuor modis possunt. Sunt nomina speciem participiorum
+habentia, ut <hi>comatus, galeatus,</hi> quia a verbo
+<pb n="0640C"/>
+non veniunt, non sunt participiis applicanda, ex
+quibus sunt etiam illa quae cum participia videntur,
+verborum tamen significatione privata sunt, ut <hi>pransus,
+coenatus, placita, nupta, triumphata, regnata;</hi> 
+nam <hi>prandeor, coenor, placeor, nubor, triumphor,
+regnor,</hi> non dicuntur. Sunt alia participia quae,
+accepta praepositione, et a verbis et a participiis
+recedent, ut <hi>innocens;</hi> nam <hi>noceo</hi> dicitur, <hi>innoceo</hi> 
+non dicitur. Sunt alia participia defectiva, quae per
+omnia tempora ire non possunt, quae a verbo veniunt,
+ut <hi>ceptus, arguendus.</hi> Sunt veluti participia, quae a
+verbo veniunt, et quia tempus non habent, nomina
+magis quam participia judicantur, ut est <hi>furibundus,
+ludibundus, moribundus.</hi> Sunt multa participia eadem
+et nomina, ut <hi>passus, visus, cultus, sapiens, indulgens:</hi> 
+quae tamen et casibus discrepant, et temporibus
+dignoscuntur, et comparata mutantur. Sunt
+participia quae accepta comparatione fiunt nomina,
+ut <hi>acceptus, incensus, acceptior, incensior.</hi> Adverbia
+de participiis fieri posse, nonnulli negant, sed hos
+<pb n="0640D"/>
+plurimae lectionis revincit auctoritas.</p>
+<p>Conjunctio est pars orationis annectens ordinansque
+sententiam. Conjunctioni accidunt tria: potestas,
+figura et ordo. Potestas conjunctionum in quinque
+species dividitur. Sunt enim copulativae, disjunctivae,
+expletivae, causales et rationales. Copulativae sunt
+haec <hi>et, que, ac, atque, at, ast.</hi> Disjunctivae autem, <hi>ne,
+vel, nec, an, neque.</hi> Expletivae, <hi>quidem, equidem, saltem,
+videlicet, quanquam, quamvis, quoque, autem,
+porro, licet, tamen.</hi> Causales, <hi>si, etsi, etiamsi, siquidem,
+cum, quandoquidem, quinetiam, quamvis, sin, seu,
+sive, nam, neque, si, nisi, si enim, enim ne, sed, interea,
+quamobrem, praesertim, item, itemque; caeterum, alioquin,
+praeterea.</hi> Rationales: <hi>ita, itaque, enimvero, quare,
+quia, quapropter, quoniam, quoniam quidem, quippe,
+ergo, ideo, igitur, scilicet, propterea.</hi> Figurae conjunctionum
+duae sunt: simplex, ut <hi>nam;</hi> composita,
+ut <hi>namque.</hi> Ordo conjunctionum in hoc est, quia aut
+sunt praepositivae praepositiones, ut <hi>at, ast;</hi> aut subjunctivae,
+<pb n="0641A"/>
+ut <hi>quae;</hi> aut communes, ut <hi>ergo, igitur.</hi> Sunt
+etiam dictiones quas incertum est utrum conjunctiones,
+an praepositiones, an adverbia nominemus,
+quae tamen omnes sensu facile discernuntur, nam et
+conjunctiones pro aliis conjunctionibus positae inveniuntur
+potestate mutata.</p>
+<p>Praepositio est pars orationis, quae, praeposita aliis
+partibus orationis, significationem earum aut complet,
+aut mutat, aut minuit. Nam aut nomini praeponitur,
+ut <hi>invalidus;</hi> aut pronomini praeponitur, ut <hi>per me;</hi> 
+ aut supponitur, ut <hi>mecum, tecum, nobiscum,
+vobiscum,</hi> aut verbum praecedit, ut <hi>praefero;</hi> aut
+adverbium, ut <hi>expresse;</hi> aut participium, ut <hi>praecedens;</hi> 
+aut conjunctionem, ut <hi>absque;</hi> aut semet, ut <hi>circumcirca.</hi> 
+ Praepositiones aut casibus serviunt aut
+loquelis, aut ejus casibus et loquelis conjuguntur, ut <hi>di, dis, re, se, an, con.</hi> 
+ Dicimus enim, <hi>diduco, distraho,
+recipio, secubo, amplector, congredior.</hi> Separantur,
+ut <hi>apud, penes.</hi> Conjunguntur et separantur caeterae
+omnes, ex quibus <hi>in</hi> et <hi>con</hi> praepositiones si ita compositae
+<pb n="0641B"/>
+fuerint, ut eas statim <hi>s</hi> vel <hi>f</hi> litera consequatur
+plerumque producantur, ut <hi>insula, insula, consilium,
+confessio.</hi> </p>
+<p>Praepositioni accidunt solummodo casus. Casus
+namque in praepositionibus duo sunt, accusativus et
+ablativus. Aliae enim praepositiones accusativo casui
+praeponuntur, aliae ablativo, aliae utrique casui. Accusativi
+casus praepositiones haec sunt; <hi>ad, apud, adversum,
+cis, circa, citra, circum, contra, erga, extra, intra,
+inter, infra, juxta, ob, pone, per, prope, propter,
+secundum, post, trans, ultra, praeter, supra, usque, penes.</hi> 
+Dicimus enim <hi>ad patrem, apud villam, ante aedes,
+adversum inimicos, cis Rhenum, citra forum, circum
+vicinos, circa templum, contra hostem, erga propinquos,
+extra terminos, inter naves, intra moenia, infra
+tectum, juxta macellum, ob augurium, pone tribunal,
+per parietem, prope fenestram, propter amnem, secundum
+fores, post tergum, trans ripam, ultra fines,
+praeter officium, supra coelum, usque Oceanum, penes
+<pb n="0641C"/>
+arbitros.</hi> Ex his, <hi>ad</hi> et <hi>apud,</hi> cum unius casus sint,
+diverso modo ponuntur. Dicimus enim: <hi>Ad amicum
+vado, apud amicum sum;</hi> non enim dicitur recte: <hi>Apud
+amicum vado, ad amicum sum. Usque</hi> praepositio
+plurimis non videtur, quia sine aliqua praepositione
+proferri non solet, unde adjungitur utrique casui, pro
+qualitate praepositionis ejus cui fuerit copulata, ut <hi>usque ad,</hi> 
+ et <hi>usque ab.</hi> </p>
+<p>Ablativi casus praepositiones sunt haec: <hi>a, ab, abs,
+cum, coram, clam, de, e, ex, pro, prae, palam, sine,
+absque, tenus.</hi> Dicimus enim, <hi>a domo, ab homine, abs
+quolibet, cum exercitu, coram testibus, clam custodibus,
+de foro, e jure, ex praefectura, pro clientibus, prae
+timore, palam omnibus, sine, labore, absque injuria,
+tenus pube;</hi> sed haec praepositio propter euphoniam
+subjicitur, et facit <hi>pubetinus.</hi> Clam praepositio casibus
+servit ambobus. Utriusque casus praepositiones
+<pb n="0642A"/>
+sunt haec, <hi>in, sub, super</hi> et <hi>subter.</hi> Quarum <hi>in</hi> et <hi>sub,</hi> 
+tunc praepositiones accusativi casus sunt, cum <hi>adversum</hi> 
+vel <hi>ante</hi> significant, ut <hi>ibat in Eurialum</hi> et <hi>sub ipsum Arcturum,</hi> 
+ id est <hi>a te.</hi> Tunc ablativi casus,
+cum vim recte retinent, nec pro accusativis praepositionibus
+ponuntur. Item accusativi casus sunt, cum
+ad locum vel nos, vel quoslibet, vel ire, isse, ituros
+esse significamus, cujus rei exempla sunt haec: In, accusativi
+casus, ut <hi>itur in antiquam silvam. In,</hi> ablativi
+casus ut, <hi>Stans cessa in puppi. Sub</hi> accusativi casus,
+ut <hi>Postesque sub ipsos Nituntur gradibus. Sub,</hi> ablativi
+casus ut:
+<l>Arma sub adversa posuit radiantia quercu.</l>
+        </p>
+<p> <hi>Subter</hi> vero et <hi>super,</hi> cum accusativo casu naturaliter
+praeponuntur, et ablativo casui tum plerumque
+junguntur, ut <hi>Gemina sub arbore sidunt.</hi> Et:
+<l>Ferre juvat subter densa testudine casus.</l>
+        </p>
+<p>Quanquam multi sint qui non putant praepositiones
+ambiguas esse, nisi duas, <hi>in</hi> et <hi>sub.</hi> Caeterae
+<pb n="0642B"/> <hi>super</hi> 
+ et <hi>subter,</hi> cum locum significant, ablativo junguntur
+figurate. Extra quam formam <hi>super</hi> praepositio,
+cum <hi>de</hi> significat, hoc est mentionem de aliquo
+fieri tentat, ablativi casus est tantum, ut:
+<l>Multa super Priamo rogitans, super Hectore multa</l>
+        </p>
+<p>Separatae praepositiones acuuntur conjunctae casibus,
+aut loquelis, cum suam saepe commutant, et communes
+fiunt. Praepositiones autem ipsae verba corrumpunt,
+ut <hi>conficio;</hi> autipsae corrumpuntur, ut <hi>suffero;</hi> 
+aut et corrumpunt, corrumpuntur, ut <hi>suscipio.</hi> Antiqui
+praepositiones et genitivo casui conjungebant, ut <hi>curruum
+tenus,</hi> vel <hi>currum.</hi> Item <hi>post</hi> et <hi>ante</hi> et <hi>circum,</hi> 
+utrisque casibus adjunctas invenimus. Sed scire nos
+convenit praepositiones vim suam tunc retinere, cum
+praeponuntur: suppositas vero et significationem suam
+et vim nominis et legem propriam non habere. Separatae
+praepositiones separatis praepositionibus non
+cohaerent, et adverbia faciunt, si quando illas non
+sequitur casus. Sunt qui putant accidere praepositioni
+<pb n="0642C"/>
+et figuram et ordinem. Figuram, quia sunt praepositiones
+simplices, ut <hi>ab;</hi> compositae, ut <hi>absque.</hi> Ordinem,
+quia sunt praepositiones praepositivae, ut <hi>sine;</hi> 
+subjunctivae, ut <hi>tenus.</hi> Sed haec nos et similia in his
+numeramus quae inaequalia nominantur.</p>
+<p>Interjectio est pars orationis interjecta aliis partibus
+orationis ad exprimendum animi affectus, aut
+metuendi, ut <hi>hei,</hi> aut optantis, ut <hi>o,</hi> aut dolentis, ut <hi>heu,</hi> 
+ aut laetantis, ut <hi>evax.</hi> Sed hanc adverbiis Graeci
+applicant, quod ideo Latini non faciunt, quia hujuscemodi
+voces non statim subsequitur verbum. Licet
+autem pro interjectione etiam alias partes orationis
+singulas pluresve supponere, ut <hi>nefas, pronefas.</hi> Accentus
+interjectionum certi esse non possunt, ut vere
+in aliis vocibus, quas inconditas invenimus.</p>
+<p>
+          <emph> <hi>Libelli de octo partium orationis finis.</hi> </emph>
+
+
+</p>
+      </div1>
+</body>
+  </text>
+</TEI>

@@ -1,0 +1,912 @@
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+        schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+     <fileDesc>
+         <titleStmt>
+              <title>Vita Dunstani</title>
+              <author ref="http://viaf.org/viaf/12442856">Eadmerus Cantuariensis<date>1055-1124</date>
+        </author>
+         </titleStmt>
+         <editionStmt>
+              <edition>early modern edition, no apparatus</edition>
+              <editor>Jacques-Paul Migne</editor>
+         </editionStmt>
+         <publicationStmt>
+                 <publisher>J. P. Migne</publisher>
+                 <pubPlace>Parisiis</pubPlace>
+                 <date>1854</date>
+              </publicationStmt>
+          <seriesStmt>
+           <title>Patrologia Latina, vol. 159</title>
+           <idno>EadCan.VitDun</idno>
+          </seriesStmt>
+          <notesStmt>
+  			<note/>
+ 		  </notesStmt>
+  		<sourceDesc>
+    		<p>Patrologia Latina</p>
+  		</sourceDesc>
+ 	</fileDesc>
+      <encodingDesc>
+         <projectDesc>
+        <p>this file was encoded in TEI xml for the University of Zurich's <emph>Corpus Corporum</emph> project (www.mlat.uzh.ch) by Ph. Roelli in 2019</p>
+      </projectDesc>
+          <editorialDecl>
+             <normalization>
+          <p>Classical Latin orthography</p>
+        </normalization>
+          </editorialDecl>
+      </encodingDesc>
+ 	  <profileDesc>
+		<creation>
+ 		<date/>
+  		</creation>
+  	  <langUsage>
+  		<language ident="lat">latin</language>
+  	  </langUsage>
+  	  <textClass>
+  		<keywords>
+ 		 <list>
+ 		  <item/>
+		  <item/>
+	  	 </list>
+  		</keywords>
+  		<keywords scheme="genre">
+  		 <list>
+   			<item/>
+  		</list>
+  		</keywords>
+  		<keywords scheme="period">
+ 		 <list>
+   			<item/>
+  		 </list>
+  		</keywords>
+ 	   </textClass>
+ 	</profileDesc>
+ </teiHeader>
+<text>
+ <body>	
+
+<div1>
+        <head>INCIPIT PROLOGUS</head>
+<p>Quia Deum in sanctis suis mirabilem prophetica
+voce laudare jubemur <hi>
+            <note>(Psal. LXVII, 36)</note>,</hi> eum in iis
+<pb n="0786C"/>
+quae in sancto Dunstano primae metropolis Anglorum
+pontifice mirabiliter operari dignatus est, quo
+<pb n="0787A"/>
+rumdam simplicium in bono fratrum non contemnendae
+voluntati obtemperantes, usitato more loquendi
+styli officio laudare decrevimus, scriptis quae
+alio quodam elocutionis genere ipsa gesta commemorant
+sapientum considerationi relictis. Cui ut
+licet insipiens acquiescerem, me nonnihil illexerunt
+eadem scripta, eo quod in quibusdam nonnullis modum
+usitatae narrationis excessisse videntur. Adductus
+etiam in hoc sum quorumdam calumniis, qui
+frequenter questi sunt et conqueri non desistunt auctorem
+ ipsorum scriptorum vulgatae rerum historiae
+non omnimodis concordasse. Quod non quidem
+in miraculis, quae de ipso Patre scripta sunt, ei subrepsisse
+confitemur. De quibus, verbi gratia, est
+quod scribit episcopatum Wigornensem, cum ad eum
+<pb n="0787B"/>
+Pater Dunstanus electus et consecratus est, fuisse
+in honore beatae matris Dei Mariae, cum revera
+fuerit in honorem gloriosi apostolorum principis
+Petri; et quod refert, secundum Edwardum, martyrem
+ex sanctimoniali femina natum, cum procul
+dubio constet eum ex legitima conjuge procreatum;
+et alia quaedam in hunc modum. Quorum omnium
+puram veritatem rogatus ab amicis meis tanto studio
+investigare sollicitus fui ut quaque per Angliam, ubi
+talium studia vigere sciebam et ipsemet ire non poteram,
+pro hoc ipso me mittere non pigeret, omnino
+videlicet detestandum existimans a rerum limite
+exorbitantia veritatem nosse volentibus dicto vel
+scripto subministrare. Unde ne quis me quavis arrogantia
+<pb n="0787C"/>
+vel invidia ductum judicet istis scribendis
+manum imposuisse, fateor testimonium mihi perhibente
+conscientia mea in ipsa veritate, a qua Christianum
+deviare non licet, quia nisi me humanae
+mentis caecitas fallat, nil in hac parte quae dixi vitia
+valuere, sed solus amor veri, quo tantum Patrem et
+praesentibus et secuturis omni seposita ambiguitate
+<pb n="0788A"/>
+commendare cupiebam. Nec in his meo sensu usus
+sum, sed firma et cui non credere nefarium esse
+credebam Patrum auctoritate subnixus, quos mihi
+quondam attestatos fuisse recordor se res ipsas,
+juxta quod eas describimus, certo relatu eorum qui
+optime illas noverant cognovisse. Horum unum
+Aegelredum scilicet, qui subprioris et cantoris officium
+in ecclesia Cantuariensi strenuissime per multum
+temporis administrabat, quique postmodum ob
+religiosam prudentiam et prudentem religiositatem
+suam Wigornensi ecclesiae sub beatae memoriae Wulstano
+episcopo praelatus erat, et multis qui adhuc
+supersunt notissimus fuerat, ne nudis solummodo
+verbis agere judicer, omissis aliis proponere cordi
+fuit. Hic Aegelrico Cicestrensi episcopo homini magnarum
+<pb n="0788B"/>
+rerum peritia praedito antehac diu adhaeserat,
+et ab eo multa de beato Dunstano, cui pene
+contemporaneus fuit, didicerat; quae ille ab iis qui
+interesse meruerunt se accepisse fatebatur. Sunt
+super haec scripta veterum simpliciori stylo digesta
+et chronicorum abbreviatae notationes, iisque scribimus
+attestantes. De iis autem quae post sacratissimum
+transitum ejus per eum facta significamus,
+quaedam ex litterarum monumentis, quaedam ex propriorum
+sensuum approbationibus, quaedam ex veridicorum
+virorum allegationibus, qui ea partim visu,
+partim auditu, partim experimento in seipsis didicerunt,
+omni remota scrupulositate, cognovimus.
+Si quis igitur haec legere dignabitur vel audire,
+<pb n="0788C"/>
+ita, quaeso, legat vel audiat ut conscientiae
+meae simplicitati non deroget. Nam ea non detrahere
+studiosis, sed parvitati meae meorumque similium
+condescendere scientibus atque paratis, pro captu
+meo descripta esse pronuntio. Non itaque se illis
+quae scribimus inaniter occupet, cui quod petimus
+in mente non sedet.</p>
+<p>
+          <emph> <hi>Explicit prologus</hi> </emph>
+
+<pb n="0787C"/>
+</p>
+      </div1>
+
+<div1>
+        <head>INCIPIT VITA.</head>
+
+<pb n="0787D"/>
+<p>Beatus ergo Dunstanus, ex nobilissima gentis Anglorum
+prosapia originem ducens, eo nobilius in
+hujus mundi latitudinem prodiit quo sub materni
+sinus ipso adhuc angustia clauso divino miraculo
+designatum est praeclarum mundo per eum lumen
+oriturum. Cum etenim mater ejus eo gravida spe
+prolis futurae laetaretur, dies Purificationis beatae Matris
+<pb n="0788D"/>
+Dei festivus illuxit. Multitudo igitur utriusque
+sexus hominum pro excellentia tantae festivitatis
+circumquaque coacta fluxit ad ecclesiam, quae antiquitus
+Glastoniae de lignis aedificata in honorem erat
+ejusdem Dei Genitricis consecrata. In qua multitudine
+multos nobilitate dignitateque praecellens pater
+sancti Dunstani, Herstanus nomine, cum Chynedritha
+<pb n="0789A"/>
+matre ejus ad Dei servitium properabat, ambo
+cereos quos pro ritu ipsius diei Deo offerrent deferentes.
+Jam missae officium celebrari coeperat, etc.</p>
+<p>
+          <note>( <hi>Prosequitur Historiam Eadmerus stylo uberi. Res
+gestas eodem, quo Osbernus, narrat ordine; eadem
+eodemque loco refert miracuta, stylo tamen longe alio.
+Simplicem et historicum Eadmerus adhibet, Osbernus
+magis affectatum et quasi declamatorium. Ex rerum
+et ordinis convenientia conjici poterit utrumque Dunstani
+gesta ex eodem fonte, Anglica scilicet Historia,
+potissimum hausisse. Ne inutili igitur repetitione
+lectorem gravemus, Eadmeri omnia praetermittenda
+duximus, nisi quae aliorum narrationes aut corrigant
+aut egregie illustrent, praefati solummodo notas in
+margine codicis antiquitus appositas Edredi regis obitum
+anno 955, Edwii 958, reponere.</hi> )</note>
+        </p>
+<p>Exin defuncto episcopo Lundoniensi, quaesitum
+<pb n="0789B"/>
+quis in episcopatum digne succedere posset. Et cum
+in hoc aliquantum temporis expenderetur, nec persona
+decens et idonea reperiretur, tandem electio
+omnium super Dunstanum versa est, et ipse pontificatum
+praedictae Ecclesiae suscipere communi cunctorum
+acclamatione coactus est. Utraque igitur
+Ecclesia, Wigornensis videlicet et Lundoniensis, eo
+praesule gloriabatur, quandoquidem summa necessitate
+compulsus utriusque pontifex per nonnullum
+temporis spatium erat, utrique sollicitudinis suae
+curam impendens, utramque intus et extra sua defensione
+contra omnes aemulos muniens, in utraque
+officium pontificale opportuno tempore sedulus exsequens.
+En visio, quam supra descripsimus, in gladiis
+apostolorum partim impleta est, cum in episcopatu
+<pb n="0789C"/>
+Lundoniensi, qui ex nomine beatissimi apostoli
+Pauli celebris habetur, Dunstanus confirmatus est.
+Profecto namque gladium ipsius apostoli ipsi Ecclesiae
+praelatus accepit, quia verbum Dei morem
+illius secutus subditorum cordibus excellenter infudit,
+et potestate, qua ille in virtute Domini Christi
+gloriatus est, ipse ad terrendos impios, ad demulcendum
+pios circumquaque usus est. Quod et in
+Ecclesia Wigornensi strenuus egit, quam in gladio
+beati Petri regendam suscepit. Siquidem episcopatus
+idem per id temporis in honorem ipsius gloriosi
+apostoli fundatus habebatur. Sed Oswaldus, vir sanctus
+et religiosus, quem in regimen ipsius Ecclesiae
+beatus Dunstanus antistes Cantuariensis effectus
+sibi succedere fecit, quia clericos ibi degentes nec
+<pb n="0789D"/>
+a pravitate sua convertere, nec inde eo, quod nobiles
+juxta saeculum atque potentes erant, quibat eliminare,
+construxit pene contiguam ipsi ecclesiae ecclesiam
+beatae Dei genitrici Mariae, in qua ipse cum
+monachis, quos se proposuerat adunaturum, Christo
+serviret. Quod et factum est. Religio itaque monachorum
+contemptum clericis peperit, et vulgi conventum
+ab eis alienatum sibi assiduum fecit. Quid
+plura? Numerus clericorum passim minuitur, monachorum
+conventus in dies augetur. Quidam insuper
+ex ipsis clericis conversi numero illorum additi
+sunt. Hoc modo sedes pontificalis mutata est in ecclesiam
+Beatae Mariae semper Virginis.
+<pb n="0790A"/>
+        </p>
+<p>Memorato Odone archiepiscopo Cantuariorum ad
+perennis vitae gaudia translato, immensum omnibus
+Anglorum Ecclesiis luctum suus transitus intulit,
+et innumeros populos acerbo moerore percussit.
+Postulatus Dunstanus Odoni in patriarchatum sedis
+Anglorum succedere abnegat, suscepti regiminis
+onus satis grave sibi ad portandum, nedum majus
+superaddatur, esse protestans. Unde Aelffinus Wentanae
+urbis antistes per regni principes, quorum alios
+re praesentium, alios spe munerum futurorum ad
+hoc sibi fautores effecerat, archiepiscopatum rege
+annuente obtinuit. Qui post aliquot adeptae dignitatis
+dies Romam pro archiepiscopatus stola petens,
+in Alpibus nimia frigoris asperitate correptus ultimum
+flatum ibidem emisit. Post quem substitutus
+<pb n="0790B"/>
+est in summum Ecclesiae Dorobernensis pontificatum
+Birhtelmus Dorsatensis populi praesul, vir totus ex
+mansuetudine, humilitate et modestia factus. Verum
+ubi compertum est nihil in corrigendis vitiis, nihil
+in exercendis ecclesiasticis disciplinis, nihil denique
+virtutis seu constantiae in eo esse ad tuendos bonos
+vel coercendos malos, ad Ecclesiam suam jussus
+rediit. Et ita sedes Cantuariensis a pontifice aliquantis
+diebus vacua sedit.</p>
+<p>Itaque unanimis omnium electio Dunstanum inclamitat,
+illum solum se nosse vociferans, quem tanta
+sedes dignum valeret habere rectorem, praesertim
+cum a primaevo aetatis flore vitae sanctitas, morum
+gravitas, et cui nemo contrairet eum perlustraverit
+invicta, constans et sequenda auctoritas. Hac ergo
+<pb n="0790C"/>
+Dunstanus acclamatione quasi voce vere divina constrictus
+primatem totius Britanniae sedem regendam
+suscepit, et eam immensa omnium adjacentium Ecclesiarum
+ac populorum exsultatione et gloria deductus
+ascendit. Post haec temporis opportunitate
+accepta beatissimorum apostolorum Petri et Pauli
+limina petiit, et eum summae sedis pontifex magno
+sincerae dilectionis affectu illo venientem excepit,
+secumque postea familiarius agens, et agendo templum
+sancti Spiritus esse indubitanter agnoscens,
+magnifice illum honoravit, ac stola sui apostolatus,
+pro qua venerat, decentissime decoravit. Sicque
+delegata ei legatione apostolicae sedis genti Anglorum
+pastorem ac salutis eorum provisorem destinavit.
+Itaque vir Dei Roma reversus, et in patriarchatum
+<pb n="0790D"/>
+primae sedis Britanniarum receptus, in ipsum
+mundi principem quasi gigas surrexit, et armaturam
+verbi Dei  « a dextris et a sinistris »  <note>(II Cor. VI, 7)</note> 
+constanti virtute in eum vibrare, et membra ejus
+circumquaque debellare, prosternere coepit et enervare.</p>
+<p>Inter haec visionem, quam sibi in oblatione apostolicae
+armaturae dudum apparuisse descripsimus,
+mente revolvens, et eam jam in administratione
+regiminis duarum Ecclesiarum, Wigornensis videlicet
+et Lundoniensis, firme impletam conspiciens,
+dicendum existimo per quid archiepiscopatus Cantuariensis,
+qui hos dignitate praecedit et in quo ipse
+<pb n="0791A"/>
+excellentius sedit, ei praesignatus sit. Nimirum per
+verbum Dei, quod scriptum suscepit in gladio beatissimi
+Petri, secundum quod illud rex Edredus exposuit,
+quando ei visionem ipsam ipse Dunstanus,
+ut praediximus, retulit. Sicque gladius Petri ecclesiam
+Petri, et verbum Dei ecclesiam Verbi Dei quae
+Cantuariae sita est, significavit. Exin videtur rationis
+dicere quid gladius beati Andreae cum caeteris oblatus
+praetenderit, quandoquidem ipse in nulla ecclesia
+quae sub nomine ipsius apostoli consecrata sit,
+sicut in praedictis tribus ecclesiis sederit. Quod
+quidem, quantum attinet ad nos Anglos, quibus
+quid hoc sit luce clarius patet, superfluum reor dicto
+commemorare vel scripto. Propter externos tamen,
+si forte aliquando aliquo casu ista inter eos ceciderint,
+<pb n="0791B"/>
+breviter dico illum merito cum gladio Petri
+verbo Dei inscripto gladium suscepisse Andreae.
+Nam qui Ecclesiae Cantuariensi per pontificatum
+praesidet, Rofensi ecclesiae quae sub patrocinio beati
+Andreae subsistit per episcopi institutionem, per
+horum et horum intus et extra cum res exigit dispositionem,
+utpote suo dominio praesidet.</p>
+<p>Quis igitur in cunctis quae religioni competunt
+Dunstanus fuerit, videlicet cujus virtutis ad omnes
+omnium personarum injustitias deprimendas, ad
+bona quaeque opera fovenda et munienda exstiterit,
+usque hodie tota Anglia canit, nec opus esse arbitror
+ut me in illis scribendis fatiget grandis labor.
+Nonnulla tamen, quae ab illis qui ex ejus tempore
+usque ad nos per successus aetatum fluxere accepimus,
+<pb n="0791C"/>
+compendioso relatu subjiciam, quatenus inde
+percipiatur veritas verborum quae proposuimus.
+Comes quidam praepotens cognatam suam illicito
+sibi matrimonio copulaverat; et a Dunstano semel,
+secundo et tertio redargutus, incestum suum divortio
+expiare nolebat. Quapropter gladio Spiritus
+sancti a viro Dei percussus, a liminibus est sanctae
+Ecclesiae separatus. Qui typo attactus superbiae regem
+adit, Dunstanum immoderatae et impiae severitatis
+accusat, regia sanctione se ab ejus tyrannide
+liberum constitui querelosa voce precatur et obsecrat.
+Cujus verbis rex acquiescens, Dunstano mandat
+ut hominem cum ea quam duxerat in pace manere
+sinat, et a quibus suspenderat liminibus sacris
+<pb n="0791D"/>
+ipsum restituat. Miratur ille ad audita, et dolet religiosum
+regem per mendacem hominis linguam ante
+rei inquisitionem et examinationem esse seductum.
+Ponit tamen hominem ad rationem, et tam pro
+commisso crimine quam et propter injustam sui
+criminationem apud principem terrae factam paulo
+durius increpat, cupiens eo modo ad poenitentiam
+et correctionem cor illius emollire. At ubi vidit
+ipsum non solum verbis suis non consentire, sed
+insuper contumaci spiritu contra se furere minarique,
+supra id quod eum ab ingressu domus Dei
+suspenderat, ut dixi, omnem ei communionem fidelium
+donec a sua pravitate discederet interdixit.
+Tunc ille, seipso deterior effectus, immani est furore
+correptus, et nihil eorum quae possidebat alicujus
+<pb n="0792A"/>
+momenti reputans, ad hoc solum se totum
+studebat impendere ut Dunstano excitaret scandalum,
+et Christianae legis jugum, quo a sua libidine
+coercebatur, sibi faceret alienum. Legatos itaque
+suos Romam destinat, et talibus assueta quorumdam
+Romanorum corda et ora in suam causam largo
+munere largiori sponsione permutat. Quid deinde?
+Praesul apostolicae sedis Dunstano peccatori homini
+condescendere verbis ac litteris mandat, et cum
+Ecclesiae gremio integre conciliare monet, hortatur,
+imperat. Ad quae Dunstanus ita respondit:  « Equidem
+cum illum de quo agitur sui delicti poenitudinem
+gerere videro, praeceptis domini papae libens
+parebo. Sed ut ipse in peccato suo jaceat, et immunis
+ab Ecclesiastica disciplina nobis insultet et
+<pb n="0792B"/>
+exinde gaudeat, nolit Deus. Avertat etiam Deus a
+me ut ego causa alicujus mortalis hominis vel pro
+redemptione capitis mei postponam legem quam
+servandam statuit in sua Ecclesia idem Dominus
+meus Christus Filius Dei! »  Haec sibi relata illo
+audiens, et Dunstanum ab iis quae certo diceret inflexibilem
+esse certissime sciens, excommunicationis
+suae poena cum hominum pudore constrictus, tum
+timore periculorum quae talibus nonnunquam accidere
+solent perterritus, obstinaciam suae mentis deposuit,
+et, abdicato illicito conjugio, poenitentiae sibi
+cultum imposuit. Dunstano namque generale totius
+regni concilium de observantia Christianitatis celebrante,
+ipse suimet oblitus, nudis pedibus, laneis
+indumentis corpus amictus, virgas manu ferens, concilio
+<pb n="0792C"/>
+sese medium ingessit, et ante pedes Dunstani
+gemebundus et ejulans corruit. Quo viso moti sunt
+omnes qui aderant ad pietatem, et ipse Pater omnium
+majori prae caeteris pietate motus est. In vultu
+tamen servato disciplinae rigore, utpote hominem
+pleniter Deo reconciliare desiderans, lacrymas ejus
+ad horam severus sustinuit, ac demum a toto concilio
+postulatus, lacrymans et ipse culpam indulsit.
+Itaque ab excommunicationis vinculo absolutum
+communioni fidelium gaudentibus cunctis eum restituit.</p>
+<p>Alio tempore monetarii tres, qui in potestate
+viri erant, cum falsa moneta capti ad subeundam
+poenam hujusmodi hominibus per totum regnum
+<pb n="0792D"/>
+promulgatam sunt judicati. Quae res Dunstano abscondi
+non potuit. Die ergo Pentecostes idem
+Pater missarum solemnia celebraturus percunctatur
+utrum Dei populo statuta justitia de ipsis
+monetariis facta fuerit an non? Respondetur eam
+ob reverentiam tanti diei in alium diem esse
+dilatam. « Nequaquam, inquit, ita fiet. Monetarii
+nempe, qui falsos ex industria denarios faciunt,
+fures sunt, et eorum furto nullum nocentius esse
+cognosco. Nam in falsa moneta quam faciunt totam
+terram spoliant, seducunt, perturbant. Ipsi divites,
+ipsi mediocres, ipsi pauperes in commune laedunt:
+et omnes, quantum sua interest, aut in opprobrium,
+aut in egestatem, aut in nihilum redigunt. Quapropter
+noveritis quia ego hodie ad sacrificandum
+<pb n="0793A"/>
+Deo non accedam, nisi primo illi qui deprehensi
+sunt, eam quam in seductione totius populi promeruerunt
+subierint poenam. Si enim in ultione tanti
+mali cum negotium me respiciat Deum placare supersedeo,
+quomodo illum de manibus meis sacrificium
+suscepturum sperare queo? Sed haec licet crudelitati
+possint ascribi, Deo tamen patet intentio
+mea. Lacrymae, gemitus atque suspiria viduarum
+ac pupillorum, clamor quoque vulgi totius mihi incumbit,
+et correctionem hujus mali deposcit. Quorum
+afflictionem si, quantum in me est mitigare
+non intendo, et Deum qui gemitibus eorum compatitur
+nimis offendo, et alios ad idem malum exercendum
+promptiores et audaciores facio. »  Dixerat, et
+pro poena illorum qui manus erant perdituri pietate
+<pb n="0793B"/>
+motus, lacrymis manat, ut satis esset videre de quo
+fonte procedebat edictum quod nonnullis videbatur
+crudele. Ubi vero audivit praestitutam justitiam
+factam, surrexit, ac lota facie ad oratorium exhilarato
+vultu abiens ait:  « Quia Deum obediendo
+statutis justitiae legibus audivi hodie, confido quod
+et ipse per misericordiam suam sacrificium de
+manu mea suscipiet hodie. »  Cujus confidentiae effectu
+privatus non est. Eo quippe inter sacrosancta
+missarum solemnia sacras manus extendente, et
+Deum Patrem omnipotentem ut Ecclesiam suam
+catholicam  « pacificare, custodire, adunare et regere
+dignaretur toto orbe terrarum interpellante,
+nivea columba multis intuentibus de coelo descendit,
+et donec sacrificium consumptum esset, super caput
+<pb n="0793C"/>
+ejus expansis et quasi immotis alis sub silentio
+mansit. Inter haec quid animi gereret servus Dei?
+Quo amore, qua dulcedine, quo desiderio putas in
+Deo pascebatur, qui ex praesenti gratia Dei tali
+visitatione fovebatur? Consumpto sacrificio, columba
+eadem in australem altaris partem declinavit,
+et super tumbam beati Odonis, cujus supra mentionem
+fecimus, se reclinavit, alis suis illam hinc
+inde complexans, et quasi rostro deosculans. Quod
+beatus Dunstanus intuens, et exinde meritum jacentis
+appendens, in tanta eum deinceps reverentia
+habuit ut quoties coram sepulcro illius transibat,
+genua flecteret. Cognomine quoque Boni in materna
+lingua post haec eum semper nominare consuevit,
+<pb n="0793D"/>
+videlicet Odo Segode, quod Latine sonat Odo
+Bonus. Quo cognomine ex eo tempore usque ad
+hanc nostram aetatem solet ab Anglis, maxime tamen
+a Cantuaritis, nuncupari. Percantata missa,
+Dunstanus ab altari digreditur. Ministris autem ejus
+pro signo, quod acciderat, his et illis innuentibus,
+et alios ex fratribus ministerio pontificis affuturos
+suspicantibus, ipsi se in diversa tollunt, ac virum
+adhuc immensis ex praesentia gratiae Dei lacrymarum
+imbribus madentem solum relinquunt. Et ecce
+dum casulam, qua inter sacra vestiebatur, deponeret,
+nec ullus adesset qui eam susciperet, disponente
+Deo suspensa pependit in aere, ne cadens
+in terram servum Dei a sua turbaret intentione.
+<pb n="0794A"/>
+        </p>
+<p>Per id ferme temporis rogatus a quodam viro nobili
+et religioso, dedicavit ei ecclesiam, quam ipse
+in suo fundo contruxerat. Ubi ad ministerium aqua
+deficiente, et ob hoc hominem nonnulla moestitudine
+corripiente, famulus Dei praemisa prece terram baculo
+percussit, illicoque fons limpidissimus erumpens
+omnes qui praesentes erant non modicum laetificavit.
+Qui fons usque hodie manans Dunstani nomen et
+meritum celebre facit. Idem Pater, a Cantuaria in
+remotiores villas suas opportunis spatiis hospitia
+sua disponens, apud Magaveldam, sicut et in aliis
+hospitiorum suorum locis, ligneam ecclesiam fabricavit.
+Quam ipsemet dedicans, dum ex more circumiret
+et eam ad aequinoctialem solis ortum minime
+versam perciperet, fertur quod transiens humero
+<pb n="0794B"/>
+suo illam aliquantulum pressit, moxque mutatam a
+proprio statu in medium orientis tramitem pro voto
+convertit. Quod ipsum facile potuisse efficere nemo
+ambigit, nisi qui verbis Domini Christi, quibus fidem
+sicut granum sinapis habentibus promittit quod etiam
+montem dicto transferant <hi>
+            <note>(Luc. XVII, 6)</note>,</hi> incredulus
+existit. Inter hujusmodi opera Dunstanus Deum
+semper in mente habere, Deo quidquid boni faciebat
+non sibi ascribere, magnum humilitatis, minimum
+elationis cor per omnia et in omnibus possidere.</p>
+<p>Cum autem a saecularium negotiorum occupationibus
+ei quies arridebat, modo contemplationi divinae
+et orationibus incumbebat, modo sacrarum Scripturarum
+lectioni et earum expositionibus intendebat,
+<pb n="0794C"/>
+modo fratrum exhortationi seu librorum emendationi
+sedulus operam impendebat. In compunctione vero
+lacrymarum tanta gratia praeditus erat ut quoties
+eum sacris altaribus sisti vel aliquo officio pontificali
+fungi conspiceres, Spiritus sancti fervore mentem
+ejus accendi, et quae ille exterius administrabat
+ipsum interius operari per indices ex oculis illius
+decurrentes lacrymas non dubitare. Haec inter sibi
+et successoribus suis competentia tam infra muros
+urbis quam et in quibusque villis ad archiepiscopatum
+pertinentibus aedificia constitui, vel constituta,
+si qua ex parte diruta essent, renovari faciebat, se
+scilicet in istis non modo sibi, sed et multorum utilitati
+natum vivereque perpendens. Praeterea cunctarum
+<pb n="0794D"/>
+Ecclesiarum totius Britanniae adjacentiumque
+insularum sollicitudinem strenuus gerebat, earum
+causas, quae ad eum sicut ad primatem et patriarcham
+quotie ferebantur, disponebat. Et quia vigilanti
+studio Domino Christo per omnia famulabatur, saepe
+supernorum civium gaudiis atque concentibus, ad
+quos anxie suspirabat, miscebatur, aliquando corpore
+vigilans, aliquando sancto sopore quiescens.
+Quodque fortassis non minus stupeas, per visum
+quaedam a beatis spiritibus didici quae ipse postea in
+servitio Dei canenda suos edocuit.</p>
+<p>
+          <note>( <hi>Sequitur Historia visionis de matre sua cuidam
+regi potentissimo desponsata; quam habes in Osberno.</hi> )</note>
+        </p>
+<p>Alio quodam tempore rex in die Dominica mane
+<pb n="0795A"/>
+venatum ivit, et Dunstanum, qui tunc forte secam
+erat, missam suam donec rediret differre petivit.
+Appropinquante igitur hora tertia, vir Dei ad ecclesiam
+procedit, et indutus sacris vestibus, regem,
+sicut, ei promiserat, exspectabat. Stabat ergo cubitis
+innixus altari, orationi ac lacrymis deditus.
+Tum subito sopore leniter pressus, in coelum rapitur,
+et beatis angelorum agminibus associatus, audit
+eos summae Trinitati in laudem modulatis vocibus
+decantantes atque dicentes <hi>Kyrie eleison, Kyrie eleison,
+Kyrie eleison.</hi> Quorum melodiam coelestium contemplatur
+edoctus, ad se reversus est. Et conversus ad
+suos interrogat Rexne venerit, an non. At ubi eum
+nondum venisse accepit, ad suas preces sese convertit.
+Factoque non grandi intervallo, iterum extra
+<pb n="0795B"/>
+se ductus audivit in coelis altisona voce dici: <hi>Ite,
+missa est.</hi> Ad quod cum <hi>Deo gratias</hi> responderetur,
+accurrentes clerici regis regem adesse vociferantur,
+sacerdotem ut festinantius Missam celebret obsecrant.
+At ille versus ab altari, Missam se habere pronuntiat
+et aliam se ea die celebraturum abnegat. Depositisque
+vestibus sacris, a suis de re inquiritur; quod
+latebat aperitur. Ex hoc itaque sumpto sermone
+regem in diebus Dominicis deinceps a venatu prohibuit. <hi>Kyrie, eleison,</hi> 
+ vero quod in coelestibus didicit,
+suos docuit, idque multis in locis hodie sancta
+Ecclesia inter missarum solemnia canit.</p>
+<p>Moris erat viro loca sancta, quando Cantuariae
+morabatur, uno tantum fideli socio comitatus noctu
+peragrare, et se inibi per compunctionem et contritionem
+<pb n="0795C"/>
+cordis Deo mactare. Quadam igitur vice ad
+monasterium beatissimorum apostolorum Petri et
+Pauli, in quo beatus Augustinus et alii nonnulli de
+Patribus Ecclesiae Christi Cantuariensis tumulati
+sunt, ex more circa mediae noctis silentia perrexit,
+ibique Deo se diutius in oratione prostravit. Egressus
+vero ad oratorium beatae Dei genitricis et perpetuae
+Virginis Mariae, quod in orientali ipsius monasterii
+parte situm fuerat, eadem facturus divertit.
+Cui appropinquans, audivit intus voces psallentium
+atque dicentium: <hi>Gaudent in coelis animae sanctorum
+qui Christi vestigia sunt secuti, et quia pro ejus amore
+sanguinem suum fuderunt, ideo cum Christo gaudebunt
+in aeternum.</hi> Ad haec ille stupefactus, astitit
+<pb n="0795D"/>
+ostio, ac per rimas illius introspiciens (erat enim
+obseratum), intuetur oratorium totum immensa luce
+splendere, et quemdam cuneum candidatarum personarum
+ipsam antiphonam laetis concentibus resonare.
+Alio item tempore praefata pastorum ecclesiae
+limina simili hora pari voto requirens, ubi inde
+discessit, memoratam sacratissimae Virginis aedem
+preces illic Deo fusurus adire coepit. Ecce autem
+ipsa beatissima virginum Virgo, comitata numeroso
+virginum choro, venienti viro occurrit, et summo
+cum honore susceptum ad suam ecclesiam quo tendebat
+ducere coepit, praecinentibus duabus de choro
+puellis illud Sedulii carmen itaque dicentibus:
+<l rend="indent"> <hi>Cantemus, sociae, Domino, cantemus honorem.</hi> </l>
+<l rend="indent(1)"> <hi>Dulcis amor Christi personet ore pio.</hi> </l>
+ 
+<pb n="0796A"/>
+Quos versus chorus virginum resumendo percantans,
+praedictae binae cantrices binos qui sequuntur in
+ordine versus prosecutae sunt:
+<l rend="indent"> <hi>Primus ad ima ruit magna de luce superbus.</hi> </l>
+<l rend="indent(1)"> <hi>Sic homo cum tumuit, primus ad ima ruit.</hi> </l>
+ 
+Sicque donec vir Dei perductus in oratorium esset,
+virgineus chorus primas et virgines binae binos,
+juxta quod series hymni sese habet, versus modulatae
+sunt. Propter haec et horum similia facta insignis
+Pater Dunstanus quanti honoris, quantae reverentiae,
+quantaeve magnificentiae apud omnes bonos
+exstiterit, aestimo, quod qui talia Dei dona amplecti
+novit, ex magna parte et me silente videbit. At iis
+qui potius in malitia quam in bonitate vitam agere
+satagebant, horrorem atque terrorem vultus ejus
+<pb n="0796B"/>
+incutiebat, ut ab eo fugere quam ad eum accedere
+mallent. Omnes vero, qui perversa acta sua deserere
+et ad recta opera cupiebant transmigrare, vera
+pietate ac misericordia visceribus eum redundare
+sentiebant, et ultra humanam aestimationem consilium
+simul et auxilium suae salutis in eo reperiebant.
+A remotis itaque terrarum partibus ad eum
+passim currebatur, et quo illum praeeminere notum
+erat, Spiritus sancti consilium ab ipso petebatur.</p>
+<p>Si ad ista diaboli odium et invidia saeviebat,
+nulli mirandum. Sed quia se in perturbatione viri
+nihil posse, nisi quod verecundiam sui et ejus gloriam
+magnificaret, jam certo sciebat, ab ea qua
+illum saepe fatigare solebat, impugnatione sese cohibuit.
+Verum ut eum redderet conturbatum, Eadgaro
+<pb n="0796C"/>
+regi, quem multum pro sua reverentia diligebat,
+laqueum gemebundae deceptionis tetendit, et irretitum
+gravis peccati naevo involvit. Quadam enim
+vice idem rex in monasterium virginum, quod Wiltuniae
+situm habetur, venit, ibique captus specie
+cujusdam puellae, quae de nobilibus Anglorum nata
+inter sanctimoniales non velata nutriebatur, custodiebatur,
+eam suo colloquio adduci secretius jussit.
+Illa cum duceretur, timens pudori suo, raptum ab
+una sanctimonialium capiti suo velum imposuit, eo
+modo se protegi sperans, si forte rex quid inhonesti
+a se exigere vellet. Quam ipse velatam intuens,
+ « quam subito, inquit, sanctimonialis effecta es. » 
+Arreptumque velum detraxit capiti ejus, illa conatu
+<pb n="0796D"/>
+quo poterat frustra obnitente. Abusus siquidem ea
+est, et gravi scandalo quique per Angliam religiosi
+ex hoc mente vulnerati sunt. Quod scandalum eo
+vehementius fuit quo rex idem legitimam uxorem
+habebat Aelfledam videlicet, cognomine Candidam,
+Ordinaeri praepotentis orientalium Anglorum ducis
+filiam, de qua et sanctum Eadwardum genuerat.
+Ubi vero res Dunstano innotuit, etc.</p>
+<p>
+          <note>( <hi>Sequitur de correptione Dunstani et poenitentia
+regis; de quibus vide Osbernum.</hi> )</note>
+        </p>
+<p>Ordo clericalis ea tempestate plurimum erat corruptus,
+et canonici cum presbyteris plebium voluptatibus
+carnis plus aequo inserviebant. Quod malum
+Dunstanus corrigere cupiens, fretus auctoritate
+Joannis apostolicae sedis antistitis, apud regem
+<pb n="0797A"/>
+obtinuit quatenus canonici, qui caste vivere nollent,
+Ecclesiis quas tenebant depellerentur, et monachi
+loco eorum intromitterentur. Praesidebat ea tempestate
+Wentanae Ecclesiae praesul Athelwoldus, vir
+eximiae sanctitatis, et educatione Patris Dunstani
+non parum insignis. Hic praescita de canonicis Ecclesiae
+suae, qui nimium saeculares existebant, voluntate
+Dunstani, monuit eos semel et saepius mores et
+actus mutare, correctioris vitae semitas, relictis
+feminis, arripere. At illi impraesentiarum quidem id
+sibi possibile esse negantes, voce corvina semper in
+crastinum correctionem sui pollicebantur. Quod ipse
+gnarus non diu sustinuit. Paratis nempe quamplurimis
+monachorum cucullis die quo communio <hi>Servite
+Domino in timore</hi> cantabatur, chorum intravit, vestes
+<pb n="0797B"/>
+quas paraverat secum deferri faciens. Et projectis
+illis in medium, canonicis ait:  « Animadvertistis
+quid modo cantaveritis? Animadvertimus, inquiunt.
+Igitur, inquit, si servire Domino in timore et ei vultis
+exsultare cum tremore, apprehendite disciplinam,
+vestem videlicet monachilem, ne pereatis, sicut cantastis,
+de via justa <hi>
+            <note>(Psal. II, 11, 12)</note>.</hi> »  Ad quod illi
+stupefacti, more solito inducias petunt, id se facturos
+in futuro promittunt. Tunc ille:  « Mihi credite,
+amplius non credam huic vestrae sponsioni corvinae,
+sed aut disciplinam in praesenti apprehendetis, aut
+loci istius beneficiis et conversationi hinc eliminati
+jamjamque cedetis. »  Itaque nonnulli ex illis statim
+abjecto clericali habitu monachi facti sunt, caeteris,
+juxta verba pontificis, de Ecclesia eliminatis. Caeterum
+<pb n="0797C"/>
+quia isti qui ita noviter fuere conversi, regularis
+disciplinae normam sine aliorum magisterio docte
+servare nequibant, monachi de Abendonia ab eodem
+pontifice adducti sunt, qui monasticae institutionis
+tramitem ibi docerent. Clerici vero, qui ejecti sunt,
+citato gressu regem adeunt, judicium atque justitiam
+sibi de expulsione sui fieri postulant. Refertur
+negotium ad audientiam Dunstani, et ipse eos aequa
+postulare pronuntiat. Igitur ex praecepto regis et
+archiepiscopi coit Wintoniam nobilitas regni totius,
+et rex cum sua conjuge adest, ad determinandum
+querelas negotii hujus. Surgunt hinc inde lites; quas
+Dunstanus propositis rationibus destruit omnes.
+Rationabiliter quippe cunctis ostendit clericos, qui a
+<pb n="0797D"/>
+sorte Dei incorrigibiliter per pravitatem vitae suae
+dissiliunt, nil per rectitudinem sibi vindicare posse
+ex iis quae Ecclesiis datae sunt ad subsidium eorum
+qui in clericatu pura conversatione sese custodiunt.
+Quibus auditis, omissa omni controversia, rex et de
+principibus plures clericorum precibus ad pietatem
+usque permoti Dunstanum interpellant; quatenus
+hac sola vice parcat, et clericos, jam quid amodo si
+se non correxerint incursuri sint reipsa edoctos, de
+Ecclesia sua revestiat. Silet ille ad ista, quidquid
+potissimum de negotio sit agendum, demisso capite
+mente pertractat. Silentium ingens occupat omnes,
+et suspensi ad responsum pontificis erigunt aures.
+Tunc subito crucifixi Dei imago signo crucis in edito
+<pb n="0798A"/>
+domus affixa audientibus cunetis dixit: <hi>Non fiet,
+non fiet. Judicastis bene, mutaretis non bene.</hi> Tremefacto
+in his simul universo conventu, intulit Pater
+Dunstanus et ait:  « Quid amplius vultis, fratres
+mei? Divina sententia definitum audistis negotium
+praesens. »  Aiunt:  « Audivimus vere. »  Resederunt
+igitur monachi Wintoniae deinceps securi, et, quoad
+clerici ipsi vixerunt, qui eos super causa ista inquietaret
+nemo fuit.</p>
+<p>Illis autem huic vitae subtractis, filii eorum,
+cupientes recuperare quae perdiderant in parentibus
+suis, Scotiam miserunt, et inde quemdam praegrandis,
+ut fama ferebat, eloquentiae virum, Bernelmum
+nomine, magno conductum pretio in tuitionem suae
+causae contra Dunstanum adduxerunt. Conglobati
+<pb n="0798B"/>
+ergo sub uno clericorum filii regem atque Dunstanum
+apud villam quae dicitur Kalne in quodam coenaculo
+consistentes reperiunt, et armati rhetore illo
+qui suae victoriae spes maxima erat, antiquae calumniae
+coram eis jurgia promunt. Ad quae Dunstanus
+his verbis brevi respondit:  « Calumniam istam,
+quam movetis, divino ore jam olim definitam novimus;
+nec eam novo conflictu amplius in medium
+revocandam existimamus. Ego quoque grandaevus
+sum, et vitae meae residuum quod pauci temporis
+esse non nescio, in pace, si licuerit, transigere cupio.
+Laboravi, dum potui. Amodo totius laboris impatiens,
+Domino Deo causam Ecclesiae suae contra insurgentes
+hostes tuendam committo. »  Dixit; et
+ecce solarium sub pedibus eorum qui adversus virum
+<pb n="0798C"/>
+convenerant e vestigio cecidit, omnesque pariter
+praecipitatos in suo casu non modicum laesit.
+Ubi vero Dunstanus cum suis consistebat, nulla
+ruina domus, nullus emerserat casus. Hoc igitur
+modo calumnia clericorum est sopita, et usque hodie
+monachorum conversatio in ipsa ecclesia stabilita.
+Ejecti nihilominus per id temporis et alii quamplures
+clerici horum similes de suis ecclesiis sunt,
+et monachi in locum ipsorum substituti. Aucta est
+igitur religio per Angliam in tantum ut quadraginta
+octo monasteria monachis vel sanctimonialibus instituerentur,
+cooperantibus beato Dunstano in hoc
+viris venerabilibus, Oswaldo videlicet, qui primo
+Wigornensis, postea fuit episcopus Eboracensis, et
+<pb n="0798D"/>
+Athelwoldo Wintoniensi, quorum supra meminimus.
+Vitam itaque beati Dunstani et actus formidabant
+omnes qui incedere volebant juxta vias adinventionum
+suarum <hi>
+            <note>(Psal. LXXX, 13)</note>.</hi> </p>
+<p>Inter haec sopito negotio, quod regem Eadgarum,
+ne regio more coronaretur, detinuerat, Dunstanus
+adunatis episcopis, abbatibus et caeteris principibus
+cum tota regni ingenuitate, coram iis astante immunera
+populorum multitudine imposuit illi coronam
+regni, gaudentibus cunctis et jubilantibus Deo in
+voce laudis et exsultationis. Ipso autem post biennium,
+quo haec facta sunt, immatura morte praevento,
+Eadwardo filio suo totum regnum haereditario
+jure reliquit. Qui Edwardus, cum in regem consecrari
+<pb n="0799A"/>
+deberet, nonnulli de principibus terrae contraire
+ne rex fieret nisi sunt, cum quia morum illius
+severitatem, qua in suorum excessus acriter
+saevire consueverat, suspectam habebant, tum quia
+matrem ejus, licet legaliter nuptam, in regnum tamen
+non magis quam patrem ejus, dum eum genuit
+sacratam fuisse sciebant. Sed Dunstanus discretione
+et industria confisus adolescentis, unum non metuens,
+et observato paternae haereditatis et testamenti
+jure aliud contemnens, arrepto sanctae crucis
+vexillo medius constitit, et per rationem cunctis quae
+objiciebantur elisis, Edwardum regem constituit, et
+constituto paternum affectum, consilium et auxilium
+in omni negotio, dum vixit, exhibere curavit. Rex
+quoque ita mores suos in omnibus et per omnia
+<pb n="0799B"/>
+componebat, ita totum regnum sanctis legibus disponebat
+ut et actus ejus Deo placerent, et, eo quod in
+suscipiendo regno ei contradixerant, quique sibimet
+ipsis displicerent. Sed illo post aliquot annos per
+fraudem novercae suae interfecto, Aethelredus filius
+ipsius malae mulieris in regnum substitutus est,
+matris ignominia magis quam Edgari patris sui
+solertia praeditus. Cujus provectio non usquequaque
+sedit Dunstano. Ideo tamen quod proximus regni
+haeres existebat, complevit ei jus regium, sciens se
+inoffensis legibus terrae atque principibus id non
+posse transferre in quemquam alium. Attamen illum
+solio regali potitum severo quodam verborum
+tonitruo, quia per sanguinem fratris regnum obtinuerat,
+increpavit; et quod in sanguine victurus,
+<pb n="0799C"/>
+ac posteri illius crudeli barbarorum incursu devastandi,
+tota etiam terra per plurima saecula saevo
+illorum dominatu foret depopulanda, praedixit. Quae
+licet se vivente eventura negarit, eventura tamen
+omnimodo esse nimis veraci, ut in Chronicis legimus
+et hodie videmus, prophetia asseruit. Accelerabit,
+cum sibi placuerit, omnipotens Deus, quam
+subsecuturam promisit liberationem per tanti vatis
+sui merita et intercessionem. Et quidem illum spiritu
+prophetiae claruisse non tantum hinc, sed et ex
+<pb n="0800A"/>
+nonnullis aliis, quae constat eum veraciter praedixisse,
+confirmamus, et id subjecto exemplo probamus.</p>
+<p> <hi>Sequitur prophetia Dunstani de morte Ethelwoldi
+Wintoniensis, et Roffensis episcoporum; de qua consule
+Osbernum.</hi> </p>
+<p>Ex Athelwoldi obitu gravis moeror Dunstanum
+corripuit, cum quia tanti viri ingens solatium amiserat,
+tum quia cui potissimum tenerae adhuc statum
+Ecclesiae regendum committeret dubius fluctuabat.
+Quos fluctus ingerebant animo ejus hinc monachi
+nuper intromissi, hinc clerici ab ecclesia illa ejecti.
+Monachi quippe suae professionis virum habere episcopum
+praeoptabant. Clerici vero sui ordinis hominem
+sibi praefici desiderabant. Illi videlicet per monachum
+<pb n="0800B"/>
+in ecclesia sibi collata cupientes solidari;
+isti per clericum ecclesiae sibi ablatae sperantes reformari.
+Sed haec providens sapientia et sapiens
+providentia Dei citius determinavit. Nam per beatum
+Andraeam apostolum, cui speciali quodam dilectionis
+affectu Dunstanum adhaerere Deus concesserat,
+Dunstano mandavit quatenus nihil haesitans
+Aelfegum abbatem Bathoniensem constitueret Wentanae
+Ecclesiae summum sacerdotem. Laetatus est
+Dunstanus in istis, et reddita Deo gratiarum actione
+pro beneficiis suis, in Aelfego perfecit quod ei per
+apostolum suum Deus ipse praecepit.</p>
+<p>Multa de hoc viro, juxta quod multorum non
+spernenda testimonia ferunt, adhuc litterarum memoriae
+veraci stylo commendare possemus. Verum
+<pb n="0800C"/>
+ne incultae narrationis prolixitate quemlibet gravemus,
+praetermissis illis ad sacrum transitum ejus
+enarrandum cor et linguam praeparemus. Quod praeparare
+quia nostrae opis non est, oremus ut ipso, de
+quo agimus, interveniente perficiatur ab eo, cujus
+hoc donum et gratiam scimus esse.</p>
+<p>
+          <note>( <hi>Succedit narratio de Dunstani obitu et sepultura,
+Osberno plane consona, nisi quod Osbernus corpus
+ejus de terra miraculose levatum feria quinta fuisse
+scribat; quod Eadmerus ipso, quo obiit, Sabbato
+contigisse ponit.</hi> )</note>
+
+</p>
+      </div1>
+</body>
+  </text>
+</TEI>

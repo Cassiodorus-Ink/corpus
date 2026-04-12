@@ -1,0 +1,1585 @@
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+        schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+     <fileDesc>
+         <titleStmt>
+              <title>Hymni et psalterium de S. Maria</title>
+              <author ref="http://viaf.org/viaf/100187025">Anselmus Cantuariensis<date>1033-1109</date>
+        </author>
+         </titleStmt>
+         <editionStmt>
+              <edition>early modern edition, no apparatus</edition>
+              <editor>Jacques-Paul Migne</editor>
+         </editionStmt>
+         <publicationStmt>
+                 <publisher>J. P. Migne</publisher>
+                 <pubPlace>Parisiis</pubPlace>
+                 <date>1853</date>
+              </publicationStmt>
+          <seriesStmt>
+           <title>Patrologia Latina, vol. 158</title>
+           <idno>AnsCan.HyEtPsD</idno>
+          </seriesStmt>
+          <notesStmt>
+  			<note/>
+ 		  <note>XML corrections by Jan Ctibor in 2023: isolated heads moved to corresponding divs</note>
+      </notesStmt>
+  		<sourceDesc>
+    		<p>Patrologia Latina</p>
+  		</sourceDesc>
+ 	</fileDesc>
+      <encodingDesc>
+         <projectDesc>
+        <p>this file was encoded in TEI xml for the University of Zurich's <emph>Corpus Corporum</emph> project (www.mlat.uzh.ch) by Ph. Roelli in 2019</p>
+      </projectDesc>
+          <editorialDecl>
+             <normalization>
+          <p>Classical Latin orthography</p>
+        </normalization>
+          </editorialDecl>
+      </encodingDesc>
+ 	  <profileDesc>
+		<creation>
+ 		<date/>
+  		</creation>
+  	  <langUsage>
+  		<language ident="lat">latin</language>
+  	  </langUsage>
+  	  <textClass>
+  		<keywords>
+ 		 <list>
+ 		  <item/>
+		  <item/>
+	  	 </list>
+  		</keywords>
+  		<keywords scheme="genre">
+  		 <list>
+   			<item/>
+  		</list>
+  		</keywords>
+  		<keywords scheme="period">
+ 		 <list>
+   			<item/>
+  		 </list>
+  		</keywords>
+ 	   </textClass>
+ 	</profileDesc>
+ </teiHeader>
+<text>
+ <body>	
+
+<div1>
+        <head> <emph>303</emph> <hi>Hymnus ad nocturnum.</hi> </head>
+<l rend="indent">Lux quae luces in tenebris,</l>
+<l>Ex alvo nata Virginis,</l>
+<l>Nostram nocte nos exue,</l>
+<l>Diemque tuum indue.</l> 
+<l rend="indent">MARIA Dei thalamus,</l>
+<l>Posce te venerantibus,</l>
+<l>Virtutibus ut splendeant,</l>
+<l>Quos reatus obtenebrant.</l> 
+<l rend="indent">Gloria tibi Domine,</l>
+<l>Nato de sancta Virgine,</l>
+<l>Regnanti victo funere,</l>
+<l>Cum Patre et sancto Spiritu.</l> 
+<l rend="indent(1)">Amen.</l> 
+</div1>
+
+<div1>
+        <head> <hi>Ad laudes</hi> </head>
+<l rend="indent">Praefulgens sol justitiae,</l>
+<l>Ortus de sacra Virgine,</l>
+<l>Splendore tuo noxias</l>
+<l>Nostras illustra tenebras.</l> 
+<l rend="indent">Orientis castissima</l>
+<l>Mater fac nobis, Domina,</l>
+<l>Vita prorsus ut decidat</l>
+<l>Vetus, nova proficiat.</l> 
+<l rend="indent">Gloria tibi Domine, etc.</l> 
+</div1>
+
+<div1>
+        <head> <hi>Ad primam.</hi> </head>
+<l rend="indent">O Christe proles Virginis,</l>
+<l>Patris compar altissimi,</l>
+<l>Per tuae matris merita,</l>
+<l>Dele nostra peccamina,</l>
+<l rend="indent">O mundo venerabilis,</l>
+<l>Virgo mater mirabilis,</l>
+<l>Maria plena gratia,</l>
+<l>Ora pro nobis domina.</l> 
+<l rend="indent">Gloria tibi Domine, etc.</l> 
+</div1>
+
+<div1>
+        <head> <hi>Ad tertiam</hi> </head>
+<l rend="indent">Quem credimus ex Virgine</l>
+<l>Natum, benigne Domine;</l>
+<l>Sit nobis haec confessio,</l>
+<l>Peccatorum remissio.</l> 
+<l rend="indent">Quae genuisti filium</l>
+<pb n="1037"/>
+<l>A summo Patre genitum,</l>
+<l>Per haec tua nos merita,</l>
+<l>A lapsu mortis libera.</l> 
+<l rend="indent">Gloria tibi Domine, etc.</l> 
+</div1>
+
+<div1>
+        <head> <hi>Ad sextam.</hi> </head>
+<l rend="indent">Nate summe rex utero</l>
+<l>Mariae de Virgineo,</l>
+<l>Emunda nos a vitiis,</l>
+<l>Et orna sanctis meritis.</l> 
+<l rend="indent">Dei mater, o domina,</l>
+<l>Sublimis tanta gratia;</l>
+<l>Tua, fac, exaltatio.</l> 
+<l>Sit nostra relevatio.</l> 
+<l rend="indent">Gloria tibi, etc.</l> 
+</div1>
+
+<div1>
+        <head> <hi>Ad nonam.</hi> </head>
+<l rend="indent">Fili Mariae virginis,</l>
+<l>Da nobis ejus meritis</l>
+<l>A peccatis resurgere,</l>
+<l>Et ad vitam pertingere.</l> 
+<l rend="indent">Cujus es factus filius,</l>
+<l>Deus, pro peccatoribus,</l>
+<l>Hoc qui fide pronuntiant,</l>
+<l>Fac ut salutem sentiant.</l> 
+<l rend="indent">Gloria tibi, etc.</l> 
+</div1>
+
+<div1>
+        <head> <hi>Ad vesperas.</hi> </head>
+<l rend="indent">Sol casto nascens utero,</l>
+<l>Vesperascente saeculo,</l>
+<l>Illustra nos perpetue,</l>
+<l>Nec declines in vespere.</l> 
+<l rend="indent">Aeterni solis genitrix,</l>
+<l>Tuis hoc sanctis meritis</l>
+<l>Age quo perpes maneat</l>
+<l>Nobis, nec unquam decidat.</l> 
+<l rend="indent">Gloria tibi, etc.</l> 
+</div1>
+
+<div1>
+        <head> <hi>Ad completorium.</hi> </head>
+<l rend="indent">De casta nobis oriens</l>
+<l>Matre dies indesinens,</l>
+<l>Jugi nos fove lumine,</l>
+<l>Culpaeque noctem remove.</l> 
+<l rend="indent">Mater diei perpetis,</l>
+<l>Obsiste nostris tenebris,</l>
+<l>Ne lucem nobis dissipent,</l>
+<l>Et nos delictis implicent.</l> 
+<l rend="indent">Gloria tibi, etc.</l> 
+</div1>
+
+<div1>
+        <head> <hi>Salutatio deprecatoria, ante Psalterium beatae Virginis dicenda</hi>.</head>
+<p>Salve Regina mater misericordiae,
+vita, dulcedo, et spes nostra
+salve. Ad te clamamus exsules filii
+Evae: ad te suspiramus gementes,
+et flentes in hac lacrymarum valle.
+Eia ergo advocata nostra, illos
+tuos misericordes oculos ad nos
+converte, et Jesum benedictum
+fructum ventris tui nobis post hoc
+exsilium ostende: O clemens! o
+pia! o dulcis gloriosa Domina nostra,
+pro nobis intercede.</p>
+</div1>
+
+
+
+<div1>
+        <head>PSALTERIUM DOMINAE NOSTRAE</head>
+        <head>(PARS I).</head>
+<l rend="indent">Ave mater advocati,</l>
+<l>Qui beatus consilio,</l>
+<l>Aula ventris incorrupti</l>
+<l>Processit ut ex thalamo.</l> 
+<p>
+          <emph> <hi>Beatus vir qui non abiit</hi>, etc.</emph>
+<l rend="indent">Ave mater, cujus partus</l>
+<l rend="indent">Postulavit Deum Patrem,</l>
+<l>Et accepit, quas redemit,</l>
+<l>Gentes in haereditatem.</l>
+        </p>
+<p>
+          <emph> <hi>Postula</hi>, etc.</emph>
+<l rend="indent">Ave mater, cujus partus</l>
+<l>Obdormiens patiendo,</l>
+<l>In sepulcro soporatus,</l>
+<l>Mortem vicit resurgendo.</l> 
+<l rend="indent">Gloria tibi, etc.</l>
+        </p>
+<p>
+          <emph> <hi>Ego dormivi</hi>, etc.</emph>
+<l rend="indent">Ave mater, cujus partus</l>
+<l>Nobis dedit in sanguine,</l>
+<l>Ut signetur baptizatus</l>
+<l>Divinitatis lumine.</l> 
+<l rend="indent">Gloria tibi, etc.</l>
+        </p>
+<p>
+          <emph> <hi>Signatum est</hi>, etc.</emph>
+<l rend="indent">Ave mater, cujus nos filius</l>
+<l>Scuto bonae voluntatis</l>
+<l>Induit propitius,</l>
+<l>Lux immensae majestatis.</l>
+        </p>
+<p>
+          <emph> <hi>Scuto bonae</hi>, etc.</emph>
+<l rend="indent">Ave thronus Deitatis,</l>
+<l>In quo Deus majestatis</l>
+<l>Dignatur homo fieri.</l> 
+<l rend="indent">Unde nostras animas</l>
+<l>Eripuit in gratia;</l>
+<l>Et quas effecit liberas,</l>
+<l>Salvas fecit in gloria.</l>
+        </p>
+<p>
+          <emph> <hi>Convertere</hi>, etc.</emph>
+<l>Ave mater, cujus partus</l>
+<l>Sua facit justitia</l>
+<l>Ut in nobis Patris ejus</l>
+<l>Sint justa adjutoria.</l>
+        </p>
+<p>
+          <emph> <hi>Justum adjutorium meum a Domino</hi>.</emph>
+<l rend="indent">Ave nostra advocatrix,</l>
+<l>Atque vitae reparatrix:</l>
+<l>Cujus partus super ipsos</l>
+<l>Dominus est coeli thronos.</l>
+        </p>
+<p>
+          <emph> <hi>Quoniam elevata est</hi>, etc.</emph>
+<l rend="indent">Ave Sion, in qua Deus</l>
+<l>Habitavit homo factus:</l>
+<l>In quo sperant enixius</l>
+<l>Qui noverunt nomen ejus.</l>
+        </p>
+<p>
+          <emph> <hi>Et sperent in te</hi>, etc.</emph>
+<l rend="indent">Ave Virgo singularis,</l>
+<l>Placens aula virginalis,</l>
+<l>Cujus in templo Dominus</l>
+<l>Et in coelo sedes ejus.</l>
+        </p>
+<p>
+          <emph> <emph>304</emph> <hi>Dominus in templo</hi>, etc.</emph>
+<l rend="indent">Ave, cujus in filio</l>
+<l>Salutem Pater posuit,</l>
+<l>In quo sicut in unico</l>
+<l>Fidem nostram constituit.</l>
+        </p>
+<p>
+          <emph> <hi>Ponam in salutari</hi>, etc.</emph>
+<l rend="indent">Ave, de cujus filia</l>
+<l>Salutari Dei Patris,</l>
+<l>Exsultamus in Domino,</l>
+<l>Qui bona tribuit nobis.</l>
+        </p>
+<p>
+          <emph> <hi>Exsultavit cor meum</hi>, etc.</emph>
+<l>Ave nostra advocatrix,</l>
+<l>Captivorum liberatrix,</l>
+<l>De qua Sion Emmanuel</l>
+<l>Salutare fit Israel.</l>
+        </p>
+<p>
+          <emph> <hi>Quis dabit</hi>, etc</emph>
+<l rend="indent">Ave, cujus mons filius.</l> 
+<l>Dei Patris est unicus,</l>
+<l>In quo sancti requiescunt,</l>
+<l>Qui veritatem diligunt.</l>
+        </p>
+<p>
+          <emph> <hi>Domine, quis habitabit</hi>, etc.</emph>
+<l rend="indent">Ave regina virginum,</l>
+<l>Mater Virgo post filium,</l>
+<l>Cujus partus haereditas</l>
+<l>In laetis est praeclara.</l>
+        </p>
+<p>
+          <emph> <hi>Funes ceciderunt</hi>, etc.</emph>
+<l rend="indent">Ave mater, quem praedicat</l>
+<l>In te nostra mortalitas,</l>
+<l>Quia tuus mirificat</l>
+<l>Partus misericordias.</l>
+        </p>
+<p>
+          <emph> <hi>Mirificat misericordias</hi>, etc.</emph>
+<l rend="indent">Ave, quam laudant spiritus,</l>
+<l>Cui virtus omnis concinit,</l>
+<l>De cujus coelo Dominus</l>
+<l>Nube carnis intonuit.</l>
+        </p>
+<p>
+          <emph> <hi>Et intonuit</hi>, etc.</emph>
+<l rend="indent">Ave, cujus virgineo</l>
+<l>Deus processit thalamo,</l>
+<l>Dotali nobis gratia</l>
+<l>Se praebens in sponsalia.</l>
+        </p>
+<p>
+          <emph> <hi>In sole</hi>, etc.</emph>
+<l rend="indent">Ave Sion, de qua Deus</l>
+<l>Nos tuetur incarnatus,</l>
+<l>Memor nostri libaminis</l>
+<l>In pace sui corporis.</l>
+        </p>
+<p>
+          <emph> <hi>Memor sit</hi>, etc.</emph>
+<l rend="indent">Ave mater, cujus partum</l>
+<l>Coelestis Pater unicum</l>
+<l>In saeculum dat gentibus</l>
+<l>In benedictionibus,</l>
+        </p>
+<p>
+          <emph> <hi>Quoniam dabit</hi>, etc.</emph>
+<l rend="indent">Ave mater, cujus partum</l>
+<l>Panem vitae nobis factum,</l>
+<l>Pingues terrae ex quo vivant</l>
+<l>Et manducant et adorant.</l>
+        </p>
+<p>
+          <emph> <hi>Manducaverunt</hi>, etc.</emph>
+<l rend="indent">Ave nostra advocatrix,</l>
+<l>Cujus partus mensa Patris</l>
+<pb n="1039"/>
+<l>Est nobis consolatio,</l>
+<l>Ne frangat tribulatio.</l>
+        </p>
+<p>
+          <emph> <hi>Parasti in conspectu</hi>, etc.</emph>
+<l rend="indent">Ave Regina gratiae,</l>
+<l>Cujus partus Rex gloriae</l>
+<l>Rex est virtutum Dominus,</l>
+<l>Lux de luce Christus Deus.</l>
+        </p>
+<p>
+          <emph> <hi>Quis est iste</hi>, etc.</emph>
+<l rend="indent">Ave, cujus virgineo</l>
+<l>Processit ex sacrario,</l>
+<l>Una salus omni mundo,</l>
+<l>Dulcis Deus, rectus homo.</l>
+        </p>
+<p>
+          <emph> <hi>Dulcis et rectus</hi>, etc.</emph>
+<l rend="indent">Ave nostra advocatrix,</l>
+<l>Et lapsorum reparatrix,</l>
+<l>De qua Deus factus homo.</l> 
+<l>Solus stetit in directo.</l>
+        </p>
+<p>
+          <emph> <hi>Puer meus</hi>, etc.</emph>
+<l rend="indent">Ave mater cujus sponsus</l>
+<l>Et creator et filius,</l>
+<l>Deus illuminatio,</l>
+<l>Salus est et protectio.</l>
+        </p>
+<p>
+          <emph> <hi>Idem</hi>.</emph>
+<l rend="indent">Ave mater redemptoris,</l>
+<l>Caro cujus effloruit,</l>
+<l>Quando passus gustum mortis</l>
+<l>De sepulcro resurrexit.</l>
+        </p>
+<p>
+          <emph> <hi>Et refloruit</hi>, etc.</emph>
+<l rend="indent">Ave mater castitatis</l>
+<l>De qua Deus majestatis</l>
+<l>Scripturarum voces pluit,</l>
+<l>Et virtutes intonuit.</l>
+        </p>
+<p>
+          <emph> <hi>Vox Dei super aquas</hi>, etc.</emph>
+<l rend="indent">Ave mater, cujus partus</l>
+<l>Resurgendo nobis factus</l>
+<l>Matutina laetitia,</l>
+<l>Nostra spes est, et gloria.</l>
+        </p>
+<p>
+          <emph> <hi>Ad vesperum</hi>, etc.</emph>
+<l rend="indent">Ave coelestis domina,</l>
+<l>Cujus partus justitia</l>
+<l>Est nostra liberatio,</l>
+<l>Et in Deum protectio.</l>
+        </p>
+<p>
+          <emph> <hi>Esto mihi in Deum</hi>, etc.</emph>
+<l rend="indent">Ave mater singularis,</l>
+<l>Cujus haec est fecunditas,</l>
+<l>Qua beatis viris,</l>
+<l>Omnis remittitur iniquitas.</l>
+        </p>
+<p>
+          <emph> <hi>Idem ipse</hi>.</emph>
+<l rend="indent">Ave stella virginalis,</l>
+<l>Cujus partus singularis</l>
+<l>De cythara nos docuit,</l>
+<l>In cruce quando obiit.</l> 
+<l rend="indent">Ipsi tunc bene psallimus</l>
+<l>Decem chordis psalterii;</l>
+<l>Ad ipsum cum referimus</l>
+<l>Decalogum mysterii.</l>
+        </p>
+<p>
+          <emph> <hi>Confitemini Deo in cytharis</hi>, etc.</emph>
+<l rend="indent">Ave mater, cujus partus</l>
+<l>Cibus vitae nobis factus,</l>
+<l>Gustare dedit mentibus</l>
+<l>Quam suavis est Dominus.</l>
+        </p>
+<p>
+          <emph> <hi>Benedicam Dominum</hi>, etc.</emph>
+<l rend="indent">Ave mater, cujus partus</l>
+<l>Salus nobis est effectus;</l>
+<l>Effusa datur framea,</l>
+<l>Quae scidit nostra vulnera.</l>
+        </p>
+<p>
+          <emph> <hi>Effunde frameam</hi>, etc.</emph>
+<l rend="indent">Ave mater, cujus partus</l>
+<l>Torrens summae voluptatis</l>
+<l>Verbum Patris homo factus,</l>
+<l>Fons vitae est splendor lucis.</l>
+        </p>
+<p>
+          <emph> <hi>Inebriasti me</hi>, etc.</emph>
+<l rend="indent">Ave coelestis janua,</l>
+<l>Qua processit Emmanuel,</l>
+<l>Cujus lumen justitia,</l>
+<l>Judicium meridies.</l>
+        </p>
+<p>
+          <emph> <hi>Et educet quasi</hi>, etc.</emph>
+<l rend="indent">Ave mater, quae gaudium</l>
+<l>Peperisti fidelium,</l>
+<l>Ante quem desiderium.</l> 
+<l>Manet se diligentium.</l> 
+<l rend="indent">Per ipsam noster genitus</l>
+<l>Patri non est absconditus,</l>
+<l>Dum se facit advocatum,</l>
+<l>Pium praebens exauditum.</l>
+        </p>
+<p>
+          <emph> <hi>Domine, ante te</hi>, etc.</emph>
+<l rend="indent">Ave mater, de qua nostra</l>
+<l>Processit exspectatio.</l> 
+<l>In qua nostra substantia</l>
+<l>Patris consedit solio.</l>
+        </p>
+<p>
+          <emph> <hi>Et nunc quae est</hi>, etc.</emph>
+<l rend="indent">Ave mater, cujus partus</l>
+<l>Se pro nobis holocaustum</l>
+<l>Fecit Deus caro factus,</l>
+<l>Solus nostrum remedium.</l>
+        </p>
+<p>
+          <emph> <hi>Holocaustum improperium</hi>, etc.</emph>
+<l rend="indent">Ave mater, cujus partus</l>
+<l>Nostras sanavit animas,</l>
+<l>Solus potens advocatus,</l>
+<l>Agens causas, solvens culpas.</l>
+        </p>
+<p>
+          <emph> <hi>Ego dixi Domine</hi>, etc.</emph>
+<l rend="indent">Ave mater castitatis,</l>
+<l>Cujus laudes sonus fiunt epulantis,</l>
+<l>Scripturarum cibi dulces,</l>
+<l>In voce confessionis.</l>
+        </p>
+<p>
+          <emph> <hi>In voce exsultationis</hi>, etc.</emph>
+<l rend="indent">Ave mater pietatis,</l>
+<l>Cujus partus est altare Dei Patris.</l> 
+<l>Laetificans intuitus</l>
+<l>Juventutis nostrae mentis.</l>
+        </p>
+<p>
+          <emph> <hi>Et introibo</hi>, etc.</emph>
+<l rend="indent">Ave, quae Patris brachium</l>
+<l>Peperisti Jesum Christum,</l>
+<l>Cujus illuminatio,</l>
+<l>Vultus Dei fit visio.</l>
+        </p>
+<p>
+          <emph> <hi>Sed dextera tua</hi>, etc.</emph>
+<l rend="indent">Ave, cujus visceribus</l>
+<l>Deus Pater ingenitus</l>
+<l>Eructavit verbum bonum,</l>
+<l>Scilicet unigenitum.</l>
+        </p>
+<p>
+          <emph> <hi>Idem</hi> </emph>
+<l rend="indent">Ave, cujus altissimus</l>
+<l>Sacravit tabernaculum,</l>
+<l>Paternae lucis radius</l>
+<l>Factus nobis remedium.</l>
+        </p>
+<p>
+          <emph> <hi>Fluminis</hi>, etc.</emph>
+<l rend="indent">Ave mater, cujus partus</l>
+<l>Nostra salus est effectus,</l>
+<l>Unde clamat nobis Psalmus,</l>
+<l>Plaudite gentes manibus</l>
+        </p>
+<p>
+          <emph> <hi>Idem</hi>.</emph>
+<l rend="indent">Ave coelestis mansio,</l>
+<l>De cujus templi medio</l>
+<l>Suscepimus incarnatam</l>
+<l>Dei misericordiam.</l>
+        </p>
+<p>
+          <emph> <hi>Suscepimus</hi>, etc.</emph>
+<l rend="indent">Ave coeli introitus,</l>
+<l>Divina habitatio,</l>
+<l>Cujus est nobis filius</l>
+<l>Et frater, et redemptio.</l>
+        </p>
+<p>
+          <emph> <hi>Frater non redemit</hi>, etc.</emph>
+<l rend="indent">Ave Sion gloriosa,</l>
+<l>De qua nobis manifesta</l>
+<l>Fit carne Verbi facies</l>
+<l>Decoris Dei specie.</l>
+        </p>
+<p>
+          <emph> <hi>A solis ortu</hi>, etc.</emph>
+<l rend="indent">Ave coelestis janua,</l>
+<l>Qua Dei Patris unica</l>
+<l>Processit nobis reddita</l>
+<l>Salutaris laetitia.</l>
+        </p>
+<p>
+          <emph> <hi>Redde mihi</hi>, etc.</emph>
+
+</p>
+      </div1>
+
+<div1>
+        <head>PARS II PSALTERII B. MARIAE VIRGINIS.</head>
+<l rend="indent">Ave mater, cujus partus,</l>
+<l>Ut oliva fructifera,</l>
+<l>Patibulum crucis passus,</l>
+<l>Totus fluxit in gratia.</l> 
+<p>
+          <emph> <hi>Ego autem</hi>, etc.</emph>
+<l rend="indent">Ave mater, cujus partus</l>
+<l> <emph>305</emph> Sine culpa fuit unus,</l>
+<l>Qui nec traxit origine</l>
+<l>Culpam natus ex Virgine.</l> 
+<l rend="indent">Ave mater, cujus partus</l>
+<l>Coelestis Patris unicus</l>
+<l>Nobis voluntarium</l>
+<l>Est factus sacrificium.</l>
+        </p>
+<p>
+          <emph> <hi>Voluntarie</hi>, etc.</emph>
+<l rend="indent">Ave, ex qua Christus ortus</l>
+<l>Vespere Pascha docuit,</l>
+<l>Ad Pilatum mane ductus</l>
+<l>Veritatem nuntiavit.</l> 
+<l rend="indent">Meridie crucifixus</l>
+<l>A Patre est exauditus;</l>
+<l>Et moriens mortem vicit,</l>
+<l>Qui de morte resurrexit.</l>
+        </p>
+<p>
+          <emph> <hi>Vespere et mane</hi>, etc.</emph>
+<l rend="indent">Ave Regina virginum,</l>
+<l>Laetitia fidelium,</l>
+<pb n="1041"/>
+<l>Quae peperisti gaudium</l>
+<l>In lumine viventium.</l>
+        </p>
+<p>
+          <emph> <hi>Quoniam eripuisti</hi>, etc.</emph>
+<l rend="indent">Ave, cujus est filius</l>
+<l>Super coelos exaltatus,</l>
+<l>Et ipsius gloria</l>
+<l>In omnia terrestria.</l>
+        </p>
+<p>
+          <emph> <hi>Exaltare super coelos</hi>, etc.</emph>
+<l rend="indent">Ave, de qua natus</l>
+<l>Utique est justus fructus,</l>
+<l>Judicans eos in terra,</l>
+<l>Ut exaltet ad aeterna.</l>
+        </p>
+<p>
+          <emph> <hi>Et dicet homo</hi>, etc.</emph>
+<l rend="indent">Ave, cujus in arcanis</l>
+<l>Incarnatum Verbum Patris,</l>
+<l>Et cucurrit sine culpa,</l>
+<l>Et direxit in gloria.</l>
+        </p>
+<p>
+          <emph> <hi>Neque iniquitas</hi>, etc.</emph>
+<l rend="indent">Ave, de qua Patris Verbum</l>
+<l>Causa nostri caro factum,</l>
+<l>In Idumaeam gentium</l>
+<l>Extendit calceamentum.</l>
+        </p>
+<p>
+          <emph> <hi>In Idumaeam</hi>, etc.</emph>
+<l rend="indent">Ave mater, cujus solus</l>
+<l>Deus et homo filius</l>
+<l>A finibus terrae clamat,</l>
+<l>Dum nos sibi membra sonat.</l>
+        </p>
+<p>
+          <emph> <hi>A finibus terrae</hi>, etc.</emph>
+<l rend="indent">Ave mater, cujus partum</l>
+<l>Semel est Deus locutus,</l>
+<l>Dum Verbum Patris unicum</l>
+<l>Tuus est vere filius.</l>
+        </p>
+<p>
+          <emph> <hi>Semel locutus est</hi>, etc.</emph>
+<l rend="indent">Ave stella coelestium,</l>
+<l>Pariens lucem gentium</l>
+<l>Partum cujus adoramus,</l>
+<l>Dum de luce vigilamus.</l>
+        </p>
+<p>
+          <emph> <hi>Idem</hi>.</emph>
+<l rend="indent">Ave justorum gaudium,</l>
+<l>In cujus sperant filium,</l>
+<l>Et laudantur recti corde,</l>
+<l>Ut laetentur in requie.</l>
+        </p>
+<p>
+          <emph> <hi>Laetabitur justus</hi>, etc.</emph>
+<l rend="indent">Ave Sion illa pacis,</l>
+<l>In qua decet hymnus Deum,</l>
+<l>Aulam tuae castitatis</l>
+<l>Qui sibi fecit thalamum.</l>
+        </p>
+<p>
+          <emph> <hi>Idem</hi>.</emph>
+<l rend="indent">Ave, de cujus filio</l>
+<l>Jubilamus Deo Patri,</l>
+<l>Psalmos damus et laudamus,</l>
+<l>Et in Psalmis jubilamus.</l>
+        </p>
+<p>
+          <emph> <hi>Idem</hi>.</emph>
+<l rend="indent">Ave terra, quae dedisti</l>
+<l>Fructum Deo confitendi,</l>
+<l>Cujus est benedictio</l>
+<l>Vera sui cognitio.</l>
+        </p>
+<p>
+          <emph> <hi>Ut cognoscamus</hi>, etc.</emph>
+<l rend="indent">Ave templum Hierusalem,</l>
+<l>Habens coelestem speciem,</l>
+<l>A cujus sanctuario</l>
+<l>Processit Patris visio.</l>
+        </p>
+<p>
+          <emph> <hi>Confirma hoc, Deus</hi>, etc.</emph>
+<l rend="indent">Ave, per quam salva</l>
+<l>Fit confitens Sion nostra</l>
+<l>Et quibus datur gratia,</l>
+<l>Inhabitabunt in ea.</l>
+        </p>
+<p>
+          <emph> <hi>Quoniam Deus salvam</hi>, etc.</emph>
+<l rend="indent">Ave, per cujus filium</l>
+<l>Deus in adjutorium</l>
+<l>Pater festinans gentium,</l>
+<l>Intendit ad adjuvandum.</l>
+        </p>
+<p>
+          <emph> <hi>Idem</hi>.</emph>
+<l rend="indent">Ave secretum Virginis,</l>
+<l>Quo processit lux luminis,</l>
+<l>Et adjecit super omnem</l>
+<l>Jesus Christus laudem.</l> 
+<l rend="indent">Pater enim potestatis</l>
+<l>Cunctas creans innotuit;</l>
+<l>Pater vero dulcedinis</l>
+<l>In Christo nobis claruit.</l>
+        </p>
+<p>
+          <emph> <hi>Ego autem semper sperabo</hi>, etc.</emph>
+<l rend="indent">Ave vellus puritatis</l>
+<l>In quo Deus majestatis</l>
+<l>Inundans tanquam pluvia</l>
+<l>Distillavit in gratia.</l>
+        </p>
+<p>
+          <emph> <hi>Descendet sicut</hi>, etc.</emph>
+<l rend="indent">Ave, cujus est filius</l>
+<l>Rectis corde bonus Deus,</l>
+<l>Qui in eum convertitur,</l>
+<l>Plenos dies consequitur.</l>
+        </p>
+<p>
+          <emph> <hi>Ideo convertetur</hi>, etc.</emph>
+<l rend="indent">Ave terra virginea,</l>
+<l>In cujus Deus medio</l>
+<l>Salutis est mysteria</l>
+<l>Operatus in Filio.</l>
+        </p>
+<p>
+          <emph> <hi>Deus autem Rex noster</hi>, etc.</emph>
+<l rend="indent">Ave potens virtutibus,</l>
+<l>Cujus in cruce Filius</l>
+<l>Exsultans justi cornua</l>
+<l>Peccati fregit vincula.</l>
+        </p>
+<p>
+          <emph> <hi>Et omnia cornua</hi>, etc.</emph>
+<l rend="indent">Ave, cujus est Filius</l>
+<l>Notus in Judaea Deus,</l>
+<l>In Israel nomen ejus</l>
+<l>Magnum recte credentibus.</l>
+        </p>
+<p>
+          <emph> <hi>Idem</hi>.</emph>
+<l rend="indent">Ave mater, ex qua notam</l>
+<l>Fecit Pater manum suam,</l>
+<l>Et populos in brachio</l>
+<l>Redemit unigenito.</l>
+        </p>
+<p>
+          <emph> <hi>Notam fecisti</hi>, etc.</emph>
+<l rend="indent">Ave mater, de qua nobis</l>
+<l>Angelorum natus panis</l>
+<l>Nos revocat et reficit,</l>
+<l>Et in seipso perficit.</l>
+        </p>
+<p>
+          <emph> <hi>Panem angelorum</hi>, etc.</emph>
+<l rend="indent">Ave Regina gaudii,</l>
+<l>Cujus coelestis filii</l>
+<l>Christianus est populus,</l>
+<l>Et oves pascuae ejus.</l>
+        </p>
+<p>
+          <emph> <hi>Nos autem populus</hi>, etc.</emph>
+<l rend="indent">Ave, de qua Deus summus</l>
+<l>In sinu Patris unicus,</l>
+<l>Qui sedet super Cherubim</l>
+<l>Apparet coram Effraim.</l>
+        </p>
+<p>
+          <emph> <hi>Qui sedet</hi>, etc.</emph>
+<l rend="indent">Ave, ex qua Christus</l>
+<l>Non est nobis recens Deus,</l>
+<l>Qui Deo Patri Filius</l>
+<l>Est aeterno coaeternus.</l>
+        </p>
+<p>
+          <emph> <hi>Audi populus</hi>, etc.</emph>
+<l rend="indent">Ave cujus est filius</l>
+<l>Deus Deorum Dominus,</l>
+<l>Solus Deus dijudicans,</l>
+<l>Et in se beatificans.</l>
+        </p>
+<p>
+          <emph> <hi>Idem</hi>.</emph>
+<l rend="indent">Ave stella paradisi,</l>
+<l>Mater illius filii</l>
+<l>Qui solus est altissimus,</l>
+<l>Et nomen ei Dominus.</l>
+        </p>
+<p>
+          <emph> <hi>Et cognoscant</hi>, etc.</emph>
+<l rend="indent">Ave stella virginalis,</l>
+<l>Cujus partus lator legis</l>
+<l>Est in sinu Dei Patris,</l>
+<l>Dator benedictionis.</l>
+        </p>
+<p>
+          <emph> <hi>Etenim benedictionem</hi>, etc.</emph>
+<l rend="indent">Ave terra benedicta,</l>
+<l>Sanctificans mysteria,</l>
+<l>Cujus sacra fecunditas</l>
+<l>Dei Patris est veritas.</l>
+        </p>
+<p>
+          <emph> <hi>Veritas</hi>, etc.</emph>
+<l rend="indent">Ave mater, cujus partum</l>
+<l>Omnes gentes verum Deum</l>
+<l>Adorant et glorificant,</l>
+<l>Confitentur, magnificant.</l>
+        </p>
+<p>
+          <emph> <hi>Inclino</hi>, etc.</emph>
+<l rend="indent">Ave coelestis civitas,</l>
+<l>Cujus Deus fecunditas.</l> 
+<l>Ave Sion, in qua natus</l>
+<l>Est fundator ipse tuus.</l>
+        </p>
+<p>
+          <emph> <hi>Nunquid Sion</hi>, etc.</emph>
+<l rend="indent">Ave mater veri Dei,</l>
+<l>Qui pro nobis est mortuus,</l>
+<l>Portas confregit inferi,</l>
+<l>In mortuis liber solus.</l>
+        </p>
+<p>
+          <emph> <hi>Aestimatus sum</hi>, etc.</emph>
+<l rend="indent">Ave coeleste lilium,</l>
+<l>Per florem cujus unicum</l>
+<l>Fidelibus est aeternum</l>
+<l>Testamentum dispositum.</l>
+        </p>
+<p>
+          <emph> <hi>Disposui</hi>, etc.</emph>
+<l rend="indent">Ave, cujus est filius</l>
+<l>Refugium nobis factus,</l>
+<l>Per carnis contubernium,</l>
+<pb n="1043"/>
+<l>Quod est vitae remedium.</l>
+        </p>
+<p>
+          <emph> <hi>Idem</hi>.</emph>
+<l rend="indent">Ave splendor singularis,</l>
+<l>Cujus virtus virginalis</l>
+<l>Fecit nobis altissimum</l>
+<l>Deum Patrem refugium.</l>
+        </p>
+<p>
+          <emph> <hi>Dicit Domino</hi>, etc.</emph>
+<l rend="indent">Ave bonum virginale,</l>
+<l>Quod Domino confitemur,</l>
+<l>Cum Virgine peperisse</l>
+<l>Deum verum profitemur.</l>
+        </p>
+<p>
+          <emph> <hi>Idem</hi>.</emph>
+<l rend="indent">Ave decor virginalis,</l>
+<l>Quem Verbum Patris induit;</l>
+<l>Cum de fonte castitatis</l>
+<l>Nostra carne se praecinxit.</l>
+        </p>
+<p>
+          <emph> <hi>Idem</hi>.</emph>
+<l rend="indent">Ave mater, cujus partus</l>
+<l>Ultionum Rex Dominus,</l>
+<l>Libertatem plene egit,</l>
+<l>Cum de morte resurrexit.</l>
+        </p>
+<p>
+          <emph> <hi>Idem</hi>.</emph>
+<l rend="indent">Ave mater puerpera,</l>
+<l>Cujus regali filio</l>
+<l> <emph>306</emph> Jubilamus in gratias</l>
+<l>Deo salutari nostro</l>
+        </p>
+<p>
+          <emph> <hi>Idem</hi>.</emph>
+<l rend="indent">Ave, de cujus filio</l>
+<l>Cantamus novum canticum,</l>
+<l>Cujus carnis commercio</l>
+<l>Salus est facta gentium.</l>
+        </p>
+<p>
+          <emph> <hi>Idem</hi>.</emph>
+<l rend="indent">Ave mater gloriosa,</l>
+<l>Lux solaris, clara stella,</l>
+<l>De qua justus, lux, est orta,</l>
+<l>Rectis corde laetitia.</l>
+        </p>
+<p>
+          <emph> <hi>Lux orta est</hi>, etc.</emph>
+<l rend="indent">Ave mater, qua processit</l>
+<l>Qui fecit mirabilia</l>
+<l>Cujus sibi non salvavit</l>
+<l>Sua virtute dextera.</l>
+        </p>
+<p>
+          <emph> <hi>Salvavit</hi>, etc</emph>
+<l rend="indent">Ave Regis sacrarium,</l>
+<l>Cujus honor judicium,</l>
+<l>Pedum cujus est scabellum</l>
+<l>Sumptae carnis indumentum.</l>
+        </p>
+<p>
+          <emph> <hi>Exaltare</hi>, etc.</emph>
+<l rend="indent">Ave cujus fecunditas</l>
+<l>Est divina suavitas,</l>
+<l>Cujus misericordia</l>
+<l>Est in aeterna saecula.</l>
+        </p>
+<p>
+          <emph> <hi>Laudate nomen ejus</hi>, etc.</emph>
+<l rend="indent">Ave mater gratiarum,</l>
+<l>Quae peperisti Dominum:</l>
+<l>Ipsi misericordiam</l>
+<l>Cantamus et judicium.</l>
+        </p>
+<p>
+          <emph> <hi>Idem.</hi> </emph>
+</p>
+</div1>
+
+<div1>
+        <head>PARS III.</head>
+<l rend="indent">Ave, per quam Sion nostra</l>
+<l>Videbitur in gloria;</l>
+<l>Cujus partus sunt opera</l>
+<l>Omnis simul creatura.</l> 
+<p>
+          <emph> <hi>Quoniam aedificavit Dominus</hi>, etc.</emph>
+<l rend="indent">Ave, cujus sacrariis</l>
+<l>Ille processit filius,</l>
+<l>Cujus est admirabilis</l>
+<l>Omni loco dominatus.</l>
+        </p>
+<p>
+          <emph> <hi>Benedicite Domino omnia opera ejus in om</hi>., etc.</emph>
+<l rend="indent">Ave, de cujus intimis</l>
+<l>Decorem Deus induit,</l>
+<l>Et nostrae veste fidei</l>
+<l>Ut lumine se vestivit.</l>
+        </p>
+<p>
+          <emph> <hi>Confessionem</hi>, etc.</emph>
+<l rend="indent">Ave stella Paradisi,</l>
+<l>Cujus lumen adoramus,</l>
+<l>In laudes tui filii</l>
+<l>Alleluya dum cantamus.</l>
+        </p>
+<p>
+          <emph> <hi>Titulus Psalmi, Alleluya</hi>.</emph>
+<l rend="indent">Ave stella coelestium,</l>
+<l>Alleluya fidelium,</l>
+<l>Per quam Dei inter gentes</l>
+<l>Nuntiantur omnes laudes.</l>
+        </p>
+<p>
+          <emph> <hi>Item Alleluya in titulo</hi>.</emph>
+<l rend="indent">Ave mater, cui redempti</l>
+<l>De manibus inimici,</l>
+<l>Induti stola gemina</l>
+<l>Duplex dicunt Alleluya</l>
+        </p>
+<p>
+          <emph> <hi>Duplex Alleluya in tit</hi>.</emph>
+<l rend="indent">Ave mater, ex qua Deus</l>
+<l>Deducitur incarnatus</l>
+<l>In munitam civitatem,</l>
+<l>Ecclesiae firmans fidem</l>
+        </p>
+<p>
+          <emph> <hi>Quia deducet</hi>, etc.</emph>
+<l rend="indent">Ave de cujus filio</l>
+<l>Laudes Pater non tacuit,</l>
+<l>Ipsumque de sepulcro</l>
+<l>A mortuis suscitavit.</l>
+        </p>
+<p>
+          <emph> <hi>Idem</hi>.</emph>
+<l rend="indent">Ave David tu filia,</l>
+<l>Ex qua nostra substantia</l>
+<l>Sedet in Patris dextra,</l>
+<l>Jesus Christus in gloria.</l>
+        </p>
+<p>
+          <emph> <hi>Idem</hi>.</emph>
+<l rend="indent">Ave Regina virginum,</l>
+<l>Quae peperisti filium,</l>
+<l>Qui factus est redemptio</l>
+<l>A Patre missa populo.</l>
+        </p>
+<p>
+          <emph> <hi>Redemptionem</hi>, etc.</emph>
+<l rend="indent">Ave mater verae lucis,</l>
+<l>Ex qua natus in tenebris</l>
+<l>Lumen rectis corde Deus</l>
+<l>Misericors est, et justus.</l>
+        </p>
+<p>
+          <emph> <hi>Exortum est</hi>, etc.</emph>
+<l rend="indent">Ave mater, cujus partus</l>
+<l>Super gentes est excelsus,</l>
+<l>Respiciens humilia</l>
+<l>Et in coelo et in terra.</l>
+        </p>
+<p>
+          <emph> <hi>Quis sicut Dominus</hi>, etc.</emph>
+<l rend="indent">Ave mater, cujus partum</l>
+<l>Non laudabunt in infernum;</l>
+<l>Sed nos ipsi, qui vivimus,</l>
+<l>Domino benedicimus.</l>
+        </p>
+<p>
+          <emph> <hi>Non mortui</hi>, etc.</emph>
+<l rend="indent">Ave mater, cujus partus</l>
+<l>Deo Patri fit acceptus</l>
+<l>In vivorum regione,</l>
+<l>Qua vivunt ejus morte.</l>
+        </p>
+<p>
+          <emph> <hi>Placebo</hi>, etc.</emph>
+<l rend="indent">Ave mater, cujus partus</l>
+<l>Salutari nos calice</l>
+<l>Comparavit crucifixus,</l>
+<l>Aqua simul et sanguine.</l>
+        </p>
+<p>
+          <emph> <hi>Calicem</hi>, etc.</emph>
+<l rend="indent">Ave, per quam confirmata</l>
+<l>Dei misericordia</l>
+<l>Veritatem prophetiae</l>
+<l>Aperuit et gratiae.</l>
+        </p>
+<p>
+          <emph> <hi>Quoniam confirmata</hi>, etc.</emph>
+<l rend="indent">Ave mater, ex qua Deus</l>
+<l>Illuxit Dei Filius,</l>
+<l>Conceptus sancto Spiritu,</l>
+<l>Et resurgens ex obitu.</l>
+        </p>
+<p>
+          <emph> <hi>Benedictus qui venit</hi>, etc.</emph>
+<l rend="indent">Ave mater per quam via</l>
+<l>Immaculata patuit,</l>
+<l>Qui a Deo flore</l>
+<l>Virginitas effloruit.</l>
+        </p>
+<p>
+          <emph> <hi>Idem</hi>.</emph>
+<l rend="indent">Ave mater hujus partus,</l>
+<l>Ad quem fide proclamamus,</l>
+<l>Ut sit pius exauditor,</l>
+<l>Ne valeat tribulator.</l>
+        </p>
+<p>
+          <emph> <hi>Idem</hi>.</emph>
+<l rend="indent">Ave mater, qua processit</l>
+<l>Jesus Christus Emmanuel,</l>
+<l>Qui non dormit, sed custodit</l>
+<l>Verus protector Israel.</l>
+        </p>
+<p>
+          <emph> <hi>Ecce non dormit</hi>, etc.</emph>
+<l rend="indent">Ave mater hujus Regis,</l>
+<l>Cujus sedes judicantis</l>
+<l>Sedebunt in judicio,</l>
+<l>Ad confitendum Domino.</l>
+        </p>
+<p>
+          <emph> <hi>Quia illic</hi>, etc.</emph>
+<l rend="indent">Ave mater, cujus partus</l>
+<l>Deus in coelis habitat,</l>
+<l>In sanctorum dum mentibus</l>
+<l>Dulcedine sua regnat.</l>
+        </p>
+<p>
+          <emph> <hi>Idem</hi>.</emph>
+<l rend="indent">Ave, cujus in filium</l>
+<l>Proclamat fides martyrum;</l>
+<l>Nisi Deus adjuvisset,</l>
+<l>Persecutor deglutisset.</l>
+        </p>
+<p>
+          <emph> <hi>Cum exsurgerent</hi>, etc.</emph>
+<l rend="indent">Ave, cujus in filio</l>
+<l>Qui confidunt ex animo,</l>
+<pb n="1045"/>
+<l>Ut mons Sion fiunt Deo,</l>
+<l>In quo pacis est visio.</l>
+        </p>
+<p>
+          <emph> <hi>Idem</hi>.</emph>
+<l rend="indent">Ave, cujus in filio</l>
+<l>Facti sumus consolati</l>
+<l>Et replentur ex gaudio</l>
+<l>Captivitate exuti.</l>
+        </p>
+<p>
+          <emph> <hi>Idem</hi>.</emph>
+<l rend="indent">Ave coelestis Domina,</l>
+<l>Cujus fructus merces sumus,</l>
+<l>Ejus morte pretiosa</l>
+<l>Quia vitam recepimus.</l>
+        </p>
+<p>
+          <emph> <hi>Cum dederit</hi>, etc.</emph>
+<l rend="indent">Ave mater singularis,</l>
+<l>Cujus partus Emmanuel,</l>
+<l>Commercio suae carnis</l>
+<l>Effectus est pax Israel.</l>
+        </p>
+<p>
+          <emph> <hi>Ut videas</hi>, etc.</emph>
+<l rend="indent">Ave mater summi Regis,</l>
+<l>Cujus est benedictio</l>
+<l>Vitae semper aeternalis</l>
+<l>Sempiterna possessio.</l>
+        </p>
+<p>
+          <emph> <hi>Et non dixerunt</hi>, etc.</emph>
+<l rend="indent">Ave, cujus in filio</l>
+<l>Haec est misericordia,</l>
+<l>Ut fiat suo populo</l>
+<l>Redemptio copiosa.</l>
+        </p>
+<p>
+          <emph> <hi>Quia apud Dominum</hi>, etc.</emph>
+<l rend="indent">Ave, cujus in filium</l>
+<l>Verus jam sperat Israel,</l>
+<l>Qui non elatus moribus</l>
+<l>De se sensit humiliter.</l>
+        </p>
+<p>
+          <emph> <hi>Speret Israel</hi>, etc.</emph>
+<l rend="indent">Ave mater, Virgo pura,</l>
+<l>Cujus partus homo Deus</l>
+<l>Sedet in Patris dextera,</l>
+<l>Deus David et filius.</l>
+        </p>
+<p>
+          <emph> <hi>Idem</hi>.</emph>
+<l rend="indent">Ave, cujus in filii</l>
+<l>Habitamus sic ovili,</l>
+<l>Sicut illa germanitas,</l>
+<l>Quam regit una charitas.</l>
+        </p>
+<p>
+          <emph> <hi>Idem</hi>.</emph>
+<l rend="indent">Ave, cujus in filii</l>
+<l>Inhabitamus atriis,</l>
+<l>In ipsius quando fide</l>
+<l>Dilatamur charitate.</l>
+        </p>
+<p>
+          <emph> <hi>Qui statis</hi>, etc.</emph>
+<l rend="indent">Ave mater, in qua Deus</l>
+<l>Est ex Sion benedictus,</l>
+<l>Qui habitat Hierusalem,</l>
+<l>Pacis habens visionem.</l>
+        </p>
+<p>
+          <emph> <hi>Benedictus Deus ex Sion</hi>, etc.</emph>
+<l rend="indent">Ave, cujus in filio</l>
+<l>Confitemur Patri Deo;</l>
+<l>Quoniam fit in saecula</l>
+<l>Ejus misericordia.</l>
+        </p>
+<p>
+          <emph> <hi>Idem</hi>.</emph>
+<l rend="indent">Ave, terra benedicta,</l>
+<l>In qua cantatur canticum,</l>
+<l>Quod in terra aliena</l>
+<l>Cantari non est licitum.</l>
+        </p>
+<p>
+          <emph> <emph>307</emph> <hi>Quomodo cantabimus</hi>, etc</emph>
+<l rend="indent">Ave, cujus filium</l>
+<l>Dei Patris verum templum,</l>
+<l>Prout decet, adoramus,</l>
+<l>Dum credentes confitemur.</l>
+        </p>
+<p>
+          <emph> <hi>In conspectu</hi>, etc.</emph>
+<l rend="indent">Ave, cujus partus</l>
+<l>In tumulo soporatus</l>
+<l>Sicut diem noctem fecit;</l>
+<l>Cum de nocte resurrexit.</l>
+        </p>
+<p>
+          <emph> <hi>Quia tenebrae</hi>, etc.</emph>
+<l rend="indent">Ave, cujus est filii</l>
+<l>Pater virtus salutaris,</l>
+<l>Agentis in die belli</l>
+<l>Vim nostrae redemptionis.</l>
+        </p>
+<p>
+          <emph> <hi>Domine, Domine virtus salutis meae</hi>.</emph>
+<l rend="indent">Ave mater, cujus partus</l>
+<l>Viam fecit singularis,</l>
+<l>Donec peregit transitus,</l>
+<l>Quibus vitam dedit nobis.</l>
+        </p>
+<p>
+          <emph> <hi>Cadent in retiaculo</hi>, etc.</emph>
+<l rend="indent">Ave mater, cujus partum</l>
+<l>Exspectabant omnes justi;</l>
+<l>Donec Pater genus nostrum</l>
+<l>Retribuit ejus morti.</l>
+        </p>
+<p>
+          <emph> <hi>Educ de custodia</hi>, etc.</emph>
+<l rend="indent">Ave mater hujus partus,</l>
+<l>Cujus nos ducit spiritus</l>
+<l>In terram rectitudinis,</l>
+<l>Terram resurrectionis.</l>
+        </p>
+<p>
+          <emph> <hi>Spiritus tuus bonus</hi>, etc.</emph>
+<l rend="indent">Ave mater, cujus partus,</l>
+<l>Dum virtutes fulguravit,</l>
+<l>Infideles principatus</l>
+<l>Sua morte dissipavit.</l>
+        </p>
+<p>
+          <emph> <hi>Fulgura</hi>, etc.</emph>
+<l rend="indent">Ave mater, cujus partus</l>
+<l>Laudabilis est Dominus,</l>
+<l>Et magnitudinis ejus</l>
+<l>Non est finis nec terminus.</l>
+        </p>
+<p>
+          <emph> <hi>Magnus Dominus</hi>, etc.</emph>
+<l rend="indent">Ave mater, cujus partus</l>
+<l>Vere solvit compeditos;</l>
+<l>Quia sola fides ejus</l>
+<l>Illuminat mente caecos.</l>
+        </p>
+<p>
+          <emph> <hi>Dominus solvit</hi>, etc.</emph>
+<l rend="indent">Ave mater, cujus partus</l>
+<l>Aedificat Hierusalem;</l>
+<l>Dum clementer nos ad ejus</l>
+<l>Coadunat visionem.</l>
+        </p>
+<p>
+          <emph> <hi>Aedificans</hi>, etc.</emph>
+<l rend="indent">Ave mater, cujus partum</l>
+<l>Laudat illa Hierusalem,</l>
+<l>Et suspirat in aeternum</l>
+<l>Cujus fines dedit pacem.</l>
+        </p>
+<p>
+          <emph> <hi>Qui posuit fines</hi>, etc.</emph>
+<l rend="indent">Ave mater, cujus parius</l>
+<l>Ex debita justitia</l>
+<l>Laudant cives angelorum,</l>
+<l>Laudat omnis creatura.</l>
+        </p>
+<p>
+          <emph> <hi>Laudate eum omnes angeli</hi>, etc.</emph>
+<l rend="indent">Ave, de cujus filio</l>
+<l>Sion exsultant filiae;</l>
+<l>Dum de ejus consortio</l>
+<l>Sanctorum gaudent animae.</l>
+        </p>
+<p>
+          <emph> <hi>Exsultabunt sancti</hi>, etc.</emph>
+<l rend="indent">Ave mater, cujus partum</l>
+<l>In tympanis meritorum</l>
+<l>Sancti laudant ex gratia,</l>
+<l>Mortificantes vitia.</l>
+        </p>
+<p>
+          <emph> <hi>Laudate Dominum in tympano</hi>, etc.</emph>
+
+</p>
+      </div1>
+
+<div1>
+        <head>CONCLUSIO SALUTATIONUM.</head>
+<l rend="indent">Ave gemma singularis,</l>
+<l>Habens scripta mysteria</l>
+<l>In aeterni Pontificis</l>
+<l>Rationali posita.</l> 
+<l rend="indent">Ave lamina aurea,</l>
+<l>In te ipsa circumscripta,</l>
+<l>Nomen propitiabile,</l>
+<l>Quod est indicibile.</l> 
+<l rend="indent">Ave sola virginitas,</l>
+<l>Cujus Deus fecunditas,</l>
+<l>Nostrum superhumerale</l>
+<l>Divina fit ex virtute.</l> 
+<p>
+          <emph> <hi>Postea dicenda est antiphona:</hi> </emph>
+<l rend="indent(1)">Ave Regina coelorum, etc.</l>
+        </p>
+<p>
+          <emph> <hi>Post quam est haec altera</hi>.</emph>
+<l rend="indent">Gaude Dei genitrix Virgo immaculata;</l>
+<l>Gaude, quae gaudium ab Angelo suscepisti,</l>
+<l>Gaude, quae genuisti aeterni luminis charitatem,</l>
+<l>Gaude, mater pietatis et misericordiae;</l>
+<l>Gaude, sancta Dei genitrix virgo;</l>
+<l>Tu sola mater innupta;</l>
+<l>Te laudat omnis factura</l>
+<l>Genitricem lucis;</l>
+<l>Sis pro nobis, quaesumus, pia interventrix.</l> 
+<l rend="indent(1)"> <hi>Oratio</hi>: Deus qui de beatae, etc.</l> 
+</p>
+      </div1>
+
+<div1>
+        <head>HYMNUS I IN LAUDEM S. DEIPARAE.</head>
+<l rend="indent">O Maria, nomen bonum,</l>
+<l>Nomen memorabile:</l>
+<l>O nomen quod melius est</l>
+<l>Quam multae divitiae!</l> 
+<l rend="indent">Balsamum aromatizans,</l>
+<l>Thus mirae fragrantiae,</l>
+<l>Flos aeternus, rasa senis,</l>
+<l>Lignum semper viride.</l> 
+<l rend="indent">Stella solis claritatem</l>
+<l>Suo vincens jubare</l>
+<l>Semper mater, quia nunquam</l>
+<l>Eris sine sobole.</l> 
+<pb n="1047"/>
+<l rend="indent">Speciosa, et suavis</l>
+<l>Canticum laetitiae;</l>
+<l>Praedicanda, et laudanda</l>
+<l>Privatim et publice.</l> 
+<l rend="indent">Non hic tantum, sed in tota</l>
+<l>Mundi latitudine,</l>
+<l>Et in coelis, angelorum</l>
+<l>Dulci modulamine.</l> 
+<l rend="indent">Quam amare nolle nullus</l>
+<l>Potest sine crimine;</l>
+<l>Cui placare, fide stare,</l>
+<l>Et Deo est vivere.</l> 
+<l rend="indent">Dum nos tibi commendamus,</l>
+<l>Vota nostra suscipe</l>
+<l>Dum te proni salutamus</l>
+<l>Quamvis hoc rarissime</l>
+<l rend="indent">Ave tibi coram tua</l>
+<l>Dicentem imagine,</l>
+<l>Incorrupta et fecunda;</l>
+<l>Noli me despicere.</l> 
+<l rend="indent">Coelum coeli, domus Dei,</l>
+<l>Vas misericordiae,</l>
+<l>Pronum vero tibi constat,</l>
+<l>Et omnino facile.</l> 
+<l rend="indent">Ad quoscunque velis usus</l>
+<l>Angelos transmittere</l>
+<l>Quod exempla multa probant,</l>
+<l>Quae longum est ponere.</l> 
+<l rend="indent">Ideoque sanctum nobis</l>
+<l>Gabrielem dirige,</l>
+<l>Qui te matrem Dei sui</l>
+<l>Salutavit congrue.</l> 
+<l rend="indent">Atque sancto gravidandam</l>
+<l>Praeconavit flamine,</l>
+<l>Absque generatione</l>
+<l>Naturalis copulae.</l> 
+<l rend="indent">Ipsum ergo ad te nobis</l>
+<l>Causidicum tribue,</l>
+<l>Uti tibi preces nostras</l>
+<l>Dignetur suggerere.</l> 
+<l rend="indent">Coelestique corda nostra</l>
+<l>Curet medicamine,</l>
+<l>Quoniam sunt vanitati</l>
+<l>Subdita superflue.</l> 
+<l rend="indent">Sed tu, mater gloriosa,</l>
+<l>Miseris compatere,</l>
+<l>Tendens autem, si quis petit</l>
+<l>Sua vincula solvere.</l> 
+<l rend="indent">Nec dedignans miserorum</l>
+<l>Aerumnas attendere:</l>
+<l>Sed parata invocanti</l>
+<l>Cuilibet succurrere.</l> 
+<l rend="indent">O patrona peccatorum;</l>
+<l>Huc ad nos convertere:</l>
+<l>Illustrato terras nostras,</l>
+<l>Vultus tui sidere.</l> 
+<l rend="indent">Et ex illa sede tua</l>
+<l>Domum istam respice,</l>
+<l>Et commenda Salvatori</l>
+<l>Locum hunc assidue.</l> 
+<l rend="indent">Ac benigne nostri memor</l>
+<l>Nos a malis eripe:</l>
+<l>Beneficiisque tuis</l>
+<l>Incessanter refove.</l> 
+<l rend="indent">Qui nos tibi commendamus</l>
+<l>Satis necessarie,</l>
+<l>Implorantes opem tuam,</l>
+<l>Super nos descendere:</l>
+<l rend="indent">Pro peccatis quippe nostris</l>
+<l>Tribulamur undique,</l>
+<l>Et praevaluerunt in nos</l>
+<l>Hostium insidiae.</l> 
+<l rend="indent">Qui nos dente genuino</l>
+<l>Non cessant corrodere:</l>
+<l>Heu miseri! cur sum natus</l>
+<l>Tanta mala cernere.</l> 
+<l rend="indent">Mater pia, stella maris,</l>
+<l>In hoc consolare me,</l>
+<l>Et amico Dei magno</l>
+<l>Nicolao condole.</l> 
+<l rend="indent">Et ancillae Dei piae</l>
+<l>Cunegundi condole,</l>
+<l>Cujus pene jam defecit</l>
+<l>Honor Reipublicae,</l>
+<l rend="indent">Esto ejus interventu</l>
+<l>Custos hujus vineae,</l>
+<l>Et circumdans eam muro</l>
+<l>Rapientes ab igne.</l> 
+<l rend="indent">Palmites, quos produxi,</l>
+<l>Benedic et protege:</l>
+<l>Ipsa quippe te dilexit</l>
+<l>Affectuosissime.</l> 
+<l rend="indent">Semper ardens esse tuae</l>
+<l>Commoda Ecclesiae.</l> 
+<l>Ergo et tu servos ejus</l>
+<l>Consequenter dilige.</l> 
+<l rend="indent">Consolare destitutos,</l>
+<l>Lapsis manum porrige,</l>
+<l> <emph>308</emph> Et educ de luto fecis,</l>
+<l>Et lacu miseriae.</l> 
+<l rend="indent">Nec nos mortis sempiternae</l>
+<l>Comprehendant tenebrae:</l>
+<l>Sed illustret mentes nostras</l>
+<l>Lux coelestis gratiae.</l> 
+<l rend="indent">Dono cujus sordes tantas</l>
+<l>Possumus evadere:</l>
+<l>Quibus membra suus mundus</l>
+<l>Polluit nefarie.</l> 
+<l rend="indent">Tu es enim mater Christi,</l>
+<l>Suavis memoriae,</l>
+<l>Ob quam nobis sunt apertae</l>
+<l>Paradisi januae.</l> 
+<l rend="indent">Quae tam potens es in omni</l>
+<l>Bonitatis opere,</l>
+<l>Ut omnino sit beatum,</l>
+<l>Qualis sis agnoscere.</l> 
+<l rend="indent">Benedictum nomen ejus,</l>
+<l>Sanctum et terribile.</l> 
+<l>Qui per orbem tuum nomen</l>
+<l>Fecit esse celebre.</l> 
+<l rend="indent">Per quam posset reis suis</l>
+<l>Peccata remittere.</l> 
+<l>Semper quaeso, pia Virgo</l>
+<l>Mei reminiscere.</l> 
+<l rend="indent">Semperque veritatis</l>
+<l>Dona mihi obtine,</l>
+<l>Ut me suo tueatur</l>
+<l>Sacro moderamine.</l> 
+<l rend="indent">Sitque meae prece tua</l>
+<l>Consolator animae,</l>
+<l>Et infundat peccatrici</l>
+<l>Oleum in lampade.</l> 
+<l rend="indent">Quo parata possit sponso</l>
+<l>Coelesti occurrere.</l> 
+<l>Ave Virgo singularis,</l>
+<l>Sumens hoc benigniter,</l>
+<l rend="indent">Ave templum gratiarum</l>
+<l>Omnium capabile:</l>
+<l>Ave cujus peccatores</l>
+<l>Pascunt eleemosynae.</l> 
+<l rend="indent">Gaude felix, et ex ipsis</l>
+<l>Unam mihi tribue,</l>
+<l>Ut sublata per hanc omni</l>
+<l>Hostium formidine,</l>
+<l rend="indent">Sine fine possim Deo</l>
+<l>Gratias rependere.</l> 
+<l>Benedicant te per aevum</l>
+<l>Virtutes angelicae.</l> 
+<l rend="indent">Et ad laudem Creatoris</l>
+<l>Te in omni tempore,</l>
+<l>Omnes sancti benedicant</l>
+<l>Et tu me, et ego te.</l> 
+</div1>
+
+<div1>
+        <head>HYMNUS SECUNDUS IN DIVERSIS BEATAE DEI GENITRICIS CANTANDUS SOLEMNIIS.</head>
+<l rend="indent">Ave sponsa insponsata,</l>
+<l>Per quam orbis prorsus lapsi</l>
+<l>Facta est ereptio,</l>
+<l>Ave per quam primae matris</l>
+<l>Est Evae redemptio,</l>
+<l>Sancta Maria, ora pro nobis.</l> 
+<p>
+          <emph> <hi>Ave sponsa</hi>, etc.</emph>
+<l rend="indent">Altitudo cogitandi</l>
+<l>Tu inaccessibilis,</l>
+<l>Invisibile profundum</l>
+<l>Angelorum oculis.</l> 
+<l> <foreign xml:lang="greek">Ξαῖρε κεχαριτομένη</foreign>
+          </l>
+<l> <foreign xml:lang="greek">Θοτόκος πάρθενε</foreign>,</l>
+<l>Sancta Dei genitrix, ora pro nobis.</l>
+        </p>
+<p>
+          <emph> <hi>Ave sponsa</hi>, etc.</emph>
+<l rend="indent">Omnia portantem portans,</l>
+<l>Solium imperii</l>
+<l>Tu stella demonstrans solem,</l>
+<l>Sol diei mystici;</l>
+<l>Occidentis astrum mundi,</l>
+<l>Luminis conspicui,</l>
+<l>Sancta Virgo virginum, ora pro nobis.</l> 
+<pb n="1049"/>
+        </p>
+<p>
+          <emph> <hi>Ave sponsa</hi>, etc.</emph>
+<l rend="indent">Incarnationis divae</l>
+<l>Uterus tu factus es.</l> 
+<l>Per quam renovatur omnis</l>
+<l>Creaturae species,</l>
+<l>Cum qua adoratur factor</l>
+<l>Et origo omnium.</l> 
+<l>Angelorum Domina, ora pro nobis.</l>
+        </p>
+<p>
+          <emph> <hi>Ave sponsa</hi>, etc.</emph>
+<l rend="indent">Tu exstans initiatrix</l>
+<l>Arcani consilii</l>
+<l>Mirandorum verae Christi</l>
+<l>Operum primitiae,</l>
+<l>Dogmatum illius exstans</l>
+<l>Tu fons et initium,</l>
+<l>Coelorum Regina, ora pro nobis.</l>
+        </p>
+<p>
+          <emph> <hi>Ave sponsa</hi>, etc.</emph>
+<l rend="indent">Scala tu coelestis, per quam</l>
+<l>Descendit ipse Deus,</l>
+<l>Sponsa traducens terrena</l>
+<l>Super coelestia.</l> 
+<l>Tu mater innupta omni</l>
+<l>Honore superior,</l>
+<l>Virgo perpetua, ora pro nobis.</l>
+        </p>
+<p>
+          <emph> <hi>Ave sponsa</hi>, etc.</emph>
+<l rend="indent">Daemonum forte lamentum,</l>
+<l>Moeror et tristitia;</l>
+<l>Angelorum, sed bonorum</l>
+<l>Laus, decus, et gloria.</l> 
+<l>Electorum tu cunctorum</l>
+<l>Satians laetitia.</l> 
+<l>Templum Domini, ora pro nobis.</l>
+        </p>
+<p>
+          <emph> <hi>Ave sponsa</hi>, etc.</emph>
+<l rend="indent">Generans perennem lucem</l>
+<l>Et inaccessibilem;</l>
+<l>Sophorum super ascendens</l>
+<l>Omnium scientiam;</l>
+<l>Animarum tu sanctarum</l>
+<l>Splendor et prudentia.</l> 
+<l>Sacrarium Spiritus sancti, ora pro nobis.</l>
+        </p>
+<p>
+          <emph> <hi>Ave sponsa</hi>, etc.</emph>
+<l rend="indent">Civicam vitae coronam</l>
+<l>Fructu ventris germinans;</l>
+<l>Possidens divinitatem,</l>
+<l>Et in ea pullulans;</l>
+<l>Nutricans humanitatem,</l>
+<l>Et eam agricolans,</l>
+<l>Tu sola sine exemplo, ora pro nobis.</l> 
+<l> <hi>Virginitas illa, cui sunt sua salva sigilla</hi>,</l>
+<l> <hi>Et fecunda tamen, det nobis dulce juvamen</hi>.</l> 
+
+</p>
+      </div1>
+</body>
+  </text>
+</TEI>

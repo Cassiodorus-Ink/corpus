@@ -1,0 +1,145 @@
+* xml/gregorius-turonensis/071_Gregorius-Turonensis_Historia-Francorum.xml
+
+Within each book, there is a list of chapter titles, which doesn't get
+printed, and the chapters themselves don't get their titles.
+
+
+* xml/gilbertus-foliot/202_Gilbertus-Foliot_Expositio-in-Cantica-canticorum.xml
+
+Biblical verse citations are marked up inconsistently across three patterns.
+The canonical form (see canonical_structure.md, "Commentary works") is:
+
+    <div3>
+      <head>N.</head>
+      <p><hi>verse text</hi> commentary...</p>
+    </div3>
+
+i.e. a numbered <div3> section, with the verse in <hi> at the start of the
+first <p>, followed by the commentary in the same or subsequent <p> elements.
+
+The three patterns currently in the file, and the required transformation:
+
+1. <p><emph><hi>verse</hi></emph></p> followed by flat <p>commentary</p>
+   siblings in <div2>  — 162 occurrences, dominant pattern throughout most of
+   the work.
+
+   Convert to: <div3><head>N.</head><p><hi>verse</hi> commentary...</p>...</div3>
+   where the verse number N is taken from the leading digit(s) inside <emph>
+   (e.g. "1. <hi>Osculetur...</hi>" → head "1.").  Where there is no number,
+   the <div3> head should be left empty.
+
+2. <div3><head>N.</head><hi>verse</hi><p>commentary</p>...</div3>  — 7
+   occurrences, direct children of <div2>.  Close to canonical but the verse
+   is a bare <hi> rather than being wrapped in <p>.
+
+   Convert to: <div3><head>N.</head><p><hi>verse</hi></p><p>commentary</p>...
+   </div3>  i.e. wrap the bare <hi> in a <p>.
+
+3. <p><emph><pb/><div3><head>N.</head><hi>verse</hi></div3></emph></p>  — 5
+   occurrences.  Structurally invalid: a block-level <div3> nested inside
+   inline <emph> inside a <p>.
+
+   Convert to: <div3><head>N.</head><p><pb n="..."/><hi>verse</hi></p></div3>
+   as a direct sibling in <div2>, with the <pb/> moved inside the <p>.
+
+Note: a DOM-level transformation script is the right tool (see audit notes
+above the TOFIX entry for structural details).  All 12 div3 elements and their
+exact parent chains were verified; there are no other div3 patterns in this
+file.
+
+
+* xml/auctor-incertus-maximus-taurinensis/057_Auctor-incertus-(Maximus-Taurinensis_)_Sermones.xml
+* xml/auctor-incertus-beda/093_Auctor-incertus-(Beda_)_De-libro-Psalmorum.xml
+* xml/wernerus-s-blasii/157_Wernerus-S.-Blasii_Libri-deflorationum.xml
+* xml/innocentius-iii/216_Innocentius-III_Regesta-sive-epistolae-3.xml
+* xml/ordericus-vitalis/188_Ordericus-Vitalis_Historia-ecclesiastica.xml
+
+All five files use <H5> as a block-level heading element (HTML, not TEI).
+The correct fix differs by file:
+
+  Sermones (Maximus Taurinensis): <H5>ADMONITIO.</H5> appears as the first
+  child of each <div2>, after the real chapter <head>, labelling an editorial
+  note section.  The paragraphs following it form the note.  Canonical fix:
+  convert to <div3><head>ADMONITIO.</head> and wrap the following editorial
+  <p> elements into it.
+
+  De libro Psalmorum (Beda): the file uses two patterns.  Earlier psalms
+  already use proper <div2><head>EXPLANATIO.</head> structure.  In the Psalm
+  118 acrostic section, each letter-section is a single <div2> (e.g.
+  <head>Aleph, doctrina.</head>) and <H5>EXPLANATIO.</H5> /
+  <H5>COMMENTARIUS.</H5> divide it into two sub-sections.  Canonical fix:
+  convert each <H5> + following <p>s into a <div3><head>...</head>...</div3>
+  within the enclosing <div2>.
+
+  Libri deflorationum (Wernerus): <H5> elements are section titles, often
+  with <hi> children (e.g. <H5><hi>Quod solus Filius...</hi></H5>).
+  Canonical fix: convert to <div3><head>...</head> and wrap following <p>s.
+
+  Regesta (Innocentius III): <H5> titles embedded legal sub-documents within
+  chapters ("PETITIONES REGIS ARAGONENSIS...", etc.).  Structure needs
+  individual inspection before fixing.
+
+  Historia ecclesiastica (Ordericus Vitalis): <H5> labels poem or inscription
+  titles ("EPITAPHIUM ROLLONIS.").  Structure needs individual inspection.
+
+
+* xml/smaragdus-s-michaelis/102_Smaragdus-S.-Michaelis_Commentaria-in-regulam-Sancti-Benedicti.xml
+* xml/gregorius-i/076_Gregorius-I_Moralia-II.xml
+
+Both files use <NOBR>...</NOBR> (HTML "no break") exclusively to wrap Greek
+text, including both literal Unicode Greek characters and XML numeric
+character references (e.g. &#931; = Σ).  Convert to
+<foreign xml:lang="grc">...</foreign>, which tei2epub already handles.
+Also convert any numeric character references in the Greek Unicode ranges
+(U+0370–U+03FF, U+1F00–U+1FFF) to literal Unicode characters throughout
+both files.
+
+Moralia-II additionally uses <SUP>o</SUP> (6 occurrences) for superscript
+ordinal indicators in a numbered list (1°, 2°, 3°, ...).  Convert to
+<hi rend="sup">o</hi>.  tei2epub should also be updated to render
+<hi rend="sup"> as an HTML <sup> element in the EPUB output.
+
+
+* xml/augustinus-hipponensis/037_Augustinus-Hipponensis_Enarrationes-in-Psalmos-2.xml
+
+Three <BR>...</BR> pairs appear inside a single <p>, used as block
+containers (not as HTML line breaks):
+
+  1. <BR>Unde haec tam clara repente</BR>       ← Virgil Aen. IX verse line
+  2. <BR>Tempestas? <emph><note>...</note></emph></BR>  ← second verse line
+  3. <BR>...long prose paragraph...</BR>        ← prose block
+
+The first two should become <l> elements (verse lines); the third should
+become a <p>.  The enclosing outer <p> should be split or restructured
+accordingly.
+
+
+* xml/smaragdus-s-michaelis/102_Smaragdus-S.-Michaelis_Commentaria-in-regulam-Sancti-Benedicti.xml
+
+Three stray HTML elements, each a one-off presentational accident:
+
+  <SMALL>[Opp. Rabani Mauri, tom. IV, pag. 246.]</SMALL>  — at the top of
+  the work inside a <div1>, wrapping a bibliographic source note.  Convert
+  to <p> (or <note> if editorial annotation is to be distinguished).
+
+  <TR><TH><p><hi>Explicit prologus</hi>.</p></TH></TR>  — at the end of the
+  prologue, wrapping the colophon.  Someone used an HTML table cell as a
+  decorative block.  Unwrap to a plain <p><hi>Explicit prologus</hi>.</p>.
+
+
+* xml/prudentius/060_Prudentius_Psychomachia.xml
+
+One occurrence of <L indent="900">...</L> (uppercase) wrapping a passage of
+~20 verse lines, each of which is individually marked up with lowercase <l>.
+The uppercase <L> is functioning as a verse group, not a single line.
+Convert to <lg rend="indent"> (preserving the indentation intent) and remove
+the indent attribute.  The individual <l> children need no change.
+
+
+* xml/gregorius-i/077_Gregorius-I_Dialogi.xml
+* xml/gregorius-i/066_Gregorisu-I_Prolegomena.xml
+
+Both have a parallel Greek translation, which should be either removed or
+separated into a different book.  The "Prolegomena" is the life of St.
+Benedict, which is properly Book 2 of the Dialogues (separated by Migne
+and inserted into the volume with the Rule of St. Benedict).

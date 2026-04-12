@@ -1,0 +1,914 @@
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+        schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+     <fileDesc>
+         <titleStmt>
+              <title>Versus de rebus diversis</title>
+              <author ref="http://viaf.org/viaf/47555113">Walafridus Strabo<date>808-849</date>
+        </author>
+         </titleStmt>
+         <editionStmt>
+              <edition>early modern edition, no apparatus</edition>
+              <editor>Jacques-Paul Migne</editor>
+         </editionStmt>
+         <publicationStmt>
+                 <publisher>J. P. Migne</publisher>
+                 <pubPlace>Parisiis</pubPlace>
+                 <date>1852</date>
+              </publicationStmt>
+          <seriesStmt>
+           <title>Patrologia Latina, vol. 114</title>
+           <idno>WalStr.VeDeReD</idno>
+          </seriesStmt>
+          <notesStmt>
+  			<note/>
+ 		  </notesStmt>
+  		<sourceDesc>
+    		<p>Patrologia Latina</p>
+  		</sourceDesc>
+ 	</fileDesc>
+      <encodingDesc>
+         <projectDesc>
+        <p>this file was encoded in TEI xml for the University of Zurich's <emph>Corpus Corporum</emph> project (www.mlat.uzh.ch) by Ph. Roelli in 2019</p>
+      </projectDesc>
+          <editorialDecl>
+             <normalization>
+          <p>Classical Latin orthography</p>
+        </normalization>
+          </editorialDecl>
+      </encodingDesc>
+ 	  <profileDesc>
+		<creation>
+ 		<date/>
+  		</creation>
+  	  <langUsage>
+  		<language ident="lat">latin</language>
+  	  </langUsage>
+  	  <textClass>
+  		<keywords>
+ 		 <list>
+ 		  <item/>
+		  <item/>
+	  	 </list>
+  		</keywords>
+  		<keywords scheme="genre">
+  		 <list>
+   			<item/>
+  		</list>
+  		</keywords>
+  		<keywords scheme="period">
+ 		 <list>
+   			<item/>
+  		 </list>
+  		</keywords>
+ 	   </textClass>
+ 	</profileDesc>
+ </teiHeader>
+<text>
+ <body>	
+
+<div1>
+        <head>AD HEBONEM ARCHIEPISCOPUM RHEMENSEM, <hi>In persona Tattonis.</hi> </head>
+
+<pb n="1107B"/>
+<l>Hac licet indigna liceat vos voce monere</l>
+<l>Pontificum sublime caput, sanctissime praesul,</l>
+<l>
+<pb n="1107C"/>Viribus ut totis coelestia jura struatis.</l> 
+<l>Pars quia magna boni vobis facientibus omni</l>
+<l>Apparere potest mundo, quia se locus ultro</l>
+<l>Obtulit, ut vobis obtemperet aulicus ultro,</l>
+<l>Et Dominus speciale dedit pro tempore lumen</l>
+<l>Ingenii, quo summa domum sapientia fixit,</l>
+<l>Nec minor hoc retinet totum veneranda voluntas.</l> 
+<l>Omnibus his cum vos magnus daret arbiter omnis</l>
+<l>Justitiae, propriis locupletes crescere donis,</l>
+<l>Non erit indignum tota si mente beatae</l>
+<l>Ecclesiae piae membra sua in compage medullis</l>
+<l>Confortata suis, foveatis dogmate sacro,</l>
+<l>Et primum vigeant oculi, pro luce diurna</l>
+<l>Qua totum instruitur, recta ad vestigia corpus,</l>
+<l>Vos sal, vos lumen, Domini vocat unica proles,</l>
+<l>
+<pb n="1107D"/>Solvere sacra vetans factis praecepta sinistris,</l>
+<l>Vobis solvendi vobis dedit atque ligandi</l>
+<l>Cuncta potestatem coelo terraque manentem</l>
+<l>Conservis alimenta jubens in tempore poni,</l>
+<l>Vos igitur si vita decens ornaverit apte</l>
+<l>Subjectos exempla trahent ad compita vitae,</l>
+<l>Et non subjectos series pulcherrima morum</l>
+<l>Illiciet priscae vitare erramina vitae</l>
+<l>Et cervice humili, faciet juga ferre Tonantis,</l>
+<l>Primum namque decet, totoque et corde studendum est,</l>
+<l>Ut pia catholicis firmetur regula factis,</l>
+<l>
+<pb n="1108B"/>Post aliena sacris temptentur corda loquelis.</l> 
+<l>Cogere quid prodest ad ovilia morbida, sanos</l>
+<l>Quos cupis esse greges, primum vitia omnia sacris</l>
+<l>Pellantur stabulis, sic turba novella vocetur.</l> 
+<l>Nonne eadem quoque cura fuit doctoribus almis,</l>
+<l>
+<pb n="1108C"/>Ut sine labe suae graderentur ad omnia vitae,</l>
+<l>Blasphemis ne forte locum vis sancta dedisset,</l>
+<l>Paulus praeco Dei, sese cupit omnibus esse</l>
+<l>Omnia, ut ex multis caperet felicia lucra,</l>
+<l>Scandala non demus Judaeo et gentibus, inquit,</l>
+<l>Ecclesiaeve Dei, quae rugas aufugit omnes,</l>
+<l>Et capiti per membra sua se sedulo nectit.</l> 
+<l>Quanto namque caput fuerat pro corpore toto</l>
+<l>Olfactu, auditu, gustu, speculamine, tactu,</l>
+<l>Tanto vos potior legum strictura coercet,</l>
+<l>Hocque magis summae debetis imaginis arcem,</l>
+<l>Intrepido lustrare gradu; non haec tamen istis,</l>
+<l>Quod vobis aliquam virtutem deesse putemus</l>
+<l>Prosequimur, sed magnus amor dicenda ministrat,</l>
+<l>Nam cupimus vestra ad sanctum molimina finem</l>
+<l>
+<pb n="1108D"/>Ducier, at summum tractandi digna patenter</l>
+<l>Novimus esse locum, ni desit sola voluntas,</l>
+<l>Jamque etiam nostrum vosmet cognoscere votum</l>
+<l>Non dubitamus, erit Christi perfectio donum.</l> 
+<l>Trina Dei vobis per saecula cuncta potestas,</l>
+<l>Aeternae tribuat vitae, sine fine coronam</l>
+<l>Ut vos cum Domino, vobiscum et laeta sequentum</l>
+<l>Turba, metat stabiles magna cum pace maniplos.</l> 
+</div1>
+
+<div1>
+        <head>AD DEGAN CHOREPISCOPUM TREVIRENSEM, <hi>In persona Tattonis.</hi> </head>
+<l>His tibi versiculis, doctor sanctissime Degan,</l>
+<l rend="indent">
+<pb n="1109A"/>Tatto humilis mittit verba salutis ovans.</l> 
+<l>Arctor in ambiguis vario moderamine rebus,</l>
+<l rend="indent">Utrum pauca loquar, an potius sileam.</l> 
+<l>Scribere cogit enim dilectio mutua memet,</l>
+<l rend="indent">Sed vereor ne non dem tibi digna, pater.</l> 
+<l>Tullius inferno quamvis repedaverit imo,</l>
+<l rend="indent">Exserat aut magnus ora faceta Plato;</l>
+<l>Livius aut Titus secum ferat ipse Catonem,</l>
+<l rend="indent">Vel linguam teretem Sapho loquax terebret:</l>
+<l>Non possent unquam laudum miranda tuarum.</l> 
+<l rend="indent">Digne proferri, sunt quia multa satis.</l> 
+<l>Miramur merito sapientis munera mentis,</l>
+<l rend="indent">Doctrinam, mores, carmina, dicta, animum.</l> 
+<l>Nec minus exterius miramur sancta staturae</l>
+<l rend="indent">Incrementa tuae, membra, manus, faciem.</l> 
+<l>
+<pb n="1109B"/>Nos parvos humiles, murem sibi forma subegit,</l>
+<l rend="indent">osque gigantem esse gloria molis habet.</l> 
+<l>His sed sepositis tota virtute precamur</l>
+<l rend="indent">Ne laceres versus, praesul amate, datos.</l> 
+<l>Sed potius scriptis recinentia scripta ministres,</l>
+<l rend="indent">Queis nos correptos admoneas petimus.</l> 
+<l>Quin etiam dabimus puerorum pauca legenda</l>
+<l rend="indent">Hinc joca nostrorum, ut vitiosa seces.</l> 
+<l>Verum de reliquo si quid mandare velitis,</l>
+<l rend="indent">Mente sumus parti, sic tua jussa sequi.</l> 
+<l>Quaesumus obnixe, nos ne fraudetis amatis</l>
+<l rend="indent">Vestrae doctrinae mellifluis modulis.</l> 
+<l>Sic equidem vobis, verbis audebimus ipsi</l>
+<l rend="indent">Dona salutis item mittere suppliciter.</l> 
+<l rend="indent">Et faciat laetum regna poli capere.</l> 
+<l>
+<pb n="1109C"/>Nunc valeas, vigeas meritis per saecula pollens,</l>
+<l rend="indent">Sisque memor nostri, nosque tui in precibus.</l> 
+</div1>
+
+<div1>
+        <head>IDEM AD EUMDEM.</head>
+<l>Suscipe parva tui, praesul sanctissime Degan,</l>
+<l rend="indent">Munera Strabonis quae tibi mittit ovans.</l> 
+<l>Sis memor in precibus, reddis dum vota Tonanti,</l>
+<l rend="indent">Strabonis, memor est semper et ipse tui.</l> 
+<l>Carmina Pygmei mittam, simul atque gigantis</l>
+<l rend="indent">Dum vacuum fuerit, semper ubique vale.</l> 
+<l rend="indent(1)">Amen.</l> 
+</div1>
+
+<div1>
+        <head>AENIGMA.</head>
+<l>Est monitor quidam, plures qui commonet ipse</l>
+<l>Non tamen ulla canit sine dicta monente vicissim,</l>
+<l>Quae dum cauma coquit, penitus tacet atque refutat</l>
+<l>
+<pb n="1109D"/>Carmina, sed medio melius de frigore clangit.</l> 
+</div1>
+
+<div1>
+        <head>DROGONI EPISCOPO METENSI.</head>
+<l>Judicii decreta Dei dum Paulus acuto</l>
+<l>Scrutatus sensu, tanti non posset honoris</l>
+<l>Non dico effari, sed nec contingere molem</l>
+<l>Attonitus mirisque stupens affectibus. O quam</l>
+<l>Sunt, inquit, divina homini penetralia longe</l>
+<l>Occultis abstrusa viis, quae corpore clausi</l>
+<l>Per speculum rarisque vident ex parte figuris.</l> 
+<l>Quis dinoscet enim, quae sit sapientia mundi?</l> 
+<l>Quae via? quae rerum latebrosa scientia? quodve</l>
+<l>Judicium quo cuncta Deus regit, ordinat, ut sint?</l> 
+<l>Quo vasa interitus flagris et pace sinuntur</l>
+<l>Tendere calle suo, per quod pietatis aguntur</l>
+<l>
+<pb n="1110A"/>Vasa per adversos successus perque secundos</l>
+<l>Lucis amare viam, quo factum sancte fatebor</l>
+<l>Provisumque pater, primis ut casus ab annis</l>
+<l>Saepius asperior quateret, nec frangeret unquam</l>
+<l>Quem laetis censura Dei laudanda diebus</l>
+<l>Perpetuaeque bonis voluit servare salutis,</l>
+<l>Ne si securis riderent otia rebus,</l>
+<l>Libertas gravius generaret lenta periclum;</l>
+<l>Gignit enim diuturna quies fomenta laborum,</l>
+<l>Juge exercitium pacem parit, addit honorem.</l> 
+<l>Qui vaga diluvio servavit semina mundi,</l>
+<l>Et genus humanum parva de stirpe refecit,</l>
+<l>Qui Joseph regnare dedit post carceris umbras</l>
+<l>Quique domum Israel duris dux ipse catenis</l>
+<l>Exuit, et pariter promissa ad rura vocavit</l>
+<l>
+<pb n="1110B"/>Post latebras, odiique dolos, et praelia. David,</l>
+<l>Qui dedit imperium, natique immania gesta</l>
+<l>Vertit in auctorem, rursusque in regna recepit,</l>
+<l>Cui pax ipse fuit, vatem qui fauce leonum</l>
+<l>Ignibus et pueros mediis subduxit, et alto</l>
+<l>Fornacis gremio, rorem pro caumate sparsit,</l>
+<l>Qui Christum post flagra, crucem, meledicta, sepulcrum,</l>
+<l>Surgere et ad dextram fecit residere paternam,</l>
+<l>Qui furvae tenebras, et caeca silentia noctis,</l>
+<l>Mutat luce nova clari per lumina solis,</l>
+<l>Qui nebulas pluviumque diem redeunte sereno</l>
+<l>Purificat, terrisque suum post frigora brumae</l>
+<l>Ver reparans pomis, foliis et floribus arva,</l>
+<l>Quae fuerant pridem canis turbata pruinis,</l>
+<l>
+<pb n="1110C"/>Instruit et pelagi ferventia murmura sedat,</l>
+<l>Ipse per immensum pietatis munus amicae</l>
+<l>Vos mutare dedit, fuerant quae tristia laetis,</l>
+<l>Ut quia de Domini didicistis fidere donis,</l>
+<l>Casuris haerere bonis, non deinde velitis.</l> 
+<l>Nempe beatus erit Domino qui sperat in ipso,</l>
+<l>Est maledictus item qui carnis brachia credit</l>
+<l>Sufficere, et Domini demens solatia temnit.</l> 
+<l>In Domino confisus enim, velut inclyta Sion,</l>
+<l>Non metuet pulsata malis per saecla moveri.</l> 
+<l>Nam qui verba Dei studiosis auribus haurit,</l>
+<l>Et complere studet devotis agnita factis,</l>
+<l>Hunc aeterna viro similem sapientia dicit,</l>
+<l>Qui mansura domus fulcit fundamina, sacrae</l>
+<l>Mole petrae, quae Christus adest, ubi templa bonorum</l>
+<l>
+<pb n="1110D"/>Sunt figenda operum, subito si venerit unda</l>
+<l>Fraudis, et errorum, aut pressurae flumina fortis</l>
+<l>Ventus et a Scythico ducens Aquilone fragorem</l>
+<l>Sibilat illecebras antiqua fraude latentes,</l>
+<l>Vel forte ingenti si tempestate fatigat,</l>
+<l>Stat structor, stat structa domus, quia firma beatae</l>
+<l>Fundamenta petrae, super imposuisse probatur.</l> 
+<l>Hac de mole petrae, vero stat nomine Petrus,</l>
+<l>In quo percepit solvendi sive ligandi</l>
+<l>Ordo potestatem, merito qui nomine vestro</l>
+<l>Dicitur, hunc quando factis et dogmate recto</l>
+<l>Vosmet habere liquet; quem quo mage quisque meretur,</l>
+<l>Hoc et habere magis bene creditur; ergo tenenti</l>
+<l>
+<pb n="1111A"/>Non dat honor meritum, meritis sed deditur ipse.</l> 
+<l>Haec sunt praecipue quibus insignita refulget</l>
+<l>Virtutis persona tuae, sapientia radix,</l>
+<l>Ordo, affabilitas, bonitas, patientia, virtus,</l>
+<l>Vita, gradus, doctrina, locus, moderatio, victus,</l>
+<l>Zelus amorque Dei, fidei insuperabile robur,</l>
+<l>Relligio, officium, censura, modestia, gestus.</l> 
+<l>Hisce Dei virtus vosmet per tempora multa</l>
+<l>Crescere concedat, proque his aeterna rependat</l>
+<l>Praemia, quae servis tribuenda fidelibus auctor</l>
+<l>Insinuat, vitae Dominus, via, vita, redemptor,</l>
+<l>Nominis alta mei si non oblivio meme</l>
+<l>Presserit, haud unquam vestri memor esse vetabor,</l>
+<l>Et quae praecinui votis optare benignis</l>
+<l>Pastorum eximio peccator Strabo, pigerque</l>
+<l>
+<pb n="1111B"/>Quindecies et bis quinos fert munere versus.</l> 
+</div1>
+
+<div1>
+        <head>AD MUATUUINUM [MODOINUM] EPISCOPUM.</head>
+<l>Si qua viam faceret nostris fiducia votis</l>
+<l rend="indent">Optabam dudum scribere saepe tibi.</l> 
+<l>Suscipe nunc tandem, praesul charissime nobis</l>
+<l rend="indent">Quae simplex humili fert ratione animus.</l> 
+<l>Non aspernari tantum mea parva magistrum</l>
+<l rend="indent">Crediderim, lati quem colit orbis amor.</l> 
+<l>Ditis heri locuples capit aurea vasa supellex,</l>
+<l rend="indent">Argenti species adnumerans varias.</l> 
+<l>Haec eadem non ficta luto, non lignea spernit</l>
+<l rend="indent">Vascula, sed propriis mancipat officiis.</l> 
+<l>Qui dat Erythreo summas de littore gemmas,</l>
+<l rend="indent">Finibus Europae succina quaerit hians,</l>
+<l>Oceani solitus balaenas vellere fundo</l>
+<l rend="indent">
+<pb n="1111C"/>Vulgares tincas ad sua lina vocat.</l> 
+<l>Aurificis studium, pretiosa monilia fingens</l>
+<l rend="indent">Interdum gracilem corpore cudit acum.</l> 
+<l>Balsama, narcissum mundi per climata quaerens</l>
+<l rend="indent">Camporum violas, et coriandra legit.</l> 
+<l>Tu quoque summorum pastus virtute ciborum</l>
+<l rend="indent">Dignare exigui muneris esse dapes.</l> 
+<l>Ac veluti post mella, gravis cape pocula myrrhae</l>
+<l rend="indent">Quae sit saeva licet, pluribus auxilio est.</l> 
+<l>Gloria quae vestris inolevit magna camoenis</l>
+<l rend="indent">Ne laceret nostros cernuus oro trochos:</l>
+<l>Carmina maturae cupio pretiosa senectae,</l>
+<l rend="indent">Dicta juventutis, qui lego multotiens.</l> 
+<l>Quamvis multa canas saecli celebranda catervis</l>
+<l rend="indent">Nos apud es mutus, fama quibus minor est.</l> 
+<l>
+<pb n="1111D"/>Ne, pater alme, sinas cunctis quod sponte ministras</l>
+<l rend="indent">Expertem memet muneris esse diu.</l> 
+<l>Sperarem vestrae nunc jam solatia Musae,</l>
+<l rend="indent">Ni mala per regnum tanta voluta forent.</l> 
+<l>Nunc doctor, miles; praesul, bellator habetur</l>
+<l rend="indent">Pessundant propria quique aliena gerunt.</l> 
+<l>Eheu! quam clare Satanae servitur honori,</l>
+<l rend="indent">Et pax pacis abest, orbe repulsa procul,</l>
+<l>O proreta, pio studium dispone labori,</l>
+<l rend="indent">Ne fluctus mergat qui furit in brevibus.</l> 
+<l>
+<pb n="1112A"/>Sit Dominus tecum, semper tua gratia mecum,</l>
+<l rend="indent">In Domino vates, o Modoine, vale.</l> 
+</div1>
+
+<div1>
+        <head>IDEM AD QUEMDAM.</head>
+<l>Si tibi frumenti superarit copia, sive</l>
+<l>Condonare queas nobis, seu vendere quidquam</l>
+<l>Exstat opus, quia pascendi mihi denique quidam</l>
+<l>Sunt, prodesse quibus nolenter sive volenter</l>
+<l>Debeo, chare, vale, sodes dominum ipse saluta</l>
+<l>Prona voce tuum, scribam si suaseris exin,</l>
+<l>Scribitur ut vilis properanter epistola, sic has</l>
+<l>Crede mihi nugas, sine cera hac pelle notavi.</l> 
+</div1>
+
+<div1>
+        <head>AD AGOBARDUM EPISCOPUM LUGDUNENSEM.</head>
+<l>Dum vix ter senos habuissem temporis annos.</l> 
+<l rend="indent">Ad vos nomen iit, o pater alme, meum.</l> 
+<l>
+<pb n="1112B"/>Pervenisse scio, quando rescripta recepi,</l>
+<l rend="indent">Quae magni nobis instar amoris erant.</l> 
+<l>Si meministis enim, quia nam meminisse potestis,</l>
+<l rend="indent">Gaudeo, et ut memores sitis ubique rogo.</l> 
+<l>Ipse amor ardet adhuc animis, viget ipsa voluntas</l>
+<l rend="indent">Visendi temet, atque tuo ore frui.</l> 
+<l>Aethiopum si regna colens, si rura Sabaea</l>
+<l rend="indent">Liquit regina, ut Salomona petat</l>
+<l>Cur nos non potius quibus altera regna parantur,</l>
+<l rend="indent">In solo auctoris semper amore sumus?</l> 
+<l>Nam fateor, si certa mihi nunc optio detur,</l>
+<l rend="indent">Ut capiam mundi dona vel ingenii;</l>
+<l>Otia liberius verum secura sciendi</l>
+<l rend="indent">Aurea quam saecla, sed peritura, sequar.</l> 
+<l>At de flore novo, qui vos penes ortus, odorem</l>
+<l rend="indent">
+<pb n="1112C"/>Prodit ubique sui, haec loca rumor alit.</l> 
+<l>Flora venit quondam, dum singula quaeque deorum</l>
+<l rend="indent">Sunt affata, jugis prata thymumque gerens.</l> 
+<l>Huic floro melius sententia Christicolarum</l>
+<l rend="indent">Attribuit, quidquid dogmate et ore viret.</l> 
+<l>Nam hic florus florem sequitur de germine Jesse,</l>
+<l rend="indent">Et tradit quod amans attulit ille homini.</l> 
+<l>Quae tam segnis erit donis ingrata supernis</l>
+<l rend="indent">Quae se hoc non sponte nectare pascat apes?</l> 
+<l>Floreat haud flaccens hic flos, et florea fragrans</l>
+<l rend="indent">Spiramenta ferat semper ubique Deo,</l>
+<l>Donec in astriferas porrecta cacumina sedes</l>
+<l rend="indent">Erigat, et fructum jam sine fine habeat.</l> 
+<l>Cedant ambrosiae, rosa, lilia, spica, crocusque,</l>
+<l rend="indent">Suavia cuncta simul, hujus amor placeat.</l> 
+<l>
+<pb n="1112D"/>Hoc fruar, hoc utar, fovear, delecter, abundem,</l>
+<l rend="indent">Auditu et visu hujus, alar, docear.</l> 
+<l>Det quandoque Deus, nos mutua dona vicissim</l>
+<l rend="indent">Impertiri, aliquid pars utriusque metet.</l> 
+<l>Munere divino precor, o sine fine valeto,</l>
+<l rend="indent">Mittentes vestrae dulcia scripta vicis.</l> 
+</div1>
+
+<div1>
+        <head>AD RABANUM MAURUM ABBATEM FULDENSEM, MAGISTRUM SUUM.</head>
+<l>Suscipe servorum, Pater optime, verba tuorum</l>
+<l rend="indent">Annuat ut vestris Omnipotens precibus.</l> 
+<l>Fac supplere moras torpentem pectore Strabum</l>
+<l rend="indent">Plurima ne dominis probra legat propriis.</l> 
+<l>Suscipe putricolum [ <hi>F.,</hi> patricolam] clementi corde libellum</l>
+<l rend="indent">
+<pb n="1113A"/>Emendata tuo viscera ut ore ferat.</l> 
+<l>Vix reparata tuis concedere dogmata servis</l>
+<l rend="indent">Dignare, ut norint quam bene amore cales</l>
+<l>Cresce valens, augere vigens, firmare beate</l>
+<l rend="indent">In Domino semper, inclyte quaeso Pater.</l> 
+</div1>
+
+<div1>
+        <head>AD EUMDEM PRO CALCEAMENTIS.</head>
+<l>Rabano Patri per verba precantia Strabus,</l>
+<l>Ante aliquot menses spondebat epistola nobis,</l>
+<l>Huc autumnali venturos tempore missos</l>
+<l>Usibus ut nostris ferrent, quae nostra poposcit</l>
+<l>Paupertas, sed spes miserum me vana fefellit,</l>
+<l>Quo sic suspensum improvisa perurget egestas,</l>
+<l>Sed licet innumeri pulsent mea pectora questus</l>
+<l>Plus tamen impugnat, quod nudipedalia cogar</l>
+<l>Ecce pati, ni vestra prius solatia nostros</l>
+<l>
+<pb n="1113B"/>Respiciant casus, verbis ut pauca monenti</l>
+<l>Occurrat, quae fit cunctis largissima mater</l>
+<l>Vestra manus, valeas per saecula cuncta precamur.</l> 
+</div1>
+
+<div1>
+        <head>AD EUMDEM PRO SERVITORE DANDO.</head>
+<l>Quaesumus exigui temet, Pater optime, servi,</l>
+<l rend="indent">Sit nostri ut clemens vestra memor bonitas.</l> 
+<l>Aedis enim nostra est nobis angusta duobus,</l>
+<l rend="indent">Si terni essemus, lata satis fieret:</l>
+<l>Unde exspectamus vestri promissa favoris,</l>
+<l rend="indent">Tu nos ut clemens teque juvet Dominus. Amen.</l> 
+</div1>
+
+<div1>
+        <head>DE QUINQUE PARTIBUS RHETORICAE.</head>
+<l>Pars est rhetoricae solers inventio prima,</l>
+<l>Dicendi constat bene conditus ordo secunda.</l> 
+<l>
+<pb n="1113C"/>Tertia condignis sequitur pars angusta duobus,</l>
+<l>Quarta rogat memorem, collecta tenere magistrum.</l> 
+<l>Explet et ornatum dicentis formula quintum.</l> 
+</div1>
+
+<div1>
+        <head>AD WENIBERTUM ABBATEM.</head>
+<l>Suscipe, sancte Pater, pauper quae munera Strabus</l>
+<l rend="indent">Mittit, et ex animo missa revolve libens;</l>
+<l>Nam quod apud gnaros gaza pretiosius omni est,</l>
+<l rend="indent">Hoc tibi porrigere viscera nostra volunt.</l> 
+<l>Non aurum, non ulla malis obnoxia curis</l>
+<l rend="indent">Munera, quae incautos sternere saepe solent;</l>
+<l>Xenia sed mundas tantum pascentia mentes,</l>
+<l rend="indent">Quae tibi quando fero centuplicata gero.</l> 
+<l>Haec igitur si dicta pias dimittis in aures</l>
+<l rend="indent">Plura dabo, vitam si Deus addiderit.</l> 
+<l>
+<pb n="1113D"/>Vive, vale, rescribe, doce, Weniberte benigne;</l>
+<l rend="indent">Esto memor memoris, et memor esto tui.</l> 
+</div1>
+
+<div1>
+        <head>AD SIGIMARUM MODO ABBATEM.</head>
+<l>Sancte Pater, dignare brevem percurrere chartam,</l>
+<l rend="indent">Quam Strabus tenui edidit ingenio.</l> 
+<l>Sunt mihi namque patres celeberrima jura tenentes,</l>
+<l rend="indent">Talia curantes non recitare metra.</l> 
+<l>En ideo ignotis commendo probanda labellis,</l>
+<l rend="indent">Ut saltim inveniam qui pia verba ferat.</l> 
+<l>Respice quem torto spectare videbis ocello.</l> 
+<l rend="indent">Iste puer mittit haec tibi verba, pater,</l>
+<l>Aeternam cupiens tibi namque manere salutem,</l>
+<l rend="indent">Sis memor ut famuli mutua dando tui.</l> 
+</div1>
+
+<div1>
+        <head>AD MAGISTRUM TATTONEM.</head>
+
+<pb n="1114A"/>
+<l>Litterulas lacrymae nostras comitantur amarae,</l>
+<l rend="indent">Optantes faciem ecce videre tuam.</l> 
+<l>Tu videas vitae coelesti in sede Datorem</l>
+<l rend="indent">Mercedisque feras praemia multa bonae.</l> 
+</div1>
+
+<div1>
+        <head>DE CARNIS PETULANTIA.</head>
+<l rend="indent">Quisquis tramite pendulo</l>
+<l>Declivique spheram loco</l>
+<l>Plana ponit in area,</l>
+<l>Ni prensum teneat manu</l>
+<l>Statim cernit ad infima</l>
+<l>Cursu nare volubili.</l> 
+<l rend="indent">Qui plumam levibus manu</l>
+<l>Aut credit folium notis</l>
+<l>
+<pb n="1114B"/>Dum ventis quatitur polus;</l>
+<l>Ni prenset manibus fugam</l>
+<l>Molitur vaga concitam</l>
+<l>Res, et fertur in aera.</l> 
+<l rend="indent">Cum puppim fluvio levem,</l>
+<l>Et saevis dare fluctibus</l>
+<l>Cogit dura necessitas</l>
+<l>Ni conto pigra robora,</l>
+<l>Et remis subigat celer,</l>
+<l>Te secum rapit alveus.</l> 
+<l rend="indent">Ignis per stipulas volans,</l>
+<l>Aut summas fruticum comas,</l>
+<l>Quas vis Solis obusserat,</l>
+<l>Ni fons fortior occupet,</l>
+<l>Statim materiem vagam</l>
+<l>
+<pb n="1114C"/>Consumit simul, et perit.</l> 
+<l rend="indent">Agrestem caveis feram</l>
+<l>Captam, profuit aut avem</l>
+<l>Sub custode tenerier,</l>
+<l>Ni sic assiduus domes,</l>
+<l>Pergit lustra per avia</l>
+<l>Morem quaerere pristinum.</l> 
+<l rend="indent">Annis forte recentibus,</l>
+<l>Si pullum patre nobili</l>
+<l>Campis credideris satum,</l>
+<l>Ni frenis bene presseris</l>
+<l>Confisus petulantia</l>
+<l>Te deponit, et avolat.</l> 
+<l rend="indent">Novi flumina promptius</l>
+<l>Primis currere callibus,</l>
+<l>
+<pb n="1114D"/>Quae si forte coegeris,</l>
+<l>Notos linquere tramites,</l>
+<l>Ni consepseris undique,</l>
+<l>Rumpunt foedera protinus.</l> 
+<l rend="indent">Haec carnem stolidissime</l>
+<l>Nostram respiciant homo,</l>
+<l>Consuetam male vivere,</l>
+<l>Puppis, pluma, focus, sphera,</l>
+<l>Pullus, flumen, avis, fera,</l>
+<l>Haec attende sagaciter.</l> 
+<l rend="indent">Quam ni sollicitus malis</l>
+<l>Exarmaveris insitis,</l>
+<l>Et conatibus intimis,</l>
+<l>
+<pb n="1115A"/>Ad veram retrahas viam,</l>
+<l>Nigros tendit ad inferos,</l>
+<l>Et tu perpetuo gemis.</l> 
+<l rend="indent">O qui munere perditas</l>
+<l>Sanasti vitiis tuo</l>
+<l>Terras, per genitum tuum,</l>
+<l>Fac ne daemonis horrida</l>
+<l>Vis mentes sibi vindicet,</l>
+<l>Quas baptismate laveras.</l> 
+</div1>
+
+<div1>
+        <head>AD LIPHARIUM MONACHUM.</head>
+<l>Strabus ab interno tibi mittit amore salutem,</l>
+<l>In Domino ut valeas, doctor amande, tuo.</l> 
+<l>Sis memor et Strabi rescribens mutua pacis</l>
+<l>Munera, si dicta vixero plura dabo.</l> 
+<l>
+<pb n="1115B"/>Portitor accelerat, sensus in pectore tardant.</l> 
+<l>Sensus si melior venerit, instat amor</l>
+</div1>
+
+<div1>
+        <head>AD ALTGERUM MONACHUM ELAHWANG.</head>
+<l>Strabus opem Domini veteri optat adesse sagittae;</l>
+<l rend="indent">Ipsa nimis valeat Strabus ut ipse rogat.</l> 
+<l>Plango tuos, fateor fautor, dilecte recessus,</l>
+<l rend="indent">Oraque largifluis, irrigo nunc lacrymis.</l> 
+<l>Sum memor auxilii, mihi quod conferre solebas,</l>
+<l rend="indent">Et munus recolo pacis amoris opus.</l> 
+<l>Oscula dulcisono libate precamur ab ore</l>
+<l rend="indent">Litterulis ego quas pollice et ore dedi.</l> 
+<l>Jam secura tua residere sagitta pharetra</l>
+<l rend="indent">Cerneris, et placidis pascier ecce bonis.</l> 
+<l>Nec de mente cadat, fueris quis, quisque modo sis,</l>
+<l rend="indent">Perfecta in recto sunt documenta opere.</l> 
+<l>
+<pb n="1115C"/>Marcuvardum Cotanen dignum precor omnia <hi>Bertum</hi> </l>
+<l rend="indent">Dona salutis ego Strabus habere diu.</l> 
+<l>Jam valeant cuncti fratres, valeat bonus Abba,</l>
+<l rend="indent">Servulus hoc vester, oro pusillus enim.</l> 
+<l>Tu memor esto mei sanctis sermonibus Altger,</l>
+<l rend="indent">Strabus ubique tui est memor in Domino.</l> 
+</div1>
+
+<div1>
+        <head>IN PERSONA CUJUSDAM MONACHI AD ABBATEM SUUM.</head>
+<l>Suscipe clementer paucos, pater optime, versus,</l>
+<l rend="indent">Suscipe vota precum, conspice moestum animum.</l> 
+<l>Qui geris ecce vicem Christi pietate magistra,</l>
+<l rend="indent">Te credo esse pium de pietate Dei.</l> 
+<l>Nunquam me similis stravit, tetigitque procella,</l>
+<l rend="indent">Cujus ad incursum tam cito deficerem.</l> 
+<l>Quam me vestra quatit fictis suspicio rebus,</l>
+<l rend="indent">
+<pb n="1115D"/>Qua miser ut timeo, nec fuga nantis erit.</l> 
+<l>Si tamen ad ventum licuisset flectere remum,</l>
+<l rend="indent">Securo eximerem pectore me pelago.</l> 
+<l>Idque rogo summe rogitans per numina summi</l>
+<l rend="indent">Jam me mundari, vel patere esse reum.</l> 
+<l>Mitius expelli ferrem de sorte meorum,</l>
+<l rend="indent">Iram quam vestram hoc meruisse modo.</l> 
+<l>Da veniam dictis, solito potioribus istis,</l>
+<l rend="indent">Ecce necesse mihi sic, pater alme, fuit.</l> 
+</div1>
+
+<div1>
+        <head>GOTESCALCHO MONACHO, QUI ET FULGENTIUS.</head>
+<l>Velox Calliope viam frequenta,</l>
+<l>Qua Fulgentius invenitur, illum</l>
+<l>
+<pb n="1116A"/>Post cunabula longius meantem</l>
+<l>Quaesisti, dubiam secuta famam,</l>
+<l>Interdum vaga perstrepat illum</l>
+<l>Romana positum ferens in urbe,</l>
+<l>Devoto extera cogitare corde,</l>
+<l>Gratis exsiliis adire rura.</l> 
+<l>Tandem quaere suo loco reductum,</l>
+<l>Et dic semper ave, valeque multum,</l>
+<l>Cui quondam dederas honore nomen</l>
+<l>Ductum dirigit hic tibi salutem.</l> 
+<l>Dulcia cum nostros sancti natalis amores</l>
+<l>Jam propius tractis complerent gaudia votis</l>
+<l>Addita sunt fasti fulgentia dona secundi,</l>
+<l>Quod tua suspensis ingessit epistola nobis,</l>
+<l>
+<pb n="1116B"/>Ut requies lasso, sitienti ut dulcis aquae fons.</l> 
+<l>Lac maternum agnis, pluvia ut squalentibus arvis;</l>
+<l>Carcere constrictis ut lucis vena diurnae:</l>
+<l>Sic optata palatinas mihi metra tuapte</l>
+<l>Scripta manu, nebulas vero pepulere nitore;</l>
+<l>Sed quia lucifluo succedunt saepe sereno</l>
+<l>Nubila, non aliter turbant mea gaudia Chauri,</l>
+<l>Dum tua scripta sonant, bene me te posse carere</l>
+<l>Ad faciem quantum, cum sit mihi testis in imo</l>
+<l>Pectore, spes ardens a te me plurima velle</l>
+<l>Lucrari, lucisque tuae consortia ferre.</l> 
+<l>Te quoque sit certum multis testantibus, et me</l>
+<l>Atque alios exemplorum verbique lucerna</l>
+<l>Instruere, et sapidis infundere posse salivis.</l> 
+<l>Est aliud majore mihi moerore gemendum,</l>
+<l>
+<pb n="1116C"/>Quod cum vita tibi potior sit lege Lycurgi</l>
+<l>Solus in accepto recubes non prodigus auro</l>
+<l>Commissumque premant sudaria nexa talentum,</l>
+<l>At qui in pauperie passa est quam nostra juven</l>
+<l>Non talem te chare habui, minus aque benignum</l>
+<l>Expertus non sum, fuerat quam cura petentum</l>
+<l>Cur modo diutius mordax testetur in amplis</l>
+<l>Fama tuam miror celare peculia dextram,</l>
+<l>Quae pater usuris clemens augenda reliquit,</l>
+<l>Sol radios nec luna suos caeco invidet orbi.</l> 
+<l>Imber in arva cadit subjecta, fluuntque volentes</l>
+<l>More suo fluvii, partum trahit aera mundus,</l>
+<l>Gramina fert tellus, foliis et fructibus arbor</l>
+<l>Sponte revestitur, lac manat ab ubere matrum,</l>
+<l>Ipse Deus sine dat cunctis discrimine lucem,</l>
+<l>
+<pb n="1116D"/>Et pluvias, operisque sui jubet ire sequacos.</l> 
+<l>Quis mihi persuasit sacra munera corde tenaci</l>
+<l>Obstruere, auctori nisi qui contraria sentit?</l> 
+<l>Quin potius monuit sancti quod pagina Pauli,</l>
+<l>Servemus, bona quae subsunt, operemur ad omnes,</l>
+<l>Sed magis in sanctos, quos vita domestica nutrit.</l> 
+<l>Ergo pater fraterque meae pars unica mentis</l>
+<l>Noluerim mea dicta putes lacerare volentis</l>
+<l>Sed tua nolentis reticere pericula, si quid</l>
+<l>Mens mea scit, poteritque fidem servare fideli,</l>
+<l>Non tibi talis ero, qualem meminere Philippum</l>
+<l>Fraude in amicitiae per prisca volumina fasti,</l>
+<l>
+<pb n="1117A"/>Sis mihi quam merui longe rogo major amicus.</l> 
+<l>Quantus sum tibi, tantus ero, rescribe per istum,</l>
+<l>Pacis amatorem nostrae, fidumque sequestrum,</l>
+<l>Proque rogante ora, ne turbine raptus iniquo</l>
+<l>Non meminisse tui queat, hinc in saecla valeto.</l> 
+</div1>
+
+<div1>
+        <head>DE QUODAM SOMNIO AD ERLUINUM.</head>
+<l>Nox erat et magni alternis per climata coeli</l>
+<l rend="indent">Ignibus auxerunt astra remota jubar;</l>
+<l>Pollachar infusum Lethaeo munere somnum</l>
+<l rend="indent">Emotis curis, noctis amabat opes.</l> 
+<l>Cum subito tenebras fama est Jovis armiger altas</l>
+<l rend="indent">Decutiens, oculis visus adesse viri.</l> 
+<l>Perge, ait, et terrae nebulas transcende prementes;</l>
+<l rend="indent">Ducam etenim, quo te praemia magna manent,</l>
+<l>
+<pb n="1117B"/>Laetus ad haec grates cernenti cuncta quod aegram</l>
+<l rend="indent">Quaesitu longo vult satiare animam.</l> 
+<l>Ales ad alta volat, timidumque per aera portat,</l>
+<l rend="indent">Donec terrorem purior aethra dedit.</l> 
+<l>Daedalus ille novus, partim suadente timore</l>
+<l rend="indent">Partim praeproperum, quod terit horret iter.</l> 
+<l>Sordibus hisne, inquit, quis turgent membra gravatum</l>
+<l rend="indent">Lucida stelligeri me feret aula poli?</l> 
+<l>Quin patere excurrat distenti egestio ventris,</l>
+<l rend="indent">Terra suum servet pondus, abibo levis.</l> 
+<l>Unguirapus ventura sciens caudam ore teneto</l>
+<l rend="indent">Dixit, et expurga foetida quaeque celer.</l> 
+<l>Tum vero ut longum mundus duraret in aevum,</l>
+<l rend="indent">Ilia pro totis nisibus evacuat.</l> 
+<l>Hic aquila, absurdum est, divinis sedibus, inquit,</l>
+<l rend="indent">
+<pb n="1117C"/>Inserere, aspergat qui loca celsa lue.</l> 
+<l>Ergo redi et strati sordes intende relapsus</l>
+<l rend="indent">Nec rursus speres sordibus astra sequi.</l> 
+<l>Evigilans quidquid supero sibi visus ab axe</l>
+<l rend="indent">Fundere, per lectum repperit ire suum.</l> 
+<l>Pro pudor atque nefas, visis deceptus iniquis.</l> 
+<l rend="indent">. . . . . . . . . . . . . . .</l>
+<p>
+          <emph>
+            <note>( <hi>Hic apud Canisium, sequuntur tredecim poemata, in
+honorem beatae Mariae et duodecim apostolorum.
+At ista sancto Aldhelmo sunt ascribenda, et a nobis
+recusa exstant Patrologiae tomo LXXXIX, col.</hi> 
+291.)</note>
+          </emph>
+</p>
+</div1>
+
+<div1>
+        <head>INCIPIT PSALMUS.</head>
+<l>Quam bonum ecce simul fratres concorditer omnes</l>
+<l>Est habitare pios, capitis ceu vertice quondam,</l>
+<l>Limpida fomenti fundunt velamina pepli,</l>
+<l>
+<pb n="1117D"/>Udaque roriflui veluti cacumina collis,</l>
+<l>Hermon et Sion, humescunt roscida rura,</l>
+<l>Illic perpetuo pollebunt munera patris,</l>
+<l>Vitaque fine tenus durat per saecula sospes.</l> 
+</div1>
+
+<div1>
+        <head>ORATIO DOMINICA.</head>
+<l>Omnipotens auctor coeli regnator in aula,</l>
+<l>Sanctificetur honore tuum laudabile nomen,</l>
+<l>Longe repulso hoste qui nos livore fatigat,</l>
+<l>In terrisque fiat nostris tua clara voluntas,</l>
+<l>Sic veneranda poli qualis in culmine constat.</l> 
+<l>Summe Pater, nobis panem concede diurnum</l>
+<l>
+<pb n="1118A"/>Donec nostra fides meritum succrescat in almum.</l> 
+<l>Plura quae facimus nobis dilecta remitte,</l>
+<l>Ut veniam dantes laxemus debita fratrum,</l>
+<l>Naturam nostram mala non tentatio frangat,</l>
+<l>Non superet, laqueos ne inducas hostis iniqui:</l>
+<l>Ergo mali magnis tu nos defende periclis,</l>
+<l>Ut mereamur inire tui alta ad praemia regni.</l> 
+<l>Ista quidem lector qui sim cognosce loquela.</l> 
+</div1>
+
+<div1>
+        <head>ALIUD</head>
+<l>Hartperto superi septo diademate regni</l>
+<l>Virtutum vitam gradibus qui scandis honestam,</l>
+<l>Servitio Domini nunquam marcescis in omni</l>
+<l>Pectore sub fido devotus nuntiat, N.</l> 
+<l>Omnia quae fieri possunt famulaminis ulli,</l>
+<l>Cum precibus fidis simul omnia tota salutis,</l>
+<l>
+<pb n="1118B"/>Responsum vestri jamjam venisse cupivi,</l>
+<l>Tale quod ex vobis referat solamina nobis.</l> 
+<l>Vos ego vos vere dubito qui velle replere,</l>
+<l>Auribus ut vestri dixere notamina nostri,</l>
+<l>Vel melius fari, vel prorsus posco negari,</l>
+<l>Cordis ut ambigui cito possint vincula solvi.</l> 
+<l>Sicut gaudet avis laetantur garrula ramis,</l>
+<l>Corpore sic vestro gratulabor sospite viso,</l>
+<l>Haec rogo verus amor, jungat non dividat error.</l> 
+</div1>
+
+<div1>
+        <head> <foreign xml:lang="greek">ΔΙΣΤΙΧΟΙ ΠΡΟΣ ΤΟΝ ΑΡΧΟΝ ΤΩΝ ΑΓΑΘΩΝ.</foreign>
+        </head>
+<l>Patri dilecto virtutum flore sereno</l>
+<l rend="indent">Mathytes fidus optat ubique decus.</l> 
+<l>Si mihi millenis fluerent modulamina bombis,</l>
+<l rend="indent">Non possent tanti digna sonare tibi</l>
+<l>
+<pb n="1118C"/>Quem tamen ut potero devoto pectore laudo,</l>
+<l rend="indent">Laudandum merito vociferante sono.</l> 
+<l>Te cum symphoniis modulentur lymmata ternis.</l> 
+<l rend="indent">Harmoniaeque decus consonet omne tibi.</l> 
+<l>Tessara cum modulis conflentur in organa trinis</l>
+<l rend="indent">Nunc tibi dyplasium, nunc diapente sonet.</l> 
+<l>Te per grandisonas laudet moderator hydraulas,</l>
+<l rend="indent">Colchica formetur ex adamante tibi.</l> 
+<l>Laudent concordes sueto te more sorores,</l>
+<l rend="indent">Est quorum numerus bis quater atque semel.</l> 
+<l>Quae testante mytho volitantes alite multo</l>
+<l rend="indent">Auricomo comites intonuere polis.</l> 
+<l>Usibus una meis tantum restabat in arvis</l>
+<l rend="indent">Quam vexit cygnus tardus ad istud opus.</l> 
+<l>Quae mecum luteas interversando paludes</l>
+<l rend="indent">
+<pb n="1118D"/>Edocet in laude evigilare tua.</l> 
+<l>Denique veridicus varios felixque misellus,</l>
+<l rend="indent">Amnes astrivagi prodiderat numeri.</l> 
+<l>Quorum jam reliquis quadam de parte remotis</l>
+<l rend="indent">Extima nos duri afficit unda vadi.</l> 
+<l>Gurgite quo geminis tantum circumdata cygnis</l>
+<l rend="indent">Nostra Thalia sedet, frigoribusque riget.</l> 
+<l>Denique candidulas nigro sub gurgite pennas</l>
+<l rend="indent">Obsordere dolet, cum dolor alter abest.</l> 
+<l>His usura foret cum flumen lactis adesset,</l>
+<l rend="indent">Hinc alios comites postulat hicce sibi.</l> 
+<l>Cornicem alpinam si quis transmittat ad illam</l>
+<l rend="indent">
+<pb n="1119A"/>Strimoniamve gruem, munera grata dabit.</l> 
+<l>Illi cum crotalis, tinnitibus atque lyrarum</l>
+<l rend="indent">Threicium superans, clangeret ipsa vacans.</l> 
+<l>Artibus omnigenis rutilans o nomine dulcis</l>
+<l rend="indent">Hoc opere ut tibimet obsecro chare vacet.</l> 
+<l>Nomen namque tuum recolit plus omnibus unum</l>
+<l rend="indent">Perdia quod memorat, nocteque connumerat.</l> 
+<l>Attamen indubitans istaec ut tu mihi credas.</l> 
+<l rend="indent">Aspice quae scripsit ipsa magistra tibi.</l> 
+</div1>
+
+<div1>
+        <head>VERSUS THALIAE AD EUMDEM.</head>
+<l>Compar amande vale, nostri decus inclyte salve,</l>
+<l>Quem nobis aptum facit experientia rerum,</l>
+<l>Artibus in nostris qui non aequandus haberis.</l> 
+<l>Namque tuum nomen mihi semper amabile lumen,</l>
+<l>Noctes atque dies mecum versabitur omnes</l>
+<l>
+<pb n="1119B"/>Quod stringens numeris coelestis ad instar honoris,</l>
+<l>Compono certis manifestans cognita rhythmis,</l>
+<l>Cujus frons quinis, deciesque recognita quinis</l>
+<l>Dat lateri triadem decadem ter denique signa.</l> 
+<l>Denique bis binis ipso de nomine sumptis</l>
+<l>Litterulis quadrum signo per climata mundum</l>
+<l>Mox totidem reliquis ductis exinde elementis</l>
+<l>Quattuor in mundum spargentes dogmata latum,</l>
+<l>Signantur proceres, Christi documenta notantes,</l>
+<l>At tu si cautus haec bina quadrangula cernis,</l>
+<l>Bis centum numeros adjectis quinque notabis</l>
+<l>Quos per septenos sollers si dividis orbes:</l>
+<l>Sunt duo quae restant geminam signantia pacem,</l>
+<l>Eptas, nam totidem designat dona superna,</l>
+<l>
+<pb n="1119C"/>Sed si pentagonum cernis per grammata primum</l>
+<l>Quodam cum phthongo resonat ceu nuntius alti,</l>
+<l>Ternae litterulae restant de nominis arce,</l>
+<l>Quas fidei sanctae ternarius offerat ipse,</l>
+<l>Aspice nunc clarum frater nomenque serenum,</l>
+<l>Gaudens cum Domino felix, nostrique memento.</l> 
+</div1>
+
+<div1>
+        <head>IN BASILICA SANCTI PETRI ET PAULI.</head>
+<l>Hic Petrus et Paulus, quadrati luminaria mundi,</l>
+<l>Absidam gemino tutantur numine lautam,</l>
+<l>Necnon Andreas, qui quondam funera laetus</l>
+<l>Passus et in patibulo sancta cum carne pependit.</l> 
+<l>
+<pb n="1120A"/>Hoc templum Buggae pulchro molimine structum</l>
+<l>Nobilis erexit Cenuvium filia regis,</l>
+<l>Qui prius imperium Saxonum jure regebat,</l>
+<l>Donec praesentis contemnens culmina regni,</l>
+<l>Divitias mundi rerumque reliquit habenas,</l>
+<l>Plurima basilicis impendis rura novellis,</l>
+<l>Qua nunc Christicolae servant monastica jura.</l> 
+<l>Exin sacratam perrexit quaerere vitam,</l>
+<l>Dum proprium liquit Christi pro nomine regnum.</l> 
+<l>Qui tamen ante tribus gessit certamina pugnis,</l>
+<l>Et ternis pariter confecit bella triumphis</l>
+<l>Post hunc successit, in bello famosus et armis,</l>
+<l>Rex Caejivunalla potens, regnique possessor et haeres.</l> 
+<l>Sed mox imperium mundi sceptrumque relinquens</l>
+<l>
+<pb n="1120B"/>Alta supernorum conquirens regna polorum,</l>
+<l>Clarum stelligeri conscindens culmen olympi,</l>
+<l>Sed his principibus coelum penetrantibus altum,</l>
+<l>Quorum descripsi jam bina vocabula dudum,</l>
+<l>Tertius accepit sceptrum regnator opimum,</l>
+<l>Quem clamant Ini certo cognomine gentis,</l>
+<l>Qui nunc imperium Saxonum jure gubernat.</l> 
+<l>Quo regnante novum praecelsa mole sacellum</l>
+<l>Buggae construxit supplex vernacula Christi.</l> 
+<l>Praesentem ergo diem cuncti celebremus ovantes,</l>
+<l>Et reciproca Deo modulemur carmina Christo.</l> 
+<l>Sic rexit regnum plures feliciter annis,</l>
+<l>Donec conversus cellam migravit in almam.</l> 
+<l>Inde petit superas meritis splendentibus arces,</l>
+<l>Angelicis turmis ad coeli culmina ductus,</l>
+<l>
+<pb n="1120C"/>Coelicolis junctus laetatur sorte superna.</l> 
+<l>Turgida cum ratibus sulcabat caerula curvis,</l>
+<l>Et maris aequoreos lustrabat remige campos.</l> 
+<l>Algida ventosis crepitabant carbasa flabris,</l>
+<l>Donec barca rudi pulsabat littora rostro.</l> 
+<l>Exin nimbosas transcendit passibus Alpes</l>
+<l>Aggeribus niveis et montis vertice septas;</l>
+<l>Cujus in adventu gaudet clementia Romae,</l>
+<l>Dum mergi meruit baptismi gurgite felix.</l> 
+<l>Post albas igitur morbo correptus egrescit,</l>
+<l>Donec mortalis clausit spiracula vitae</l>
+
+</div1>
+</body>
+  </text>
+</TEI>

@@ -1,0 +1,2093 @@
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+        schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+     <fileDesc>
+         <titleStmt>
+              <title>De rhetorica et virtutibus</title>
+              <author ref="http://viaf.org/viaf/96533523">Alcuinus<date>730-804</date>
+        </author>
+         </titleStmt>
+         <editionStmt>
+              <edition>early modern edition, no apparatus</edition>
+              <editor>Jacques-Paul Migne</editor>
+         </editionStmt>
+         <publicationStmt>
+                 <publisher>J. P. Migne</publisher>
+                 <pubPlace>Parisiis</pubPlace>
+                 <date>1851</date>
+              </publicationStmt>
+          <seriesStmt>
+           <title>Patrologia Latina, vol. 101</title>
+           <idno>Alcuin.DeRhEtV</idno>
+          </seriesStmt>
+          <notesStmt>
+  			<note/>
+ 		  <note>XML corrections by Jan Ctibor in 2023: isolated heads moved to corresponding divs</note>
+      </notesStmt>
+  		<sourceDesc>
+    		<p>Patrologia Latina</p>
+  		</sourceDesc>
+ 	</fileDesc>
+      <encodingDesc>
+         <projectDesc>
+        <p>this file was encoded in TEI xml for the University of Zurich's <emph>Corpus Corporum</emph> project (www.mlat.uzh.ch) by Ph. Roelli in 2019</p>
+      </projectDesc>
+          <editorialDecl>
+             <normalization>
+          <p>Classical Latin orthography</p>
+        </normalization>
+          </editorialDecl>
+      </encodingDesc>
+ 	  <profileDesc>
+		<creation>
+ 		<date/>
+  		</creation>
+  	  <langUsage>
+  		<language ident="lat">latin</language>
+  	  </langUsage>
+  	  <textClass>
+  		<keywords>
+ 		 <list>
+ 		  <item/>
+		  <item/>
+	  	 </list>
+  		</keywords>
+  		<keywords scheme="genre">
+  		 <list>
+   			<item/>
+  		</list>
+  		</keywords>
+  		<keywords scheme="period">
+ 		 <list>
+   			<item/>
+  		 </list>
+  		</keywords>
+ 	   </textClass>
+ 	</profileDesc>
+ </teiHeader>
+<text>
+ <body>	
+
+<div1>
+        <head> <emph>313</emph> MONITUM PRAEVIUM.</head>
+
+<pb n="0919B"/>
+<p>Dialogus seu disputatio Caroli Magni et Albini,
+de Rhetorica et Virtutibus, primo, quantum scimus,
+prodiit Hagenoae, cum altero Dialogo inter
+eosdem de Dialectica, opera Menradi Moltheri, typis
+Joannis Secer, anno 1529, in 8º, quem libellum
+habui ex bibliotheca Hanoverana beneficio viri illustris
+et magni, post fata etiam, inter eruditos nominis
+D. Ludovici Scheid; quo olim usus est celeberrimus
+Baluzius, prout colligere est ex his propriae
+manus, primae paginae inscriptis verbis: <hi>Stephanus
+Baluzius Tutelensis.</hi> In bibliotheca Thuana, tom. II,
+pag. 255, recensetur alia editio anni 1565, in 4º,
+Duaci, per Matthaeum Gallenum sub hoc titulo: <hi>Institutiones
+rhetoricae.</hi> Porro rursus aliam editionem Parisiensem
+anni 1549 adducunt Caveus et magna Bibliotheca
+Ecclesiastica, verbo <hi>Alcuinus.</hi> Deinceps
+idem opusculum insertum est Collectioni veterum
+rhetorum, impressae Parisiis apud Drouart et Perier,
+<pb n="0920B"/>
+in 4º, quam tamen Collectionem non vidimus. Cl.
+Quercetanus cum uno cod. ms. et cum his editionibus
+suam contulit, plurima tamen menda reliquit,
+quae nos sustulimus ope meliorum mss. bibliothecarum
+S. Emmerami, Frisingengis, gymnasii civitatis
+Ratisbonensis et aliarum; quorum fide carmina
+quoque illi adjuncta in suum ordinem restituimus.</p>
+<p>Alcuinus in hoc libello eo unice respicit, ut tradat
+praecepta agendi causas civiles in foro contensioso.
+Unde nobis innotescit quaenam sit ars illa, in qua
+sapientissimus tot populorum rector Carolus Magnus
+a magistro suo Alcuino potissimum instrui voluerit;
+nempe ars causas varias partium litigantium recte
+justeque componendi, atque omnibus ad legum apices
+justitiam administrandi. Paulo ante finem tractat
+de virtutibus, brevissime quidem, sed nervose,
+ostendens studia profana dirigi oportere ad virtutis
+studium, et hoc ab illis impediri non debere.
+<l>
+<pb n="0919"/>Qui, rogo civiles cupiat cognoscere mores</l>
+<l rend="indent">Haec praecepta legat quae liber iste tenet.</l> 
+<l>Scripserat haec inter curas rex Carolus aulae,</l>
+<l rend="indent">Albinusque simul; hic dedit, ille probat.</l> 
+<l>Unum opus amborum, dispar sed causa duorum;</l>
+<l rend="indent">Ille Pater mundi, hic habitator inops.</l> 
+<l>Neu temnas modico, lector, pro corpore librum,</l>
+<l rend="indent">Corpore praemodico mel tibi portat apis [ <hi>Ms.,</hi> apes].</l> 
+</p>
+      </div1>
+
+<div1>
+        <head>CAROLUS REX ET ALBINUS MAGISTER.</head>
+
+<pb n="0919C"/>
+<p>CAROLUS. Quia te, venerande magister Albine, Deus
+adduxit et reduxit, quaeso, [ut] liceat mihi te de
+rhetoricae rationis praeceptis parumper interrogare.
+Nam te olim memini dixisse, totam ejus artis vim in
+civilibus versari quaestionibus. Sed, ut optime
+nosti, propter occupationes regni et curas palatii
+in hujuscemodi quaestionibus assidue nos versari
+solere, et ridiculum videtur ejus artis praecepta
+nescisse, cujus quotidie occupatione involvi necesse
+est. Verum ex quo mihi paucis tuis [ <hi>Edit.,</hi> paucissimis]
+responsionibus januas rhetoricae artis vel
+<pb n="0919D"/>
+dialecticae subtilitatis claustra partim aperuisti,
+<pb n="0920C"/>
+valde me in eas rationes fecisti intentum; maxime,
+quia me in cellaria arithmeticae disciplinae pridie sagaciter
+induxisti, vel astrologiae splendore illuminasti.</p>
+<p> <emph>314</emph> ALBINUS. Deus te, domine mi rex Carole
+[ <hi>Mss.,</hi> Karle], [omni] sapientiae lumine illuminavit et
+scientiae claritate ornavit, ut non solum magistrorum
+ingenia prompte subsequi, sed etiam in multis velociter
+praecurrere possis; et licet flammivomo tuae sapientiae
+lumini scintilla ingenioli mei nil addere
+possit, tamen, ne me aliqui inobedientem notent,
+tuis promptulus [ <hi>Ed.</hi> promptis] respondebo quaestionibus;
+et utinam tam sagaciter, quam obedienter.</p>
+<p>CAR. Primum mihi, magister, hujus artis [vel
+studii] initium pande.--ALB. Pandam juxta [ <hi>Mss.,</hi> 
+penes] auctoritatem veterum. Nam fuit, ut fertur,
+<pb n="0920D"/>
+quoddam tempus, cum in agris homines passim
+<pb n="0921A"/>
+bestiarum more vagabantur, nec ratione animi quidquam,
+sed pleraque viribus corporis administrabant.
+Nondum divina religio [ <hi>Mss.,</hi> divinae religionis],
+nondum humani officii ratio colebatur, sed
+caeca et temeraria [dominatrix] cupiditas ad se
+explendam viribus corporis abutebatur. Quo tempore
+quidam vir magnus et sapiens cognovit, quae
+materia et quanta ad maximas res opportunitas animis
+inesset hominum, si quis eam posset elicere et
+praecipiendo meliorem reddere. Qui dispersos homines
+in agris et in tectis sylvestribus abditos ratione
+quadam compulit in unum locum, et congregavit
+eos in unum, aliquam quietem [ <hi>Mss.,</hi> in unam quamque
+rem] inducens utilem atque honestam; primo
+propter insolentiam reclamantes, deinde propter
+<pb n="0921B"/>
+rationem atque orationem studiosius audientes, ex
+feris et immanibus mites reddidit et mansuetos. Ac
+mihi quidem videtur, domine mi rex, hoc nec tacita
+[ <hi>Edit.,</hi> tanta], nec inops dicendi sapientia perficere
+potuisse, ut homines a consuetudine subito converteret,
+et ad diversas vitae rationes traduceret.</p>
+</div1>
+
+<div1>
+        <head>[QUID SIT RHETORICA?]</head>
+<p>CAR. Unde dicta est rhetorica?--ALB. <foreign xml:lang="greek">Ἀπὸ τοῦ
+ῥητορεύω,</foreign> quod est, declamo, oro, dico [ <hi>Mss.,</hi> id est,
+copia lucutionis].--CAR. Ad quem finem spectat?--ALB.
+Ad bene dicendi scientiam.</p>
+<p>CAR. In quibus versatur rebus?--ALB. In civilibus
+[id est, doctis] quaestionibus, quae naturali animi
+ingenio concipi possunt. Nam sicut naturale est
+<pb n="0921C"/>
+omnibus se tueri et alium ferire, etiamsi armis et
+exercitatione hoc non didicerint, ita naturale fere
+est omnibus, alios accusare et seipsos purgare
+[ <hi>Mss.,</hi> defendere], etiamsi exercitatione hoc non
+didicerint. Sed utilius et promptius utuntur oratione,
+qui disciplinis instruuntur, et usu exercentur. Nam
+omnibus naturale est loqui, attamen multum excellit
+alios qui per grammaticam loquitur.</p>
+<p>CAR. Bene dicis, magister; etiam omnis vita nostra
+disciplinis proficit, et usu valet. Quapropter
+[hujus] rhetoricae disciplinae regulas nobis pande.
+Nam quotidiana occupationum necessitas cogit nos
+exerceri in illis. Et primum, quae [ <hi>Mss.,</hi> quot] sint
+illius artis partes dicito.</p>
+</div1>
+
+<div1>
+        <head>DE PARTIBUS EJUS.</head>
+<p>
+          <pb n="0921D"/>ALB. Artis rhetoricae partes quinque sunt: inventio,
+dispositio, elocutio, memoria, pronuntiatio. <hi>Inventio</hi> 
+est excogitatio rerum verarum ac verisimilium,
+quae causam probabilem reddant. <hi>Dispositio</hi> 
+est rerum inventarum in ordinem distributio. <hi>Elocutio</hi> 
+est idoneorum verborum ad inventionem accommodatio. <hi>Memoria</hi> 
+ est firma animi rerum ac verborum
+ad inventionem perceptio. <hi>Pronuntiatio</hi> est
+ex rerum et verborum dignitate vocis et corporis
+moderatio.</p>
+<p>Primum est enim invenire, quod dicas; deinde
+quod inveneris, disponere; tum quod disposueris,
+verbis explicare; quarto quod inveneris et disposueris,
+et oratione vestieris, memoria comprehendere;
+<pb n="0922A"/>
+ultimum ac summum, quod memoria comprehenderis,
+pronuntiare.</p>
+<p>CAR. Si rhetorica in causis et quaestionibus civilibus
+versatur, necesse est, ut mihi videtur, causas
+ipsas certa habere genera, quae voluissem scire, et
+exemplis mihi monstrari.--ALB. Ars quidem rhetoricae
+[ <hi>Mss.,</hi> rhetorica] in tribus versatur generibus,
+id est, demonstrativo, deliberativo, judiciali. <hi>Demonstrativum</hi> 
+ genus est, quod tribuiter in alicujus
+certae personae laudem vel vituperium [ <hi>Mss.,</hi> vituperationem],
+ut in Genesi de Abel et Cain legitur: <hi>Respexit Dominus ad Abel et ad munera ejus; ad
+Cain autem et ad munera ejus non respexit. Deliberativum</hi> 
+est in suasione et dissuasione, <emph>315</emph> ut in
+secundo Regum libro legimus, qualiter [ <hi>Mss.,</hi> legitur,
+<pb n="0922B"/>
+quomodo] suasit Absaloni Achitophel, ut David patrem
+perderet; [et quomodo] Chusai dissuasit [consilium
+ejus], ut regem salvaret. <hi>Judiciale</hi> est, in quo
+est accusatio et defensio, ut in Actibus legimus
+Apostolorum, quomodo Judaei cum Tertullo quodam
+oratore Paulum accusabant apud praesidem Felicem;
+et quomodo Paulus se defendebat apud eumdem
+[praesidem]. Nam in judiciis saepius, quid aequum
+sit, quaeritur; in demonstratione, quid honestum sit,
+intelligitur; in deliberatione, quid honestum sit et
+utile, consideratur.</p>
+</div1>
+
+<div1>
+        <head>DE PERIOCHIS.</head>
+<p>CAR. Quot habet causa circumstantias?--ALB.
+Plenaria causa septem habet circumstantias, videlicet,
+personam, factum, tempus, locum, modum, occasionem,
+<pb n="0922C"/>
+facultatem. In persona quaeritur quis fecerit;
+in facto quid fecerit; in tempore, quando fecerit;
+in loco, ubi factum sit; in modo, quomodo
+fieri potuisset; in occasione, cur facere voluisset;
+in facultate, si ei suppeditaret potestas faciendi. Per
+has enim circumstantias et confirmari potest causa
+et infirmari. Frustra enim in controversia quaeris
+quid factum sit, si persona facientis deerit. Et iterum
+personam frustra ostendis, si factum non aderit
+personae. Item tali in loco [vel tali] tempore talis
+res fieri non potuit, [item non eo modo fieri potuit],
+ut asseris, nec ideo facere voluit, nec talis homo
+talem habuit potestatem, ut hoc facere potuisset.</p>
+<p>CAR. Loci controversiarum quot sunt?--ALB.
+Loci controversiarum, quos rhetores status causarum
+<pb n="0922D"/>
+appellant, id est, ubi quaestio consistit et primum
+non convenerit inter partes, sunt rationales,
+aut legales.</p>
+<p>CAR. Quot sunt rationales?--ALB. Quatuor, videlicet
+facti, aut nominis, aut qualitatis, aut translationis.</p>
+<p>CAR. Singulorum exempla profer.--ALB. Prima
+est facti ipsius controversia; ut est: <hi>Fecisti; non
+feci.</hi> Et haec prima controversia, quae in facto constat,
+dicitur conjecturalis constitutio, quia conjecturis
+res exploranda est si fecisset, an non. At cum de facto
+convenit inter litigatores, tunc saepe nominis controversiam
+introducunt, quia accusator augere crimen
+ex nomine nititur, et defensor minuere; ut, si quis
+<pb n="0923A"/>
+sacrum e loco privato subripuerit, utrum fur sit nominandus,
+an sacrilegus? Defensor ait, furem esse,
+quia fur quadruplum solvit: accusator sacrilegum,
+quia sacrilegus capite plectitur. Et [haec] constitutio
+diffinitiva dicitur; quia quid sit fur, et quid sacrilegus
+diffiniendum est ratione; et videndum,
+in cujus diffinitionem cadat, qui sacrum de privato
+loco subripuerit. Si vero inter accusatorem et
+defensorem convenit de facto et de nomine facti,
+tunc quaerenda est aestimatio facti, id est, quale sit
+factum, justum an injustum, utile an inutile. Et haec
+constitutio generalis dicitur, cujus hoc sit exemplum:
+Quidam dux Romanus, cum obsideretur ab
+inimicis, nec ullo modo evadere potuisset [ <hi>Ms.,</hi> potuit],
+pactus est cum hostibus, ut arma daret.
+<pb n="0923B"/>
+Armis [vero] datis salvum eduxit exercitum. Accusatur
+a quibusdam reus esse majestatis. Hic de facto
+et de facti nomine convenit inter ambas partes;
+sed quale sit factum quaeritur, hoc modo: Utrum
+satius esset amittere milites, an ad hanc conditionem
+turpissimam venire? Cujus constitutionis plures
+sunt partes, de quibus dicemus infra. In quarta
+constitutione, quam translationem [ <hi>Ms.,</hi> translativam]
+nominamus, quaeritur, an facere rem debeat,
+qui fecit, aut eo tempore, aut eo modo, aut loco, aut
+cum illis cum quibus fecit? Ut si Orestes accusetur
+Clytemnestram [ <hi>Ms.,</hi> Clemestram] matrem suam occidisse:
+non juste filium occidisse matrem, licet illa
+occiderit Agamemnonem patrem suum regem Graecorum.
+Hic quaeri debet per translationem, juste fecerit
+<pb n="0923C"/>
+[ <hi>Ms.,</hi> fecisset], an non?</p>
+<p>CAR. Statu causae invento, quomodo tunc status
+ipse considerandus est?--ALB. Constitutione causae
+reperta statim placet considerare, utrum quaestio
+causae simplex sit, an conjuncta. <hi>Simplex</hi> est, quae
+unam in se continet quaestionem, hoc modo: Corinthiis
+bellum indicam [ <hi>Ms.,</hi> indicamus], an non? <hi>Conjuncta</hi> 
+ est quaestio, quae ex pluribus quaestionibus
+constat, hoc pacto: Utrum Carthago diruatur, an
+Carthaginensibus reddatur, an eo colonia deducatur?</p>
+<p> <emph>316</emph> CAR. Sed legales nunc constitutiones exemplis
+confirma.--ALB. Considerandum est [sicut jam
+dixi], in ratione, an in scripto sit controversia? Nam
+scripti controversia est ea, quae ex scripta lege nascitur,
+<pb n="0923D"/>
+hoc modo. LEX: <hi>Qui in adversa tempestate
+navem reliquerint, omnia amittant, et eorum
+sint onera et navis, qui in ea remanserint.</hi> Duo quidam,
+dum in alto navigarent, cum alterius navis,
+[et] alterius onus esset, naufragum quemdam natantem
+misericordia moti in navem sustulerunt. Postea,
+cum aliquanto plus ipsos quoque tempestas vehementius
+jactare coepisset [ <hi>Ms.,</hi> coepit], usque adeo,
+ut dominus navis, cum idem gubernator esset, in
+scapham conscenderet [ <hi>Ms.,</hi> confugeret], quae religata
+navi cohaerebat, et inde, quantum potuit, navi opitulabatur.
+Ille autem, cujus merces erant, in gladium
+ibidem in navi incumbit [ <hi>Ms.,</hi> occumberet]: naufragus
+vero ad gubernacula accessit, navem regebat.
+Sedata tempestate, navis in portum pervenit [ <hi>Ms.,</hi> 
+<pb n="0924A"/>
+pervehitur]. Ille, qui in gladium incubuerat, leviter
+saucius, ex vulnere recreatus est. Navem cum onere,
+[horum trium] juxta scriptam legem quisque suam
+dixit. Et hic ex scripto quaestio nascitur, cujus sit
+navis, diffinitionibus adhibitis, quid sit relinquere
+navem, et quid remanere in navi?</p>
+<p>Item ambiguitas saepe in scripta lege facit quaestionem,
+hoc modo: <hi>Meretrix coronam non habeat;
+si habeat, publicetur.</hi> Hic ambiguitas in scripto est,
+an meretrix, vel corona publicanda sit.</p>
+<p>Ex contrariis quoque legibus saepe quaestio nascitur,
+dum de una re aliter alia lex cavet, aliter
+altera. LEX: <hi>Qui tyrannum occiderit, rem quam volet
+praemii loco a magistratu roget, et accipiat.</hi> Altera
+LEX: <hi>Tyranno occiso [quinque] etiam proximi cognatione
+<pb n="0924B"/>
+occidantur.</hi> Alexandrum, qui in Thessalia
+tyrannidem occuparat, Thebe uxor sua noctu
+occidit. Haec filium suum, quem ex tyranno habebat,
+sibi in praemii loco deposcit. Sunt qui ex lege occidi
+puerum dicant oportere: sunt qui dicant reddi oportere
+matri loco praemii. Res in judicio est. Et hic
+considerandum quae lex ad majorem utilitatem pertineat;
+et quae prius sit [ <hi>Ms.,</hi> esset] scripta; et quos
+quaeque habuerit legislatores.</p>
+<p>Ex scripto et sententia controversia consistit, cum
+alter verbis ipsis quae scripta sunt, utitur; alter ad
+id quod scriptorem sensisse dicit [ <hi>Ms.,</hi> dicet], omnem
+adjungit dictionem. Ut lex est, <hi>quae vetat noctu
+portas aperiri.</hi> Quidam aperit et amicos in oppidum
+suscipit [ <hi>Ms.,</hi> accipit], ne ab hostibus opprimerentur,
+<pb n="0924C"/>
+si foris mansissent. Accusator solam attendit
+litteram; defensor sententiam: scriptorem legis pro
+inimicis claudi portas oppidi, non pro amicis jussisse.
+Fiunt per ratiocinationem vel diffinitionem legis
+quaestiones, dum alia ratione alter scriptum interpretari
+nititur, alia alter: vel si diverso modo
+scriptoris sententiam conantur definire. Et ejusmodi,
+ut dixi, ex scripto fiunt quaestiones.</p>
+<p>CAR. Perspecto controversiae loco, secundum quod
+dixisti, an in ratione sit, vel in scripto, quo tunc
+animus ferendus est?--ALB. Videndum est, quae
+quaestio, quae ratio, quae judicatio, et quod firmamentum
+causae sit.</p>
+<p>CAR. De singulis dicito.--ALB. <hi>Quaestio</hi> est constitutio,
+in qua causae disceptatio constat, hoc modo:
+<pb n="0924D"/> <hi>Non jure fecisti; jure feci. Ratio</hi> 
+ est, qua utitur
+reus, quare jure fecerit [ <hi>Ms.,</hi> fecisset]. Ut Orestes,
+si accusaretur matricidii, non habet defensionem,
+nisi [ <hi>hoc</hi> ], dicat, <hi>jure feci; illa enim patrem meum
+occiderat. Judicatio</hi> est ex ratione deducta. Summa
+[ <hi>Edit.,</hi> Sumam] hujusmodi: Rectumne fuerit ab Oreste
+matrem occidi, cum illa Orestis patrem occiderit? <hi>Firmamentum</hi> 
+ est firmissima argumentatio defensoris,
+ut, si velit Orestes dicere, ejusmodi animum
+matris [ <hi>Edit.,</hi> matri] [suae] fuisse in patrem, in seipsum,
+in regnum, in omne genus suum, ut ab ea poenas
+liberi sui potissimum expetere debuissent.</p>
+<p>CAR. De generali constitutione prius dixisti, quod
+plures partes haberet [ <hi>Edit.,</hi> quae pluribus partibus
+<pb n="0925A"/>
+constat]. Illas rogo, ut pandas mihi, magister, exemplisque
+confirmes per singulas, me tacente et probante.--ALB.
+[Faciam]. Illa controversia, quae [demonstrat]
+quale sit illud factum, quod reo objicitur,
+constitutio generalis vocatur, et habet partes duas,
+judicialem et negotialem. <hi>Negotialis</hi> est, in qua,
+quid juris sit, ex civili more et aequitate consideratur.
+Cui diligentiae praesunt judices, et habet in se
+implicatam [ <hi>Ms.,</hi> implicitam] controversiam civilis
+juris, hoc modo: Quidam, dum filium <emph>317</emph> non habuit,
+pupillum sibi fecit haeredem: sed pupillus ante
+mortuus est quam haereditas in potestatem ejus venisset.
+Fit <hi>controversia</hi> a secundis haeredibus patris:
+Nostra est possessio. <hi>Intentio</hi> est propinquorum pupilli:
+Nostra est pecunia, de qua testatus non est
+<pb n="0925B"/>
+propinquus noster. <hi>Depulsio</hi> est: Imo nostra est, qui
+haeredes testamento patris sumus. <hi>Quaestio est ratio</hi> 
+[Ms., <hi>rationis</hi> ]: Pupillo enim pater testamentum
+scripsit, quare, quae ejus sunt, nostra fiant necesse
+est. <hi>Infirmatio rationis:</hi> Imo pater sibi scripsit secundum
+haeredem, non pupillo; quare testamento
+illius vestra esse haereditas non potest. <hi>Judicatio:</hi> 
+Possitne quisquam de filii pupilli re testari [ <hi>Edit.,</hi> 
+filiis pupilli retestari], an haeredes secundi ipsius
+patrisfamilias, non filii quoque ejus pupilli haeredes
+sint?</p>
+<p> <hi>Judicialis</hi> est, in qua aequi et iniqui, [et] praemii
+aut poenae ratio quaeritur. Hujus partes duae sunt,
+absoluta et assumptiva. <hi>Absoluta</hi> est, quae in se
+continet juris et injuriae quaestionem, hoc modo;
+<pb n="0925C"/>
+Cum Thebani Lacedaemones bello superassent, et fere
+mos Graecis [ <hi>Mss.,</hi> Grais] est, ut bello inter se gesto
+[ <hi>Mss.,</hi> cum inter se bellum gessissent ut], hi qui
+vicissent, tropaeum aliquod in finibus statuerent, victoriae
+modo in praesentia [ <hi>Mss.,</hi> praesentiam] declarandae
+causa, non ut in perpetuum belli memoria
+maneret, aeneum statuerunt tropaeum. Accusantur
+apud commune Graeciae concilium. <hi>Intentio</hi> est: Non
+oportuit. <hi>Depulsio</hi> est: Oportuit. <hi>Quaestio</hi> est: Oportueritne? <hi>Ratio</hi> 
+ est: Eam enim ex bello gloriam virtute
+peperimus, ut ejus aeterna insignia posteris nostris
+relinquerentur; statuimus tropaeum. <hi>Infirmatio</hi> 
+est: Attamen aeternum inimicitiarum Graecos de Graecis
+[ <hi>Mss.,</hi> Graios de Grais] monumentum statuere
+non oportet. <hi>Judicatio</hi> est: Cum summae virtutis celebrandae
+<pb n="0925D"/>
+causa Graeci de Graecis [ <hi>Mss.,</hi> Grai de Grais]
+aeternum inimicitiarum monumentum statuerunt, recte
+an non fecerint?</p>
+<p> <hi>Assumptiva</hi> est, cum ipsum factum probari non potest,
+sed aliquo foris assumpto argumento defenditur;
+cujus partes sunt quatuor. Comparatio, relatio criminis,
+remotio criminis, confessio [ <hi>Mss.,</hi> concessio].</p>
+<p> <hi>Comparatio</hi> est, cum aliud aliquod factum, rectum
+aut utile ostenditur [ <hi>Mss.,</hi> contenditur], quod ut fieret,
+illud quod arguitur, dicitur esse commissum, ut
+in exemplo, quod paulo ante positum est [ <hi>Mss.,</hi> posuimus].
+Cum dux Romanus ab hostibus obsideretur,
+nec ullo pacto evadere potuit, nisi [pacaret, ut] hostibus
+arma daret; armis datis milites conservavit;
+<pb n="0926A"/>
+sed [post] accusatur reus majestatis. <hi>Intentio</hi> est:
+Non oportuit arma relinquere. <hi>Depulsio</hi> est: Oportuit. <hi>Quaestio</hi> 
+ est: Oportueritne? <hi>Ratio</hi> est: Milites
+enim omnes periissent, si hoc non fecissem. <hi>Infirmatio</hi> 
+est: Non ideo fecisti. Ex quibus <hi>Judicatio</hi> est:
+Periissentne? Et, ideone fecisti? <hi>Comparatio:</hi> An
+melius esset ad hanc turpissimam conditionem venire,
+vel milites perire?</p>
+<p> <hi>Relatio criminis</hi> est, cum reus id quod arguitur,
+confessus alterius se inductum peccato, jure fecisse
+demonstrat. Ea est hujusmodi: Horatius occisis tribus
+Curiatiis [ <hi>Mss.,</hi> Curiatibus], et duobus amissis fratribus,
+domum se victor recepit. [Is] animadvertit sororem
+suam de fratrum morte non dolentem [ <hi>Mss.,</hi> 
+non laborantem]; sponsi autem nomen Curiatii [identidem]
+<pb n="0926B"/>
+appellantem cum gemitu et lamentatione,
+indigne passus [ <hi>Edit.,</hi> vidit hoc indigne ferens], virginem
+occidit. Accusatur. <hi>Intentio</hi> est: Injuria sororem
+occidisti. <hi>Depulsio:</hi> Jure occidi. <hi>Quaestio:</hi> Jurene
+occiderit? <hi>Ratio:</hi> Illa enim hostium mortem lugebat,
+fratrum negligebat, me et populum Romanum
+vicisse moleste ferebat. <hi>Infirmatio:</hi> Tamen a fratre
+indemnatam sororem necari non oportuit. Ex quo <hi>Judicatio</hi> 
+ fit: Cum Horatia fratrum mortem negligeret,
+hostium lugeret, fratris et reipublicae victoria
+non gauderet, oportueritne eam a fratre indemnatam
+occidi?</p>
+<p> <hi>Remotio criminis</hi> est, cum ejus intentio facti, quod
+ab adversario infertur, in alium aut in aliud crimen
+dimovetur. Id fit bifariam [ <hi>Mss.,</hi> bipertito]. Nam
+<pb n="0926C"/>
+tum causa, tum res ipsa removetur. <hi>Causa</hi> [Forte, <hi>causae] remotionis</hi> 
+ hoc nobis exemplo sit: Rhodii
+quosdam legarunt Athenas. Legatis quaestores sumptum
+quem oportebat dari, non dederant; legati
+profecti non sunt. Accusantur. <hi>Intentio:</hi> Proficisci
+oportuit. <hi>Depulsio:</hi> Non oportuit. <hi>Quaestio:</hi> Oportueritne? <hi>Ratio est:</hi> 
+ Sumptus enim, qui de publico dari
+solet, his a quaestore non est datus. <hi>Infirmatio:</hi> Vos
+tamen id, quod publici vobis erat negotii datum, conficere
+oportebat. <hi>Judicatio</hi> est: Cum <emph>318</emph> iis, qui
+legati erant, sumptus qui debebatur ex publico non
+daretur, oportueritne eos conficere nihilominus negotium
+legationis?</p>
+<p>Ipsius autem <hi>rei</hi> fit <hi>remotio,</hi> cum id quod datur crimini,
+negat, neque ad se, neque ad officium suum
+<pb n="0926D"/>
+reus pertinuisse: nec si quod in eo sit delictum, sibi
+attribui oportere. Porro id causae genus est ejusmodi:
+Id eo foedere quod factum est quondam cum
+Samnitibus, quidam adolescens nobilis porcum sustinuit
+jussu imperatoris; foedere autem hoc in senatu
+improbato, et imperatore Samnitibus dedito, quidam
+in senatu eum quoque dicit, qui porcum tenuit, dedi
+oportere. <hi>Intentio</hi> est: Dedi oportere. <hi>Depulsio</hi> est:
+Non oportet. <hi>Quaestio</hi> est: Oporteatne? <hi>Ratio:</hi> Non
+enim meum fuit officium, nec mea potestas, cum et
+id aetatis non habui, et privatus essem, et summa
+cum auctoritate et potestate imperator mandavit,
+qui videret, ut satis honestum foedus feriretur. <hi>Infirmatio</hi> 
+est: Quoniam particeps factus es in turpissime
+<pb n="0927A"/>
+foedere, summae religionis dedi te convenit. <hi>Judicatio</hi> 
+est: Cum is qui potestatis nihil habuerit, jussu
+imperatoris in foedere et in tanta religione interfuerit,
+dedendusne sit hostibus [nec ne]? Hoc genus
+causae cum superiori differt, quod in illo concedit se
+reus, oportuisse facere id quod fieri dicat accusator
+oportuisse; sed alicui rei aut homini eam causam attribuit,
+quae voluntati suae fuerit impedimento: in
+hoc autem non accusare alterum, nec culpam in
+alium transferre debet, sed monstrare eam rem nihil
+ad se, nec ad suam potestatem, neque ad officium
+suum pertinuisse, aut pertinere.</p>
+<p> <hi>Concessio</hi> est, per quam non factum ipsum probatur
+ab reo, sed ut ignoscatur id petitur; cujus partes
+sunt [duae]: Purgatio et deprecatio.</p>
+<p>
+          <pb n="0927B"/> <hi>Purgatio</hi> est, per quam ejus qui accusatur, non
+factum ipsum, sed voluntas defenditur: et habet partes
+tres: Imprudentiam, casum, necessitudinem. <hi>Imprudentia</hi> 
+est, cum scisse se aliquid is qui arguitur,
+negat. Exempli gratia: Apud quosdam lex erat, ne
+quis Dianae vitulum immolaret. Nautae quidam cum
+adversa tempestate in alto jactarentur, vovebant, si
+eo portu quem conspiciebant, potiti essent, vitulum
+[ei Deo], qui ibi esset, se immolaturos. Casu erat in
+eo portu fanum Dianae, cui vitulum immolare non licebat.
+Imprudentes legis, cum exissent, vitulum immolaverunt.
+Accusantur. <hi>Intentio</hi> est: Vitulum immolastis
+ei Deae [ <hi>Mss.,</hi> Deo], cui non licebat. <hi>Impulsio</hi> 
+est in concessione deposita. <hi>Ratio</hi> est: Nescivi
+non licere. <hi>Infirmatio:</hi> Tamen, quoniam fecisti, quod
+<pb n="0927C"/>
+non licebat ex lege, supplicio dignus es. <hi>Judicatio</hi> 
+est: Cum id fecerit quod non oportuerit, et id non oportere
+nescierit, sitne supplicio dignus?</p>
+<p> <hi>Casus</hi> autem infertur in concessionem, cum demonstratur
+aliqua fortunae vis [ <hi>Edit.,</hi> fortuna ejus] voluntati
+obstitisse, ut in hac re: Cum Lacedaemoniis
+lex esset, ut hostias nisi ad sacrificium quoddam redemptor
+praebuisset, capitale esset, is qui redemerat,
+cum sacrificii dies instaret, in urbem ex agro agere
+hostias coepit: cum subito magnis commotus tempestatibus
+fluvius Eurotas, is qui Lacedaemoniam praeterfluit,
+ita magnus et vehemens factus est, ut eo
+traduci victimae nullo modo possent. Redemptor,
+suae voluntatis ostendendae causa, hostias omnes in
+littore constituit, ut qui trans flumen essent, videre
+<pb n="0927D"/>
+possent. Cum omnes studio [ejus], subitam fluminis
+magnitudinem scirent fuisse impedimento, tamen
+quidam eum capitis damnabant [ <hi>Mss.,</hi> arcesserunt]. <hi>Intentio</hi> 
+ est: Hostiae, quas ad sacrificium afferre debuisti,
+non praesto fuerunt. <hi>Depulsio:</hi> Concessio. <hi>Ratio:</hi> 
+Flumen enim subito accrevit, et ea re traduci
+non potuerunt. <hi>Infirmatio:</hi> Tamen, quia quod lex
+jubet, factum non est, supplicio dignus es. <hi>Judicatio</hi> 
+est: Cum in ea re contra legem redemptor aliquid
+fecerit, qua in re studio ejus subita fluminis magnitudo
+obstiterit, supplicio dignusne sit?</p>
+<p> <hi>Necessitudo</hi> autem infertur, cum vi quadam reus
+id, quod fecerit, fecisse defenditur, hoc modo: Lex
+est apud Rhodios, ut si qua rostrata navis in portu
+<pb n="0928A"/>
+deprehensa sit, publicetur. Cum magna in alto tempestas
+esset, vis ventorum, invitis nautis in Rhodiorum
+portum navem coegit. Quaestor navem populi
+esse dicit [ <hi>Mss.,</hi> populi vocat]. Navis dominus negat
+publicari debere. <hi>Intentio</hi> est: Rostrata navis in
+portu deprehensa est. <hi>Depulsio:</hi> Concessio. <hi>Ratio:</hi> 
+Vi et necessitate sumus in <emph>319</emph> portum redacti
+[ <hi>Mss.,</hi> coacti]. <hi>Infirmatio</hi> est: Navem ex lege tamen
+populi esse oportere [ <hi>Mss.,</hi> oportet]. <hi>Judicatio</hi> est:
+Cum rostratam navem in portu deprehensam lex publicavit;
+cumque haec navis, invitis nautis, vi tempestatis
+in portum conjecta sit, oporteatne eam publicari?</p>
+<p> <hi>Deprecatio</hi> est, cum et peccasse et consulto peccasse
+reus se confitetur; tamen, ut sibi ignoscatur,
+postulat: quod genus perraro potest accidere, in
+<pb n="0928B"/>
+quo non defensio facti, sed ignoscendi postulatio
+continetur. Hoc genus vix in judicio probari potest.
+Ideo concesso peccato difficile est ab eo, qui peccatorum
+vindex esse debet, ut ignoscat, impetrare.</p>
+<p>Ecce habes de locis quaestionum et de statu causarum,
+et de partibus institutionum: quae omnia
+quotidiano usu, natura pandente, agnoscis.</p>
+<p>CAR. Agnoscam, si naturarum Conditor me adjuverit
+[ <hi>Edit.,</hi> adjuvet]: et tamen habeo quod abs te
+quaeram.--ALB. Quaere quod placeat; pergam quo
+me ducis.</p>
+</div1>
+
+<div1>
+        <head>DE PERSONIS.</head>
+<p>CAR. Quot personae solent in judiciis esse?--ALB.
+Quatuor. Accusator causae, defensor causae,
+testes [ <hi>Edit.,</hi> testis], judex.</p>
+<p>
+          <pb n="0928C"/>CAR. Quo quisque utitur officio?--ALB. Judex
+aequitate, testis veritate, accusator intentione ad
+amplificandam causam, defensor extenuatione ad minuendam
+causam; nisi forte in laude vel praemii petitione
+sit causa posita: tunc converso [ <hi>Edit.,</hi> e converso]
+[ordine] accusatori extenuatione, et defensori
+amplificatione utendum est.</p>
+<p>CAR. Quot modis fit amplificatio vel extenuatio
+causae?--ALB. Duobus. Ex impulsione vel ratiocinatione. <hi>Impulsio</hi> 
+ est, quae sine cogitatione per quamdam
+affectionem animi facere aliquid hortatur, ut
+amor, iracundia, aegritudo, vinolentia, et omnino
+omnia in quibus animus ita videtur affectus fuisse,
+ut rem perspicere cum consilio et cura non potuerit;
+et id, quod facit, impetu quodam animi fecerit
+<pb n="0928D"/>
+potius quam cogitatione. <hi>Ratiocinatio</hi> autem est diligens
+et considerata faciendi aliquid aut non faciendi
+excogitatio. Ea dicetur interfuisse tunc, cum faciendi
+aliquid aut non faciendi certa de causa vitasse, aut
+secutus esse animus videbitur: si amicitiae causa
+quid factum dicitur; si inimici ulciscendi; si metus,
+si gloriae, si pecuniae, denique, ut omnia generatim
+amplectamur, alicujus retinendi, augendi, adipiscendive
+commodi; aut contra rejiciendi, diminuendi,
+devitandive incommodi causa.</p>
+<p>CAR. Qualiter accusator vel defensor impulsione
+seu ratiocinatione uti debet?--ALB. Ergo accusator,
+cum impulsione aliquid factum esse dicet, illum
+impetum et commotionem animi, affectionemque verbis
+<pb n="0929A"/>
+et sententiis amplificare debebit, et ostendere
+quanta vis sit amoris, quanta animi perturbatio ex
+iracundia fiat, aut ex aliqua causa earum, quae impulsum
+aliquem (ad) id fecisse dicet [ <hi>Edit.,</hi> qua . . .
+dicit], ut non mirum videatur, si quod ad facinus,
+tali perturbatione commotus animus [ <hi>Edit.,</hi> quis . . .
+animi] accesserit; et exemplis confirmare ante
+actis, qui simili impulsu aliquid simile commisere.</p>
+<p>Cum autem non impulsione, verum ratiocinatione
+aliquem commisisse quid dicet, quid commodi sit
+secutus, aut quid incommodi fugerit, demonstrabit,
+et id augebit quam maxime. Ut si gloriae causa,
+quantam gloriam se consecuturum existimarit. Item
+si dominationis, si pecuniae, si amicitiae, si inimicitiarum,
+<pb n="0929B"/>
+et omnino quidquid erit, quod causae prodesse
+dicet, id summe augere debebit.</p>
+<p>Defensor autem ex contrario. Primum impulsionem
+aut nullam fuisse dicet; aut si fuisse concedet,
+extenuabit, et parvulam quamdam fuisse demonstrabit;
+aut non ex ea solere hujusmodi facta nasci docebit.
+Ratiocinationis autem suspiciones infirmabit,
+si aut commodum nullum fuisse, aut parvum, aut
+aliis magis esse, aut nihilo sibi magis [ <hi>Mss.,</hi> majus]
+quam aliis; aut incommodum sibi majus quam commodum
+dicet, ut nequaquam fuerit illius commodi,
+quod expetitum dicatur, magnitudo; aut cum eo
+incommodo, quod acciderit, aut cum eo periculo,
+quod subeatur, comparandum: qui omnes loci similiter
+incommodi quoque vitatione tractabuntur.
+</p>
+      </div1>
+
+<div1>
+        <head> <emph>320</emph> DE OFFICIO PERSONARUM.</head>
+
+<pb n="0929C"/>
+<p>CAR. Quia personas causarum dixisti, dic obsecro
+et loca singularum personarum.--ALB. Dicam,
+licet hoc non tantum ad artis praecepta pertineat
+[ <hi>Edit.</hi> haec . . . pertineant], quantum ad officii decerem.
+Judex in tribunali, causa in medio ante eum
+ad laudem vel ad poenam posita, ut forte patriae defensio
+vel proditio. Accusator ad sinistram. Causae
+defensor ad dextram. Testes retro [ <hi>Edit.,</hi> quoque].</p>
+<p>CAR. An insignia [sua] singuli ex illis habent?--ALB.
+Habent. Judex sceptro aequitatis armandus est,
+accusator pugione malitiae, defensor clypeo pietatis,
+testes tuba veritatis.
+</p>
+      </div1>
+
+<div1>
+        <head>DE PARTIBUS ORATIONIS.</head>
+<p>
+          <pb n="0929D"/>CAR. Etiam ex his omnibus causae adjacentibus
+circumstantiis repertis, quid tunc quaerendum est,
+magister?--ALB. Quid, nisi singulae totius causae
+partes.</p>
+<p>CAR. Quae et quot illae sint, audire desidero.--ALB.
+Sex [enim] sunt partes, per quas ab oratore
+ordinanda est oratio. Causae exordium, narratio,
+confirmatio, partitio, reprehensio, conclusio.</p>
+<p>CAR. Quid est <hi>exordium?</hi> --ALB. Oratio animum
+auditoris idonee comparans ad reliquam dictionem</p>
+<p>CAR. Quomodo [hoc] efficitur?--ALB. Primo, ut
+benevolum, attentum, docilem efficias auditorem.</p>
+<p>CAR. Ut mihi videtur, hoc summe curandum est,
+<pb n="0930A"/>
+ut benevolus, attentus, docilis efficiatur auditor. Sed
+quonam modo hoc [idem] effici possit, velim scire.--ALB.
+Quatuor ex locis <hi>benevolentia</hi> comparatur.
+A nostra, ab adversariorum, a judicum persona, a
+causa. A nostra: si de nostris factis et officiis sine
+arrogantia dicemus; si crimina illata et aliquas minus
+honestas suspiciones injectas diluemus; si quae
+incommoda acciderint, aut quae instent difficultates
+proferemus; si prece et obsecratione humili et supplici
+utemur. Ab adversariorum autem persona: si
+eos aut in odium, aut in invidiam, aut in contemptum
+adducemus. In odium adducemus [ <hi>Mss.,</hi> adducentur],
+si quid eorum spurce, superbe, crudeliter,
+malitiose factum proferetur; in invidiam, si vis eorum,
+potentia, pecuniae, divitiae, cognatio proferentur;
+<pb n="0930B"/>
+atque eorum usus arrogans, et intolerabilis; et
+quod his rebus magis videantur quam causae suae
+confidere; in contemptum adducentur, si eorum
+inertia, negligentia, ignavia, desidiosum studium et
+luxuriosum otium proferetur. Ab auditorum persona
+benevolentia captabitur, si res ab iis fortiter, mansuete,
+sapienter gestae proferentur; nequaquam autem
+assentationis esse hoc significetur, si de iis,
+quam honesta existimatio, quantaque eorum judicii
+et auctoritatis exspectatio sit, ostenditur. A rebus,
+si nostram causam laudando extollimus, aliorum
+causam per contemptum deprimemus.</p>
+<p> <hi>Attentos</hi> autem faciemus, si demonstrabimus ea
+quae dicturi sumus, magna, nova, incredibilia esse;
+aut ad omnes, aut ad eos qui audient, aut ad aliquos
+<pb n="0930C"/>
+illustres homines, aut ad deos immortales, aut ad
+summam reipublicae pertinere: et si pollicemur nos
+brevi causam nostram demonstraturos, atque exponemus
+judicationem aut judicationes, si plures fuerint.</p>
+<p> <hi>Dociles</hi> auditores faciemus, si aperte et breviter
+summam causae exponemus; hoc est, in quo consistat
+controversia? Sed qui bene exordiri volet,
+primo necesse est, ut suae causae genus diligenter
+agnoscat.</p>
+<p>CAR. Quot sunt causarum genera?--ALB. Quinque.
+Honestum, admirabile, humile, anceps, obscurum.
+Honestum causae genus est, cui statim, sine
+oratione nostra, favet auditoris animus. Admirabile,
+a quo est alienatus animus eorum qui audituri sunt.
+<pb n="0930D"/>
+Humile, quod negligitur ab auditore, et non magnopere
+attendendum videtur. Anceps, in quo aut judicatio
+dubia est, aut causa et honestatis et turpitudinis
+particeps, ut benevolentiam pariat et offensionem.
+Obscurum, in quo aut tardi sunt auditores, aut difficilioribus
+ad cognoscendum negotiis causa est implicata.</p>
+<p> <emph>321</emph> CAR.--An semper perspicue exordiri debet
+orator?--ALB. Aliquando perspicue, aliquando
+per circuitionem. Perspicua oratio est, cui mox
+animus auditoris favet, ut (in honesto genere
+causae [ <hi>Edit.,</hi> causa] est. Illa vero quae per circuitionem
+[ <hi>Ms.,</hi> circuitum] fit, clam subit
+animum auditoris, ut in humili, ancipiti, vel obscuro
+<pb n="0931A"/>
+causae genere faciendum est. Sed et hoc sciendum
+est, quod exordium sententiarum et gravitatis plurimum
+debet habere, et omnino omnia, quae ad dignitatem
+pertinent; ostentationis vero et concinnitatis
+[ <hi>Ms.,</hi> concinnitudinis] minimum, propterea quod
+ex his suspicio quaedam artificiosae diligentiae nascitur,
+quae maxime orationi fidem, et oratori adimit
+auctoritatem.</p>
+<p>CAR. Ecce habeo, quo modo exordiri debeat causa.
+Nunc narrationis textum expone.--ALB. <hi>Narratio</hi> 
+est rerum gestarum [aut ut gestarum] expositio,
+quae tria debet habere, id est, ut brevis, ut aperta,
+ut probabilis sit. <hi>Brevis</hi> erit, si unde necesse est,
+inde initium sumat, et non ab ultimo repetetur; et
+si, cujus rei satis erit summam dixisse, ejus partes
+<pb n="0931B"/>
+non dicentur. Nam saepe satis est, quid factum sit
+dicere, ut ne narres quemadmodum sit factum; et si
+non longius quam opus est in narrando procedetur;
+et si nullam in rem aliam transeat [ <hi>Ms.,</hi> transiet]
+oratio; et si ita dicetur, ut nonnunquam ex eo quod
+dictum sit, id quod non sit dictum intelligatur; et si
+non modo id quod obest, verum etiam id quod nec
+obest, nec adjuvat, praeteribitur; et non minus rerum
+non necessariarum, quam verborum multitudine
+supersedendum est. <hi>Aperta</hi> autem narratio poterit
+esse, si ut quidque primum gestum [ <hi>Ms.,</hi> erit],
+ita primum exponetur, et rerum ac temporum ordo
+servabitur, ut ita narrentur res, ut gestae sunt [ <hi>Ms.,</hi> 
+erunt], aut [ut] potuisse geri videbantur. Hic erit
+considerandum, ne quid perturbate, ne quid contorte
+<pb n="0931C"/>
+dicatur; ne [quam] in aliam rem transeatur. <hi>Probabilis</hi> 
+erit narratio, si in ea videbuntur inesse quae
+solent apparere in veritate; si personarum dignitates
+servabuntur; si causae factorum exstabunt; si
+fuisse facultates faciendi [ <hi>Ms.,</hi> faciundi] videbuntur;
+si tempus idoneum; si spatii satis; si locus opportunus
+ad eamdem rem, qua de re narratur [ <hi>Ms.,</hi> 
+narrabitur], fuisse ostendetur; si res [et] ad eorum
+qui agent naturam, [et] ad vulgi rumorem, et ad eorum
+qui audiunt [ <hi>Ms.,</hi> audient] opinionem accommodabitur.</p>
+<p>CAR. Ordo deposcit, ut de partitione dicas.--ALB.
+Dicam. <hi>Partitio</hi> est rerum ad causam ipsam
+pertinentium divisio, quae recte habita perspicuam
+et illustrem totam orationem efficit, quae duas habet
+<pb n="0931D"/>
+partes. Una pars est, quae quid cum adversariis conveniat,
+et quid in controversia relinquatur, ostendit:
+ex qua certum quiddam destinatur auditori, in
+quo animum debeat habere occupatum. Altera est,
+in qua rerum earum, de quibus [erimus] dicturi,
+breviter expositio ponitur et distributio, ex qua conficitur,
+ut certas animo res teneat auditor. Nam et
+haec pars habere debet brevitatem, absolutionem,
+paucitatem. <hi>Brevitas</hi> est, cum, nisi necessarium,
+nullum assumitur verbum. <hi>Absolutio</hi> est, per quam
+omnia, quae incidunt in causam, genera, de quibus
+dicendum est, amplectimur in partitione. <hi>Paucitas</hi> 
+est, quae eas res tantum ponit in partitione, quae necessariae
+sunt dicendae iterum; et ne plura quam satis
+<pb n="0932A"/>
+est, demonstraturos nos dicamus. Hoc modo ostendam
+adversarios quod arguimus [ <hi>Ms.,</hi> arguamus]
+et potuisse facere, et voluisse, et fecisse, cum fecisse
+satis sit ostendere.</p>
+<p>CAR. Nunc ad <hi>confirmationis</hi> praecepta te verte,
+magister, quae maxime omnibus, reor, necessaria,
+ut suam quisque sciat confirmare causam; et licet
+voluntarie faciat, tamen non satis digne, nisi praeceptis
+et usu, agi potest.--ALB. Ita est, Domine mi
+rex, ut dicis. Nam omnes argumentationes ad confirmationum
+tendunt rationes. Sed tam grandis est
+argumentorum sylva, ut vix sub brevitate hujus dialogi
+nostri aliquid aperiri possit.</p>
+<p>CAR. Tamen stringe paucis plura. Nam saepe una
+clave multae thesaurorum gazae aperiuntur.--ALB.
+<pb n="0932B"/>
+Faciam quod [ <hi>Ms.,</hi> prout] possum. Confirmatio est
+argumentatio, qua tuae causae fidem et auctoritatem
+comparas, quae duobus modis fit: aut ex personis,
+aut ex negotiis. <hi>Ex personis</hi> quidem has res attributas
+putamus: Nomen, naturam, victum, fortunam,
+habitum, effectum [ <hi>Ms.,</hi> affectionem], studia, consilia,
+facta, casus, orationes. Nam ex iis singulis argumenta
+possunt fieri, prout se commoditas causae
+affert [ <hi>Ms.,</hi> offert].</p>
+<p> <emph>322</emph> CAR. Etsi brevitati studes, tamen haec plene
+[ <hi>Ms.,</hi> plenius] desidero.--ALB. <hi>Ex nomine</hi> fit argumentum
+hoc modo, ut si dicamus idcirco aliquem
+callidum vocari, quod sit temerario et repentino
+consilio; ut sacrae Scripturae [quoque] utamur exemplo:
+nam Esau de fratre suo [Jacob] dicit: <hi>Recte
+<pb n="0932C"/>
+vocatur nomen ejus Jacob</hi> (id est, supplantator); <hi>en
+altera vice supplantavit me.</hi> </p>
+<p> <hi>In natura,</hi> sexus, natio, patria, cognatio, aetas
+considerantur. In sexu, vir an mulier? In natione,
+Graecus an Barbarus? In patria, Atheniensis an Romanus?
+In cognatione, quibus majoribus, quibus
+consanguineis sit editus. In aetate, puer an adolescens;
+natu grandior, an senex. Item saepe ex commodis
+vel incommodis naturae conjectura sumenda
+est, hoc modo: Valens an imbecillis, longus an brevis,
+formosus an deformis, velox an tardus, acutus
+an hebes; memor an obliviosus, dolosus an simplex.</p>
+<p>Et <hi>ex convictu [Ms.,</hi> victu] multae trahuntur suspiciones,
+cum, quemadmodum et apud quos, et a
+quibus educatus et eruditus sit, quaeritur; et quibus
+<pb n="0932D"/>
+convivat, et qua ratione vitae, et quo more domestico
+[vivat].</p>
+<p> <hi>Ex fortuna</hi> saepius [ <hi>Ms.,</hi> saepe] argumentatio
+nascitur, cum servus an liber, pecuniosus an pauper,
+nobilis an ignobilis, felix an infelix, privatus
+an in potestate sit, aut fuerit, aut futurus sit, consideratur;
+aut denique aliquid eorum quaeritur, quae
+fortunae esse attributa intelliguntur.</p>
+<p> <hi>Habitus</hi> autem in aliqua perfecta et constanti
+animi aut corporis absolutione consistit. Quo in genere
+est virtus, scientia, et quae contraria sunt; res
+ipsa et causa posita docebit, et quid hic quoque locus
+suspicionis ostendat.</p>
+<p>Nam <hi>affectionis</hi> quidem ratio perspicuam solet
+<pb n="0933A"/>
+praeseferre conjecturam; ut amor, iracundia, molestia,
+propterea quod et ipsorum vis intelligitur, et
+quae res harum aliquid [ <hi>Ms.,</hi> aliquam rem] consequantur,
+faciles cognitu sunt.</p>
+<p> <hi>Studium</hi> autem, quod est assidua et vehemens
+aliqua ad rem applicata magna cum voluptate occupatio,
+facile ex eo ducitur argumentatio, prout
+res ipsa in causa desiderabit [ <hi>Edit.,</hi> desiderabitur].
+Item ex <hi>consilio</hi> sumitur aliquid suspicionis; nam
+consilium est aliquid faciendi [ <hi>Ms.,</hi> faciundi] vel non
+faciendi excogitata ratio.</p>
+<p> <hi>Facta</hi> autem et <hi>casus</hi> et <hi>orationes</hi> ex tribus temporibus
+considerabuntur; quid fecerit, aut quid ipsi
+acciderit, aut quid dixerit; et quid faciat, quid ipsi
+accidat, quid dicat, aut quid facturus sit; quid ipsi
+<pb n="0933B"/>
+casurum sit; qua oratione usurus sit. Ex quibus
+facile erit videndum quid afferant ad confirmandam
+conjecturam suspicionis.</p>
+<p>CAR. Sunt haec loca accusatori seu defensori communia?--ALB.
+Fiunt secundum utriusque causae
+commodum.</p>
+<p>CAR. Quomodo?--ALB. Nam accusator ejus vitam
+anteactam, quam arguit, vel protervam ejus naturam;
+seu studia malitiosa, vel mores improbos,
+vel facta cruenta improbare debebit, et ostendere, si
+potuerit, si in simili [ <hi>Ms.,</hi> si in quo pari] ante peccato
+convictus sit; et quam turpis, aut cupidus, aut
+petulans, aut cruentus esset, ut mirandum non sit
+talem hominem ad tale facinus proruisse. Quantum
+enim de honestate et auctoritate ejus qui arguitur,
+<pb n="0933C"/>
+detractum erit, tantum erit de facultate totius ejus
+defensionis diminutum. Si nullo ante acto peccato
+reus infamari poterit, orandi [ <hi>Ms.,</hi> hortandi] sunt
+judices, non veterem famam hominis, sed novum
+facinus hominis judicent [ <hi>Ms.,</hi> esse judicandum].
+Nam ante celatum esse, qualis esset; nunc autem
+manifestum esse; quare hanc rem ex superiori
+vita non deberi considerari; sed superiorem vitam
+ex hac turpitudine improbandam [ <hi>Ms.,</hi> debere considerare . . . .
+improbare].</p>
+<p>CAR. Si haec omnia accusator reo ingerit, quis locus
+defensionis relinquitur ei?--ALB. Relinquitur
+defensionis idoneus locus ei. Saepe enim uno protegente
+scuto multa nocentis repelluntur spicula. Defensor
+primo, si poterit, debebit ejus vitam esse honestissimam,
+<pb n="0933D"/>
+fidelissimam demonstrare, aut in rempublicam,
+aut in parentes, cognatos, amicos; et ejus
+bene gesta fideliter ac fortiter, si qua [ <hi>Ms.,</hi> quae]
+sunt, proferenda; et miserum esse, tam insignia
+bona tam parvo reatu obscurari. Nec hoc ipsum aliqua
+cupiditate vel malitia, seu infidelitate perpetrasse,
+sed casu et ignorantia, aut alterius suggestione
+fecisse, nullumque <emph>323</emph> patriae profectibus
+vel pietate parentum, vel dignitate [ <hi>Edit.,</hi> pietati . . .
+dignitati] morum studere velle [ <hi>Edit.,</hi> posse], si
+quolibet parvo [vel levi] reatu priora bona annullanda
+sunt; praeterea [et] hoc optimis viris esse perniciosum,
+ut malitiosus quislibet bonos audeat insimulare.
+Si autem et in ante acta vita aliquae turpitudines
+<pb n="0934A"/>
+erunt, has [eum] aut imprudentiae [necessitudine],
+aut adolescentiae persuasione perpetrasse; aut
+aliquorum invidia fictas, aut falsa opinione illatas
+esse dicendum erit. Si autem nullo modo vitae turpitudo,
+aut infamia leniri potest oratione, negare oportebit,
+de vita ejus aut moribus quaerendum [ <hi>Ms.,</hi> 
+quaerere], sed de uno crimine, de quo arguatur.
+Quare anteactis omissis illud, quod instat, agi oportere.</p>
+<p>CAR. Dixisti, quod alia argumenta a personis,
+alia a negotiis sint. Haec enim, quae modo dixisti,
+a personis sunt. Superest, ut ea, quae <hi>a negotiis</hi> 
+sunt, dicas. Et primum, quid negotium nomines
+[ <hi>Ms.,</hi> negotia nominas], dicito.--ALB. <hi>Negotium</hi> 
+est ipsum factum, in quo inter accusatorem et defensorem
+<pb n="0934B"/>
+controversia est. Cum vero ex negotiis
+argumenta sumenda sunt, tria consideranda sunt.
+Primo, quid sit ante rem, quid in re, quid post rem?
+Ut in facto cauponis [ <hi>Edit.,</hi> causae ponis]. <hi>Ante
+rem</hi> fuit, quod in itinere illi duo familiariter ibant;
+quod simul diverterent ad hospitium; quod simul
+coenarent. <hi>In re:</hi> nox, somnus [ <hi>Edit.,</hi> somnium],
+occisio. <hi>Post rem:</hi> quod solus ierit, quod socium
+reliquerit, quod cruentum gladium habuerit. Est
+quoque quartum, quod ad negotium pertinet, id
+est, quae lex sit ejus rei; vel qui sint auctores ejus;
+vel quo id nomine, quod factum est, appellari debeat.
+Ante enim rem causa facti consideranda est,
+id est, an spe lucri, vel causa inimicitiarum, vel
+metus, vel amici [ <hi>Edit.,</hi> amicitiae] occiderit hominem?
+<pb n="0934C"/>
+nam frustra hominem occidere velle incredibile
+est. Omnino in gestione rei [ <hi>Edit.,</hi> re gesta]
+locus, tempus, occasio, modus, facultas considerari
+solet, id est, in quo loco, [vel in quo] tempore, vel
+per quem modum, vel qua occasione, aut facultate
+occiderit hominem, quaerendum est. Post gestam
+rem considerabuntur signa quaedam rei gestae, ut
+cruor caedis signum est, et fuga reatus saepe signum
+esse solet.</p>
+<p>CAR. Commemoratis locis argumentorum et confirmationum,
+ipsa <hi>argumentatio,</hi> ut reor, nequaquam
+uniformis esse potest.--ALB. Non uniformis; sed
+omnis argumentatio, quae ex his locis quos commemoravimus,
+conficitur, aut probabilis aut necessaria
+debet esse. <hi>Necessaria</hi> est, quae aliter fieri non
+<pb n="0934D"/>
+potest, ut: Si peperit, concubuit cum viro. Hae
+[ <hi>Ms.,</hi> Haec] vero per complexionem, seu per enumerationem
+seu per simplicem conclusionem fiunt. <hi>Per
+complexionem,</hi> in qua, utrum concesseris, reprehenditur
+in hunc modum: Si improbus est, cur tueris?
+Si probus, cur accusas? <hi>Per enumerationem,</hi> in qua
+pluribus rebus inductis una necessario confirmatur,
+hoc pacto: Necesse, aut inimicitiarum causa ab
+hoc esse hunc occisum, aut metus, aut spe lucri, aut
+alicujus amici causa; et si horum nihil est, relinquitur,
+ab eo hunc non esse occisum; nam frustra
+homo occidi non potest. <hi>Per simplicem conclusionem,</hi> 
+hoc modo: Si vos me isthuc eo tempore
+dicitis [hoc] fecisse, ego eo tempore [ <hi>Edit.,</hi> 
+<pb n="0935A"/>
+tum] transimare fui. Ideo id quod dicitis, non modo
+non feci, sed ne facere potui quidem [ <hi>Ms.,</hi> ne potuerim
+quidem facere].</p>
+<p>CAR. Haec omnino, ut intelligo, necessaria sunt;
+sed [et] ut video, diligenter videndum est, ne quo
+pacto hoc genus argumentationis refelli possit.--ALB.
+Est, ut intelligis, Carole [ <hi>Ms., omit. voc.</hi> 
+Carole].</p>
+<p>CAR. Haec argumenta, quae dixisti, necessaria sunt:
+jam probabilia quoque dicito [ <hi>Ms.,</hi> dic].--ALB. <hi>Probabilia</hi> 
+ sunt, quae vere fieri solent, ut: Si mater
+est, diligit filium; si avarus est, negligit jusjurandum.</p>
+<p>CAR. Num probabilia semper vera sunt?--ALB.
+Alia vera [ <hi>Ms.,</hi> vero] in opinione; alia in similitudine.
+<pb n="0935B"/> <hi>In opinione,</hi> 
+ ut, inferna esse sub terra <hi>Similitudo</hi> 
+in contrariis et in paribus spectatur.</p>
+<p>CAR. Quomodo in contrariis et in paribus?--ALB.
+In contrariis hoc modo: Nam si iis qui imprudenter
+laeserunt, ignosci convenit, illis qui necessario
+profuerunt, haberi gratiam non oportet? Ex
+pari [sic]: Nam ut locus sine portu navibus esse
+non potest tutus, sic animus sine fide stabilis amicis
+non potest esse.</p>
+<p> <emph>324</emph> CAR. An omnis argumentatio ex his tantum
+locis confirmatur, ornatur et consideratur?--ALB.
+Sunt quoque argumentationes, quae per inductionem
+vel ratiocinationem tractantur, sed hae magis
+ad philosophos pertinent.</p>
+<p>CAR. Dic tamen de illis.--ALB. <hi>Inductio</hi> est oratio
+<pb n="0935C"/>
+quae per certas res quaedam incerta probat, et
+nolentem ducit in assensionem.</p>
+<p>CAR. Hoc mirum videtur, si facere potest, ut nolens
+consentiat.--ALB. Audies et forte exemplo
+credes. Nam philosophus quidam cum Xenophonte
+[quondam] et [ejus] uxore iniit disputationem [ <hi>Edit.,</hi> 
+inita disputatione], et primum cum uxore ejus sermonem
+instituit: Dic mihi, quaeso, Xenophontis
+uxor, si vicina tua melius habeat aurum quam tu
+habes, utrum illudne, an tuum malis? Illud, inquit.
+Quid si vestem et caeterum ornamentum muliebre
+majoris pretii habeat quam tu habes, tuumne
+an illius malles [ <hi>Ms.,</hi> malis]? Respondit, illius.
+Age, inquit, [quid] si virum meliorem habeat quam
+<pb n="0935D"/>
+tu habeas, utrumne tuum virum malis, an illius?
+Hic mulier erubuit. Philosophus autem sermonem
+cum Xenophonte instituit. Quaeso, inquit, Xenophon,
+si vicinus tuus equum meliorem habeat quam
+tuus est, tuumne malis equum, an illius,? Illius,
+inquit. Quid si fundum meliorem habeat quam tu
+habes, tuumne malis, an meliorem? Meliorem,
+inquit [ <hi>Ms.,</hi> utrum tandem fundum habere malis?
+Illum, inquit, meliorem scilicet]. Quid si uxorem
+meliorem habeat quam tu habes, nunquid et illam
+malis [ <hi>Ms.,</hi> utram malis?] Atque hic Xenophon
+quoque tacuit. Post philosophus: Quoniam uterque
+vestrum, inquit, id mihi solum non respondit,
+quod ego solum audire volueram, egomet dicam
+quid uterque vestrum cogitet. [Nam et], tu mulier,
+<pb n="0936A"/>
+optimum virum vis habere; et tu Xenophon uxorem
+electissimam [ <hi>Ms.,</hi> lectissimam] maxime vis.
+Quare nisi hoc perfeceritis, ut neque vir melior, neque
+femina electior in terris sit, profecto id, quod semper
+optimum [ <hi>Ms.,</hi> optumum] putabitis esse, maxime
+requiretis, ut tu maritus sis optimae feminae,
+et haec quam optimo marito [ <hi>Ms.</hi> viro] nupta sit.
+Hic rebus non dubiis dubia probavit per similitudinem
+inductionis. Quod si quis separatim quaereret,
+forte non concederetur.</p>
+<p>CAR. Iste philosophus non fuit Evangelicus.--ALB.
+Non [fuit Evangelicus], sed rhetoricus.--CAR.
+Cur credimus ei?--ALB. Ille secutus [est] suam
+artem.</p>
+<p>CAR. Quid ad haec? Sequamur et nos nostram.--ALB.
+<pb n="0936B"/>
+Sequere quae velis, sequar te sequentem.</p>
+<p>CAR. Qualis debet esse illa inductio?--ALB. Similis
+semper ei rei, cujus causa inducitur.--CAR.
+An lucida, an obscura?--ALB. Videndum est diligenti
+cura, ut non intelligat adversarius, quo spectent illae
+primae inductiones, et ad quem finem sint perventurae;
+nam qui viderit [ <hi>Ms.,</hi> videt], [aut] tacendo,
+[aut] negando non sinit longius ire interrogationem.--CAR.
+Si negat?--ALB. Ostendenda est similitudo
+earum quae ante concessae sunt.--CAR. Si tacet?--ALB.
+Jam elicienda est responsio, aut, quia taciturnitas
+imitatur confessionem, concludenda est
+argumentatio, sicut in concessis.</p>
+<p>CAR. Quomodo per <hi>ratiocinationem</hi> confirmanda
+est argumentatio?--ALB. Illa [enim] fit propositione,
+<pb n="0936C"/>
+probatione, [vel] assumptione, [et] conclusione.</p>
+<p>CAR. Planiora haec exemplo quolibet facito.--ALB. <hi>Propositio</hi> 
+ est, ut: Melius accurantur [ <hi>Al.,</hi> accurentur]
+quae consilio geruntur, quam quae sine
+consilio administrantur. <hi>Approbatio</hi> est: Domus ea,
+quae ratione et consilio regitur, omnibus rebus est
+instructior, quam [ea] quae sine consilio rationeque
+administratur. <hi>Assumptio</hi> est sic: Nil omnium rerum
+[ <hi>Al.,</hi> in omnibus rebus] melius quam mundus
+administratur. Hic altera probatio inducitur:
+Nam signorum ortus et occasus, et annuae frugum,
+temporum, et dierum mutationes satis mirabili ordine
+et certa vicissitudine disponuntur, quae signa
+sunt, magno consilio mundum regi. Tum autem
+<pb n="0936D"/>
+exspectata <hi>conclusio</hi> proferenda est, hoc modo: Quod
+si melius geruntur ea quae consilio quam quae sine
+consilio administrantur; [nil autem omnium rerum
+melius administratur quam totus mundus]; consilio
+igitur mundus administratur [ <hi>Al.,</hi> mundus sane
+optime regitur]. Hoc argumentum adversus eos valet,
+qui dicunt mundum casu agi, non consilio regi.</p>
+<p>CAR. Quid stultius est quam hoc putare?--ALB.
+Stultus stulta aestimat, cui tamen juxta Salomonem
+respondendum est, ne sibi sapiens videatur.</p>
+<p>CAR. Recolo te, magister, inter orationis partes <hi>reprehensionem</hi> 
+ nominasse; sed tantam confirmationum
+seriem audivi, ut vix videatur reprehensori aliquis <emph>325</emph> 
+ locus relictus, quo possit infirmare confirmatam
+iis argumentis causam.--ALB. Relinquitur
+<pb n="0937A"/>
+ei locus infirmandi; sed non nos de ea debemus
+laborare. Pene omnis causa in seipsa habet
+loca confirmandi et loca reprehendendi.</p>
+<p>CAR. Suspensus sum tamen quid de ea velis dicere.--ALB.
+Dicam, et breviter dicam. <hi>Reprehensio</hi> 
+est, per quam argumentando adversariorum confirmatio
+aut infirmatur, aut tollitur. Haec autem iisdem
+[ <hi>Ms.,</hi> hisdem] ex locis sumitur, quibus et confirmatio;
+quia omnis res [pene] unde confirmari
+potest, inde et infirmari potest; quod sic evenit, si
+aut <hi>falsum</hi> est, unde componitur confirmatio hoc
+modo: Non potest sapiens esse, qui pecuniam neglexerit;
+multi sapientes pecuniam neglexerunt. Aut <hi>commune,</hi> 
+ quod nihilominus ab adversariis potest
+dici, hoc modo: Idcirco, judices, quia veram causam
+<pb n="0937B"/>
+habebam, breviter peroravi. Aut <hi>leve</hi> est: Si
+in mentem non venisset, non commisisset. Aut <hi>remotum</hi> 
+et longius incipit quam satis est: Si Scipio Tiberio
+Graccho filiam suam Corneliam non dedisset,
+haec seditio a filiis eorum in populo non accidisset:
+quare Scipioni hoc malum imputandum [ <hi>Ms.,</hi> deputandum]
+est. Aut <hi>offensum</hi> [est, id est], quod eorum,
+qui audiunt, laedit voluntatem, ut, si ante avarum
+forte accuses pecuniae amorem. Aut <hi>adversarium,</hi> 
+[id est] quod tuae causae officit, ut, si milites tuos
+hortari debeas, copias hostium et fortitudinem laudes.
+Item, complexio reprehenditur, si converti potest,
+hoc modo: Si veretur, non est accusandus,
+quia probus est; si [vero] non veretur, scit se innocentem
+esse, et ideo non est accusandus. Hic,
+<pb n="0937C"/>
+vereri eum sive non vereri dicas, hoc putat concedendum,
+ut neget se esse accusandum [ <hi>Ms.,</hi> neges
+esse accusandum]; quod conversione sic reprehenditur:
+Imo accusandus est; si veretur, testatur se
+innocentem non esse: si vero non veretur, probus
+non est, et ideo accusandus est. Item enumeratio reprehenditur,
+si praeteritur quiddam in enumeratione,
+hoc modo: Quia habes equum istum, aut emisti
+eum, aut haereditate tibi evenit, aut munere datus
+tibi est [aut domi natus est]. Aut, si horum nihil
+est, subripueris eum necesse est. Quod hoc modo
+reprehenditur, si dici potest ex hostibus esse captum.
+His et aliis multis modis reprehendi possunt
+argumentationes, qui summo studio cavendi sunt
+oratori magis, quam mihi, propter brevitatem explanandi.</p>
+<p>
+          <pb n="0937D"/>CAR. Restat <hi>conclusio</hi> sola, quam sex partium
+orationis posuisti extremam, de qua ordo postulat,
+ut dicas.--ALB. <hi>Conclusio</hi> est exitus et determinatio
+totius causae.--CAR. Quot habet partes?--ALB.
+Tres. Enumerationem, indignationem, conquaestionem.--CAR.
+Enumeratio conclusionis quae est?--ALB. <hi>Enumeratio</hi> 
+ conclusionis est, per quam res dispersae
+in unum locum coguntur, et reminiscendi
+causa unum sub aspectum simul subjiciuntur, hoc
+modo: Quidnam amplius desideratis, o judices, cum
+vobis hoc et hoc dixi; hoc et hoc planum feci?</p>
+<p>CAR. Quid efficit <hi>indignatio?</hi> --ALB. Odium in adversarium
+et [ <hi>Mss.,</hi> vel] offensionem in ejus causam.--CAR.
+<pb n="0938A"/>
+Hoc maxime velim scire, quomodo id effici
+possit.--ALB. Ejus praecepta plurima sunt. [Alia],
+si demonstramus, illam rem quam adversarius defendit,
+diis immortalibus, sapientissimis hominibus,
+senatui, omni populo indignam videri. Item, si demonstramus
+adversarii alia facta crudelia, injusta,
+avara, inhonesta, contumacia. Item, si transactam
+ejus vitam moresque improbamus. Item, quid mali
+sit futurum, si non puniatur. Item, voluntario maleficio
+vel inconsueto veniam non debere dari [ <hi>Al.,</hi> 
+non deberi]. Item, si superbiam ejus vel arrogantiam
+ostendimus. Item, ut de se ipso judex cogitet,
+vel de suis charis, si quid tale eis accidisset. Item,
+multos alacres exspectare, quid statuatur hac de re,
+ut ex eo quod huic concessum sit, sibi quoque tali
+<pb n="0938B"/>
+de re quid liceat, intelligere possint. Item, indignamur
+tetrum, crudele, nefarium, tyrannicum scelus
+non ulcisci; quod remotum sit ab omni lege et aequitate,
+tale factum non vindicari. Item, in eum qui
+laederet [ <hi>Mss.,</hi> in eos, qui laedere] alios, nec se defendere
+potuerunt, crudeliter facta dicemus, ut in
+pueros, mulieres, senes, infirmos. Item, in peregrinos,
+in hospites, in vicinos, in amicos atrocia gesta.
+Item, ut judex videat, si ipse interfuerit ac praesens
+viderit. Item, si ostendi potest ab eo factum, a quo
+minime oportuerit, et a quo, si alius fecerit, prohiberi
+conveniret. His et aliis <emph>326</emph> pluribus modis,
+prout se causa, locus, tempus personaeque afferunt,
+indignationem vel offensionem in adversarium concitare
+debes.--CAR. Bene intelligo de ejusmodi
+<pb n="0938C"/>
+oratione posse animos audientium ad indignationem
+instigari.--ALB. Nam ut dixi, ex his argumentationibus,
+quae ex personis et ex negotiis eveniunt, amplificationes
+et indignationes nasci possunt.</p>
+<p>CAR. Possunt, ut certum teneo. Sed quid sit conquestio,
+et quid efficiat, et quomodo sit perficienda,
+edicito.--ALB. <hi>Conquestio</hi> est oratio auditorum misericordiam
+captans. In hac primum animum auditoris
+mitem ac misericordem conficere oportet, quae
+multis modis fit, ut quae commoda perdiderit, et in
+quibus incommodis sit: ut in morte filii amor, spes,
+solatium, educatio. Item, quanta bona fecisset ei
+qui tanta mala fecit [ <hi>Mss.,</hi> fecisset] sibi. Item, quam
+turpes res et illiberales adversarius profert. Item,
+<pb n="0938D"/>
+quam miserum vobis videretur, o judices, si adfuissetis.
+Item, dum bona speravi, venerunt mihi mala.
+Item inopia, infirmitas, infelicitas [ <hi>Mss.,</hi> infirmitatis
+infelicitas] conqueritur. Item, disjunctio parentis,
+filii, amici, fratris, uxoris et suavium personarum.
+Item, quod male tractetur ab eis, a quibus non conveniat,
+amicis, servis. Item, quam misericors essem
+in illum. Nam gravitas et auctoritas sermonis plus
+provocat [ <hi>Mss.,</hi> proficit] saepe ad misericordiam,
+quam humilitas et obsecratio. Sed nunc [habes] de
+prima et maxima parte rhetoricae artis, id est, <hi>inventione.</hi> 
+Jam transeamus ad alias partes.</p>
+<p>CAR. Transeamus. Sed primum dic quae [ <hi>Mss.,</hi> 
+quid] sit sophistica locutio?--ALB. Si me alius quis
+<pb n="0939A"/>
+de schola palatii tui interrogasset, forsitan [ <hi>Mss.,</hi> 
+forsan] ostendissem ei.</p>
+<p>CAR. Cur alteri et non mihi? An invides ut hoc
+sciam [ <hi>Mss.,</hi> invides me scire]?--ALB. Non invideo,
+sed parco et honoro.--CAR. Non video honorem
+mihi esse, dum interrogata negas.--ALB. Licet mihi
+interrogare te?--CAR. Cur non? Nam interrogare
+sapienter est docere: et si alter sit qui interrogat,
+alter qui docet, ex uno tamen, [hoc est]
+sapientiae fonte utriusque sensus procedit.--ALB.
+Etiam procedit. Et si alter est, qui interrogat, alter
+qui respondeat [ <hi>Mss.,</hi> respondet], tunc tu quidem
+non es idem qui interrogas quod ego qui respondeo.--CAR.
+Nequaquam idem.--ALB. Quid tu?--CAR.
+Ego homo.--ALB. Vides quomodo tu me concludere
+<pb n="0939B"/>
+potes?--CAR. Quomodo?--ALB. Si dicis: non
+idem ego et tu; et ego homo, consequens es, ut tu
+homo non sis.--CAR. Consequens.--ALB. Sed
+quot syllabas habet homo?--CAR. Duas.--ALB.
+Nunquid tu duae illae syllabae es?--CAR. Nequaquam.
+Sed quorsum ista?--ALB. Ut sophisticam intelligas
+versutiam, et videas quomodo concludi potes [ <hi>Al.,</hi> 
+potest].--CAR. Video et intelligo, ex prioribus concessis,
+dum concessi, ut et ego homo essem, et homo
+duo syllabae sunt, concludi me posse, ut ego hae
+duae syllabae sim. Et miror, quam latenter induxisti
+me prius, ut concluderem te, quod homo non esses;
+post et meipsum, quod duae syllabae essem.
+</p>
+      </div1>
+
+<div1>
+        <head>DE DISPOSITIONE.</head>
+<p>
+          <pb n="0939C"/>Memini te, magister, post inventionem posuisse <hi>dispositionem;</hi> 
+ in qua praecepisti [ <hi>Edit.,</hi> praecipitur],
+inventas res oratorem ordinate distribuere. Si haec
+quoque alia [ <hi>Mss.,</hi> aliqua] habeat praecepta, pande.</p>
+<p>ALB. Non multa per se habet haec pars ad se [solam]
+pertinentia praecepta, quae non inveniantur in
+inventionis praeceptis vel elocutionis. Nam et haec
+rebus et verbis maxime prodest, et ornamentum fidemque
+argumentationibus praestat, et laudem orationi
+tribuit, cum omnia non solum ordine, sed etiam
+momento quodam atque judicio dispensanda et
+componenda sunt, prout praesens ratio utilitatis aut
+decoris aut necessitatis exegerit. Sed quod ad verborum
+dispositionem pertinet, satis plene docetur,
+cum de elocutione tractabitur [ <hi>Ms.,</hi> tractatur]. De
+<pb n="0939D"/>
+rerum vero dispositione, per singula membra orationis,
+in inventionis praeceptis traditum est.
+</p>
+      </div1>
+
+<div1>
+        <head>DE ELOCUTIONE.</head>
+<p>CAR. Jam nunc nos ordo disputationis ad <hi>elocutionis</hi> 
+deduxit inquisitionem, quae magnam causae
+affert venustatem et rhetori dignitatem. Nec te ab
+hujus tam facile excusas responsis, quam [ <hi>Al.,</hi> quae]
+ex dispositionis praeceptis [te] eruisti.--ALB. Non
+[me] excuso, sed tuas, domine mi rex, licet tardo
+pede, non tamen <emph>327</emph> tarda voluntate, sequar interrogationes.--CAR.
+Primo, qualis esse debeat <hi>elocutio,</hi> 
+ aperi.--ALB. Facunda debet esse et aperta.--CAR.
+Quomodo <hi>aperta?</hi> --ALB. Aperta erit,
+si utaris significantibus et propriis verbis, et usitatis
+<pb n="0940A"/>
+sine ambiguo, non nimis procul ductis translationibus,
+nec interposito hyperbato [ <hi>Mss.,</hi> hyperbaton]?</p>
+<p>CAR. Quomodo <hi>facunda?</hi> --ALB. Facunda erit, si
+grammaticae regulas servet, et auctoritate veterum
+fulciatur.--CAR. Qualiter ad auctoritatem priscorum
+potest oratio nostra pervenire?--ALB. Legendi
+sunt auctorum libri, eorumque bene dicta memoriae
+commendanda [quorum sermone assuefacti qui erunt,
+ne cupientes quidem poterunt loqui, nisi ornate].
+Neque tamen [ <hi>Al.,</hi> enim] utendum erit priscis verbis,
+quibus jam consuetudo nostra non utitur, nisi raro,
+ornandi causa et parce; sed tamen usitatis plus ornatur
+eloquentia.</p>
+<p>CAR. An magis ornatur in singulis verbis, vel in
+conjunctione verborum eloquentia?--ALB. Utrumque.
+<pb n="0940B"/>
+Nam in singulis verbis, et in conjunctione verborum
+decus orationis constat.</p>
+<p>CAR. Si in utrisque constat, de utrisque dic.--ALB.
+In singulis verbis duo sunt quae orationem illustrant;
+aut si sit proprium verbum, aut si sit
+translatum. In propriis illa laus est, ut abjecta et
+inconsueta fugiamus; electis et illustribus utamur,
+in quibus plenum quiddam et consonans inesse videatur,
+in quo consuetudo etiam bene loquendi valet
+plurimum. In translatis patet ornatus, quem genuit
+necessitas, inopia coacta et angusta, post [autem]
+delectatio et jucunditas celebravit. Num ut vestis
+repellendi frigoris causa primo reperta est, post
+adhiberi coacta est ad ornatum etiam corporis et
+<pb n="0940C"/>
+dignitatem; sic verbis translativis instituta est inopiae
+[ <hi>Al.,</hi> inopia et] causa, deinde frequentata est
+delectatione et ornatu. Nam <hi>gemmare vites, luxuriari
+messem, fluctuare segetes</hi> etiam rustici dicunt; quod
+enim declarari vix potest verbo proprio, id translato
+illustratur. Ea tamen transferri oportet, quae faciunt
+rem clariorem; ut est: <hi>horrescit mare [et fervet
+aestu pelagus</hi> ]. Nonnunquam etiam brevitas translatione
+conficitur, ut, <hi>telum manu fugit;</hi> imprudentia
+enim teli missi propriis verbis exprimi brevius non
+posset; et quoniam summa haec laus est verborum
+translatorum, ut sensum aperiant [ <hi>Mss.,</hi> verbi translati.
+. . aperiat]</p>
+<p>CAR. An undecunque licet ducere translationem?--ALB.
+Nequaquam, sed tantum de honestis rebus.
+<pb n="0940D"/>
+Nam summopere fugienda est omnis turpitudo earum
+rerum, ad quas eorum animos qui audiunt
+trahet similitudo; ut dictum est: <hi>Morte Africani
+castratam rempublicam</hi> et <hi>stercus curiae.</hi> In utroque
+deformis cogitatio similitudinis. Item non sit major
+translatio quam res postulet, ut, <hi>tempestas litis.</hi> Aut
+contra minor, ut: [ <hi>aer tonat</hi> ], ceu <hi>aperto nare dormiens
+stertit.</hi> Est quoque pulchra translatio per <hi>metonymiam,</hi> 
+cum res per auctorem rei significatur,
+ut, pro bello <hi>Martem,</hi> pro frugibus <hi>Cererem.</hi> Aut
+cum virtutes et vitia pro ipsis, in quibus sunt, appellamus,
+ut: <hi>In quam domum luxuries irrupit, aut
+avaritia penetravit.</hi> Est et <hi>synecdochica</hi> translatio
+pulchra, cum ex parte totum aut ex toto partem significamus,
+<pb n="0941A"/>
+ut pro tota domo <hi>tectum</hi> dicamus, aut
+pro undis <hi>mare.</hi> </p>
+<p>CAR. Qualis oportet sit verborum conjunctio?--ALB.
+Decens et composita et compacta; ut nec sit hiulca
+vocalibus, ut: <hi>Placida aura adest.</hi> Nec aspera consonantibus,
+ut: <hi>Multum ille luget.</hi> Nec ab ultima syllaba
+prioris verbi sequens verbum incipiat, ut: <hi>Prima
+mater.</hi> Nec prima cum ultima faciat obscoenitatem, ut: <hi>Numerum nunquam intellexi.</hi> 
+ Cavendum quoque est,
+ne inania verba non rei gerendae [ <hi>Mss.,</hi> agendae],
+sed structurae tantummodo implendae causa proferantur.
+Et ut ad summum veniam, sicut reliquarum
+rerum fundamentum est sapientia, ita et in eloquentia
+quoque. Ut enim in vita, ita et in oratione nihil
+clarius [est], quam omnia sapienter fieri. Quapropter
+<pb n="0941B"/>
+oratori summopere praevidendum est, quid sibi deceat,
+et suae conveniat causae, non in sententiis solum,
+sed etiam in verbis. Non enim omnis fortuna,
+non omnis honos, non omnis auctoritas, non omnis
+aetas; nec vero locus, [aut] tempus, aut auditor
+omnis eodem aut verborum genere tractandus est,
+aut sententiarum, semperque in omni parte orationis,
+ut vitae, quid deceat, est considerandum.
+</p>
+      </div1>
+
+<div1>
+        <head> <emph>328</emph> DE MEMORIA.</head>
+<p>CAR. Quid dicis de nobilissima, ut reor, rhetoricae
+parte, <hi>memoria?</hi> --ALB. Quid aliud, quam [ <hi>Mss.,</hi> nisi]
+quod Marcus Tullius dicit, quod thesaurus est omnium
+rerum memoria, quae nisi custos cogitatis inventisque
+rebus et verbis adhibeatur [ <hi>Al.,</hi> adhiberetur], intelligimus
+omnia, etiamsi praeclara fuerint, in oratore
+<pb n="0941C"/>
+peritura.</p>
+<p>CAR. Suntne aliqua ejus praecepta, quomodo vel
+illa adhibenda vel augenda sit?--ALB. Non habemus
+ejus alia praecepta, nisi dicendi [ <hi>Ms.,</hi> discendi] exercitationem
+et scribendi usum, et cogitandi studium;
+et ebrietatem cavendam, quae omnibus bonis
+studiis nocet maxime; quae non solum corporis aufert
+sanitatem, sed etiam mentis [ <hi>Ms.,</hi> menti] adimit
+integritatem.</p>
+<p>CAR. Sufficiunt haec praecepta, si quis idoneus est
+ad haec implenda. Nam, ut video, tam ardua sunt
+sensu, quam rara verbis.--ALB. Etiam ardua et utilia.</p>
+</div1>
+
+<div1>
+        <head>DE PRONUNTIATIONE.</head>
+<p>CAR. Sed ordo meae interrogationis postulat ut
+tua responsio ad pronuntiationem procedat, quam
+<pb n="0941D"/>
+quintam partem artis rhetoricae [esse] in principio
+nostrae disputationis memini te dixisse, magister.--ALB. <hi>Pronuntiatio</hi> 
+ est verborum dignitas, vocis sensibus
+accommodatio [ <hi>Al.,</hi> accommodata], et corporis
+moderatio. Haec enim in tantum excellit, ut etiam
+secundum sententiam maximi Tullii indocta oratio
+laudem [tamen] consequatur, si optime pronuntietur
+[ <hi>Mss.,</hi> proferatur]. Et quantumvis expolita, si indecenter
+pronuntietur, contemptum irrisionemque meretur,
+nisi forte tibi, domine mi rex, aliter videatur.</p>
+<p>CAR. Mihi nequaquam aliter. Sed hujus quoque
+partis praecepta sequenda vel vitia cavenda velim ut
+indices [ <hi>Mss.,</hi> dicas].--ALB. Primo exerceri debet
+vocis et spiritus moderatio, et corporis et linguae
+<pb n="0942A"/>
+motus, quae non tam artis sunt, quam laboris. Vitia
+quoque, si quae [ <hi>Mss.,</hi> qua] sunt, oris diligenti cura
+sunt emendanda. Nec verba sint inflata vel anhelata,
+vel in faucibus frendentia, nec oris inanitate resonantia,
+non aspera frendentibus dentibus, non hiantibus
+labris prolata, sed pressim et aequabiliter [ <hi>Ms.,</hi> 
+aequaliter] et leniter et clare pronuntiata, ut suis
+quaeque litterae sonis enuncientur, et unumquodque
+verbum legitimo accentu decoretur, nec immoderato
+clamore vociferetur, vel ostentationis causa frangatur
+oratio; verum pro locis, rebus, personis, causis
+et temporibus dispensanda est. Nam alia simplicitate
+narranda sunt, alia auctoritate suadenda, alia cum
+indignatione depromenda, alia miseratione flectenda,
+ut semper vox et oratio suae causae conveniat. Haec
+<pb n="0942B"/>
+te praecepta ad pronuntiationis laudem deducunt, et
+tibi honestatem et tuae causae fidem efficiunt [ <hi>Ms.,</hi> 
+efficient].</p>
+<p>CAR. Quid est quod paulo ante corporis moderationem
+dixisti esse observandam?--ALB. Dixi quia
+necessarie observandum est, ut recta sit facies, ne
+labra detorqueantur, ne immodicus hiatus distendat
+rictum, ne supinus vultus, ne dejecti in terram oculi,
+ne inclinata cervix, neque elata aut depressa supercilia.
+Infinitum enim in his quoque rebus momentum
+est, quia nihil quod non decet, placere potest. Et
+ut ait M. Tul., <hi>Caput artis est decere quod facias.</hi> 
+Labra lambere vel mordere deforme est, cum etiam
+in efficiendis verbis modicus esse debeat eorum motus.
+Ore enim magis quam labris loquendum est.</p>
+<p>
+          <pb n="0942C"/>CAR. Haec, venerande magister, jucunda esse et
+honesta fateor, mihique multum placabilia: sed, ut
+video et intelligo, jugem exercitationem et quotidianum
+usum postulant, et ad plenam consummationem,
+nisi continua meditatione et instanti exercitatione,
+non possunt pervenire, sine qua nullam
+disciplinam esse illustrem puto.--ALB. Ita est,
+domine mi rex, ut dicis. Nam exercitatio ingenium
+et naturam saepe vincit, et usus omnium magistrorum
+praecepta superabit. Quamobrem inventio, et
+dispositio, et elocutio, et memoria et pronuntiatio
+usu acri et exercitatione intentissima convalescunt
+[ <hi>Al.,</hi> convalescente]. Naturae enim vicem pene obtinet
+consuetudo. Nam in arte qualibet exercitata consuetudo
+confidentiam constantiamque procreat, sine
+<pb n="0942D"/>
+qua nil ars proficit. Quid enim timidis arma? Amet
+laudem juvenis, magnumque sciat esse, multis tacentibus,
+solum audiri. Nam licet ipsa vitium sit
+ambitio, frequenter tamen <emph>329</emph> causa virtutum est.
+Discat ab adolescentia non reformidare ante multos
+loqui, ut eum nec metus [frangat], nec ultra modum
+reverentia retardet, ut cum omnibus oratoris sit
+opibus instructus, animi quoque praestantia et fiducia
+oris illi non desit.</p>
+<p>CAR. Quapropter, ut mihi videtur, illis sermocinandi
+ratio, qui causis civilibus et negotiis saecularibus
+interesse aestimandi sunt, mox a pueritia multo
+studio habenda est. Vocis quoque [et verborum] exercitatio,
+ut ab ineunte aetate assuescat, vocis fiducia
+<pb n="0943A"/>
+et verborum copia, et decenti corporis motu, ut sine
+formidine faciat in publicis quaestionibus, quod cum
+consuetudine gessit in privatis.--ALB. Vere intelligis
+et optime prosequeris. Nam ut in castris miles,
+sic in domo orator debet erudiri; ut quod solus exercuerat,
+inter multos facere ne [ <hi>Mss.,</hi> non] formidet.</p>
+<p>CAR. Jam quoque necesse esse video, ut domesticus
+usus cavere incipiat, quod publicus conventus
+detrahere possit. Nec enim inhonestis verbis inter
+suos uti debet, qui honestis inter alienos loqui desiderat.
+Cum enim in omni parte vitae honestas pernecessaria
+sit, maxime in sermonibus, quia fere cujusque
+mores sermo probat, nisi tibi, magister, aliter
+videatur.--ALB. Mihi vero de hac re nil aliud videri
+potest, ac ideo consuetudinaria sermocinatione verba
+<pb n="0943B"/>
+sint lecta, honesta, lucida, simplicia, plano ore,
+vultu quieto, facie composita, sine immoderato cachinno,
+clamore nullo prolata. Nam bonus modus
+est in loquendo, tanquam in ambulando, clementer
+ire, sine saltu, sine mora, quatenus omnia medii
+moderaminis temperantia fulgeant, quae est una de
+quatuor virtutibus, de quibus caeterae tanquam radicibus
+procedunt virtutes, in quibus est animae nobilitas,
+vitae dignitas, morum honestas et laus disciplinae.</p>
+<p>CAR. Intelligo comicum [ <hi>Mss.,</hi> philosophicum] illud
+proverbium non solum in moribus, sed etiam in
+verbis esse necessarium.--ALB. Quodnam?--CAR. <hi>Ne quid nimis.</hi> </p>
+</div1>
+
+<div1>
+        <head>DE VIRTUTIBUS.</head>
+<p>
+          <pb n="0943C"/>ALB. Est, et vere est in omni re necessarium, quia
+quidquid modum excedit, in vitio est. Ideo virtutes
+in medio positae sunt, de quibus tuae venerandae auctoritati
+plura dicere potuissem, si disputatio nostra
+ad finem non festinaret; et si non superfluum videretur
+tecum de virtutibus agere, quem virtutum non
+tantum scientia, sed etiam ornat efficientia.</p>
+<p>CAR. Non tamen te, magister, prius dimittam calamum
+responsionis claudere, quam mihi nomina et
+partes quatuor virtutum exponas, quas radices aliarum
+esse virtutum dixisti. Paulo ante inter nos constitit,
+sermocinationis exercitationem esse necessariam.
+In quo melius est habendum sermonis studium,
+quam in virtutum excellentia, quae utrinque,
+et scribentibus et legentibus multum prodesse valet?--ALB.
+<pb n="0943D"/>
+Prodest, ut dicis, domine mi rex, sed inter
+utrumque coarctor. Nam succincta brevitas pauca
+postulat, et res ardua plura desiderat.</p>
+<p>CAR. Tempera te inter utrumque, ne aut prolixitas
+fastidium, aut brevitas ignorantiam generet.--ALB.
+Primo sciendum est, quod quaedam res tam clarae et
+tam nobiles sunt, ut non propter aliud emolumentum
+expetendae sint, sed propter suam solummodo
+dignitatem amandae sunt et exsequendae.</p>
+<p>CAR. Has ipsas res magnopere velim agnoscere
+[ <hi>Mss.,</hi> cognoscere].--ALB. Eae sunt virtus, scientia,
+veritas, amor bonus.--CAR. Nunquid [non] has Christiana
+religio apprime laudat?--ALB. Laudat et colit.--CAR.
+Quid philosophis cum iis?--ALB. Has
+<pb n="0944A"/>
+intellexerunt in natura humana, et summo studio
+coluerunt.--CAR. Quid tunc distat inter philosophum
+talem et Christianum?--ALB. Fides et baptisma.</p>
+<p>CAR. Prosequere tamen philosophicas definitiones
+de virtutibus; et primum dic, quid sit ipsa virtus?--ALB.
+Virtus est animi habitus, naturae decus, vitae
+ratio, morum nobilitas.--CAR. Quot habet partes?--ALB.
+Quatuor: prudentiam, justitiam, fortitudinem,
+temperantiam.--CAR. Quae est <hi>prudentia?</hi> --ALB.
+Rerum et naturarum scientia.--CAR. Quot
+habet partes?--ALB. Tres: memoriam, intelligentiam,
+providentiam.--CAR. Harum quoque definitiones
+dicito.--ALB. Memoria est, per quam animus
+repetit illa quae fuerunt. Intelligentia, per quam
+<pb n="0944B"/>
+ea perspicit quae sunt. Providentia, per quam futurum
+aliquid praevidetur, antequam fiat.</p>
+<p> <emph>330</emph> CAR. Justitiae rationem expone.--ALB. <hi>Justitia</hi> 
+est habitus animi unicuique rei propriam tribuens
+dignitatem. In hac divinitatis cultus et humanitatis
+jura, et aequitas totius vitae conservatur.--CAR.
+Ejus quoque partes pande.--ALB. Partim illa est
+ex naturae jure, partim ex consuetudinis usu.--CAR.
+Quomodo ex naturae jure?--ALB. Quia partes illius
+quaedam naturae vis [ <hi>Al.,</hi> quasdam natura] inserit,
+ut religionem, pietatem [gratiam], vindicationem,
+observantiam, veritatem.--CAR. De his
+singulis lucidius aperi.--ALB. <hi>Religio</hi> est, quae superioris
+cujusdam naturae, quam divinam vocant,
+curam ceremoniasque affert. <hi>Pietas,</hi> per quam sanguine
+<pb n="0944C"/>
+conjunctis, patriaeque benevolis officium, diligensque
+tribuitur cultus. <hi>Gratia,</hi> in qua amicitiarum
+[ <hi>Mss.,</hi> inimicitiarum] et officiorum alterius memoria
+et remunerandi voluntas continetur. <hi>Vindicatio,</hi> per
+quam jus aut injuria et omnino omne, quod obfuturum
+est, defendendo aut ulciscendo propulsatur. <hi>Observantia,</hi> 
+ qua homines aliqua dignitate antecedentes
+cultu quodam et honore dignamur. <hi>Veritas,</hi> per
+quam ea quae sunt, aut quae fuerunt, aut quae futura
+sunt, indicantur [ <hi>Ms.,</hi> dicuntur].--CAR. Quomodo ex
+consuetudinis usu justitia servatur?--ALB. Ex pacto,
+pari, judicato [et] ex lege.--CAR. Plus quaero et de
+his quoque.--ALB. <hi>Pactum</hi> est quod inter aliquos
+convenit. <hi>Par</hi> in omnes aequabile est. <hi>Judicatum,</hi> 
+quod alicujus magni viri, aut aliquorum sententiis
+<pb n="0944D"/>
+constitutum est. <hi>Lex</hi> est omni populo scriptum jus,
+quid cavere vel quid observare debeat.</p>
+<p>CAR. Nunc fortitudinem cum suis partibus ut depromas
+efflagito.--ALB. <hi>Fortitudo</hi> est magnanima
+periculorum et laborum perpessio. Ejus partes sunt
+magnificentia, fidentia, patientia, perseverantia.--CAR.
+Harum rationes patefac.--ALB. <hi>Magnificentia</hi> 
+est rerum magnarum et excelsarum cum animi ampla
+quadam et splendida propositione cogitatio, atque
+administratio [ <hi>Edit.,</hi> animi invitatio]. <hi>Fidentia</hi> est,
+per quam magnis et honestis in rebus multum animus
+in se fiduciae certa cum spe collocavit. <hi>Patientia</hi> 
+est honestatis aut utilitatis causa rerum arduarum
+aut difficilium voluntaria ac diuturna perpessio. <hi>Perseverantia</hi> 
+<pb n="0945A"/>
+est in ratione bene considerata stabilis et
+perpetua permansio.</p>
+<p>CAR. Restat [tibi] ut de temperantia dicas, a qua
+orta est nobis de virtutibus inquisitio: cujus proprietatem
+et partium illius audire exspecto.--ALB. <hi>Temperantia</hi> 
+ est rationalis [ <hi>Mss.,</hi> rationabilis] in libidinem
+atque in alios non rectos impetus [animi firma
+et moderata] dominatio [ <hi>Edit.,</hi> impetus moderatio].
+Ejus partes sunt: continentia, clementia, modestia. <hi>Continentia</hi> 
+ est, per quam omnis mala cupiditas magna
+consilii gubernatione regitur et deprimitur. <hi>Clementia</hi> 
+est, per quam injuria et odia miti animo retinentur. <hi>Modestia</hi> 
+ est, per quam totius vitae modus
+seu animi seu corporis motibus [ <hi>Edit.,</hi> moribus]
+ubique honesti cura servatur.</p>
+<p>
+          <pb n="0945B"/>CAR. Honor eximius est coram hominibus hanc
+servanti, et laus apud Dominum [ <hi>Mss.,</hi> Deum]. Sed
+miror nos Christianos, si [illi] philosophi has virtutes
+ob illarum tantum dignitatem vel laudem vitae
+servaverunt, cur nos ab iis in multis devio errore
+declinamus, cum haec nunc in fide et charitate servantibus
+[ <hi>Mss.,</hi> observantibus] aeternae gloriae ab ipsa
+veritate Christo Jesu praemia pollicentur?--ALB.
+Plus miserandi quam mirandi sumus, quia plurimi
+ex nostris sunt, quos nec terror poenarum, nec gloria
+praemiorum ad virtutum dignitatem revocat.</p>
+<p>CAR. Agnosco et sine lacrymis non dico multos
+esse tales. Attamen rogo, ut, quam breviter possis,
+edisseras quomodo hae excellentes virtutes in nostra
+religione Christiana intelligendae atque observandae
+<pb n="0945C"/>
+sint?--ALB. Nonne tibi videtur sapientia esse, qua
+Deus secundum modulum humanae mentis intelligitur
+et timetur, et futurum ejus creditur judicium?</p>
+<p>CAR. Intelligo [et assentio] nihil esse hac sapientia
+[ <hi>Mss.,</hi> huic sapientiae] excellentius. Et in Job
+recolo scriptum: Ecce hominis sapientia, pietas. [Et
+quid pietas, nisi Dei cultus, qui] Graece dicitur <foreign xml:lang="greek">Θεοσέβεια</foreign>
+ [ <hi>Mss.,</hi> theosebion].--ALB. Bene intelligis
+et vere. Sed quid tibi justitia videtur esse, nisi charitas
+Dei ejusque mandatorum observatio?</p>
+<p>CAR. Et hoc agnosco. Nihil hac justitia justius,
+imo nullam aliam esse nisi istam.--ALB. Nunquid
+non fortitudinem esse cernis, qua hostis antiquus
+vincitur, et adversa mundi fortiter tolerantur?</p>
+<p>
+          <pb n="0945D"/> <emph>331</emph> CAR. Cerno equidem, nec aliquid hac victoria
+laudabilius aestimo.--ALB. An temperantia non
+est, quae libidinem refrenat, avaritiam reprimit,
+omnes animi impetus sedat et temperat?--CAR. Est
+et vere [est, et] omni homini valde necessaria. Sed
+adhuc quaero, ad quem finem harum virtutum observatio
+<pb n="0946A"/>
+spectet?--ALB. Ut diligatur Deus et proximus.
+An aliud aestimas</p>
+<p>CAR. Nil equidem aliud. Sed quam breve auditu
+est, tam difficile factu est et arduum.--ALB. Quid
+facilius est quam amare species pulchras, et dulces
+sapores, sonos suaves, odores fragrantes, tactus jucundos,
+honores et felicitates saeculi? Haec ne amare
+facile est animae, quae velut volatilis umbra recedunt;
+et Deum non amare, qui est aeterna pulchritudo,
+aeterna suavitas, aeterna dulcedo, aeterna fragrantia,
+aeterna jucunditas, perpetuus honor, indeficiens felicitas?
+Maxime cum divinae Scripturae nil aliud nobiscum
+agant, nisi ut diligamus Deum et Dominum nostrum
+ex toto corde, ex tota anima et ex tota mente,
+et proximum nostrum tanquam nosmetipsos. Nam
+<pb n="0946B"/>
+promissum habemus ab illo, qui fallere ignorat: <hi>Jugum,</hi> 
+inquit, <hi>meum suave est et onus meum leve.</hi> Laboriosior
+est enim amor hujus mundi quam Christi.
+Quod enim in illo anima quaerit, non invenit, id est,
+felicitatem et aeternitatem; quoniam haec infima pulchritudo
+transit et recedit, vel amantem deserit, vel
+ab amante deseritur. Teneat ergo anima ordinem
+suum.</p>
+<p>CAR. Quis est ordo animae?--ALB. Ut diligat, quod
+superius est, id est, Deum; et regat, quod inferius
+est, id est, corpus; et socias animas dilectione nutriat
+et foveat. His enim sacrificiis purgata atque
+exonerata anima ab hac laboriosa et aerumnosa vita
+revolabit [ad quietem] et intrabit [ <hi>Al.,</hi> emigrabit] in
+gaudium Domini sui.</p>
+<p>
+          <pb n="0946C"/>CAR. Magnum quemdam virum et vere beatum
+praedicas, magister.--ALB. Magnum te faciat Deus
+et vere beatum, domine mi rex, et in hac virtutum
+quadriga, de qua paulo ante egimus, ad coelestis regni
+arcem geminis dilectionis pennis saeculum hoc nequam
+transvolare concedat.</p>
+<p>CAR. Fiat, fiat, gratia divina donante.--ALB. Sermo
+iste noster, qui de volubili civilium quaestionum
+ingenio [ <hi>Al.,</hi> genio] initium habuit, hunc aeternae
+stabilitatis habeat finem, ne aliquis nos incassum
+tantum disputando itineris peregisse contendat.</p>
+<p>CAR. Quis est, qui frustra sermocinari audeat dicere,
+si aut honestarum [est saeculi] scrutator [curiosus]
+artium, aut excellentium sectator virtutum?
+Nam me, ut fateor, ad has inquisitiones scientiae
+<pb n="0946D"/>
+amor adduxit: et tibi gratiam habeo, quod inquisita
+non negasti. Ac ideo hanc tuarum responsionum benevolentiam
+probo, et studiosis profuturam esse arbitror;
+si modo macula livoris legentem non corrumpit.
+</p>
+      </div1>
+
+
+<div1>
+        <head>SCHEMATA <hi>Quae sequuntur, in cod. mss. S. Emmerami, Frisingensi, aliis, atque in editione Duacensi anni 1564 figuris repraesentantur.</hi> </head>
+        <pb n="0945"/>
+        <head>I.</head>
+ 
+<p>Oratoris
+specialis
+diffinitio</p>
+<p>Vir bonus</p>
+<p>Natura
+Moribus
+Artibus</p>
+<p>Dicendi
+Peritus
+esse debet</p>
+<p>Natura
+Doctrina
+Usu</p>
+</div1>
+
+<div1>
+        <head>II.</head>
+ 
+<p>Partes
+Rhetoricae
+sunt quinque</p>
+<p>Inventio
+Dispositio
+Elocutio
+Memoria
+Pronuntiatio
+</p>
+      </div1>
+
+<div1>
+        <head>III.</head>
+
+<pb n="0947"/> 
+<p>Genera
+causarum
+Rhetoricae
+sunt tria
+principalia</p>
+<p>Demonstrativum</p>
+<p>In laude
+In vituperatione</p>
+<p>Deliberativum</p>
+<p>In suasione
+In dissuasione</p>
+<p>Judiciale</p>
+<p>In actione et
+defensione
+In praemii petitione
+et negatione</p>
+</div1>
+
+<div1>
+        <head> <emph>332</emph> IV.</head>
+ 
+<p>Status
+causarum
+sunt aut</p>
+<p>Rationales</p>
+<p>Conjectura
+Finis
+Qualitas
+Translatio</p>
+<p>Judicialis
+Negotialis</p>
+<p>Absoluta
+Assumptiva</p>
+<p>Concessio
+Remotio
+Relatio
+Comparatio</p>
+<p>Purgatio
+Deprecatio</p>
+<p>Legales</p>
+<p>Scriptum et voluntas.
+Leges contrariae.
+Ambiguitas.
+Collectio.
+Diffinitio.</p>
+</div1>
+
+<div1>
+        <head>V.</head>
+ 
+<p>Omnis
+Controversia</p>
+<p>Aut simplex est
+aut juncta.
+Aut si juncta fuerit,
+ex pluribus.
+</p>
+      </div1>
+
+<div1>
+        <head>VI.</head>
+ 
+<p>Genera
+causarum
+sunt quinque</p>
+<p>Honestum
+Admirabile
+Humile
+Anceps
+Obscurum.
+</p>
+      </div1>
+
+<div1>
+        <head>VII.</head>
+ 
+<p>Partes
+orationis <note>( <hi>Al.,</hi> 
+rhetoricae artis)</note>
+sunt sex</p>
+<p>Exordium
+Narratio
+Partitio
+Confirmatio
+Reprehensio
+Conclusio
+</p>
+      </div1>
+
+<div1>
+        <head>VIII.</head>
+ 
+<p>Rhetorica
+argumentatio
+tractatur</p>
+<p>aut per
+Inductionem,
+aut per
+Ratiocinationem.</p>
+<p>Propositio
+Assumptio
+Conclusio
+Tripartita
+Quinque partita.</p>
+<p>Porro sapientiam veteres philosophiam vocaverunt, id est, omnium rerum humanarum atque divinarum
+scientiam. Hujus philosophiae tres esse partes veteres dixerunt; physicam, ethicam, logicam.
+</p>
+      </div1>
+
+<div1>
+        <head>IX.</head>
+ 
+<p>Philosophia</p>
+<p>Physica
+Ethica
+Logica.</p>
+<p> <hi>Physis</hi> natura; <hi>Physica</hi> naturalis, quae de natura omnium rerum ex contemplatione disputat. <hi>Ethis,</hi> id
+est, mos; <hi>Ethica</hi> Graece, moralis Latine, quae in actione et in causa recte vivendi versatur. <hi>Logos</hi> Graece,
+ratio Latine. <hi>Logica</hi> rationalis; quae ad discernendum verum a falsis disponitur.</p>
+</div1>
+
+<div1>
+        <head>X.</head>
+ 
+<p>De Physica.</p>
+<p>Arithmetica
+Astronomia
+Astrologia
+Mechanicia <note>( <hi>Al.,</hi> mechanica)</note>.
+Medicina
+Geometria
+Musica</p>
+<p> <hi>Arithmetica</hi> est numerorum scientia. <hi>Astronomia</hi> lex astrorum, qua oriuntur et occidunt astra. <hi>Astrologia</hi> 
+est astrorum ratio et natura et potestas, coelique conversio. <hi>Mechanica</hi> est peritia fabricae artis in
+metallis et in lignis et in lapidibus. <hi>Medicina</hi> est scientia curationum ad temperamentum et salutem corporis
+inventa [et locorum]. <hi>Geometria</hi> est disciplina mensurandi spatia et magnitudines corporum. <hi>Musica</hi> 
+est divisio sonorum, et vocum varietas, et modulatio canendi.</p>
+</div1>
+
+<div1>
+        <head>XI.</head>
+ 
+<p>Logica
+dividitur</p>
+<p>In Dialecticam
+et Rhetoricam.</p>
+<p> <hi>Dialectica</hi> est disputatio acuta verum distinguens a falso. <hi>Rhetoricae</hi> disciplina ad persuadendum quodque
+idonea.</p>
+</div1>
+
+<div1>
+        <head>XII.</head>
+ 
+<p>Dialectica
+dividitur</p>
+<p>In Isagogas
+In Categorias
+Topica
+In Periermenias
+In Diffinitiones.</p>
+<p> <emph>333</emph> <hi>Isagogae</hi> sunt introductiones; et sunt earum species quinque. <hi>Categoriae</hi> sunt praedicamenta, quae
+in decem verbis constant. <hi>Topica</hi> sunt sedes et fontes argumentorum, et sunt numero sedecim. <hi>Periermeniae</hi> 
+sunt interpretationes specierum orationis. <hi>Diffinitiones</hi> sunt circumpositiones sensuum, et sunt
+quindecim.</p>
+</div1>
+
+<div1>
+        <head>XIII.</head>
+
+<pb n="0949"/> 
+<p>Ethica
+dividitur
+in</p>
+<p>Prudentiam
+Justitiam
+Fortitudinem
+Temperantiam.</p>
+<p> <hi>Prudentia</hi> in agnitionem veritatis inducit hominem. <hi>Justitia</hi> dilectionem Dei et [amorem] proximi servat. <hi>Fortitudo</hi> 
+ vincit adversa, mortemque contemnit. Temperantia vitiosas voluptates reprimit, et omnia
+moderatur. Hae sunt quatuor virtutes principales, quae mores ornant, merita praebent, diabolum vincunt,
+coelum aperiunt. Prima intelligit; secunda diligit; tertia victoriam dat; quarta modum imponit.</p>
+</div1>
+
+<div1>
+        <head>XIV.</head>
+ 
+<p>Prudentia
+dividitur
+in</p>
+<p>Memoriam
+Intelligentiam
+Providentiam.
+</p>
+      </div1>
+
+<div1>
+        <head>XV.</head>
+ 
+<p>Justitia</p>
+<p>Naturalis</p>
+<p>Religio
+Pietas
+Gratia
+Vindicatio
+Observantia
+Veritas</p>
+<p>Consuetudinaria</p>
+<p>Pactum
+Par
+Judicatum
+Lex.</p>
+</div1>
+
+<div1>
+        <head>XVI.</head>
+ 
+<p>Fortitudo</p>
+<p>Magnificentia
+Fidentia
+Patientia
+Perseverantia.
+</p>
+      </div1>
+
+<div1>
+        <head>XVII.</head>
+ 
+<p>Temperantia</p>
+<p>Continentia
+Clementia
+Modestia.
+<l> O vos est aetas, juvenes, quibus apta loquendi</l>
+<l rend="indent">Discite: eunt anni, more fluentis aquae.</l> 
+<l>Atque dies, dociles, vacuis ne perdite rebus.</l> 
+<l rend="indent">Nec redit unda fluens, nec redit hora ruens.</l> 
+<l>Floreat in studiis virtutum prima juventus,</l>
+<l rend="indent">Fulgeat ut magno laudis honore senex.</l> 
+<l> Utere, quisque legas librum, feliciter annis [ <hi>Mss.,</hi> istum]</l>
+<l rend="indent">Auctorisque [ <hi>Mss.,</hi> auctorumque] memor dic, miserere Deus.</l> 
+<l> Si nostram, lector, festucam tollere quaeras,</l>
+<l rend="indent">Robora de proprio lumine tolle prius.</l> 
+<l> Disce tuas, juvenis, ut agat facundia causas,</l>
+<l rend="indent">Ut sis defensor, cura, salusque tuis.</l> 
+<l> Disce, precor, juvenis, motus moresque venustos.</l> 
+<l rend="indent">Laudetur toto ut nomen in orbe tuum.</l> 
+
+</p>
+      </div1>
+</body>
+  </text>
+</TEI>

@@ -1,0 +1,614 @@
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+        schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+     <fileDesc>
+         <titleStmt>
+              <title>Capitula haeresum Petri Abaelardi</title>
+              <author ref="http://viaf.org/viaf/88995118">Petrus Abaelardus<date>1079–1142</date> </author>
+         </titleStmt>
+         <editionStmt>
+              <edition>early modern edition, no apparatus</edition>
+              <editor>Jacques-Paul Migne</editor>
+         </editionStmt>
+         <publicationStmt>
+                 <publisher>J. P. Migne</publisher>
+                 <pubPlace>Parisiis</pubPlace>
+                 <date>1854</date>
+              </publicationStmt>
+          <seriesStmt>
+           <title>Patrologia Latina, vol. 182</title>
+           <idno>PetAba.CaHaPeA</idno>
+          </seriesStmt>
+          <notesStmt>
+  			<note/>
+ 		  <note>XML corrections by Jan Ctibor in 2023: isolated heads moved to corresponding divs</note>
+      </notesStmt>
+  		<sourceDesc>
+    		<p>Patrologia Latina</p>
+  		</sourceDesc>
+ 	</fileDesc>
+      <encodingDesc>
+         <projectDesc>
+        <p>this file was encoded in TEI xml for the University of Zurich's <emph>Corpus Corporum</emph> project (www.mlat.uzh.ch) by Ph. Roelli in 2019</p>
+      </projectDesc>
+          <editorialDecl>
+             <normalization>
+          <p>Classical Latin orthography</p>
+        </normalization>
+          </editorialDecl>
+      </encodingDesc>
+ 	  <profileDesc>
+		<creation>
+ 		<date/>
+  		</creation>
+  	  <langUsage>
+  		<language ident="lat">latin</language>
+  	  </langUsage>
+  	  <textClass>
+  		<keywords>
+ 		 <list>
+ 		  <item/>
+		  <item/>
+	  	 </list>
+  		</keywords>
+  		<keywords scheme="genre">
+  		 <list>
+   			<item/>
+  		</list>
+  		</keywords>
+  		<keywords scheme="period">
+ 		 <list>
+   			<item/>
+  		 </list>
+  		</keywords>
+ 	   </textClass>
+ 	</profileDesc>
+ </teiHeader>
+<text>
+ <body>	
+
+<note>
+        <div1>
+          <head>ADMONITIO IN OPUSCULUM XI.</head>
+ <emph>636</emph>
+<div3>
+            <head>1.</head>
+            <p>
+ <hi>Epistolam sequentem, quae inter Bernardinas ordine centesima nonagesima est, Horstius in classem
+tractatuum ob epistolae prolixitatem ac materiae dignitatem rejecit. Scripta fuit occasione damnatorum
+Abaelardi errorum in synodo Senonensi, quam anno 1140 frequenti Gallicanorum episcoporum consessu,
+praesente rege Ludovico Juniore, celebratam diximus in notis ad epistolam centesimam octogesimam septimam.
+In Synodica epistola, quae inter Bernardinas est centesima nonagesima prima, et in alia quae modo est ordine
+trecentesima trigesima septima, Innocentio papae significant Patres, Abaelardi errores a se damnatos, intacto
+auctore, quod ad sedem apostolicam appellasset: atque errorum capitula  « plenius contineri in litteris domini
+Senonensis: »  Has litteras non alias esse credimus, quam subsequentem Bernardi epistolam, in qua ejusmodi
+capitula referuntur, strictimque refelluntur. Eadem sunt capitula, quae Gaufrido Carnotensi episcopo et
+Bernardo direxerat Guillelmus, ex Sancti-Theodorici abbate tunc monachus Igniacensis, uti apparet ex ejus
+litteris superius editis inter Bernardinas.</hi> </p>
+          </div3>
+<div3>
+            <head>2.</head>
+            <p>
+ <hi>Capitula ista partim sibi falso imposita conquestus est, partim pro suis agnita correxit Abaelardus in
+Apologia sua, in qua Bernardum, tanquam unicum adversarium suum, ut delatorem malignum aut inconsideratum
+passim lacessit. Bernardi patrocinium adversus eas calumnias suscepere duo ipsius Abaelardi quondam
+familiares, qui ab ejus erroribus tandem resipuerant, Gaufridus, Bernardi postea notarius; et quidam abbas
+anonymus  « Nigrorum monachorum. »  Utrumque designaverat Chesnius in Notis ad Abaelardum: sed amborum
+opuscula modo typis edita sunt in tomo quarto Bibliothecae Cisterciensis: ubi eruditus editor Bertrandus
+Tisserius observat, abbatem istum anonymum alium esse a Guillelmo Sancti-Theoderici. Abbas porro erat in
+Francia, id est in metropoli Senonensi vel Remensi, teste Gaufrido, ut mox videbimus; tresque libros, adversus
+Abaelardum a se scriptos, Hugoni Rotomagensium archiepiscopo dedicavit. Eum  « dominum suum
+vocat initio libri secundi, itemque clarissimam Rotomagensium lucernam: qui catholico pectore, inquit, de
+Deo tuo sentis, catholico ore loqueris, et catholica manu caeteris excellentius scribis.</hi> » </p>
+          </div3>
+<div3>
+            <head>3.</head>
+            <p>
+ <hi>Ex capitulis errorum Abaelardo imputatis, quaedam in vulgatis ejus operibus desiderantur. Unde nonnulli
+occasionem arripiunt insimulandi Bernardum, quasi Abaelardo falsos errores affinxerit, et cum larvis
+atque umbris dimicaverit. At constat plerosque etiam in vulgatis scriptis errores deprehendi, ut suis locis
+ostendemus: et, si qua amplius non exstant, ea quondam in ipso Abaelardo legisse Guillelmum Sancti-Theodorici,
+Gaufridum, et abbatem illum anonymum Abaelardi quondam discipulum, qui et praeceptoris sui doctrinam
+callebat, et verba ipsa refert, uti et Guillelmus, tum ex Apologia, tum ex Theologia Abaelardi, quae in
+editis non comparent. Et certe Abaelardus ipse in libro secundo commentarii super Epistolam ad Romanos,
+pag. 554, quaedam in Theologia sua tractanda reservat, de quibus nulla mentio est in impressis, quae sic desinunt:
+ « Caetera desunt: »  ut appareat, Theologiam in editis mutilam esse.</hi> </p>
+          </div3>
+<div3>
+            <head>4.</head>
+            <p>
+ <hi>Itaque male omnino merentur de religione christiana, nedum de Bernardo, qui ut Abaelardum absolvant,
+Bernardum caeco, ut aiunt, zelo impulsum fuisse criminantur. Saltem cum Abaelardo ipso et ejus defensore
+Berengario agnoscant tandem, eum in quibusdam errasse. Ita enim se, quamvis non satis ex animo, reum
+agnoscit in nonnullis Abaelardus in Apologia sua, ubi haec verba:  « Scripsi forte aliqua per errorem, quae
+non oportuit: sed Deum testem et judicem in animam meam invoco, quia in his, de quibus accusor, nil per
+malitiam aut superbiam praesumpsi. »  Esto itaque malitiam, atque etiam haeresim ab eo removere liceat: at
+errores saltem aliquos, vocum novaram studium, levitatem, forsan etiam superbiam et contentionum pruriginem
+in eo dissimulare non licet. Sed demum Innocentius rescripto ad episcopos misso hominem recludi jussit
+ejusque libros comburi, quos ipse Romae flammis tradi mandavit, testante Gaufrido. Verum tandem resipuit
+Petrus, atque ab appellatione destitit consilio et hortatu Petri Venerabilis abbatis Cluniacensis, qui extremos
+ejus mores egregie laudat in epistola ad Heloissam.</hi> <emph>637</emph>
+</p>
+          </div3>
+<div3>
+            <head>5.</head>
+            <p>
+ <hi>Bernardo non impune cessit, quod Abaelardum et scriptis et verbis persecutus sit. Nam non solum
+Abaelardus censurae impatiens, sed etiam Berengarius, ejus discipulus ac defensor, quaedam in Bernardi scriptis
+erronea jactare demum ausi sunt, insigni commento. « Errasti vere, inquit Berengarius Bernardum alloquens,
+dum originem animarum de coelo asseruisti esse, »  pag. 310. Et pag. 315:  « Animarum originem de coelis
+fabularis esse, ubi sic recolo te locutum (nempe sermone decimo septimo in Cantica): Merito dixit Apostolus:
+Nostra conversatio est in coelis. »  Haec verba tua subtiliter explorata, christianae mentis palato haeresim sapiunt. » 
+Apage insanum atque impudentem nebulonem. Abbas anonymus sub finem libri secundi aliam
+Abaelardi in Bernardum calumniam profert. « Miraculum mihi est, quod a tam longo tempore, et a tantis
+viris, quorum doctrina fulget Ecclesia ut sole luna, nostro Abaelardo responsum non est, qui criminatur
+Abbatem, quod dicat, Deum et assumptum a Deo hominem unam esse in Trinitate personam: cum homo
+res corporea, et membris composita, et dissolubilis sit: Deus vero nec corporea res sit, nec membris constans,
+ut dissolvi possit. Unde nec Deus homo, nec homo Deus dicendus est, etc. Sic Nestorianum agit Abaelardus,
+cum Bernardum erroris petulanter accusat. Recte ad hunc locum Guillelmus Sancti-Theodorici in capite octavo
+contra Abaelardum  « Unde et nos similiter dicimus, Christum filium hominis in ipsa natura humanitatis suae,
+sed non ex ipsa, secundum eam quam cum Deo habet unionem, tertiam esse in Trinitate personam:
+quia sicut incarnatus Deus factus est filius hominis propter hominem assumptum, sic assumptus homo factus
+est filius Dei propter assumentem Deum.</hi> » </p>
+          </div3>
+<div3>
+            <head>6.</head>
+            <p>
+ <hi>Praeter capitula, quae dedita opera refellit Bernardus, nonnulla conglobatim recenset n. 10, contentus ea
+<pb n="1047"/>
+exposuisse, quae ab aliis etiam refutantur, scilicet a Guillelmo, et abbate anonymo. De accidentibus quae in
+Eucharistia post consecrationem remanere in aere docebat Abaelardus, ita Guillelmus sentit:  « Nobis vero videtur,
+si vobis etiam videtur, »  sic Gaufridum Carnotensem episcopum et Bernardum alloquitur,  « quod accidentia illa,
+sive prioris forma substantiae, quae, ut puto, nonnisi consonus in unum accidentium concursus est, si ibi est, in
+corpore Domini est, non formans illud, sed virtute operantis in ea sapientiae Dei aptans illud et modificans,
+ut secundum ritum mysterii et modum sacramenti habile fiat et tractabile, et gustabile in forma aliena,
+quod non poterat esse in propria. »  Item in libro de Corpore et Sanguine Domini ad Rupertum, capite tertio:
+ « Sed contra omnem saecularis philosophiae rationem et intellectum, mutata panis substantia in aliam substantiam,
+ad quoddam mysterii obsequium quaedam accidentia, quae illi inhaerebant, sic transtulit non mutata,
+ut corpus Domini, licet adsit albedo, non fiat album; nec rotunditas rotundum: sed hujusmodi accidentia
+omnia sic reservavit, ut licet vere humanitatis ejus corpori adsint, non tamen insint, non tamen illud inficiant
+vel afficiant,</hi> »  etc. <emph>638</emph>
+</p>
+          </div3>
+<div3>
+            <head>7.</head>
+            <p>
+ <hi>Caeterum sicut de Incarnatione non recte sentiebat, aut certe non recte loquebatur Abaelardus, ita
+nec etiam de gratia Christi, quam ad solam rationem a Deo concessam et ad Scripturarum admonitionem et
+ad exempla redigebat; adeoque omnibus communem esse dicebat. « Dicendum est igitur, quod homo per rationem,
+a Deo quidem datam, gratiae appositae cohaerere potest; nec Deus plus facit isti qui salvatur, antequam
+cohaereat gratiae, quam illi qui non salvatur. Sed sicut qui lapides pretiosos exponit venales, et desiderium
+videntium excitat ad emendum: similiter gratiam suam apponit omnibus, consulit Scripturis, et exemplis revocat;
+ut homines per libertatem arbitrii quam habent, gratiae cohaereant. Et infra: Vivificatio ista tribuitur
+gratiae: quia ratio, qua homo discernit, et intelligit a malo abstinendum et bene agendum, est a Deo. Et ideo
+hoc inspirante Deo agere dicitur: quia Deus per rationem, quam dedit homini, facit eum peccatum ipsum agnoscere. » 
+Haec, aliaque Guillelmus ex Abaelardi scriptis refert, haud dubie ex ejus Theologia, quae ob hoc fortasse,
+aliaque permulta, a posteris mutilata est. Neque hac in re Guillelmo, viro alioqui docto ac piissimo, fidem
+denegare licet: maxime cum in libro quarto super Epistolam ad Romanos, Abaelardus eamdem pestiferam
+doctrinam doceat pag. 653 et sequente, ubi haec verba in multis leguntur:  « Ad desiderium itaque nostrum in
+Deo accendendum, et ad regnum coeleste concupiscendum, quam praeire gratiam necesse est, nisi ut beatitudo
+illa, ad quam nos invitat; et via, qua pervenire possimus, exponatur atque tradatur? Hanc autem gratiam
+tam reprobis, quam electis pariter impertit, utrosque videlicet de hoc instruendo aequaliter: ut ex eadem fidei
+gratia, quam perceperunt, alius ad bona opera incitetur, alius prae torporis sui negligentia inexcusabilis reddatur. » 
+Et paulo post:  « Nec necesse est, ut per singula, quae quotidie nova succedunt opera, aliam Deus
+gratiam praeter ipsam fidem exponat, qua videlicet credimus, pro hoc quod facimus, tantum nos praemium adepturos. » 
+Haec idcirco commemoramus, ut omnes demum intelligant, quam impie ut de Incarnatione, ita de
+gratia Christi, si non sensit, saltem scripserit Abaelardus; et quam merito Bernardus dixerit in epistola centesima
+nonagesima secunda. « Cum de Trinitate loquitur, sapit Arium; cum de gratia, sapit Pelagium; cum
+de persona Christi, sapit Nestorium. »  Et duo quidem postrema ex dictis, et ex sequente epistola evincuntur:
+de tertio legat, qui id scire volet, Abaelardi librum Theologiae tertium sub finem; ibique inveniet ipso auctore,
+ « facile convinci eos qui nostra de fide verba abhorrent, cum videlicet audiunt Deum Patrem, et Deum Filium,
+in sensum verborum nobis esse conjunctos. »  Quo pacto?  « Interrogemus enim eos, »  inquit,  « si Sapientiam
+Dei credant, de qua scriptum est, »  Omnia in sapientia fecisti;  « et statim respondebunt se credere. »  Hoc vero
+esse Filium credere: sicut credere Spiritum sanctum non aliud esse, quam credere Dei benignitatem. Quae
+quidem si rigide accipiantur,</hi> <emph>639</emph> <hi>plusquam Arianismum, id est Sabellianismum, sapere videntur. Quanquam,
+ut ingenue fatear, hunc errorem in consequentibus rejicit, pag. 1069. Verum interest non solum recte sentire,
+sed etiam (maxime ubi de Fide agitur) recte loqui ac scribere. Hinc non immerito Guillelmus Sancti-Theoderici
+in capite tertio libri contra ipsum Abaelardum, adductis ejus verbis de aere et sigillo, de potentia et quadam
+potentia,  « quantum ad personarum destructionem, »  inquit,  « Sabellianum est; quantum ad dissimilitudinem
+et imparilitatem hoc in sententiam Arii pedibus ire est. »  Haec, inquam, ideo commemoramus, ut pudeat
+eos qui hos errores detestantur, quod Abaelardi causam suscipiant adversus Bernardum, quem praecipitis
+in Abaelardum judicii ac nimiae impetiginis accusare porro non verentur. Eodem fere modo, atque Abaelardus,
+Trinitatis mysterium explicat Guillelmus de Conchis, cujus itidem errores confutat Guillelmus Sancti-Theoderici
+abbas in epistola ad Bernardum. Adeo nihil infelicius cadere in religionem potest, quam cum philosophi
+ex sola ratione fidei nostrae mysteria explicare conantur.</hi> </p>
+          </div3>
+<div3>
+            <head>8.</head>
+            <p>
+ <hi>De toto Abaelardi negotio Gaufridus sancti Bernardi notarius ita loquitur in epistola ad Henricum cardinalem
+et episcopum Albanensem:  « Audivi etiam, quod super damnatione Petri Abaelardi diligentia vestra
+desiderat plenius nosse similiter veritatem: cujus libellos piae memoriae dominus Innocentius II papa in urbe
+Roma et in ecclesia beati Petri incendio celebri condemnavit, apostolica auctoritate haereticum illum denuntians.
+Nam et ante plures annos venerabilis quidam cardinalis et legatus Romanae Ecclesiae, Cono nomine, regularis
+quondam canonicus ecclesiae Sancti-Nicolai de Aruasia, Theologiam ejus, Suessione concilium celebrans,
+similiter concremaverat, ipsum Petrum praesentem arguens, et convictum de haeretica pravitate condemnans.
+Unde vestro si placuerit desiderio, per libellum de Vita sancti Bernardi, et per ejus epistolas missas ad curiam
+satisfiet. Inveni tamen in Clara-Valle libellum cujusdam abbatis Nigrorum monachorum, quo errores ejusdem
+Petri notantur, quem et olim me vidisse recordor: sed a multis annis, ut custodes librorum asserunt, studiose
+quaesitus, primus quaternio non potuit inveniri. Propter quod propositi nostri est in Franciam destinare ad
+monasterium, cujus abbas exstitit, qui eumdem librum composuit; et, si recuperare potero, transcribi facere
+codicem totum, et mittere vobis. Credo enim quod vestrae inquisitioni sufficere debeat, ut cognoscatis, quae,
+quemadmodum, quare sint condemnata. »  Hactenus Gaufridus ex Chesnii Notis in Abaelardum. Mittimus quae
+de viso Henrici canonici Tornacensis, ad Patres synodi Senonensis atque ad Bernardum relato, memorantur
+in Spicilegii tomo duodecimo, pag. 478 et sequente.</hi> </p>
+          </div3>
+<div3>
+            <head>9.</head>
+            <p>
+ <hi>Posteaquam haec scripseram, noster Joannes Durandus, qui tunc Romae versabatur, ex mendoso codice
+Vaticano, notato 663, ad me transmisit Capitula haeresum Petri Abaelardi, sequenti epistolae praemissa, haec
+ipsa sine dubio, quae Bernardus in fine hujusce epistolae se collegisse, ac Pontifici transmisisse significat. Idcirco
+ea hoc loco praemittere visum est ad ipsius epistolae illustrationem.</hi> 
+</p>
+          </div3>
+        </div1>
+      </note>
+
+
+<div1>
+        <head>INCIPIUNT CAPITULA HAERESUM PETRI ABAELARDI.</head>
+        <pb n="1049"/>
+        <head> <emph>640</emph> I. <hi>Horrenda similitudo de sigillo aereo, de specie et genere ad Trinitatem.</hi> </head>
+
+<pb n="1049A"/>
+<p> « Cum sapientia Dei quaedam sit potentia, sicut
+aereum sigillum est quoddam aes, liquet profecto divinam
+sapientiam ex divina potentia esse suum habere,
+ad eam videlicet similitudinem, qua sigillum
+aereum dicitur esse quod est ejus materia; vel species
+ex genere, quod quasi materia speciei dicitur
+esse, ut animal hominis. Sicut enim ex eo quod est
+aereum sigillum, exigit necessario quod aes sit, et
+ex eo quod est homo ut animal sit, sed non e contrario:
+ita divina sapientia, quae est potentia discernendi,
+exigit quod sit divina potentia, sed non
+e contrario. »  Et post pauca:  « Benignitas ipsa, quae
+hoc nomine quod Spiritus est demonstratur, non
+est in Deo potentia sive sapientia. » </p>
+</div1>
+
+<div1>
+        <head>II. <hi>Quod Spiritus sanctus non sit de substantia Patris.</hi> </head>
+
+<pb n="1049B"/>
+<p> « Cum itaque tam Filius, quam Spiritus sanctus
+ex Patre sit, hic quidem genitus, ille procedens;
+differt in eo generatio ipsa a processione, quod is
+qui generatur ex ipsa Patris substantia est, cum ipsa,
+ut dictum est, Sapientia hoc ipsum esse habeat, ut
+sit quaedam potentia. »  Et post pauca:  « Spiritus
+vero quamvis ejusdem substantiae sit cum Patre et
+Filio, unde etiam Trinitas ipsa homousion, id est
+unius substantiae, praedicatur, minime tamen ex
+substantia Patris est aut Filii, quod esset ipsum ex
+Patre vel Filio gigni: sed magis ex ipsis habet procedere,
+quod est Deum se per charitatem ad alterum
+extendere. Quodammodo etenim per amorem
+<pb n="1049C"/>
+unusquisque a se ipso ad alterum procedit, cum
+proprie, ut dictum est, nemo ad seipsum charitatem
+habere dicatur, ut sibi ipsi benignus esset, sed
+alteri: maxime autem Deus, qui nullius indiget,
+erga seipsum benignitatis affectu commoveri non
+potest, ut sibi aliquid ex benignitate impendat, sed
+erga creaturas tantum. » </p>
+</div1>
+
+<div1>
+        <head>III. <hi>Quod ea Deus solummodo possit facere, vel dimittere, vel eo modo tantum, vel eo tempore quo facit, non alio.</hi> </head>
+<p> « Hac ratione qua convincitur quod Deus Pater
+tam bonum genuit Filium quantum potuit cum videlicet
+aliter reus esset invidiae, clarum est etiam omnia
+quae facit, quantum potest, egregia facere; nec
+ullum commodum quod conferre possit, subtrahere
+<pb n="1049D"/>
+velle. »  Et post pauca:  « In tantum in omnibus quae
+Deus facit, quod bonum est attendit, ut ipso boni
+pretio potius quam voluntatis suae libito ad singula
+facienda inclinari dicatur. »  Item:  « Ex his itaque
+tam de ratione quam de scripto collatis constat, id
+solum Deum facere posse quod aliquando facit. »  Et
+post pauca:  « Qui si mala quae fiunt disturbare posset,
+nec id etiam nisi opportune faceret, qui nihil
+importune facere potest: profecto non video, quomodo
+peccatis consentiens non esset. Quis enim
+<pb n="1050A"/>
+consentire malo dicendus est, nisi is per quem etiam
+opportune disturbari posset? »  Item:  « Praedictis
+itaque rationibus vel objectorum solutionibus liquere
+reor omnibus, ea solummodo Deum posse facere,
+vel dimittere, vel eo modo tantum, vel eo tempore
+quo facit, non alio. » </p>
+</div1>
+
+<div1>
+        <head> <emph>641</emph> IV. <hi>Quod Christus non assumpsit carnem, ut nos a jugo diaboli liberaret.</hi> </head>
+<p> « Sciendum est quod omnes nostri doctores qui
+post Apostolos fuere, in hoc conveniunt, quod diabolus
+dominium et potestatem habebat super hominem,
+et jure eum possidebat. »  Et post pauca:  « Nec
+diabolus unquam jus aliquod habuit super hominem,
+sed jure eum possidebat permittente, ut carcerarius;
+nec [ut eum] Filius Dei a jugo diaboli liberaret,
+<pb n="1050B"/>
+carnem assumpsit. Et post pauca: Quomodo nos
+justificari vel reconciliari Deo per mortem Filii ejus
+dicit Apostolus, qui tanto amplius adversus hominem
+irasci debuit, quanto amplius in crucifigendo
+Filium suum deliquerit, quam in transgrediendo
+primum praeceptum suum unius pomi gustu: quomodo
+enim amplius justum fuerat? Quod si tantum
+fuerat illud Adae peccatum, ut expiari non posset
+nisi ex morte Christi: quam expiationem habebit
+ipsum homicidium, quod in Christo commissum est,
+tot et tanta scelera in ipsum vel suos commissa?
+Nunquid mors innocentis Filii tantum Deo placuit,
+ut per ipsam reconciliaretur nobis, qui hoc peccando
+commisimus, propter quod innocens Dominus est
+occisus; nec nisi hoc maximum fieret peccatum,
+<pb n="1050C"/>
+etiam levius potuit ignoscere multo nec nisi multiplicatis
+malis tam bonum facere, in quo et justiores
+facti sumus per mortem Filii Dei, quam ante
+eramus, ut a peccatis jam liberari debeamus? » 
+Item:  « Cui vero non crudele et iniquum videtur,
+ut sanguinem innocentis, et pretium aliquod quis
+requisierit, aut ullo modo ei placuerit innocentem
+interfici? nedum Deus tam acceptam mortem Filii
+habuit, ut per ipsam universo reconciliatus sit
+mundo. Haec et his similia non mediocrem movent
+quaestionem, non solum de redemptione, sed etiam
+de justificatione nostra per mortem Domini nostri
+Jesu Christi. Nobis autem videtur, quod nihilo minus
+sumus justificati in sanguine Christi; et Deo
+<pb n="1050D"/>
+reconciliati per hanc singularem gratiam nobis exhibitam,
+quod Filius suus nostram suscepit naturam
+et in ipsa nos tam verbo, quam exemplo instituendo
+usque ad mortem praestitit, nos sibi amplius per
+amorem astrinxit: ut tanto divinae gratiae accensi
+beneficio, nulla tolerare propter ipsum vestra reformidet
+charitas: quod quidem beneficium antiquos
+etiam patres, hoc per fidem exspectantes, in summum
+amorem Dei tanquam homines temporis non
+dubitamus accendisse. »  Et infra:  « Puto ergo quod
+<pb n="1051A"/>
+consilium et causa incarnationis fuit, ut mundum
+luce suae sapientiae illuminaret, et ad amorem suum
+accenderet. » </p>
+</div1>
+
+<div1>
+        <head>V. <hi>Quod neque Deus et homo, neque homo persona, quae Christus est, sit tertia persona in Trinitate.</hi> </head>
+<p> « Quando dico, Christus est tertia persona in
+Trinitate; hoc volo dicere, quod Verbum, quod ab
+aeterno tertia persona in Trinitate fuit, tertia persona
+sit in Trinitate: et ita puto quod locutio sit
+figurativa. Si enim propriam diceremus esse, cum
+hoc nomen Christus idem sonet quod Deus et homo,
+tunc talis esset sensus: Deus et homo est tertia
+persona in Trinitate. Quod penitus est falsum. » 
+Et post pauca:  « Et est sciendum, quod quamvis
+concedamus, quod Christus est tertia persona in
+<pb n="1051B"/>
+Trinitate, non tamen concedimus quod haec persona,
+quae Christus est, si tertia persona in Trinitate. » </p>
+</div1>
+
+<div1>
+        <head>VI. <hi>Quod Deus non plus faciat ei qui salvatur antequam cohaereat gratiae, quam ei qui non salvatur.</hi> </head>
+<p> « Sic iterum solet quaeri illud quod a quibusdam
+dicitur, scilicet utrum omnes homines ita sola misericordia
+salventur, ut nullus sit qui bonam voluntatem
+habere possit, nisi gratia Dei praeveniente, quae
+cor moveat, et bonam voluntatem inspiret, et inspiratam
+multiplicet, et multiplicatam conservet. Quod
+si ita est quod homo ex se nihil boni operari possit,
+aut aliquo modo ad divinam gratiam suscipiendam
+per liberum arbitrium sine auxilio gratiae se erigere
+prout <emph>642</emph> dictum est, non possit; non videtur ratio
+<pb n="1051C"/>
+quare, si peccat, puniatur. Si enim non potest
+ex se aliquid boni facere, et talis factus est qui sit
+pronior ad malum, quam ad bonum; nonne si peccat
+immunis est a culpa; et nunquid Deus, qui ita
+infirmum et fragilis naturae eum fecit, est laudandus
+de tali creatione? Imo si ita esset, nonne potius culpandus
+videretur? »  Et post pauca:  « Quod si ita
+esset quod homo ad divinam gratiam percipiendam
+se erigere sine alterius gratia non posset; non videtur
+ratio esse, quare homo inculparetur; et Dei
+gratiam non habere, potius in auctorem ipsius refundandum
+videretur. Quod ita non est, sed longe
+aliter dicendum, prout rei veritas se habet. Dicendum
+est ergo, quod homo per rationem, a Deo quidem
+datam, gratiae appositae cohaerere potest: nec
+<pb n="1051D"/>
+Deus plus facit illi qui salvatur antequam cohaereat
+gratiae, quam illi qui non salvatur. Ita enim se gerit
+Deus erga homines, quemadmodum mercator qui
+habet pretiosos lapides venales, qui videlicet exponit
+eos in foro, et aeque omnibus offert, et per ostensos
+desiderium in eis ad emendum excitat. Qui prudens
+est, sciens se eis indigere, laborat ut habeat; acquirit
+nummos, et emit eos: qui deses est et piger,
+etsi desiderium habeat, quia tamen piger est, non
+laborat, etsi fortior sit alio corpore, nec emit eos;
+et ideo culpa sua quod caret illis. Similiter Deus
+gratiam suam apponit omnibus, et consulit Scripturis
+et doctoribus eximiis, ut pro libertate arbitrii,
+qua gratiae cohaereat qui prudens est, providens
+<pb n="1052A"/>
+sibi in futuro ex libertate arbitrii qua huic cohaeret
+gratiae. Piger vero a carnalibus desideriis implicatus,
+etsi desideret beatificari, nunquam tamen vult
+laborare compescendo se a malo, sed negligit, quamvis
+per liberum arbitrium possit cohaerere gratiae;
+et sic ab omnipotenti Deo negligitur. » </p>
+</div1>
+
+<div1>
+        <head>VII. <hi>Quod Deus non debeat mala impedire.</hi> </head>
+<p> « In primis videndum est, quid sit consentire
+malo; et quid non. Ille equidem malo consentiens
+dicitur, qui cum debeat hoc prohibere, et possit,
+non prohibet: si autem debeat, et non possit: et e
+contrario si possit et non debeat; non est reus. Si
+vero nec debet, nec potest, multo minus reus censendus
+est. Et ideo Deus a consensu malorum est
+alienus, qui nec debet, nec potest mala impedire.
+<pb n="1052B"/>
+Ideo non debet, quia cum res per benignitatem illius
+eveniat eo modo, quo melius potest, nullo modo
+hoc velle debet. Ideo autem non potest, quia bonitas
+illius electo minori bono, illi quod majus est
+impedimentum minime parare potest. » </p>
+</div1>
+
+<div1>
+        <head>VIII. <hi>Quod non contraximus ex Adam culpam, sed poenam.</hi> </head>
+<p> « Sciendum est quod cum dicitur, Originale peccatum
+est in parvis; hoc dicitur pro poena temporali
+et aeterna, quae debetur eis ex culpa primi parentis. » 
+Et paulo post:  « Similiter dicitur, <hi>in quo omnes
+peccaverunt <note>(Rom. V, 12)</note>
+          </hi>: ideo scilicet, quia seminarium
+omnium erat in illo qui peccavit. Non tamen
+inde provenit, quod omnes peccassent qui non erant:
+et qui non est, non peccat. » </p>
+</div1>
+
+<div1>
+        <head>IX. <hi>Quod corpus Domini non cadit in terram.</hi> </head>
+
+<pb n="1052C"/>
+<p> « De speciebus panis et vini quaeritur, si sint modo
+in corpore Christi, sicut prius erant in substantia
+panis et vini, quae versa est in corpus Christi: an
+sint in aere. Sed verisimilius est quod sint in aere,
+cum sint in corpore Christi sua lineamenta, et suam
+speciem habeat, sicut alia corpora humana. Species
+vero istae, scilicet panis et vini, fiunt in ore ad
+celandum et obtegendum corpus Christi. »  Et post
+pauca:  « Hic autem quaeritur de hoc quod qui videtur
+esse multitud . . . unde et praecipitur, quod a Sabbato
+usque ad Sabbatum servetur, sicut de panibus propositionis
+factum fuisse legitur, a muribus etiam
+corrodi videtur, et de manu sacerdotis vel diaconi
+<pb n="1052D"/>
+in terra cadere. Et ideo quaeritur, quare Deus permittat
+ista fieri in corpore suo. <emph>643</emph> An fortassis
+non ita fiat in corpore, sed tantum ita faciat apparere
+in specie? Ad quod dicimus, quod revera non
+est sic in corpore, sed Deus ita in speciebus ipsis
+propter negligentiam ministrorum reprimendam
+habere facit: corpus vero suum, prout ei placet,
+reponit et conservat.</p>
+</div1>
+
+<div1>
+        <head>X. <hi>Quod propter opera nec melior, nec pejor efficiatur homo.</hi> </head>
+<p> « Solet quaeri quid a Domino remuneretur, opus,
+an intentio, seu utrumque. Auctoritas autem videtur
+velle, quod opera a Deo aeternaliter remunerentur:
+ait namque Apostolus, <hi>Reddet Deus unicuique
+secundum opera sua <note>(Rom. II, 6)</note>
+          </hi>. Et Athanasius ait.
+<pb n="1053A"/>
+Reddituri sunt de factis propriis rationem. Et paulo
+post ait: Et qui bona egerunt, ibunt in vitam aeternam;
+qui vero mala, in ignem aeternum <note>(Matth. XXV,
+46, et Joan. V, 29)</note>. Nos vero dicimus, quod aeternaliter
+a Deo remunerentur, sive ad bonum, sive ad
+malum: nec propter opera pejor, vel melior efficitur
+homo, nisi dum operatur, fortassis voluntas ejus in
+aliquo augmentetur. Nec est contra Apostolum vel
+alios auctores; quia cum Apostolus dixit, <hi>Reddet
+unicuique,</hi> etc., ibi effectum pro causa posuit, opus
+scilicet pro voluntate seu intentione. » </p>
+</div1>
+
+<div1>
+        <head>XI. <hi>Quod non peccaverunt qui Christum crucifixerunt ignoranter; et quod non sit culpae adscribendum quidquid fit per ignorantiam.</hi> </head>
+<p> « Opponit de Judaeis qui Christum crucifixerunt,
+<pb n="1053B"/>
+et de aliis qui martyres persequendo putabant se
+obsequium praestare Deo: et de Eva .... .... quae non
+egit contra conscientiam, quoniam seducta est, et
+tamen certum est eam peccasse. Ad quod nos dicimus,
+quod revera illi simplices Judaei non agebant
+contra conscientiam, sed potius zelo legis suae Christum
+persequebantur; nec putabant se male agere,
+et ideo non peccabant: nec propter hoc aliqui eorum
+damnati sunt, sed propter praecedentia peccata, merito
+quorum in istam caecitatem devoluti sunt. Et
+inter illos erant electi illi, pro quibus Christus oravit,
+dicens: <hi>Pater, dimitte illis, quia nesciunt quid
+faciunt <note>(Luc. XXIII, 34)</note>
+          </hi>. Nec oravit ut hoc peccatum
+eis dimitteretur, cum hoc peccatum non esset, sed
+potius peccata praecedentia. » </p>
+</div1>
+
+<div1>
+        <head>XII. <hi>De potestate ligandi et solvendi.</hi> </head>
+
+<pb n="1053C"/>
+<p> « Illud quod in Matthaeo legitur, <hi>Quaecunque ligaveris
+super terram <note>(Matth. XVI, 19)</note>
+          </hi>, etc., sic intelligendum
+est: <hi>Quaecunque ligaveris super terram,</hi> id
+<pb n="1054A"/>
+est in praesenti vita, <hi>erit ligatum et in coelis,</hi> id est
+in praesenti Ecclesia. »  Et post pauca:  « Huic sententiae,
+qua dicimus Deum solum dimittere peccata,
+Evangelium videtur obviare: ait namque Christus
+ad discipulos suos: <hi>Accipite Spiritum sanctum; quorum
+remiseritis peccata remittuntur eis <note>(Joan. XX,
+22, 23)</note>
+          </hi>. Sed nos dicimus quod hoc dictum est solis
+Apostolis, non successoribus eorum. »  Et statim
+subditur:  « Si quis tamen successoribus eorum
+convenire hoc dixerit, ad modum supradictae auctoritatis
+hanc quoque exponere decet. » </p>
+</div1>
+
+<div1>
+        <head>XIII. <hi>De suggestione, delectatione, et consensu</hi> </head>
+<p> « Sciendum quoque quod suggestio non est peccatum
+illi cui suggestio fit, nec delectatio consequens
+suggestionem, quae delectatio inest ex infirmitate et
+<pb n="1054B"/>
+memoria voluptatis, quae est in impletione illius rei
+quam adversarius suggerit; sed solus consensus, qui
+et contemptus Dei dicitur, in quo peccatum consistit. » 
+Et post pauca:  « Nec dicimus quod voluntas
+faciendi hoc vel illud, nec et ipsum opus sit peccatum,
+sed potius, ut superius dictum est, ipse Dei
+contemptus ex aliqua voluntate. » </p>
+</div1>
+
+<div1>
+        <head>XIV. <hi>Quod ad Patrem proprie vel specialiter pertinet omnipotentia.</hi> </head>
+<p> « Si potentiam tam ad notitiam subsistendi, quam
+ad efficaciam operationis referamus, invenimus ad
+proprietatem personae Patris proprie vel specialiter
+omnipotentiam attinere: quod non solum cum caeteris
+duabus personis aeque omnia efficere potest,
+verum etiam ipse solus a se, non ab alio existere
+<pb n="1054C"/>
+habet; et sicut habet a se existere, ita etiam ex se
+habet posse. » </p>
+<p>
+          <emph> <hi>Haec sunt Capitula Theologiae, imo Stultologioe
+Petri Abaelardi.</hi> </emph>
+
+
+</p>
+      </div1>
+</body>
+  </text>
+</TEI>

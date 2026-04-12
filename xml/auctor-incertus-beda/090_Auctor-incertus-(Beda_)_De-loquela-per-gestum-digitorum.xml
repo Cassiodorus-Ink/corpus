@@ -1,0 +1,613 @@
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+        schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+     <fileDesc>
+         <titleStmt>
+              <title>De loquela per gestum digitorum</title>
+              <author>Auctor incertus (Beda?)<date/> </author>
+         </titleStmt>
+         <editionStmt>
+              <edition>early modern edition, no apparatus</edition>
+              <editor>Jacques-Paul Migne</editor>
+         </editionStmt>
+         <publicationStmt>
+                 <publisher>J. P. Migne</publisher>
+                 <pubPlace>Parisiis</pubPlace>
+                 <date>1850</date>
+              </publicationStmt>
+          <seriesStmt>
+           <title>Patrologia Latina, vol. 90</title>
+           <idno>AuInBe.DeLoPeG</idno>
+          </seriesStmt>
+          <notesStmt>
+  			<note/>
+ 		  <note>XML corrections by Jan Ctibor in 2023: isolated heads moved to corresponding divs</note>
+      </notesStmt>
+  		<sourceDesc>
+    		<p>Patrologia Latina</p>
+  		</sourceDesc>
+ 	</fileDesc>
+      <encodingDesc>
+         <projectDesc>
+        <p>this file was encoded in TEI xml for the University of Zurich's <emph>Corpus Corporum</emph> project (www.mlat.uzh.ch) by Ph. Roelli in 2019</p>
+      </projectDesc>
+          <editorialDecl>
+             <normalization>
+          <p>Classical Latin orthography</p>
+        </normalization>
+          </editorialDecl>
+      </encodingDesc>
+ 	  <profileDesc>
+		<creation>
+ 		<date/>
+  		</creation>
+  	  <langUsage>
+  		<language ident="lat">latin</language>
+  	  </langUsage>
+  	  <textClass>
+  		<keywords>
+ 		 <list>
+ 		  <item/>
+		  <item/>
+	  	 </list>
+  		</keywords>
+  		<keywords scheme="genre">
+  		 <list>
+   			<item/>
+  		</list>
+  		</keywords>
+  		<keywords scheme="period">
+ 		 <list>
+   			<item/>
+  		 </list>
+  		</keywords>
+ 	   </textClass>
+ 	</profileDesc>
+ </teiHeader>
+<text>
+ <body>	
+
+<div1>
+        <head>IN EUMDEM LIBRUM EPISTOLA CUJUSDAM DOCTI AD LECTOREM.</head>
+
+<pb n="0685"/>
+<p>
+          <pb n="0685A"/>Quoniam fortasse ut res quaedam nova computandi
+ratio a doctissimo Beda tradita, ita etiam levius
+quidpiam tibi facile videri possit, quam quod
+te (viro gravissimo) dignum sit, statui e re fore, si
+tibi cum Graecorum tum Latinorum testimonia quaedam
+proferrem, quibus hanc numerandi rationem
+haud modo nostris, isque antiquioribus quam Beda
+ac Hieronymus fuerint, verum etiam ipsis Graecis in
+usu fuisse perspicias. Ita enim facile fore confido,
+ut munus nostrum tam gratum tibi futurum sit quam
+quod gratissimum. Quare jam Plutarchum illum
+Chaeroneum primum, testimonium Graece dicentem
+audiamus.</p>
+</div1>
+
+<div1>
+        <head> <hi>Plutarchus, per initia Apophthegmatum regum et impp.</hi> </head>
+<p> <foreign xml:lang="greek">Ὁρόντης ὁ βασιλέως ὁ Ἀρταξέρξου γαμβρὸς, ἀτιμίᾳ
+περιπεσὼν δι' ὀργήν καὶ καταγνωσθεὶς, ἔφη, καθάπερ οἱ
+τῶν ἀριθμητικῶν δάκτυλοι, νῦν μὲν μυριάδας, νῦν δὲ
+μονάδα τιθέναι δύνανται, τὸ αὐτὸ καὶ τοὺς τῶν βασιλέων
+φίλους, νῦν μὲν τὸ πᾶν δύνασθαι, νῦν δὲ τοὐ λάχιστον.</foreign>
+<pb n="0685B"/>Hoc est, <hi>Orontes regis Artaxerxis gener, cum ob
+iram inhonoratus condemnatusque jaceret: Quemadmodum</hi> 
+(inquit) <hi>computatorum digiti nunc decem millia,
+nunc unum significare possunt, eodem modo et
+regum amici quandoque omnia, quandoque minimum
+possunt.</hi> </p>
+</div1>
+
+<div1>
+        <head> <hi>Macrobius, Saturnal. lib.</hi> I.</head>
+<p>Inde et simulacrum ejus plerumque fingitur manu
+dextera trecentum, et sinistra sexaginta quinque
+numerum tenens, ad demonstrandam anni dimensionem.</p>
+</div1>
+
+<div1>
+        <head> <hi>Plinius, natur. Hist. lib.</hi> XXXIV, <hi>cap.</hi> 7.</head>
+<p>Janus geminus a Numa rege dicatus, qui pacis
+bellique argumento colitur, digitis ita figuratis, ut
+<pb n="0686A"/>
+trecentorum quinquaginta quinque dierum nota, per
+significationem anni, temporis et aevi, se deum indicaret.
+Sed ut obiter utrumque auctorem emendemus,
+rectius apud Plinium scriptum est quinquaginta
+quinque, quam apud Macrobium sexaginta
+quinque; nam profecto quam anni dimensionem
+statua a Numa esset constituta? aut certe quonam
+pacto ea potuit tunc anni ratio indicari, quam multis
+post annis C. Caesar pont. max. instituisset? Verba
+autem illa duo apud Plinium (per significationem)
+ut adulterina inducenda sunt.</p>
+</div1>
+
+<div1>
+        <head> <hi>Apuleius, Apologia</hi> 2.</head>
+<p>Si triginta annos pro decem dixisses, posses videri
+pro computationis gestu errasse, quos circulare
+debueris digitos aperuisse. Cum vero quadraginta,
+quae facilius caeteris porrecta palma significantur,
+ea quadraginta tu dimidio auges, non potes
+digitorum gestu errasse, nisi forte triginta annorum
+Pudentillani ratus, binos, cujusque anni consules
+<pb n="0686B"/>
+numerasti.</p>
+</div1>
+
+<div1>
+        <head> <hi>Quintilianus, Orat. Instit. lib.</hi> I.</head>
+<p>Nam cum sit geometria divisa in numeros atque
+formas, numerorum quidem notitia non oratori modo,
+sed cuicunque primis saltem litteris erudito necessaria
+est. In causis vero vel frequentissime versari
+solet, in quibus actor, non dico, si circa summas
+trepidat, sed si digitorum solum incerto, aut
+indecoro gestu a computatione dissentit, judicatur
+indoctus.</p>
+</div1>
+
+<div1>
+        <head> <hi>Juvenalis, satyra</hi> 10.</head>
+<p>Sed quid ego plura in re non dubia? quasi vero
+(lector optime) jam te ita digitis ludentem videre
+mihi non videar, ut risum moveas.</p>
+</div1>
+
+<div1>
+        <head>INCIPIT PRAEFATIO.</head>
+
+<pb n="0685"/>
+<p>De natura rerum et ratione temporum, duos quondam
+stricto sermone libellos composui; nunc prolixius
+de temporum ratione (Domino juvante) dicturi
+necessarium duximus, utilissimam primo,
+<pb n="0686C"/>
+promptissimamque flexus digitorum, paucis praemonstrare
+solertiam, ut cum maximam computandi
+facilitatem dederimus: tum paratiore legentium ingenio
+ad investigandam dilucidandamque computando
+seriem temporum veniamus. Neque enim contemnenda,
+parvive pendenda est regula, cujus omnes
+pene sacrae expositores Scripturae, non minus
+quam litterarum figuras monstrantur amplexi.</p>
+<p>Permulti siquidem alii alias, et ipse divinae interpres
+historiae Hieronymus, in evangelicae tractatu
+sententiae hujus adjumentum disciplinae non dubitavit
+assumere: Centesimus (inquit) et sexagesimus,
+et tricesimus fructus, quanquam de una terra, et de
+una semente nascitur, tamen multum differt in numero.
+Triginta referuntur ad nuptias; nam et ipsa digitorum
+conjunctio, quasi molli osculo se complectens
+et foederans, maritum pingit et conjugem. Sexaginta,
+ad viduas, eo quod in angustia et tribulatione
+sint positae, unde et in superiore digito deprimuntur,
+quantoque major est difficultas expertae quondam
+voluptatis illecebris abstinere, tanto majus et
+<pb n="0690B"/>
+praemium.</p>
+<p>
+          <pb n="0690C"/>Porro centesimus numerus (quaeso, diligenter lector
+attende) a sinistra transfertur ad dextram, et iisdem
+quidem digitis, sed non eadem manu; quibus in laeva
+manu, nuptae significantur et viduae: circulum faciens,
+exprimit virginitatis coronam.</p>
+</div1>
+
+
+<div1>
+        <head>INCIPIT LIBELLUS.</head>
+        <pb n="0689"/>
+        <head> <hi>Primo fit indigitatio in laeva manu, tali modo.</hi> </head>
+<p>
+          <pb n="0689D"/>Cum ergo dicis unum, minimum in laeva digitum
+inflectens, in medium palmae artum infiges.</p>
+<p>Cum dicis duo, secundum a minimo flexum ibidem
+impones.</p>
+<p>Cum dicis tria, tertium similiter afflectes.</p>
+<p>
+          <pb n="0690D"/>Cum dicis quatuor, itidem minimum levabis.</p>
+<p>Cum dicis quinque, secundum a minimo similiter
+eriges.</p>
+<p>Cum dicis sex, tertium nihilominus elevabis, medio
+duntaxat solo, qui medicus appellatur, in medium
+palmae fixo.</p>
+<p>Cum dicis septem, minimum solum, caeteris interim
+<pb n="0691A"/>
+levatis, super palmae radicem pones. Juxta quod.</p>
+<p>Cum dicis octo, medicum.</p>
+<p>Cum dicis novem, impudicum, e regione compones.</p>
+<p>Cum dicis decem, unguem indicis in medio figes
+artu pollicis.</p>
+<p>Cum dicis viginti, summitatem pollicis inter medios
+indicis et impudici artus immittes.</p>
+<p>Cum dicis triginta, ungues indicis et pollicis blando
+conjunges amplexu.</p>
+<p>Cum dicis quadraginta, interiora pollicis lateri
+vel dorso indicis superduces ambobus duntaxat
+erectis.</p>
+<p>Cum dicis quinquaginta, pollicem exteriore artu
+instar Graecae literae <foreign xml:lang="greek">Γ</foreign> curvatum, ad palmam inclinabis.</p>
+<p>
+          <pb n="0691B"/>Cum dicis sexaginta, pollicem (ut supra) curvatum,
+indice circumflexo diligenter a fronte praecinges.</p>
+<p>Cum dicis septuaginta, indicem (ut supra) circumflexum
+pollice immisso superimplebis, ungue
+duntaxat illius erecta trans medium indicis artum.</p>
+<p>Cum dicis octoginta, indicem (ut supra) circumflexum,
+pollice in longum tenso implebis, ungue
+videlicet illius in medium indicis artum infixa.</p>
+<p>Cum dicis nonaginta, indicis inflexi ungulam radici
+pollicis infiges.</p>
+<p>Hactenus in laeva, aut sinistra manu.</p>
+</div1>
+
+<div1>
+        <head> <hi>Secundo, fit indigitatio in dextera, sic:</hi> </head>
+<p>Centum vero in dextera, quemadmodum decem
+in laeva facies.</p>
+<p>Ducenta in dextera, quemadmodum viginti in laeva.</p>
+<p>
+          <pb n="0691C"/>Trecenta in dextera, quemadmodum triginta in laeva.</p>
+<p>Quadringenta in dextera, quemadmodum quadraginta
+in laeva.</p>
+<p>Quingenta in dextera, quemadmodum quinquaginta
+in laeva.</p>
+<p>Sexcenta in dextera, quemadmodum sexaginta in
+laeva.</p>
+<p>Septingenta in dextera, quemadmodum septuaginta
+in laeva.</p>
+<p>Octingenta in dextera, quemadmodum octoginta
+in laeva.</p>
+<p>Noningenta in dextera, quemadmodum nonaginta
+in laeva.</p>
+<p>Item mille in dextera, quemadmodum unum in laeva.</p>
+<p>Duo millia in dextera, quemadmodum duo in laeva.</p>
+<p>
+          <pb n="0691D"/>Tria millia in dextera, quemadmodum tria in laeva.</p>
+<p>Quatuor millia in dextera, quemadmodum quatuor
+in laeva.</p>
+<p>Quinque millia in dextera, quemadmodum quinque
+in laeva.</p>
+<p>Sex millia in dextera, quemadmodum sex in laeva.</p>
+<p>Septem millia in dextera, quemadmodum septem
+in laeva.</p>
+<p>Octo millia in dextera, quemadmodum octo in laeva.</p>
+<p>Novem millia in dextera, quemadmodum novem
+in laeva.
+</p>
+      </div1>
+
+<div1>
+        <head> <hi>In reliqua parte corporis indigitatio, primo cum laevi manu.</hi> </head>
+<p>Porro cum dicis decem millia, laevam in medio
+<pb n="0692A"/>
+pectori supinam appones, digitis tantum ad collum
+erectis.</p>
+<p>Cum dicis viginti millia, eamdem pectori expensam
+late superimpones.</p>
+<p>Cum dicis triginta millia, eadem prona, sed erecta,
+pollicem cartilagini medi pectoris immittes.</p>
+<p>Cum dicis quadraginta millia, eamdem in umbilico
+erectam supinabis.</p>
+<p>Cum dicis quinquaginta millia, ejusdem (scilicet
+laevae) pronae, sed erectae, pollicem umbilico impones.</p>
+<p>Cum dicis sexaginta millia, eadem prona femur
+laevum desuper comprehendes.</p>
+<p>Cum dicis septuaginta millia, eamdem supinam
+femori superimpones.</p>
+<p>Cum dicis octoginta millia, eadem pronam femori
+<pb n="0692B"/>
+superpones.</p>
+<p>Cum dicis nonaginta millia, eamdem lumbos apprehendes,
+pollice ad inguina verso.</p>
+</div1>
+
+<div1>
+        <head> <hi>Hactenus in laeva, nunc ad dexteram.</hi> </head>
+<p>At vero cum centum millia dicis, dexteram manum
+in medio pectoris supinam appones, digitis
+tamen ad collum erectis.</p>
+<p>Cum dicis ducenta millia, eamdem pectori expansam
+late superimpones.</p>
+<p>Cum dicis trecenta millia, eadem prona, sed erecta
+pollicem cartilagini medii pectoris immittes.</p>
+<p>Cum dicis quadringenta millia, eamdem in umbilico
+erectam supinabis.</p>
+<p>Cum dicis quingenta millia, facies cum ipsa dextera,
+quemadmodum quinquaginta millia in laeva.</p>
+<p>
+          <pb n="0692C"/>Cum dicis sexcenta millia, facies cum dextera
+quemadmodum sexaginta millia in laeva.</p>
+<p>Cum dicis septingenta millia, facies cum dextera,
+quemadmodum septuaginta millia in laeva.</p>
+<p>Cum dicis octingenta millia, facies cum ipsa dextera,
+quemadmodum octoginta millia in laeva.</p>
+<p>Cum dicis noningenta millia, facies cum dextera,
+quemadmodum nonagenta millia in laeva.</p>
+<p>Cum dicis autem centena millia (hoc est centies
+centum, millio neotericis dicta) ambas sibi manus,
+insertis invicem digitis implicabis.</p>
+<p> <hi>Est et alterius modi computus,</hi> etc. Articulatim decurrens.
+Qui, quoniam specialiter ad Paschae rationem
+pertinet, cum ad hanc ex ordine ventum fuerit,
+opportunius explicabitur.</p>
+<p>
+          <pb n="0695B"/>Iste computus pertinet ad decennovalem cyclum,
+et ad solarem. Et in hoc quod dicit <hi>articulatim,</hi> comprehendit
+lunarem cyclum.</p>
+<p>Potest autem et de ipso quem praenotavi computo
+quaedam manualis loquela, tam ingenii exercendi,
+quam ludi agendi gratia figurari: qua litteris quis
+singillatim expressis verba quae iisdem litteris contineantur
+alteri qui hanc quoque noverit industriam,
+tametsi procul posito, legenda atque intelligenda
+contradat, vel necessaria quoque per haec occultius
+innuendo significans, vel imperitos quousque quasi
+divinando deludens.</p>
+<p>Cujus ordo ludi vel loquelae talis est:</p>
+<p> <hi>Cum primam alphabeti litteram intimare cupis, unum
+manu teneto.</hi> </p>
+<p>
+          <pb n="0695C"/>Id est, sicut ostendis unum in manu per minimum
+digitum, sic debes <hi>a</hi> intelligere in ipsa inflexione digiti,
+et sic de reliquis.</p>
+<p>Cum secundam, duo.</p>
+<p>Cum tertiam, tria.</p>
+<p>Et sic ex ordine caeteras.</p>
+<p>Verbi gratia, si amicum inter insidiatores positum,
+ut caute rem agat, admonere desideras, digitis ostende:
+<list>
+<item>e</item>
+<item>a</item>
+<item>u</item>
+<item>t</item>
+<item>e</item>
+<item>a</item>
+<item>g</item>
+          </list>
+
+<pb n="0695D"/>
+<table>
+<row>
+              <cell>Tertiam, est in alphabeto</cell>
+              <cell>e</cell>
+            </row>
+</table>
+
+Hujus namque ordinis litterae <hi>caute age</hi> significant.
+Potest et ita scribi, si causa secretior exigat.</p>
+<p>Sed haec Graecorum computo litterisque facilius
+disci simul atque agi possunt, qui non ut Latini,
+paucis iisdemque geminatis suos numeros solent
+exprimere litteris, verum toto alphabeti sui charactere
+in numerorum figuras expenso, tres qui plus
+sunt numeros votis singulis depingunt, eumdem pene
+numeri figurandi, quem scribendi alphabeti ordinem
+sequentes, hoc modo:
+<table>
+<row>
+<cell> <foreign xml:lang="greek">α</foreign>
+              </cell>
+<cell>1</cell>
+<cell>unum</cell>
+<cell>j</cell>
+</row>
+</table>
+<table>
+<pb n="0696B"/>
+</table>
+<table>
+<row>
+<cell> <foreign xml:lang="greek">β</foreign>
+              </cell>
+<cell>2</cell>
+<cell>duo</cell>
+<cell>ij</cell>
+</row>
+<row>
+<cell> <foreign xml:lang="greek">γ</foreign>
+              </cell>
+<cell>3</cell>
+<cell>tria</cell>
+<cell>iij</cell>
+</row>
+<row>
+<cell> <foreign xml:lang="greek">δ</foreign>
+              </cell>
+<cell>4</cell>
+<cell>quatuor</cell>
+<cell>iiij</cell>
+</row>
+<row>
+<cell> <foreign xml:lang="greek">ε</foreign>
+              </cell>
+<cell>5</cell>
+<cell>quinque</cell>
+<cell>v</cell>
+</row>
+<row>
+<cell> <foreign xml:lang="greek">ϛ</foreign>
+              </cell>
+<cell>6</cell>
+<cell>sex</cell>
+<cell>vj</cell>
+</row>
+<row>
+<cell> <foreign xml:lang="greek">ζ</foreign>
+              </cell>
+<cell>7</cell>
+<cell>septem</cell>
+<cell>vij</cell>
+</row>
+<row>
+<cell> <foreign xml:lang="greek">η</foreign>
+              </cell>
+<cell>8</cell>
+<cell>octo</cell>
+<cell>viij</cell>
+</row>
+<row>
+<cell> <foreign xml:lang="greek">θ</foreign>
+              </cell>
+<cell>9</cell>
+<cell>novem</cell>
+<cell>ix</cell>
+<cell>viiij</cell>
+</row>
+<row>
+<cell> <foreign xml:lang="greek">ι</foreign>
+              </cell>
+<cell>10</cell>
+<cell>decem</cell>
+<cell>x</cell>
+</row>
+<row>
+<cell> <foreign xml:lang="greek">κ</foreign>
+              </cell>
+<cell>20</cell>
+<cell>viginti</cell>
+<cell>xx</cell>
+</row>
+<row>
+<cell> <foreign xml:lang="greek">λ</foreign>
+              </cell>
+<cell>30</cell>
+<cell>tringinta</cell>
+<cell>xxx</cell>
+</row>
+<row>
+<cell> <foreign xml:lang="greek">μ</foreign>
+              </cell>
+<cell>40</cell>
+<cell>quadraginta</cell>
+<cell>xl</cell>
+<cell>xxxx</cell>
+</row>
+<row>
+<cell> <foreign xml:lang="greek">ν</foreign>
+              </cell>
+<cell>50</cell>
+<cell>quinquaginta</cell>
+<cell>l</cell>
+</row>
+<row>
+<cell> <foreign xml:lang="greek">ξ</foreign>
+              </cell>
+<cell>60</cell>
+<cell>sexaginta</cell>
+<cell>lx</cell>
+</row>
+<row>
+<cell> <foreign xml:lang="greek">ο</foreign>
+              </cell>
+<cell>70</cell>
+<cell>septuaginta</cell>
+<cell>lxx</cell>
+</row>
+</table>
+<table>
+<pb n="0696C"/>
+</table>
+<table>
+<row>
+              <cell> <foreign xml:lang="greek">π</foreign>
+              </cell>
+              <cell>80</cell>
+              <cell>octoginta</cell>
+              <cell>lxxx</cell>
+            </row>
+<row>
+              <cell> <foreign xml:lang="greek">υι</foreign>
+              </cell>
+              <cell>90</cell>
+              <cell>nonaginta</cell>
+              <cell>xc</cell>
+              <cell>lxxxx</cell>
+            </row>
+<row>
+              <cell> <foreign xml:lang="greek">ρ</foreign>
+              </cell>
+              <cell>100</cell>
+              <cell>centum</cell>
+              <cell>c</cell>
+            </row>
+<row>
+              <cell> <foreign xml:lang="greek">σ</foreign>
+              </cell>
+              <cell>200</cell>
+              <cell>ducenta</cell>
+              <cell>cc</cell>
+            </row>
+<row>
+              <cell> <foreign xml:lang="greek">τ</foreign>
+              </cell>
+              <cell>300</cell>
+              <cell>trecenta</cell>
+              <cell>ccc</cell>
+            </row>
+<row>
+              <cell> <foreign xml:lang="greek">υ</foreign>
+              </cell>
+              <cell>400</cell>
+              <cell>quadringenta</cell>
+              <cell>cccc</cell>
+            </row>
+<row>
+              <cell> <foreign xml:lang="greek">ψ</foreign>
+              </cell>
+              <cell>500</cell>
+              <cell>quingenta</cell>
+              <cell>d</cell>
+              <cell>ccccc</cell>
+            </row>
+<row>
+              <cell> <foreign xml:lang="greek">χ</foreign>
+              </cell>
+              <cell>600</cell>
+              <cell>sexcenta</cell>
+              <cell>dc</cell>
+            </row>
+<row>
+              <cell> <foreign xml:lang="greek">φ</foreign>
+              </cell>
+              <cell>700</cell>
+              <cell>septingenta</cell>
+              <cell>dcc</cell>
+            </row>
+<row>
+              <cell> <foreign xml:lang="greek">ω</foreign>
+              </cell>
+              <cell>800</cell>
+              <cell>octingenta</cell>
+              <cell>dccc</cell>
+            </row>
+<row>
+              <cell> <foreign xml:lang="greek">τι</foreign>
+              </cell>
+              <cell>900</cell>
+              <cell>noningenta</cell>
+              <cell>dcccc</cell>
+              <cell>ix</cell>
+            </row>
+</table>
+        </p>
+<p>
+          <pb n="0698D"/>Qui et ideo mox ut numeros digitis significare
+didicerint, nulla interstante mora, litteris quoque
+pariter iisdem praefigere sciunt. Verum haec hactenus.</p>
+<p>Nunc ad tempora, quantum ipse temporum conditor
+ordinatorque Dominus adjuvare dignabitur, exponenda
+veniamus.
+</p>
+</div1>
+</body>
+  </text>
+</TEI>

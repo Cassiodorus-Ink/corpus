@@ -1,0 +1,582 @@
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+        schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+     <fileDesc>
+         <titleStmt>
+              <title>De arithmeticis numeris</title>
+              <author>Auctor incertus (Beda?)<date/> </author>
+         </titleStmt>
+         <editionStmt>
+              <edition>early modern edition, no apparatus</edition>
+              <editor>Jacques-Paul Migne</editor>
+         </editionStmt>
+         <publicationStmt>
+                 <publisher>J. P. Migne</publisher>
+                 <pubPlace>Parisiis</pubPlace>
+                 <date>1850</date>
+              </publicationStmt>
+          <seriesStmt>
+           <title>Patrologia Latina, vol. 90</title>
+           <idno>AuInBe.DeArNu</idno>
+          </seriesStmt>
+          <notesStmt>
+  			<note/>
+ 		  </notesStmt>
+  		<sourceDesc>
+    		<p>Patrologia Latina</p>
+  		</sourceDesc>
+ 	</fileDesc>
+      <encodingDesc>
+         <projectDesc>
+        <p>this file was encoded in TEI xml for the University of Zurich's <emph>Corpus Corporum</emph> project (www.mlat.uzh.ch) by Ph. Roelli in 2019</p>
+      </projectDesc>
+          <editorialDecl>
+             <normalization>
+          <p>Classical Latin orthography</p>
+        </normalization>
+          </editorialDecl>
+      </encodingDesc>
+ 	  <profileDesc>
+		<creation>
+ 		<date/>
+  		</creation>
+  	  <langUsage>
+  		<language ident="lat">latin</language>
+  	  </langUsage>
+  	  <textClass>
+  		<keywords>
+ 		 <list>
+ 		  <item/>
+		  <item/>
+	  	 </list>
+  		</keywords>
+  		<keywords scheme="genre">
+  		 <list>
+   			<item/>
+  		</list>
+  		</keywords>
+  		<keywords scheme="period">
+ 		 <list>
+   			<item/>
+  		 </list>
+  		</keywords>
+ 	   </textClass>
+ 	</profileDesc>
+ </teiHeader>
+<text>
+ <body>	
+
+<div1>
+        <head>I. DE NUMERIS.</head>
+
+<pb n="0641D"/>
+<p>Numerus est multitudo ex unitatibus constituta;
+nam unio semel, non potest esse numerus. Arithmetica
+autem est disciplina numerorum. Graeci enim numerum <foreign xml:lang="greek">ῥυθμὸν</foreign>
+ vocant. Numeri disciplinam apud Graecos
+primum Pythagoram perhibent conscripsisse, ac deinde
+a Nicomacho diffusius esse dispositam. Cum apud
+Latinos primum Apuleius, deinde Boetius transtulerunt.
+Numero, nummus nomen dedit, et a sui frequentatione
+vocabulum ei indidit. <hi>Unus,</hi> a Graeco nomen
+trahit: Graeci enim <hi>unum,</hi> <foreign xml:lang="greek">ἕνα</foreign> dicunt. Sic <hi>duo</hi> et <hi>tres,</hi> 
+quos illi <foreign xml:lang="greek">δύο</foreign> et <foreign xml:lang="greek">τρία</foreign> appellant. <hi>Quatuor</hi> vero, a figura
+<pb n="0642D"/>
+quadrata nomen sumpsit; sic et reliqua numerorum
+nomina a Graeca lingua etymologiam trahunt.
+Datum est nobis etiam ex aliqua parte sub numerorum
+consistere disciplina, quando et horas per eam
+discamus, quando de mensium circulis disputamus.
+Quo etiam spatium redeuntis anni agnoscimus: per
+numerum siquidem, ne eum confundamus, instruimur.
+Tolle numerum in rebus, et omnia pereunt.
+Adime saeculo computum, et cuncta ignorantia caeca
+complectentur, nec differri possunt a caeteris animalibus,
+qui calculi nesciunt rationem. Divisio numerorum
+de paribus et imparibus est. Numerus siquidem
+dividitur in paribus et in imparibus. Par numerus
+<pb n="0643A"/>
+dividitur in his pariter: Par pariter, impar, impariter.
+Par, impar numerus, dividitur in his: Primum
+et simplum, secundum et compositum, tertium mediocrem,
+<pb n="0644A"/>
+qui quodammodo primus et compositus. At
+videamus ordinem et figuram numerorum.
+<pb n="0643"/>
+<table>
+<row> <cell>
+                <emph> <hi>Cardinales numeri.</hi> </emph>
+              </cell> <cell>
+                <emph> <hi>Ordinales numeri.</hi> </emph>
+              </cell> <cell>
+                <emph> <hi>Dispertivi numeri.</hi> </emph>
+              </cell> <cell>
+                <emph> <hi>Adverbiales numeri.</hi> </emph>
+              </cell> <cell>
+                <emph> <hi>Ponderales numeri.</hi> </emph>
+              </cell>
+            </row>
+<row> <cell>Unus, una, unum</cell> <cell>Primus, prima, primum</cell> <cell>Singuli, lae, la</cell> <cell>Semel</cell> <cell>Simplum</cell>
+            </row>
+<row> <cell>Duo, duae, duo</cell> <cell>Secundus, da, dum</cell> <cell>Bini, binae, bina</cell> <cell>Bis</cell> <cell>Duplum</cell>
+            </row>
+<row> <cell>Tres, tres, tria</cell> <cell>Tertius, tertia, tertium</cell> <cell>Terni, ternae, terna</cell> <cell>Ter</cell> <cell>Triplum</cell>
+            </row>
+<row> <cell>Quatuor</cell> <cell>Quartus, quarta, quartum</cell> <cell>Quaterni, nae, na</cell> <cell>Quater</cell> <cell>Quadruplum</cell>
+            </row>
+<row> <cell>Quinque</cell> <cell>Quintus, quinta, quintum</cell> <cell>Quini, quinae, quina</cell> <cell>Quinquies</cell> <cell>Quintuplum</cell>
+            </row>
+<row> <cell>Sex</cell> <cell>Sextus, sexta, sextum</cell> <cell>Seni, senae, sena</cell> <cell>Sexies</cell> <cell>Sextuplum</cell>
+            </row>
+<row> <cell>Septem</cell> <cell>Septimus, ma, mum</cell> <cell>Septeni, nae, na</cell> <cell>Septies</cell> <cell>Septuplum</cell>
+            </row>
+<row> <cell>Octo</cell> <cell>Octavus, va, vum</cell> <cell>Octoni, nae, na</cell> <cell>Octies</cell> <cell>Octuplum</cell>
+            </row>
+<row> <cell>Novem</cell> <cell>Nonus, nona, nonum</cell> <cell>Noveni, nae, na</cell> <cell>Nonies</cell> <cell>Nonuplum</cell>
+            </row>
+<row> <cell>Decem.</cell> <cell>Decimus, ma, mum</cell> <cell>Deni, denae, dena</cell> <cell>Decies</cell> <cell>Decuplum</cell>
+            </row>
+<row> <cell>Viginti</cell> <cell>Vigesimus, ma, mum</cell> <cell>Undeni, nae, na</cell> <cell>Undecies</cell> <cell>Undecuplum</cell>
+            </row>
+<row> <cell>Triginta</cell> <cell>Trigesimus, ma, mum</cell> <cell>Duodeni, nae, na</cell> <cell>Duodecies</cell> <cell>Duodecuplum</cell>
+            </row>
+<row> <cell>Quadraginta</cell> <cell>Quadragesimus, a, um</cell> <cell>Terdeni, nae, na</cell> <cell>Tredecies</cell> <cell>Tredecuplum</cell>
+            </row>
+<row> <cell>Quinquaginta</cell> <cell>Quinquagesimus, a, um</cell> <cell>Quaterdeni, nae, na</cell> <cell>Quaterdecies</cell> <cell>Quaterdecuplum</cell>
+            </row>
+<row> <cell>Sexaginta</cell> <cell>Sexagesimus, ma, mum</cell> <cell>Quindeni, nae, na</cell> <cell>Quindecies</cell> <cell>Quindecuplum</cell>
+            </row>
+<row> <cell>Septuaginta</cell> <cell>Septuagesimus, a, um</cell> <cell>Deniseni, nae, na</cell> <cell>Sedecies</cell> <cell>Sexdecuplum</cell>
+            </row>
+<row> <cell>Octuaginta</cell> <cell>Octogesimus, ma, mum</cell> <cell>Denisepteni, nae, na</cell> <cell>Septiesdecies</cell> <cell>Septiesdecuplum</cell>
+            </row>
+<row> <cell>Nonaginta</cell> <cell>Nonagesimus, a, um</cell> <cell>Denioctoni, nae, na</cell> <cell>Octiesdecies</cell> <cell>Octiesdecuplum</cell>
+            </row>
+<row> <cell>Centum.</cell> <cell>Centesimus, ma, mum</cell> <cell>Deninoveni, nae, na</cell> <cell>Noniesdecies</cell> <cell>Noniesdecuplum</cell>
+            </row>
+<row> <cell>Ducenti</cell> <cell>Ducentesimus, a, um</cell> <cell>Viceni, nae, na</cell> <cell>Vigies</cell> <cell>Vigiesdecuplum</cell>
+            </row>
+<row> <cell>Trecenti</cell> <cell>Trecentesimus, a, um</cell> <cell>Triceni, nae, na</cell> <cell>Trigies</cell> <cell>Trigiesdecuplum</cell>
+            </row>
+<row> <cell>Quadringenti</cell> <cell>Quadringentesimus, a, um</cell> <cell>Quadrageni, nae, na</cell> <cell>Quadragies</cell> <cell>Quadragiesdecuplum</cell>
+            </row>
+<row> <cell>Quingenti</cell> <cell>Quingentesimus, a, um</cell> <cell>Quinquageni, nae, na</cell> <cell>Quinquagies</cell> <cell>Quinquagiesdecuplum</cell>
+            </row>
+<row> <cell>Sexcenti</cell> <cell>Sexcentesimus, a, um</cell> <cell>Sexageni, nae, na</cell> <cell>Sexagesies</cell> <cell>Sexagesiesdecuplum</cell>
+            </row>
+<row> <cell>Septingenti</cell> <cell>Septingentesimus, a, um</cell> <cell>Septuageni, nae, na</cell> <cell>Septuagies</cell> <cell>Septuagiesdecuplum</cell>
+            </row>
+<row> <cell>Octingenti</cell> <cell>Octingentesimus, a, um</cell> <cell>Octuageni, nae, na</cell> <cell>Octuagies</cell> <cell>Octuagiesdecuplum</cell>
+            </row>
+<row> <cell>Nongenti</cell> <cell>Noningentesimus, a, um</cell> <cell>Nonageni, nae, na.</cell> <cell>Nonagesies</cell> <cell>Nonagiesdecuplum</cell>
+            </row>
+<row> <cell>Mille.</cell> <cell>Millesimus primus, a, um</cell> <cell>Centeni, nae, na</cell> <cell>Centies</cell> <cell>Centuplum</cell>
+            </row>
+<row> <cell>Duo millia</cell> <cell>Millesimus secundus, a, um</cell> <cell>Ducenteni, nae, na</cell> <cell>Ducenties</cell> <cell>Ducentuplum</cell>
+            </row>
+<row> <cell>Tria millia</cell> <cell>Millesimus tertius, a, um</cell> <cell>Trecenteni, nae, na</cell> <cell>Trecenties</cell> <cell>Tricentuplum</cell>
+            </row>
+<row> <cell>Quatuor millia</cell> <cell>Millesimus quartus, a, um</cell> <cell>Quadricenteni, nae, na</cell> <cell>Quadrincenties</cell> <cell>Quadrincentuplum</cell>
+            </row>
+<row> <cell>Quinque millia</cell> <cell>Millesimus quintus, a, um</cell> <cell>Quingenteni, nae, na</cell> <cell>Quingenties</cell> <cell>Quingentuplum</cell>
+            </row>
+<row> <cell>Sex millia</cell> <cell>Millesimus sextus, a, um</cell> <cell>Sexcenteni, nae, na</cell> <cell>Sexcenties</cell> <cell>Sexcentuplum</cell>
+            </row>
+<row> <cell>Septem millia</cell> <cell>Millesimus septimus, a, um</cell> <cell>Septingenteni, nae, na</cell> <cell>Septingenties</cell> <cell>Septingentuplum</cell>
+            </row>
+<row> <cell>Octo millia</cell> <cell>Millesimus octavus, a, um</cell> <cell>Octingenteni, nae, na</cell> <cell>Octingenties</cell> <cell>Octingentuplum</cell>
+            </row>
+<row> <cell>Novem millia</cell> <cell>Millesimus nonus, a, um</cell> <cell>Nongenteni, nae, na</cell> <cell>Nongenties</cell> <cell>Nongentuplum</cell>
+            </row>
+<row> <cell>Decem millia</cell> <cell>Millesimus decimus, a, um</cell> <cell>Milleni, nae, na</cell> <cell>Millies</cell> <cell>Millecuplum</cell>
+            </row>
+<row> <cell>Millenteni, nae, na</cell> <cell>Milies</cell>
+            </row>
+</table>
+        </p>
+<p>
+          <pb n="0643A"/>Distat enim inter sextuplum et sescuplum; nam
+sextuplum de multiplici genere, ubi minor a majore
+sexies habetur. Sescuplum vero, de superparticulari
+genere, ubi minor a majore totus cum sua altera
+idem dimidia habetur.
+</p>
+      </div1>
+
+<div1>
+        <head>II. DE DIVERSIS SPECIEBUS NUMERORUM.</head>
+<p>Plures igitur species numerus habet, sed tamen
+omnes ab una origine nascuntur, quia:</p>
+<p>Aut cardinales sunt numeri (ut jam diximus) veluti <hi>unus, duo, tres, quatuor, quinque, sex, septem,</hi> 
+et caeteri juxta hunc ordinem;</p>
+<p>Aut ordinales, velut <hi>primus, secundus, tertius,
+quartus, quintus, sextus, septimus,</hi> et caeteri;</p>
+<p>
+          <pb n="0643D"/>Aut adverbiales, ut <hi>semel, bis, ter, quater, quinquies,
+sexies, septies, octies, nonies,</hi> et reliqui;</p>
+<p>Aut dispertivi, ut <hi>singuli, bini, terni vel trini, quaterni,
+quini, seni, septini, octoni,</hi> et caeteri;</p>
+<p>Aut ponderales, ut <hi>simplum, duplum, triplum, quadruplum,
+quintuplum,</hi> et caeteri;</p>
+<p>Aut denuntiativi, ut <hi>solus, alter,</hi> vel <hi>alius.</hi> </p>
+<p>Insuper vero ad alios numeros revertere.</p>
+<p>Sunt item numeri multiplicativi, ut <hi>simplex, duplex,
+triplex, quadruplex, quintuplex, sextuplex, septuplex,
+octuplex,</hi> et caeteri.</p>
+<p>Sunt item adverbialiter prolati, ut <hi>simpliciter, dupliciter,
+tripliciter, quadrupliciter, quintupliciter,
+sextupliciter,</hi> et reliqui.</p>
+<p>Sunt et aliae species derivatorum numerorum, a
+superioribus derivatae veluti est <hi>singularis, dualis,
+ternarius, quaternarius, quinarius, senarius, septenarius,
+octonarius, novenarius, denarius, undenarius,
+duodenarius,</hi> et caeteri his similes. Potest etiam in
+<pb n="0644A"/>
+adjectivo hic modus numerandi perduci, veluti, <hi>ternaria ternarium, quaternaria quaternarium, quinaria
+quinarium, senaria senarium, septenaria septenarium,
+octonaria octonarium, novenaria novenarium,
+denaria denarium, undenaria undenarium, duodenaria
+duodenarium,</hi> 
+ atque in hunc modum caeteri.</p>
+<p>Item quae ex asse componuntur: <hi>Assis; dussis</hi> rarum,
+vel <hi>dipondius; tressis, quadrassis, quinquassis,
+sexis, septussis, octussis, nonussis, dessis</hi> vel <hi>decussis
+vigessis, trigessis, quadragessis, quinquagessis, sexagessis,
+septuagessis, octuagessis, nonagessis, centussis.</hi> 
+Post quem numerum (teste Varrone) non componuntur
+cum asse numeri.</p>
+<p>Item, nomina unciarum, ut <hi>deunx, dextans, dodrans,
+<pb n="0644D"/>
+bessis</hi> vel <hi>besse, septunx, quinqunx vel quincunx,
+triens, quadrans, sextans, sexcunx, sextula, libra.</hi> </p>
+<p>Item, a libra composita, ut <hi>bilibris, trilibris, quadrilibris,</hi> 
+et similia alia.</p>
+<p>Item, ab anno derivata, ut <hi>Anniculus</hi> vel <hi>annuus,
+biennis, triennis, quadriennis, quinquennis,</hi> et his similia.</p>
+<p>Item, a mense composita: <hi>Bimus, trimus, quadrimus,</hi> 
+etc.; <hi>bimulus,</hi> etc.; <hi>bimestre, trimestre, quadrimestre,</hi> 
+etc.</p>
+<p>Item, a pede composita: <hi>Bipes, tripes, quadripes</hi> 
+vel <hi>quadrupes,</hi> etc.; <hi>bidepalia, tridepalia, quadrupedalia,</hi> 
+etc.; <hi>novempedalia, decempedalia, centipedalia,</hi> 
+etc.</p>
+<p>Item, a capite composita: <hi>Biceps, triceps, quatriceps,
+centiceps,</hi> etc.</p>
+<p>Item, a faria composita, ut <hi>bifaria, trifaria, quadrifaria,
+quinquefaria,</hi> etc.; <hi>multifaria,</hi> etc. Etiam <hi>bifariam, trifariam, quadrifariam, quinquefariam,</hi> 
+ etc.,
+<pb n="0645"/> <hi>multifariam,</hi> 
+ et his similia.</p>
+<p>Item, a die composita: <hi>Biduum, triduum, quatriduum,</hi> 
+et his similia.</p>
+<p>Item, a corpore composita: <hi>Bicorpor, tricorpor,</hi> 
+et his similia.</p>
+<p>Item, a patens composita: <hi>Bipatens, tripatens,</hi> 
+et caetera his similia.</p>
+<p>Item a parte composita: <hi>Bipartiens, tripartiens, quadripartiens,
+quinquepartiens</hi> 
+etc. Etiam <hi>Bipartitus,
+bipartita, bipartitum; tripartitus,
+tripartita, tripartitum;
+quadripartitus, quadripartita,
+quadripartitum; quinquepartitus,
+quinquepartita,
+quinquepartitum,</hi> et his similia.</p>
+<p>Item a lingua composita: <hi>Bilinguis, trilinguis, quadrilinguis,
+quinquelinguis,
+centilinguis,</hi> 
+ et similia.</p>
+<p>Item a via composita: <hi>Bivium, trivium, quadrivium,
+multivium,</hi> 
+ etc.</p>
+<p>Item a fide composita: <hi>Bifidum, trifidum, quadrifidum,</hi> 
+et his similia. Etiam <hi>Bifidus, bifida; trifidus, trifida;
+quadrifidus, quadrifida,</hi> 
+et similia.</p>
+<p>Item a sulco composita: <hi>Bisulcus, trisulcus,</hi> 
+ et similia.
+Item a gemino composita: <hi>Geminus, tergeminus,
+centigeminus,</hi> 
+ etc.</p>
+<p>Item a manu composita: <hi>Unimanus, centimanus,</hi> 
+ et
+similia. Item a digito composita: <hi>Bid gitus, tridigitus,</hi> 
+etc., <hi>sedigitus,</hi> et similia.</p>
+<p>Item ab oculo composita: <hi>Monoculus, binoculus,
+centoculus, milloculus,</hi> 
+ et
+his similia. Item a forma
+composita: <hi>Uniformis, biformis,
+triformis, quadriformis,</hi> 
+et his similia.</p>
+<p>Item a viro composita: <hi>Duumvir, triumvir, quinquevir,
+sextumvir, septemvir,
+decemvir, centumvir,</hi> 
+ et
+similia; est unus ex duobus
+viris, unus ex tribus viris,
+unus ex quinque viris, unus
+ex septem viris, unus ex
+decemviris, etc. Dignitas
+quaedam est inter homines
+qui reipublicae inserviunt.
+Etiam in plurali: <hi>Duumviri,
+triumviri, sextumviri, decemviri,</hi> 
+et caeteri. Item ab
+angulo composita: <hi>Triangulum,
+quadrangulum, quinquangulum,
+sexangulum,</hi> et
+similia. Item: <hi>Dinummus,
+trinummus,</hi> etc. Item: <hi>Diobolaris,
+triobolaris,</hi> etc.
+Item: <hi>Bigae, trigae, quadrigae,</hi> 
+et similia. Item: <hi>Bijugus</hi> 
+et <hi>bigatinum, trijugum,
+quadrijugum,</hi> et similia.
+Item: <hi>Bigamus, trigamus,</hi> 
+et similia.
+</p>
+      </div1>
+
+<div1>
+        <head>III. PYTHAGORICA MENSA SIVE ABACUS NUMERANDI.</head>
+
+
+<div2>
+          <head> <hi>Pars prima Mensae Pythagoricae.</hi> </head>
+<pb n="0645"/>
+          <table>
+<row> <cell>1</cell> <cell>2</cell> <cell>3</cell> <cell>4</cell> <cell>5</cell> <cell>6</cell> <cell>7</cell> <cell>8</cell> <cell>9</cell> <cell>10</cell> <cell>11</cell> <cell>12</cell> <cell>13</cell> <cell>14</cell> <cell>15</cell> <cell>16</cell> <cell>17</cell> <cell>18</cell> <cell>19</cell> <cell>20</cell> <cell>28</cell> <cell>30</cell> <cell>40</cell>
+            </row>
+<row> <cell>2</cell> <cell>4</cell> <cell>6</cell> <cell>8</cell> <cell>10</cell> <cell>12</cell> <cell>14</cell> <cell>16</cell> <cell>18</cell> <cell>20</cell> <cell>22</cell> <cell>24</cell> <cell>26</cell> <cell>28</cell> <cell>30</cell> <cell>32</cell> <cell>34</cell> <cell>36</cell> <cell>38</cell> <cell>40</cell> <cell>56</cell> <cell>60</cell> <cell>80</cell>
+            </row>
+<row> <cell>3</cell> <cell>6</cell> <cell>9</cell> <cell>12</cell> <cell>15</cell> <cell>18</cell> <cell>21</cell> <cell>24</cell> <cell>27</cell> <cell>30</cell> <cell>33</cell> <cell>36</cell> <cell>39</cell> <cell>42</cell> <cell>45</cell> <cell>48</cell> <cell>51</cell> <cell>54</cell> <cell>57</cell> <cell>60</cell> <cell>84</cell> <cell>90</cell> <cell>120</cell>
+            </row>
+<row> <cell>4</cell> <cell>8</cell> <cell>12</cell> <cell>16</cell> <cell>20</cell> <cell>24</cell> <cell>28</cell> <cell>32</cell> <cell>36</cell> <cell>40</cell> <cell>44</cell> <cell>48</cell> <cell>52</cell> <cell>56</cell> <cell>60</cell> <cell>64</cell> <cell>68</cell> <cell>72</cell> <cell>76</cell> <cell>80</cell> <cell>112</cell> <cell>120</cell> <cell>160</cell>
+            </row>
+<row> <cell>5</cell> <cell>10</cell> <cell>15</cell> <cell>20</cell> <cell>25</cell> <cell>30</cell> <cell>35</cell> <cell>40</cell> <cell>45</cell> <cell>50</cell> <cell>55</cell> <cell>60</cell> <cell>65</cell> <cell>70</cell> <cell>75</cell> <cell>80</cell> <cell>85</cell> <cell>90</cell> <cell>95</cell> <cell>100</cell> <cell>140</cell> <cell>150</cell> <cell>200</cell>
+            </row>
+<row> <cell>6</cell> <cell>12</cell> <cell>18</cell> <cell>24</cell> <cell>30</cell> <cell>36</cell> <cell>42</cell> <cell>48</cell> <cell>54</cell> <cell>60</cell> <cell>66</cell> <cell>72</cell> <cell>78</cell> <cell>84</cell> <cell>90</cell> <cell>96</cell> <cell>102</cell> <cell>108</cell> <cell>114</cell> <cell>120</cell> <cell>168</cell> <cell>180</cell> <cell>240</cell>
+            </row>
+<row> <cell>7</cell> <cell>14</cell> <cell>21</cell> <cell>28</cell> <cell>35</cell> <cell>42</cell> <cell>49</cell> <cell>56</cell> <cell>63</cell> <cell>70</cell> <cell>77</cell> <cell>84</cell> <cell>91</cell> <cell>98</cell> <cell>105</cell> <cell>112</cell> <cell>119</cell> <cell>126</cell> <cell>133</cell> <cell>140</cell> <cell>196</cell> <cell>210</cell> <cell>280</cell>
+            </row>
+<row> <cell>8</cell> <cell>16</cell> <cell>24</cell> <cell>32</cell> <cell>40</cell> <cell>48</cell> <cell>56</cell> <cell>64</cell> <cell>72</cell> <cell>80</cell> <cell>88</cell> <cell>96</cell> <cell>104</cell> <cell>112</cell> <cell>120</cell> <cell>128</cell> <cell>136</cell> <cell>144</cell> <cell>152</cell> <cell>160</cell> <cell>224</cell> <cell>240</cell> <cell>320</cell>
+            </row>
+<row> <cell>9</cell> <cell>18</cell> <cell>27</cell> <cell>36</cell> <cell>45</cell> <cell>54</cell> <cell>63</cell> <cell>72</cell> <cell>81</cell> <cell>90</cell> <cell>99</cell> <cell>108</cell> <cell>117</cell> <cell>126</cell> <cell>135</cell> <cell>144</cell> <cell>153</cell> <cell>162</cell> <cell>171</cell> <cell>180</cell> <cell>252</cell> <cell>270</cell> <cell>360</cell>
+            </row>
+<row> <cell>0</cell> <cell>20</cell> <cell>30</cell> <cell>40</cell> <cell>50</cell> <cell>60</cell> <cell>70</cell> <cell>80</cell> <cell>90</cell> <cell>100</cell> <cell>110</cell> <cell>120</cell> <cell>130</cell> <cell>140</cell> <cell>150</cell> <cell>160</cell> <cell>170</cell> <cell>180</cell> <cell>190</cell> <cell>200</cell> <cell>280</cell> <cell>300</cell> <cell>400</cell>
+            </row>
+<row> <cell>11</cell> <cell>22</cell> <cell>33</cell> <cell>44</cell> <cell>55</cell> <cell>66</cell> <cell>77</cell> <cell>88</cell> <cell>99</cell> <cell>110</cell> <cell>121</cell> <cell>131</cell> <cell>143</cell> <cell>154</cell> <cell>165</cell> <cell>176</cell> <cell>187</cell> <cell>198</cell> <cell>209</cell> <cell>220</cell> <cell>308</cell> <cell>330</cell> <cell>440</cell>
+            </row>
+<row> <cell>12</cell> <cell>24</cell> <cell>36</cell> <cell>48</cell> <cell>60</cell> <cell>72</cell> <cell>84</cell> <cell>96</cell> <cell>108</cell> <cell>120</cell> <cell>132</cell> <cell>144</cell> <cell>156</cell> <cell>168</cell> <cell>180</cell> <cell>192</cell> <cell>204</cell> <cell>216</cell> <cell>228</cell> <cell>240</cell> <cell>336</cell> <cell>360</cell> <cell>480</cell>
+            </row>
+<row> <cell>13</cell> <cell>26</cell> <cell>39</cell> <cell>52</cell> <cell>65</cell> <cell>78</cell> <cell>91</cell> <cell>104</cell> <cell>117</cell> <cell>130</cell> <cell>143</cell> <cell>156</cell> <cell>169</cell> <cell>182</cell> <cell>195</cell> <cell>208</cell> <cell>221</cell> <cell>234</cell> <cell>247</cell> <cell>260</cell> <cell>364</cell> <cell>390</cell> <cell>520</cell>
+            </row>
+<row> <cell>14</cell> <cell>28</cell> <cell>42</cell> <cell>56</cell> <cell>70</cell> <cell>84</cell> <cell>98</cell> <cell>112</cell> <cell>126</cell> <cell>140</cell> <cell>154</cell> <cell>168</cell> <cell>182</cell> <cell>196</cell> <cell>210</cell> <cell>224</cell> <cell>238</cell> <cell>252</cell> <cell>266</cell> <cell>280</cell> <cell>392</cell> <cell>420</cell> <cell>560</cell>
+            </row>
+<row> <cell>15</cell> <cell>30</cell> <cell>45</cell> <cell>60</cell> <cell>75</cell> <cell>90</cell> <cell>105</cell> <cell>120</cell> <cell>135</cell> <cell>130</cell> <cell>165</cell> <cell>180</cell> <cell>195</cell> <cell>210</cell> <cell>225</cell> <cell>240</cell> <cell>255</cell> <cell>270</cell> <cell>285</cell> <cell>309</cell> <cell>420</cell> <cell>450</cell> <cell>600</cell>
+            </row>
+<row> <cell>16</cell> <cell>32</cell> <cell>48</cell> <cell>64</cell> <cell>80</cell> <cell>96</cell> <cell>112</cell> <cell>128</cell> <cell>144</cell> <cell>160</cell> <cell>176</cell> <cell>192</cell> <cell>208</cell> <cell>224</cell> <cell>240</cell> <cell>256</cell> <cell>272</cell> <cell>288</cell> <cell>304</cell> <cell>320</cell> <cell>448</cell> <cell>480</cell> <cell>640</cell>
+            </row>
+<row> <cell>17</cell> <cell>34</cell> <cell>51</cell> <cell>68</cell> <cell>85</cell> <cell>102</cell> <cell>119</cell> <cell>136</cell> <cell>153</cell> <cell>170</cell> <cell>187</cell> <cell>204</cell> <cell>221</cell> <cell>238</cell> <cell>255</cell> <cell>272</cell> <cell>289</cell> <cell>306</cell> <cell>323</cell> <cell>340</cell> <cell>475</cell> <cell>510</cell> <cell>680</cell>
+            </row>
+<row> <cell>18</cell> <cell>36</cell> <cell>54</cell> <cell>72</cell> <cell>90</cell> <cell>108</cell> <cell>126</cell> <cell>144</cell> <cell>762</cell> <cell>180</cell> <cell>198</cell> <cell>216</cell> <cell>233</cell> <cell>252</cell> <cell>270</cell> <cell>288</cell> <cell>306</cell> <cell>324</cell> <cell>342</cell> <cell>360</cell> <cell>504</cell> <cell>540</cell> <cell>720</cell>
+            </row>
+<row> <cell>19</cell> <cell>38</cell> <cell>57</cell> <cell>76</cell> <cell>95</cell> <cell>114</cell> <cell>133</cell> <cell>152</cell> <cell>171</cell> <cell>190</cell> <cell>209</cell> <cell>228</cell> <cell>247</cell> <cell>266</cell> <cell>285</cell> <cell>304</cell> <cell>323</cell> <cell>342</cell> <cell>361</cell> <cell>380</cell> <cell>532</cell> <cell>570</cell> <cell>760</cell>
+            </row>
+<row> <cell>20</cell> <cell>40</cell> <cell>60</cell> <cell>80</cell> <cell>100</cell> <cell>120</cell> <cell>140</cell> <cell>160</cell> <cell>180</cell> <cell>200</cell> <cell>220</cell> <cell>240</cell> <cell>260</cell> <cell>280</cell> <cell>300</cell> <cell>320</cell> <cell>340</cell> <cell>360</cell> <cell>380</cell> <cell>400</cell> <cell>560</cell> <cell>600</cell> <cell>900</cell>
+            </row>
+<row> <cell>28</cell> <cell>56</cell> <cell>84</cell> <cell>112</cell> <cell>140</cell> <cell>168</cell> <cell>196</cell> <cell>224</cell> <cell>252</cell> <cell>280</cell> <cell>308</cell> <cell>336</cell> <cell>364</cell> <cell>392</cell> <cell>420</cell> <cell>348</cell> <cell>476</cell> <cell>504</cell> <cell>532</cell> <cell>560</cell> <cell>784</cell> <cell>840</cell> <cell>1120</cell>
+            </row>
+<row> <cell>30</cell> <cell>60</cell> <cell>90</cell> <cell>120</cell> <cell>150</cell> <cell>180</cell> <cell>210</cell> <cell>240</cell> <cell>270</cell> <cell>300</cell> <cell>330</cell> <cell>360</cell> <cell>390</cell> <cell>420</cell> <cell>450</cell> <cell>480</cell> <cell>510</cell> <cell>540</cell> <cell>570</cell> <cell>600</cell> <cell>840</cell> <cell>900</cell> <cell>1200</cell>
+            </row>
+<row> <cell>40</cell> <cell>80</cell> <cell>120</cell> <cell>160</cell> <cell>200</cell> <cell>240</cell> <cell>280</cell> <cell>320</cell> <cell>360</cell> <cell>400</cell> <cell>440</cell> <cell>480</cell> <cell>520</cell> <cell>560</cell> <cell>600</cell> <cell>640</cell> <cell>680</cell> <cell>720</cell> <cell>760</cell> <cell>800</cell> <cell>1120</cell> <cell>1200</cell> <cell>1600</cell>
+            </row>
+<row> <cell>50</cell> <cell>100</cell> <cell>150</cell> <cell>200</cell> <cell>250</cell> <cell>300</cell> <cell>350</cell> <cell>400</cell> <cell>450</cell> <cell>500</cell> <cell>550</cell> <cell>600</cell> <cell>650</cell> <cell>700</cell> <cell>750</cell> <cell>800</cell> <cell>850</cell> <cell>900</cell> <cell>950</cell> <cell>1000</cell> <cell>1400</cell> <cell>1500</cell> <cell>2000</cell>
+            </row>
+<row> <cell>59</cell> <cell>118</cell> <cell>177</cell> <cell>236</cell> <cell>395</cell> <cell>354</cell> <cell>413</cell> <cell>472</cell> <cell>531</cell> <cell>590</cell> <cell>649</cell> <cell>708</cell> <cell>767</cell> <cell>826</cell> <cell>883</cell> <cell>944</cell> <cell>1003</cell> <cell>1602</cell> <cell>1121</cell> <cell>1180</cell> <cell>1652</cell> <cell>1770</cell> <cell>2360</cell>
+            </row>
+<row> <cell>60</cell> <cell>120</cell> <cell>780</cell> <cell>240</cell> <cell>300</cell> <cell>360</cell> <cell>420</cell> <cell>480</cell> <cell>540</cell> <cell>600</cell> <cell>660</cell> <cell>720</cell> <cell>790</cell> <cell>840</cell> <cell>900</cell> <cell>960</cell> <cell>1020</cell> <cell>1080</cell> <cell>1140</cell> <cell>1200</cell> <cell>1680</cell> <cell>1800</cell> <cell>2400</cell>
+            </row>
+<row> <cell>70</cell> <cell>140</cell> <cell>210</cell> <cell>280</cell> <cell>350</cell> <cell>420</cell> <cell>490</cell> <cell>560</cell> <cell>630</cell> <cell>700</cell> <cell>770</cell> <cell>840</cell> <cell>910</cell> <cell>980</cell> <cell>1050</cell> <cell>1120</cell> <cell>1190</cell> <cell>1260</cell> <cell>1330</cell> <cell>1400</cell> <cell>1960</cell> <cell>2100</cell> <cell>2800</cell>
+            </row>
+<row> <cell>80</cell> <cell>160</cell> <cell>240</cell> <cell>320</cell> <cell>400</cell> <cell>480</cell> <cell>540</cell> <cell>640</cell> <cell>720</cell> <cell>800</cell> <cell>880</cell> <cell>960</cell> <cell>1040</cell> <cell>1120</cell> <cell>1200</cell> <cell>1280</cell> <cell>1360</cell> <cell>1440</cell> <cell>1520</cell> <cell>1600</cell> <cell>2240</cell> <cell>2400</cell> <cell>3200</cell>
+            </row>
+<row> <cell>90</cell> <cell>180</cell> <cell>270</cell> <cell>360</cell> <cell>450</cell> <cell>540</cell> <cell>630</cell> <cell>720</cell> <cell>810</cell> <cell>900</cell> <cell>990</cell> <cell>1080</cell> <cell>1170</cell> <cell>1260</cell> <cell>1350</cell> <cell>1440</cell> <cell>1530</cell> <cell>1620</cell> <cell>1710</cell> <cell>1800</cell> <cell>2520</cell> <cell>2700</cell> <cell>3600</cell>
+            </row>
+<row> <cell>100</cell> <cell>200</cell> <cell>300</cell> <cell>400</cell> <cell>500</cell> <cell>600</cell> <cell>700</cell> <cell>800</cell> <cell>900</cell> <cell>1000</cell> <cell>1100</cell> <cell>1200</cell> <cell>1300</cell> <cell>1400</cell> <cell>1500</cell> <cell>1600</cell> <cell>1700</cell> <cell>1800</cell> <cell>1900</cell> <cell>2000</cell> <cell>2800</cell> <cell>3000</cell> <cell>4000</cell>
+            </row>
+<row> <cell>200</cell> <cell>400</cell> <cell>600</cell> <cell>800</cell> <cell>1000</cell> <cell>1200</cell> <cell>1400</cell> <cell>1600</cell> <cell>1800</cell> <cell>2000</cell> <cell>2200</cell> <cell>2400</cell> <cell>2600</cell> <cell>2800</cell> <cell>3000</cell> <cell>3200</cell> <cell>3400</cell> <cell>3600</cell> <cell>3800</cell> <cell>4000</cell> <cell>5600</cell> <cell>6000</cell> <cell>8000</cell>
+            </row>
+<row> <cell>300</cell> <cell>600</cell> <cell>900</cell> <cell>1200</cell> <cell>1500</cell> <cell>1800</cell> <cell>2100</cell> <cell>2400</cell> <cell>2700</cell> <cell>3000</cell> <cell>3300</cell> <cell>3600</cell> <cell>3800</cell> <cell>4200</cell> <cell>4500</cell> <cell>4800</cell> <cell>5100</cell> <cell>5400</cell> <cell>5700</cell> <cell>6000</cell> <cell>8400</cell> <cell>9000</cell> <cell>12000</cell>
+            </row>
+<row> <cell>400</cell> <cell>800</cell> <cell>1200</cell> <cell>1600</cell> <cell>2000</cell> <cell>2400</cell> <cell>2800</cell> <cell>3200</cell> <cell>3600</cell> <cell>4000</cell> <cell>4400</cell> <cell>4800</cell> <cell>5200</cell> <cell>5600</cell> <cell>6000</cell> <cell>6400</cell> <cell>6800</cell> <cell>7200</cell> <cell>7600</cell> <cell>8000</cell> <cell>11200</cell> <cell>12000</cell> <cell>16000</cell>
+            </row>
+<row> <cell>500</cell> <cell>1000</cell> <cell>1500</cell> <cell>2000</cell> <cell>2500</cell> <cell>3000</cell> <cell>3500</cell> <cell>4000</cell> <cell>4500</cell> <cell>5000</cell> <cell>5500</cell> <cell>6000</cell> <cell>6500</cell> <cell>7000</cell> <cell>7500</cell> <cell>8000</cell> <cell>8500</cell> <cell>9000</cell> <cell>9500</cell> <cell>10000</cell> <cell>14000</cell> <cell>15000</cell> <cell>20000</cell>
+            </row>
+<row> <cell>600</cell> <cell>1200</cell> <cell>1800</cell> <cell>2400</cell> <cell>3000</cell> <cell>3600</cell> <cell>4200</cell> <cell>4800</cell> <cell>5400</cell> <cell>6000</cell> <cell>6600</cell> <cell>7200</cell> <cell>7800</cell> <cell>8400</cell> <cell>9000</cell> <cell>8600</cell> <cell>10200</cell> <cell>10800</cell> <cell>11400</cell> <cell>12000</cell> <cell>16800</cell> <cell>18000</cell> <cell>24000</cell>
+            </row>
+<row> <cell>700</cell> <cell>1400</cell> <cell>2100</cell> <cell>2800</cell> <cell>3500</cell> <cell>4200</cell> <cell>4900</cell> <cell>5600</cell> <cell>6300</cell> <cell>7000</cell> <cell>7700</cell> <cell>8400</cell> <cell>9100</cell> <cell>9900</cell> <cell>10500</cell> <cell>11200</cell> <cell>11900</cell> <cell>12606</cell> <cell>13300</cell> <cell>14000</cell> <cell>19600</cell> <cell>21000</cell> <cell>28000</cell>
+            </row>
+<row> <cell>800</cell> <cell>1600</cell> <cell>2400</cell> <cell>3200</cell> <cell>4000</cell> <cell>4800</cell> <cell>5600</cell> <cell>6400</cell> <cell>7200</cell> <cell>8000</cell> <cell>8800</cell> <cell>9600</cell> <cell>10400</cell> <cell>11200</cell> <cell>12000</cell> <cell>12800</cell> <cell>13600</cell> <cell>14400</cell> <cell>15200</cell> <cell>16000</cell> <cell>22400</cell> <cell>24000</cell> <cell>32000</cell>
+            </row>
+<row> <cell>900</cell> <cell>1800</cell> <cell>2700</cell> <cell>3600</cell> <cell>4500</cell> <cell>5400</cell> <cell>6300</cell> <cell>7200</cell> <cell>8100</cell> <cell>9000</cell> <cell>9900</cell> <cell>10800</cell> <cell>11700</cell> <cell>12600</cell> <cell>13500</cell> <cell>14400</cell> <cell>15300</cell> <cell>16200</cell> <cell>17100</cell> <cell>18000</cell> <cell>25200</cell> <cell>27000</cell> <cell>36000</cell>
+            </row>
+<row> <cell>1000</cell> <cell>2000</cell> <cell>3000</cell> <cell>4000</cell> <cell>5000</cell> <cell>6000</cell> <cell>7000</cell> <cell>8000</cell> <cell>9000</cell> <cell>10000</cell> <cell>11000</cell> <cell>12000</cell> <cell>13000</cell> <cell>14000</cell> <cell>15000</cell> <cell>16000</cell> <cell>17000</cell> <cell>18009</cell> <cell>19000</cell> <cell>20000</cell> <cell>28000</cell> <cell>30000</cell> <cell>40000</cell>
+            </row>
+</table>
+
+</div2>
+
+<div2>
+          <head> <hi>Secunda pars Mensae Pythagoricae.</hi> </head>
+<pb n="0647"/>
+<table>
+<row> <cell>1</cell> <cell>50</cell> <cell>59</cell> <cell>60</cell> <cell>70</cell> <cell>80</cell> <cell>90</cell> <cell>100</cell> <cell>200</cell> <cell>300</cell> <cell>400</cell> <cell>500</cell> <cell>600</cell> <cell>700</cell> <cell>800</cell> <cell>900</cell> <cell>1000</cell>
+            </row>
+<row> <cell>2</cell> <cell>100</cell> <cell>118</cell> <cell>120</cell> <cell>140</cell> <cell>160</cell> <cell>180</cell> <cell>200</cell> <cell>400</cell> <cell>600</cell> <cell>800</cell> <cell>1000</cell> <cell>1200</cell> <cell>1400</cell> <cell>1600</cell> <cell>1800</cell> <cell>2000</cell>
+            </row>
+<row> <cell>3</cell> <cell>150</cell> <cell>177</cell> <cell>180</cell> <cell>210</cell> <cell>240</cell> <cell>270</cell> <cell>300</cell> <cell>600</cell> <cell>900</cell> <cell>1200</cell> <cell>1500</cell> <cell>1800</cell> <cell>2100</cell> <cell>2400</cell> <cell>2700</cell> <cell>3000</cell>
+            </row>
+<row> <cell>4</cell> <cell>200</cell> <cell>236</cell> <cell>240</cell> <cell>280</cell> <cell>320</cell> <cell>360</cell> <cell>400</cell> <cell>800</cell> <cell>1200</cell> <cell>1600</cell> <cell>2000</cell> <cell>2400</cell> <cell>2800</cell> <cell>3200</cell> <cell>3600</cell> <cell>4000</cell>
+            </row>
+<row> <cell>5</cell> <cell>250</cell> <cell>295</cell> <cell>300</cell> <cell>350</cell> <cell>400</cell> <cell>450</cell> <cell>500</cell> <cell>1000</cell> <cell>1500</cell> <cell>2000</cell> <cell>2500</cell> <cell>3000</cell> <cell>3500</cell> <cell>4000</cell> <cell>4500</cell> <cell>5000</cell>
+            </row>
+<row> <cell>6</cell> <cell>300</cell> <cell>354</cell> <cell>350</cell> <cell>420</cell> <cell>480</cell> <cell>540</cell> <cell>600</cell> <cell>1200</cell> <cell>1800</cell> <cell>2400</cell> <cell>3000</cell> <cell>3600</cell> <cell>4200</cell> <cell>4800</cell> <cell>5400</cell> <cell>6000</cell>
+            </row>
+<row> <cell>7</cell> <cell>350</cell> <cell>413</cell> <cell>420</cell> <cell>490</cell> <cell>560</cell> <cell>630</cell> <cell>700</cell> <cell>1400</cell> <cell>2100</cell> <cell>2800</cell> <cell>3500</cell> <cell>4200</cell> <cell>4900</cell> <cell>5600</cell> <cell>6300</cell> <cell>7000</cell>
+            </row>
+<row> <cell>8</cell> <cell>400</cell> <cell>472</cell> <cell>480</cell> <cell>560</cell> <cell>640</cell> <cell>720</cell> <cell>800</cell> <cell>1700</cell> <cell>2400</cell> <cell>3200</cell> <cell>4000</cell> <cell>4800</cell> <cell>5600</cell> <cell>6400</cell> <cell>7200</cell> <cell>8000</cell>
+            </row>
+<row> <cell>9</cell> <cell>450</cell> <cell>531</cell> <cell>540</cell> <cell>630</cell> <cell>720</cell> <cell>810</cell> <cell>900</cell> <cell>1800</cell> <cell>2600</cell> <cell>3600</cell> <cell>4500</cell> <cell>5400</cell> <cell>6300</cell> <cell>7200</cell> <cell>8100</cell> <cell>9000</cell>
+            </row>
+<row> <cell>10</cell> <cell>500</cell> <cell>590</cell> <cell>600</cell> <cell>700</cell> <cell>800</cell> <cell>900</cell> <cell>1000</cell> <cell>2000</cell> <cell>3000</cell> <cell>4000</cell> <cell>5000</cell> <cell>6000</cell> <cell>7000</cell> <cell>8000</cell> <cell>9000</cell> <cell>10000</cell>
+            </row>
+<row> <cell>11</cell> <cell>550</cell> <cell>649</cell> <cell>660</cell> <cell>770</cell> <cell>880</cell> <cell>990</cell> <cell>1100</cell> <cell>2200</cell> <cell>3300</cell> <cell>4400</cell> <cell>5500</cell> <cell>6600</cell> <cell>7700</cell> <cell>8800</cell> <cell>9900</cell> <cell>11000</cell>
+            </row>
+<row> <cell>12</cell> <cell>600</cell> <cell>708</cell> <cell>720</cell> <cell>840</cell> <cell>960</cell> <cell>1080</cell> <cell>1200</cell> <cell>2400</cell> <cell>3600</cell> <cell>4800</cell> <cell>6000</cell> <cell>7200</cell> <cell>8400</cell> <cell>9600</cell> <cell>10800</cell> <cell>12000</cell>
+            </row>
+<row> <cell>13</cell> <cell>650</cell> <cell>767</cell> <cell>780</cell> <cell>910</cell> <cell>1040</cell> <cell>1170</cell> <cell>1300</cell> <cell>2600</cell> <cell>3900</cell> <cell>5200</cell> <cell>6500</cell> <cell>7800</cell> <cell>9100</cell> <cell>10400</cell> <cell>11700</cell> <cell>13000</cell>
+            </row>
+<row> <cell>14</cell> <cell>700</cell> <cell>826</cell> <cell>840</cell> <cell>980</cell> <cell>1120</cell> <cell>1260</cell> <cell>1400</cell> <cell>2800</cell> <cell>4200</cell> <cell>5600</cell> <cell>7000</cell> <cell>8400</cell> <cell>9800</cell> <cell>11200</cell> <cell>12600</cell> <cell>14000</cell>
+            </row>
+<row> <cell>15</cell> <cell>750</cell> <cell>885</cell> <cell>900</cell> <cell>1050</cell> <cell>1200</cell> <cell>1350</cell> <cell>1500</cell> <cell>3000</cell> <cell>4500</cell> <cell>6000</cell> <cell>7500</cell> <cell>9000</cell> <cell>10500</cell> <cell>12000</cell> <cell>13500</cell> <cell>15000</cell>
+            </row>
+<row> <cell>16</cell> <cell>800</cell> <cell>945</cell> <cell>960</cell> <cell>1120</cell> <cell>1280</cell> <cell>1440</cell> <cell>1600</cell> <cell>3200</cell> <cell>4800</cell> <cell>6400</cell> <cell>8000</cell> <cell>9600</cell> <cell>11200</cell> <cell>12800</cell> <cell>14400</cell> <cell>16000</cell>
+            </row>
+<row> <cell>17</cell> <cell>850</cell> <cell>1003</cell> <cell>1020</cell> <cell>1190</cell> <cell>1360</cell> <cell>1530</cell> <cell>1700</cell> <cell>3400</cell> <cell>5100</cell> <cell>6800</cell> <cell>8500</cell> <cell>10200</cell> <cell>11900</cell> <cell>13600</cell> <cell>15300</cell> <cell>17000</cell>
+            </row>
+<row> <cell>18</cell> <cell>900</cell> <cell>1062</cell> <cell>1080</cell> <cell>1260</cell> <cell>1440</cell> <cell>1620</cell> <cell>1800</cell> <cell>3600</cell> <cell>5400</cell> <cell>7200</cell> <cell>9000</cell> <cell>10800</cell> <cell>12600</cell> <cell>14400</cell> <cell>16200</cell> <cell>18000</cell>
+            </row>
+<row> <cell>19</cell> <cell>950</cell> <cell>1121</cell> <cell>1140</cell> <cell>1330</cell> <cell>1520</cell> <cell>1710</cell> <cell>1900</cell> <cell>3800</cell> <cell>5700</cell> <cell>7600</cell> <cell>9500</cell> <cell>11400</cell> <cell>13300</cell> <cell>15200</cell> <cell>17100</cell> <cell>19000</cell>
+            </row>
+<row> <cell>20</cell> <cell>1000</cell> <cell>1180</cell> <cell>1200</cell> <cell>1400</cell> <cell>1600</cell> <cell>1800</cell> <cell>2000</cell> <cell>4000</cell> <cell>6000</cell> <cell>8000</cell> <cell>10000</cell> <cell>12000</cell> <cell>14000</cell> <cell>16000</cell> <cell>18000</cell> <cell>20000</cell>
+            </row>
+<row> <cell>29</cell> <cell>1400</cell> <cell>1652</cell> <cell>1680</cell> <cell>1960</cell> <cell>2240</cell> <cell>2520</cell> <cell>2800</cell> <cell>4600</cell> <cell>8400</cell> <cell>11200</cell> <cell>14000</cell> <cell>16800</cell> <cell>19600</cell> <cell>22400</cell> <cell>25200</cell> <cell>28000</cell>
+            </row>
+<row> <cell>30</cell> <cell>1500</cell> <cell>1770</cell> <cell>1800</cell> <cell>2100</cell> <cell>2400</cell> <cell>2700</cell> <cell>3000</cell> <cell>6000</cell> <cell>9000</cell> <cell>12000</cell> <cell>15000</cell> <cell>18000</cell> <cell>21000</cell> <cell>24000</cell> <cell>27000</cell> <cell>30000</cell>
+            </row>
+<row> <cell>40</cell> <cell>2000</cell> <cell>2360</cell> <cell>2400</cell> <cell>2800</cell> <cell>3200</cell> <cell>3600</cell> <cell>4000</cell> <cell>8000</cell> <cell>12000</cell> <cell>16000</cell> <cell>20000</cell> <cell>24000</cell> <cell>28000</cell> <cell>33000</cell> <cell>36000</cell> <cell>40000</cell>
+            </row>
+<row> <cell>50</cell> <cell>2500</cell> <cell>2950</cell> <cell>3000</cell> <cell>3500</cell> <cell>4000</cell> <cell>4500</cell> <cell>5000</cell> <cell>10000</cell> <cell>15000</cell> <cell>20000</cell> <cell>25000</cell> <cell>30000</cell> <cell>35000</cell> <cell>40000</cell> <cell>45000</cell> <cell>50000</cell>
+            </row>
+<row> <cell>59</cell> <cell>2950</cell> <cell>3481</cell> <cell>3540</cell> <cell>4100</cell> <cell>4720</cell> <cell>5510</cell> <cell>5900</cell> <cell>11800</cell> <cell>17700</cell> <cell>23600</cell> <cell>29500</cell> <cell>35400</cell> <cell>41300</cell> <cell>47200</cell> <cell>53100</cell> <cell>59000</cell>
+            </row>
+<row> <cell>60</cell> <cell>3000</cell> <cell>3540</cell> <cell>3600</cell> <cell>4200</cell> <cell>4800</cell> <cell>5400</cell> <cell>6000</cell> <cell>12000</cell> <cell>18000</cell> <cell>24000</cell> <cell>30000</cell> <cell>36000</cell> <cell>42000</cell> <cell>48000</cell> <cell>54000</cell> <cell>60000</cell>
+            </row>
+<row> <cell>70</cell> <cell>3500</cell> <cell>4130</cell> <cell>4200</cell> <cell>4900</cell> <cell>5600</cell> <cell>6300</cell> <cell>7000</cell> <cell>14000</cell> <cell>21000</cell> <cell>28000</cell> <cell>35000</cell> <cell>42000</cell> <cell>49000</cell> <cell>56000</cell> <cell>63000</cell> <cell>70000</cell>
+            </row>
+<row> <cell>80</cell> <cell>4000</cell> <cell>4720</cell> <cell>4800</cell> <cell>5600</cell> <cell>6400</cell> <cell>7200</cell> <cell>8000</cell> <cell>16000</cell> <cell>24000</cell> <cell>32000</cell> <cell>40000</cell> <cell>48000</cell> <cell>56000</cell> <cell>64000</cell> <cell>72000</cell> <cell>80000</cell>
+            </row>
+<row> <cell>90</cell> <cell>4500</cell> <cell>5310</cell> <cell>5400</cell> <cell>6300</cell> <cell>7200</cell> <cell>8100</cell> <cell>9000</cell> <cell>18000</cell> <cell>27000</cell> <cell>36000</cell> <cell>45000</cell> <cell>54000</cell> <cell>63000</cell> <cell>72000</cell> <cell>81000</cell> <cell>90000</cell>
+            </row>
+<row> <cell>100</cell> <cell>5000</cell> <cell>5900</cell> <cell>6000</cell> <cell>7000</cell> <cell>8000</cell> <cell>9000</cell> <cell>10000</cell> <cell>20000</cell> <cell>30000</cell> <cell>40000</cell> <cell>50000</cell> <cell>60000</cell> <cell>70000</cell> <cell>80000</cell> <cell>90000</cell> <cell>100000</cell>
+            </row>
+<row> <cell>200</cell> <cell>10000</cell> <cell>11800</cell> <cell>12000</cell> <cell>14000</cell> <cell>16000</cell> <cell>18000</cell> <cell>20000</cell> <cell>40000</cell> <cell>60000</cell> <cell>80000</cell> <cell>100000</cell> <cell>120000</cell> <cell>140000</cell> <cell>160000</cell> <cell>180000</cell> <cell>200000</cell>
+            </row>
+<row> <cell>300</cell> <cell>15000</cell> <cell>17700</cell> <cell>18000</cell> <cell>21000</cell> <cell>24000</cell> <cell>27000</cell> <cell>30000</cell> <cell>60000</cell> <cell>90000</cell> <cell>120000</cell> <cell>150000</cell> <cell>180000</cell> <cell>210000</cell> <cell>240000</cell> <cell>270000</cell> <cell>300000</cell>
+            </row>
+<row> <cell>400</cell> <cell>20000</cell> <cell>23600</cell> <cell>24000</cell> <cell>28000</cell> <cell>32000</cell> <cell>36000</cell> <cell>40000</cell> <cell>80000</cell> <cell>102000</cell> <cell>160000</cell> <cell>200000</cell> <cell>240000</cell> <cell>280000</cell> <cell>320000</cell> <cell>360000</cell> <cell>400000</cell>
+            </row>
+<row> <cell>500</cell> <cell>25000</cell> <cell>29500</cell> <cell>30000</cell> <cell>35000</cell> <cell>40000</cell> <cell>45000</cell> <cell>50000</cell> <cell>100000</cell> <cell>150000</cell> <cell>200000</cell> <cell>250000</cell> <cell>300000</cell> <cell>350000</cell> <cell>400000</cell> <cell>450000</cell> <cell>500000</cell>
+            </row>
+<row> <cell>600</cell> <cell>30000</cell> <cell>35400</cell> <cell>63000</cell> <cell>42000</cell> <cell>48000</cell> <cell>54000</cell> <cell>60000</cell> <cell>120000</cell> <cell>180000</cell> <cell>240000</cell> <cell>300000</cell> <cell>360000</cell> <cell>420000</cell> <cell>480000</cell> <cell>540000</cell> <cell>600000</cell>
+            </row>
+<row> <cell>700</cell> <cell>35000</cell> <cell>41300</cell> <cell>42000</cell> <cell>48000</cell> <cell>56000</cell> <cell>63000</cell> <cell>70000</cell> <cell>140000</cell> <cell>210000</cell> <cell>280000</cell> <cell>350000</cell> <cell>420000</cell> <cell>490000</cell> <cell>560000</cell> <cell>630000</cell> <cell>700000</cell>
+            </row>
+<row> <cell>800</cell> <cell>40000</cell> <cell>47200</cell> <cell>48800</cell> <cell>56000</cell> <cell>64000</cell> <cell>72000</cell> <cell>80000</cell> <cell>160000</cell> <cell>240000</cell> <cell>320000</cell> <cell>400000</cell> <cell>480000</cell> <cell>560000</cell> <cell>640000</cell> <cell>720000</cell> <cell>800000</cell>
+            </row>
+<row> <cell>900</cell> <cell>45000</cell> <cell>53100</cell> <cell>54000</cell> <cell>63000</cell> <cell>72000</cell> <cell>81000</cell> <cell>90000</cell> <cell>180000</cell> <cell>270000</cell> <cell>360000</cell> <cell>450000</cell> <cell>540000</cell> <cell>630000</cell> <cell>720000</cell> <cell>810000</cell> <cell>900000</cell>
+            </row>
+<row> <cell>1000</cell> <cell>50000</cell> <cell>59000</cell> <cell>60000</cell> <cell>70000</cell> <cell>80000</cell> <cell>90000</cell> <cell>100000</cell> <cell>200000</cell> <cell>300000</cell> <cell>400000</cell> <cell>500000</cell> <cell>600000</cell> <cell>700000</cell> <cell>800000</cell> <cell>900000</cell> <cell>1000000</cell>
+            </row>
+</table>
+
+</div2>
+      </div1>
+
+<div1>
+        <head>IV. NUMERALES LITTERAE.</head>
+
+<pb n="0647"/>
+<p>Septem litterae in alphabeto sunt, quae dinumerationibus
+inserviunt, scilicet:</p>
+<p>
+          <emph>I V X C L D M;</emph>
+        </p>
+<p>aut hae, quod idem est,</p>
+<p>
+          <emph>i v x c l d m.</emph>
+        </p>
+<p>Quarum litterarum valor talis est:
+<table>
+<row> <cell>I vel i valet Unum</cell> <cell>1</cell>
+            </row>
+<row> <cell>V valet Quinque</cell> <cell>5</cell>
+            </row>
+<row> <cell>X valet Decem</cell> <cell>10</cell>
+            </row>
+<row> <cell>L valet Quinquaginta</cell> <cell>50</cell>
+            </row>
+<row> <cell>C valet Centum</cell> <cell>100</cell>
+            </row>
+<row> <cell>D valet Quingenta</cell> <cell>500</cell>
+            </row>
+<row> <cell>M valet Mille</cell> <cell>1000</cell>
+            </row>
+</table>
+        </p>
+<p>Hae autem litterae, non modo valent pro unitatibus
+<pb n="0648"/>
+et denariis et centuriis, ut hic vides: sed etiam
+pro millenariis, ut sequitur, linea tamen superposita:
+quoniam
+<table>
+<row> <cell>I valet Unum Mille</cell> <cell>1000</cell>
+            </row>
+<row> <cell>V valet Quinque millia</cell> <cell>5000</cell>
+            </row>
+<row> <cell>X valet Decem milla</cell> <cell>10000</cell>
+            </row>
+<row> <cell>L valet Quinquaginta millia</cell> <cell>50000</cell>
+            </row>
+<row> <cell>C valet Centum millia</cell> <cell>100000</cell>
+            </row>
+<row> <cell>D valet Quingenta millia</cell> <cell>500000</cell>
+            </row>
+<row> <cell>M valet Millies mille</cell> <cell>1000000</cell>
+            </row>
+</table>
+        </p>
+<p>Quare nonnulli eumdem numerum sic notabant
+MM.</p>
+<p>Sic ex istis septem litteris, potest quivis dinumerationem
+discrete in infinitum ducere.
+
+</p>
+      </div1>
+</body>
+  </text>
+</TEI>

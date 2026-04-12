@@ -1,0 +1,2237 @@
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+        schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+     <fileDesc>
+         <titleStmt>
+              <title>Regula S. Pachomii</title>
+              <author>Pachomius; Hieronymus Stridonensis<date>340-420</date> </author>
+         </titleStmt>
+         <editionStmt>
+              <edition>early modern edition, no apparatus</edition>
+              <editor>Jacques-Paul Migne</editor>
+         </editionStmt>
+         <publicationStmt>
+                 <publisher>J. P. Migne</publisher>
+                 <pubPlace>Parisiis</pubPlace>
+                 <date>1845</date>
+              </publicationStmt>
+          <seriesStmt>
+           <title>Patrologia Latina, vol. 23</title>
+           <idno>PaHiSt.ReSPa</idno>
+          </seriesStmt>
+          <notesStmt>
+  			<note/>
+ 		  <note>XML corrections by Jan Ctibor in 2023: isolated heads moved to corresponding divs</note>
+      </notesStmt>
+  		<sourceDesc>
+    		<p>Patrologia Latina</p>
+  		</sourceDesc>
+ 	</fileDesc>
+      <encodingDesc>
+         <projectDesc>
+        <p>this file was encoded in TEI xml for the University of Zurich's <emph>Corpus Corporum</emph> project (www.mlat.uzh.ch) by Ph. Roelli in 2019</p>
+      </projectDesc>
+          <editorialDecl>
+             <normalization>
+          <p>Classical Latin orthography</p>
+        </normalization>
+          </editorialDecl>
+      </encodingDesc>
+ 	  <profileDesc>
+		<creation>
+ 		<date/>
+  		</creation>
+  	  <langUsage>
+  		<language ident="lat">latin</language>
+  	  </langUsage>
+  	  <textClass>
+  		<keywords>
+ 		 <list>
+ 		  <item/>
+		  <item/>
+	  	 </list>
+  		</keywords>
+  		<keywords scheme="genre">
+  		 <list>
+   			<item/>
+  		</list>
+  		</keywords>
+  		<keywords scheme="period">
+ 		 <list>
+   			<item/>
+  		 </list>
+  		</keywords>
+ 	   </textClass>
+ 	</profileDesc>
+ </teiHeader>
+<text>
+ <body>	
+
+
+<div1>
+        <head>IN SUBSEQUENTEM S. PACHOMII REGULAM A S. HIERONYMO LATINE REDDITAM ADMONITIO.</head>
+<pb n="0061"/>
+<p>Collectioni Hieronymianorum operum, quam adornamus, primo isthaec accedit S. Pachomii Tabennensium
+monachorum Patris Regula, quam Syriace ab ipso auctore conscriptam, deinde Graeco sermone redditam,
+aliisque, ut par est credere, Theodori, atque Orsiesii praeceptis institutisque locupletatam, Hieronymus
+ad presbyterorum, Leontii ac Silvani preces Latinis litteris explicavit. Atque illa quidem nondum e
+bibliothecarum loculis prodierat in lucem, cum Erasmus, et postea Victorius quoque suas editiones
+elaborarent; sed cum exinde sit saepius edita, minime debuisset in Martianaei editione praetermitti, in qua
+ipsa Hieronymi epistola, quae praefationis loco est, in octava classe et sui parte manca, et erroribus sane
+multis deformata repraesentatur.</p>
+<p>Ut vero de ipsa primigenia Pachomii scriptione quaedam praelibemus, nihil illa ferme est apud Veteres
+celebratius. Narrat Palladius in Lausiaca cap. 38, Tabulam aeneam monastici complectentem instituti Regulas
+Pachomio ab angelo traditam, cujus etiam argumentum exponit. Gennadius de Illustribus viris cap. 7: <hi>Pachomius,</hi> 
+ inquit, <hi>monachus, vir tam in dicendo, quam in signa faciendo apostolicae gratiae, et fundator Aegypti
+coenobiorum, scripsit regulam utrique generi monachorum aptam, quam angelo dictante perceperat.</hi> Paria habet
+Sozomenus Hist. Eccles. l. III, cap. 3, ex pervulgata traditione Pachomio <hi>sanctum angelum visum esse, dedisseque
+illi tabulam, quam monachi adhuc servant, in qua erat scriptum, ut singulis concederet facultatem tantum
+<pb n="0061"/>
+comedendi, bibendi, operandi, jejunandi, vel secus, quantum natura ferret. His vero qui largius comederent,
+opera laboriosiora imponeret; faciliora autem his, qui corpus jejuniis et abstinentia castigarent. Praescripsit praeterea,
+ut multas aediculas,</hi> etc., quae ibi copiose satis enarrantur; sed copiosius multo repeti possunt ex Vita,
+quam incertus auctor composuit, qui tamen iisdem ac Pachomius temporibus vixisse se profitetur. His addi
+queunt Martyrologium Romanum prid. Id. Maii, Cassianus, Nicephorus, Callistus, S. Benedictus Anianensis,
+Smaragdus, et ne singulorum testimonia diutius prosequamur, Rupertus Abbas Tuitiensis lib. IV de Vit.
+Apostolica sub initium, qui, <hi>Beatus,</hi> inquit, <hi>Pachomius Regulam monachorum ab ipso angelo de coelo dictatam,
+non videlicet, ut hominis, sed ut divinum oraculum monachis tradidit.</hi> </p>
+<p>De hac ipsa vero Hieronymiana ejus Regulae Latina interpretatione, nihil dubium est, e S. Doctoris calamo
+fetum germanissimum profecisse; ut illos adeo putem desipere, qui hac una de causa audent inficiari,
+quod Pachomium Hieronymus inter Ecclesiasticos scriptores non recenseat, mentionem ejus certe facturus,
+cujus revera librum Latine fuisset interpretatus. Quorum argumentum suapte natura infirmissimum,
+falsa etiam laborat suppositione; neque enim isthaec Catalogum praecessit interpretatio, sed e contrario
+subsecuta est post tredecim ferme annorum spatium, quod infra planius demonstro.</p>
+<p>Interim quae hujus Hieronymiani laboris feruntur exemplaria, debemus cum primis S. Benedicto Anianensi
+abbati, qui circa annum Christi 820 claruit, et suo <hi>Codici Regularum</hi> una cum epistolis, quas Gennadius
+memorat cap. supr. laudato, aliisque nonnullis attexuit. Equidem cum ex angulis bibliothecarum nondum
+evasisset Anianae Abbatis Collectio, ex aliis mss. codicibus Latina isthaec Regula excepta est. Eam primum
+Romae an. 1575, Achilles Statius vulgavit; tum Ciacconius ibidem 1588; deinde novis accedentibus curis in
+calce Collationum Cassiani, et in Patrum Bibliothecis alii recudere. Illae tamen editiones nec totam, quemadmodum
+hic exhibetur, Regulam; nec quae <hi>Judicia, Leges, et Monita,</hi> diversis titulis inscribuntur; nec denique <hi>Epistolas, et Verba Mystica,</hi> 
+ aliaque id genus habent, quae simul abs Hieronymo fuisse Latine reddita
+ex ipsa Praefatione compertum est. Tota adeo cl. viri Lucae Holstenii sedulitati gratia est habenda, qui
+cum in S. Benedicti apographum incidisset ex eo descriptum, quod apud S. Maximinum prope Treveros antiquissimum
+exstare dicitur, cum aliis vetustis codicibus contulit, qui aliquam ex illis regulis exhiberent, ac
+typis dedit, Romae primum an. 1661, deinde Parisiis biennio post excudendum. Hoc itaque nos utimur
+exemplari utpote omnium uberiore, atque accuratissimo; et cum porro variantes lectiones quas ex aliis libris
+excerpserat doctissimus ille vir, et notulas quas paraverat in calcem operis conjiciendas, morte intercedente
+exhibere haud potuerit, nos quod erat e re nostra, principem editionem, Achillis Statii, tum alteram
+auctiorem Petri Ciacconii ad illam exegimus diligenter; et quae Holsteniano labori deerant, quoad ejus
+fieri potuit, aut interesse videbatur, suffecimus.</p>
+<p>Tempus, quo Latinam hancce interpretationem Hieronymus elaborarit, ex eo facile eruitur, quod statim
+limine Praelationis moerentem se <hi>dormitione sanctae et venerabilis Paulae,</hi> diu tacuisse profitetur, donec in hoc
+exornando opere, <hi>bono ut aiunt auspicio longum silentium rumperet.</hi> His enim annus indicatur 404, sub cujus
+initium, <hi>dormivit sancta et beata Paula septimo Kalendas Februarias tertia Sabbati post solis occubitum,
+Honorio Augusto VI et Aristeneto css.,</hi> quod in ejus Epitaphio luculentissime tradit Hieronymus. Ad ejusdem
+igitur annifinem, vel si lubet, ad insequentem 405 commode transferri haec potest interpretatio, quam, cum
+longo silentio dolorem devorasset, elucubravit.</p>
+</div1>
+
+<div1>
+        <head>PRAEFATIO.</head>
+<p>
+          <pb n="0061A"/> <emph>53</emph> 1. Quamvis acutus gladius et levigatus, si diu
+in vagina conditus fuerit, sordescit rubigine, et
+splendorem pristini decoris amittit. Unde et ego
+moerens super dormitione sanctae et venerabilis Paulae,
+non quo contra praeceptum Apostoli facerem,
+<pb n="0062A"/>
+sed quo multorum incisa illius morte refrigeria suspirarem,
+accepi libros ab homine Dei Silvano presbytero
+mihi directos, quos ille Alexandria missos
+susceperat, ut etiam [ <hi>Al.</hi> mihi] injungeret transferendos.
+Aiebat enim quod in Thebaidis coenobiis, e
+<pb n="0063A"/>
+in monasterio Metanoeae, quod de Canopo in poenitentiam
+felici nominis conversione mutatum est,
+habitarent plurimi Latinorum, qui ignorarent
+Aegyptiacum Graecumque sermonem, quo Pachomii
+et Theodori et Orsiesii praecepta conscripta sunt. Qui
+primi per Thebaidem et Aegyptum coenobiorum fundamenta
+jecerunt juxta praeceptum Dei, et Angeli,
+qui ad eos ob hanc ipsam institutionem missus
+venerit.</p>
+<div3>
+          <head>2.</head>
+          <p>
+ Itaque quia diu tacueram, et dolorem meum
+silentio devoraveram: urgebant autem missi ad me
+ob hanc ipsam causam Leontius presbyter, et caeteri
+cum eo fratres, accito notario, ut erant de
+Aegyptiaca in Graecam linguam versa, nostro sermone
+dictavi, ut et tantis viris imperantibus, ne dicam
+<pb n="0063B"/>
+rogantibus obedirem, et bono, ut aiunt, auspicio
+longum silentium rumperem, reddens me pristinis
+studiis, et sanctae feminae refrigerans animam, quae
+monasteriorum semper amore flagravit, et <emph>54</emph> quod
+visura erat in coelo, hic in terris meditata est. Venerabilis
+quoque virgo filia ejus Eustochium haberet
+quod sororibus agendum tribueret, nostrique fratres
+Aegyptiorum, hoc est, Tabennensium monachorum
+exempla sequerentur, qui habent per singula
+monasteria patres, et dispensatores, et hebdomadarios,
+ac ministros, et singularum domorum Praepositos,
+ita ut in una domo quadraginta plus minusve
+fratres habitent, qui obediant Praeposito; sintque
+pro numero fratrum triginta, vel quadraginta domus
+in uno monasterio, et ternae, vel quaternae domus
+<pb n="0063C"/>
+in unam tribum foederentur, ut vel ad opera simul
+vadant, vel in hebdomadarum ministerio sibi succedant
+per ordinem.</p>
+        </div3>
+<div3>
+          <head>3.</head>
+          <p>
+ Quicumque autem monasterium primus ingreditur,
+primus sedet, primus ambulat, primus psalmum
+dicit, primus in mensam extendit manum, prior in
+in Ecclesia communicat; nec aetas inter eos quaeritur,
+sed professio.</p>
+        </div3>
+<div3>
+          <head>4.</head>
+          <p>
+ Nihil habent in cellulis praeter psiathium et
+quae infra scripta sunt, duo lebitonaria (quod Aegyptiis
+monachis genus vestimenti est sine manicis) et
+<pb n="0064A"/>
+unum jam attritum ad dormiendum, vel operandum;
+et amictum lineum, cucullosque duos; et caprinam
+pelliculam, quam Meloten vocant; balteolum lineum,
+et gallicas [ <hi>Al.</hi> caligas], ac bacillum itineris socium.</p>
+        </div3>
+<div3>
+          <head>5.</head>
+          <p>
+ Aegrotantes miris sustentantur obsequiis, et
+ad omnem copiam praeparatis cibis: sani majori
+pollent abstinentia. Bis in hebdomada, quarta et
+sexta <emph>55</emph> sabbati ab omnibus jejunatur, excepto
+tempore Paschae et Pentecostes. Aliis diebus comedunt
+qui volunt post meridiem: et in coena similiter
+mensa ponitur, propter laborantes, senes, et pueros,
+aestusque gravissimos. Sunt qui secundo parum
+comedunt; alii qui prandii, sive coenae uno tantum
+cibo contenti sunt. Nonnulli gustato paululum pane
+egrediuntur. Omnes pariter comedunt. Qui ad mensam
+<pb n="0064B"/>
+ire noluerit, in cellula sua panem tantum et
+aquam, ac salem accipit, sive in uno die voluerit,
+ sive in biduo.</p>
+        </div3>
+<div3>
+          <head>6.</head>
+          <p>
+ Fratres ejusdem artis in unam domum sub uno
+Praeposito congregantur: verbi gratia, ut qui texunt
+lina sint pariter; qui mattas, in unam reputantur
+familiam; sarcinatores, carpentarii, fullones, gallicarii
+seorsum a suis praepositis gubernantur: et per
+singulas hebdomadas ratiocinia operum suorum ad
+Patrem monasterii referunt.</p>
+        </div3>
+<div3>
+          <head>7.</head>
+          <p>
+ Omnium monasteriorum princeps unum habetur
+caput, qui habitat in monasterio diebus Paschae:
+exceptis his qui in monasterio necessarii sunt, ad illum
+omnes congregantur, ut quinquaginta millia
+fere hominum Passionis Dominicae <emph>56</emph> simul celebrent
+<pb n="0064C"/>
+festivitatem.</p>
+        </div3>
+<div3>
+          <head>8.</head>
+          <p>
+ Mense, cui vocabulum est Mesore, id est Augusto,
+instar Jubilaei remissionis dies exercentur, et
+peccata omnibus dimittuntur, reconcilianturque sibi
+qui aliquam habuerat simultatem; et disponuntur
+monasteriorum capita, dispensatores, praepositi,
+ministri, prout necessitas postularit.</p>
+        </div3>
+<div3>
+          <head>9.</head>
+          <p>
+ Aiunt autem Thebaei quod Pachomio, Cornelioque
+et Syro, qui usque hodie ultra centum et decem
+annos vivere dicitur, angelus linguae mysticae
+scientiam dederit, ut scriberent sibi, et loquerentur
+<pb n="0065A"/>
+per alphabetum speciale, signis quibusdam et symbolis
+absconditos sensus involvens: quas nos Epistolas
+ita ut apud Aegyptios Graecosque leguntur, in
+nostram linguam vertimus, eadem ut reperimus elementa
+ponentes, et qua simplicitatem Aegyptii sermonis
+imitati sumus, interpretationis fides est: ne
+<pb n="0066A"/>
+viros apostolicos et totos gratiae spiritalis sermo rhetoricus
+immutaret. Caetera autem quae in eorum
+tractatibus continentur praelibare nolui, ut in suis
+discantur auctoribus; et de fontibus potius quam de
+rivulis bibant, quos sanctae conversationis studia
+delectant.
+</p>
+        </div3>
+      </div1>
+
+
+<div1>
+        <head>REGULA PATRIS NOSTRI PACHOMII HOMINIS DEI, Qui fundavit conversationem coenobiorum a principio per mandatum Dei.</head>
+        <pb n="0065"/>
+        <head>EXORDIUM PRAECEPTORUM.</head>
+<p>
+          <pb n="0065B"/> <emph>57</emph> I. QUI rudis in collectam sanctorum ingreditur,
+et quem per ordinem janitor ab ostio monasterii
+introduxerit, et sedere fecerit in conventu fratrum,
+non ei licebit sedendi locum vel ordinem
+commutare, donec eum transferat Totihioc, id est,
+praepositus domus suae, ad locum qui ei rite debetur.</p>
+<div3>
+          <head>II.</head>
+          <p>
+ Sedebit autem cum omni decore et mansuetudine;
+pelliculamque super humerum geret: ex latere
+et inferiori parte subdens natibus; et vestimentum,
+id est, tunicam lineam absque manicis, quam Levitonarium
+vocant, diligenter astringens, ita ut genua
+operiat.</p>
+        </div3>
+<div3>
+          <head>III.</head>
+          <p>
+ Cumque audierit vocem tubae ad collectam
+vocantis, statim egrediatur cellulam suam, de scripturis
+aliquid meditans usque ad ostium conventiculi.
+<pb n="0065C"/>
+</p>
+        </div3>
+<div3>
+          <head>IV. </head>
+          <p>
+Et quando in loco collectae coeperit ambulare,
+ut ad locum sedendi standique perveniat, ne vel parum
+damni in monasterio ex alterius veniat negligentia.</p>
+        </div3>
+<div3>
+          <head>V.</head>
+          <p>
+ Sin autem nocte signum insonuerit, ne steterit
+ad focum, quem propter calefacienda corpora, et
+repellendum frigus ex more succenditur: nec otiosus
+in collecta sedebit, sed funiculos in mattarum
+stramina manu celeri praeparabit; absque infirmitate
+duntaxat corpusculi, cui cessandi tribuitur
+venia.</p>
+        </div3>
+<div3>
+          <head>VI.</head>
+          <p>
+ Cumque major, vel stans prior in gradu,
+manu percusserit, de Scripturis quidpiam volvens
+memoriter, ut oratio finiatur, nullus consurget tardius,
+sed omnes pariter levabunt.
+<pb n="0066B"/>
+</p>
+        </div3>
+<div3>
+          <head>VII. </head>
+          <p>
+Nemo aspiciat alterum torquentem funiculum,
+vel orantem; sed in suo defixis luminibus opere
+sit intentus.</p>
+        </div3>
+<div3>
+          <head>VIII.</head>
+          <p>
+ Haec enim praecepta vitalia a nostris majoribus
+tradita. Si acciderit ut psallendi tempore, vel
+orandi, aut in medio lectionis aliquis loquatur, aut
+rideat, <emph>58</emph> illico solvat cingulum, et inclinata cervice
+manibusque ad inferiora depressis, stabit ante
+altare, et a principe monasterii increpabitur. Hoc
+idem faciet et in conventu fratrum, cum ad vescendum
+pariter convenerint.</p>
+        </div3>
+<div3>
+          <head>IX.</head>
+          <p>
+ Quando ad collectam tubae clangor increpuerit
+per diem, qui ad unam orationem tardius venerit,
+superioris increpationis ordine corripietur [ <hi>Al.</hi> increpabitur],
+et stabit in loco convivii.</p>
+        </div3>
+<div3>
+          <head>X.</head>
+          <p>
+ Nocte vero, quoniam corporis infirmitati plus
+<pb n="0066C"/>
+aliquid conceditur, qui post tres orationes venerit,
+eodem et in collecta et in vescendo ordine corripietur.</p>
+        </div3>
+<div3>
+          <head>XI.</head>
+          <p>
+ Quando in collecta orant fratres, nemo egredietur
+absque jussione majorum, nisi interrogaverit,
+concessumque ei fuerit exire pro naturae necessitate.</p>
+        </div3>
+<div3>
+          <head>XII.</head>
+          <p>
+ Nullus dividet juncos ad texendos funiculos
+praeter eum qui ministrat hebdomadae; et si ille justo
+opere detentus est, majoris imperium praestolabitur.</p>
+        </div3>
+<div3>
+          <head>XIII.</head>
+          <p>
+ De hebdomadariis unius domus non eligentur
+qui stent in gradu, et conventu omnium de
+Scripturis aliquid replicent: sed omnes juxta sedendi
+et standi ordinem memoriter repetent quae
+<pb n="0067A"/>
+sibi fuerint imperata. E quibus si quis oblitus quid
+haesitaverit in dicendo, negligentiae et oblivionis correptionem
+sustinebit.</p>
+        </div3>
+<div3>
+          <head>XIV.</head>
+          <p>
+ In die dominica, vel oblationis tempore nullus
+deerit de hebdomadariis, sedens in loco Ebiymii,
+psallentique respondens, ex una duntaxat domo,
+quae in majori servit hebdomade. Altera est etiam
+minor hebdomas, quae per singulas domos a paucioribus
+exhibetur.</p>
+        </div3>
+<div3>
+          <head>XV.</head>
+          <p>
+ At si major est numerus necessarius, de
+eadem tribu alii vocabuntur a Praeposito domus, qui
+ministrat hebdomadae: et absque jussione ejus nullus <emph>59</emph> 
+ de altera domo ejusdem tribus ad psallendum
+veniet, et penitus non licebit in alterius hebdomade,
+et de alia venire domo, nisi forte ejusdem tribus
+<pb n="0067B"/>
+sit.</p>
+        </div3>
+<div3>
+          <head>XVI.</head>
+          <p>
+ Vocatur autem una tribus, habens tres vel
+quatuor domos, pro numero et frequentia monasterii:
+quas nos familias, vel populos unius gentis possimus
+appellare.</p>
+        </div3>
+<div3>
+          <head>XVII.</head>
+          <p>
+ In die dominica et collecta, in qua offerenda
+est oblatio, absque praeposito domus, et majoribus
+monasterii, qui alicujus nominis sunt, nemo psallendi
+habeat potestatem.</p>
+        </div3>
+<div3>
+          <head>XVIII.</head>
+          <p>
+ Psallente autem quolibet de majoribus, id
+est, dicente responsorium, si quis defuerit, statim
+ante altare poenitentiae, et increpationis ordinem
+sustinebit.</p>
+        </div3>
+<div3>
+          <head>XIX.</head>
+          <p>
+ De collecta in qua offerenda est oblatio,
+qui sine praecepto majoris exierit, statim increpabitur.
+<pb n="0067C"/>
+</p>
+        </div3>
+<div3>
+          <head>XX. </head>
+          <p>
+Mane per singulas domos finitis orationibus
+non statim ad suas cellulas revertentur: sed conferent
+inter se quae Praepositos audierint disputantes,
+et sic intrabunt cubilia sua.</p>
+        </div3>
+<div3>
+          <head>XXI.</head>
+          <p>
+ Disputatio autem a Praepositis domorum
+per singulas hebdomadas tertio fiet: et in ipsa disputatione
+sedentes, sive stantes fratres suum ordinem
+non mutabunt, juxta domorum ordinem et hominum
+singulorum.</p>
+        </div3>
+<div3>
+          <head>XXII.</head>
+          <p>
+ Si quis dormitaverit sedens, Praeposito domus,
+vel monasterii principe disputante, statim surgere
+compelletur: et tamdiu stabit, donec ei jubeatur
+ut sedeat.</p>
+        </div3>
+<div3>
+          <head>XXIII.</head>
+          <p>
+ Quando signum insonuerit, ut conveniant
+<pb n="0067D"/>
+et audiant praecepta majorum, nullus remanebit: nec
+succendetur focus antequam disputatio compleatur.
+Qui unum ex his praeterierit, praedictae correptioni
+subjacebit.</p>
+        </div3>
+<div3>
+          <head>XXIV.</head>
+          <p>
+ Qui hebdomadarius est, non habebit potestatem
+absque praecepto principis monasterii dare
+cuiquam funiculos, vel aliorum quid vasorum: et
+nisi ille jusserit, signum dare non poterit, ut ad
+collectam meridianam, vel ad vespertinam sex orationum
+congregentur.
+<pb n="0068A"/>
+</p>
+        </div3>
+<div3>
+          <head>XXV. </head>
+          <p>
+Post orationes matutinas minister hebdomadis,
+cui hoc opus fuerit injunctum, interrogabit
+principem monasterii de singulis rebus, quas necessarias
+putat; et quanti exire debeant operari [ <hi>Fort.</hi> 
+operarii] in agrum. Et juxta illius jussionem <emph>60</emph> 
+circumibit singulas domos, et discet quid unusquisque
+habeat necessarium. Codicem si ad legendum
+petierint, accipiant; et finita hebdomade, propter
+eos qui succedunt in ministerium, suo restituant
+loco.</p>
+        </div3>
+<div3>
+          <head>XXVI.</head>
+          <p>
+ Si mattas operabuntur, interrogatur minister
+ad vesperum Praepositos domorum singularum,
+quibus juncorum singulis domibus necessarium
+sit; et sic infundet juncos, et mane per ordinem
+unicuique tribuet. Et si mane viderit aliis quoque
+<pb n="0068B"/>
+juncis opus esse, infundet eos, et ad singulas domos
+perferet tamdiu, donec signum vescendi increpet.</p>
+        </div3>
+<div3>
+          <head>XXVII.</head>
+          <p>
+ Praepositus domus, qui implet hebdomadam,
+et alius qui venturam suscipiet, principesque
+monasterii habebunt curam videndi quid operis praetermissum
+sit vel neglectum; et executi facient mattas,
+quae super pavimentum in collecta expandi solent:
+numerabuntque funiculos, quos per singulas
+hebdomadas torserunt, et eorum summam describent
+in buxis, et servabunt, usque ad tempus annuae
+congregationis, quando reddenda est ratio, et peccata
+omnibus dimittuntur.</p>
+        </div3>
+<div3>
+          <head>XXVIII.</head>
+          <p>
+ Dimissa collecta, singuli egredientes usque
+ad cellulas suas, vel usque ad vescendi locum,
+de Scripturis aliquid meditabuntur; nullusque habebit
+<pb n="0068C"/>
+opertum caput meditationis tempore.</p>
+        </div3>
+<div3>
+          <head>XXIX.</head>
+          <p>
+ Cum autem ad vescendum venerint, sedebunt
+per ordinem statutis locis, et operient capita.</p>
+        </div3>
+<div3>
+          <head>XXX.</head>
+          <p>
+ Statimque cum tibi a majore fuerit imperatum,
+ut de alia mensa ad aliam transire debeas, in
+nullo penitus contradices. Nec audeas ante Praepositum
+domus tuae manum in mensam extendere: nec
+circumspicias alios vescentes.</p>
+        </div3>
+<div3>
+          <head>XXXI.</head>
+          <p>
+ Unusquisque Praepositorum docebit in
+domo sua, quomodo debeant cum disciplina et mansuetudine
+comedere. Quod si quis vel locutus fuerit,
+vel riserit in vescendo, aget poenitentiam, et in
+eodem loco protinus increpabitur: stabitque, donec
+alius surgat de vescentibus.</p>
+        </div3>
+<div3>
+          <head>XXXII.</head>
+          <p>
+ Si quis ad comedendum tardius venerit,
+<pb n="0068D"/>
+excepto majoris imperio, similiter aget poenitentiam,
+aut ad domum jejunus revertetur.</p>
+        </div3>
+<div3>
+          <head>XXXIII.</head>
+          <p>
+ Si aliquid necessarium fuerit in mensa,
+nemo audebit loqui, sed <emph>61</emph> ministrantibus signum
+sonitu dabit.</p>
+        </div3>
+<div3>
+          <head>XXXIV.</head>
+          <p>
+ Si egressus fueris a cibo, non loquaris in
+redeundo, donec ad locum tuum pervenias.</p>
+        </div3>
+<div3>
+          <head>XXXV.</head>
+          <p>
+ Ministri absque his, quae in commune fratribus
+praeparata sunt, nihil aliud comedant, nec
+mutatos cibos sibi audeant praeparare.
+<pb n="0069A"/>
+</p>
+        </div3>
+<div3>
+          <head>XXXVI. </head>
+          <p>
+Qui percutit ad vescendum et congregat
+fratres, meditetur aliquid in percutiendo.</p>
+        </div3>
+<div3>
+          <head>XXXVII.</head>
+          <p>
+ Qui ante fores convivii egredientibus
+erogat fratribus tragematia, in tribuendo meditetur
+aliquid de Scripturis.</p>
+        </div3>
+<div3>
+          <head>XXXVIII.</head>
+          <p>
+ Qui suscipit ea quae dantur, non in cucullo,
+sed in pelle accipiat; neque gustabit ante de
+his quae acceperit, donec ad domum perveniat.</p>
+        </div3>
+<div3>
+          <head>XXXIX.</head>
+          <p>
+ Ipse autem, qui caeteris dividet, suam
+partem a Praeposito accipiet. Quod et caeteri ministri
+faciant, accipientes ab alio, et nil sibi suo arbitrio
+vindicantes. Ea quae acceperint, per triduum eis sufficient:
+et si cui residuum fuerit, reportabit ad Praepositum
+domus, et ille reponet in cellario, donec
+misceatur cum aliis, et cunctis fratribus praebeatur.
+<pb n="0069B"/>
+</p>
+        </div3>
+<div3>
+          <head>XL. </head>
+          <p>
+Nemo plus alteri dabit, quam alter acceperit;
+quod si obtenditur infirmitas, Praepositus domus perget
+ad ministros aegrotantium, et ab his quae necessaria
+sunt accipiet.</p>
+        </div3>
+<div3>
+          <head>XLI.</head>
+          <p>
+ Si de ipsis ministris aliquis languerit, non
+habebit licentiam introeundi in coquinam vel cellarium,
+et sibi aliquid auferendi: sed caeteri ministri,
+id quod ei necessarium viderint, dabunt: nec permittetur
+coquere sibi quod desideraverit, sed Praepositi
+domorum quae necessaria viderint ei, ab aliis ministris
+accipient.</p>
+        </div3>
+<div3>
+          <head>XLII.</head>
+          <p>
+ Nullus introeat locum aegrotantium, qui non
+aegrotat. Qui aegrotaverit, a Praeposito domus ducetur
+in triclinium aegrotantium: et si opus habuerit
+palliolo, aut tunica, aut caeteris, quae ad operiendum,
+<pb n="0069C"/>
+vel ad vescendum necessaria sunt, ipse Praepositus
+accipiat a ministris, et dabit aegrotantibus. Nec
+poterit languidus ingredi cellam vescentium, et comedere
+quae desiderat, nisi a ministro, qui huic rei
+praepositus est, ducatur ad vescendum.
+</p>
+          <p> <emph>62</emph> XLIII. Non ei licebit de his quae acceperit in
+loco aegrotantium, ferre ad cellam suam, ne pomum
+quidem.</p>
+        </div3>
+<div3>
+          <head>XLIV.</head>
+          <p>
+ Qui pulmentaria coquunt, ipsi vicissim
+ministrantibus et vescentibus ministrabunt.</p>
+        </div3>
+<div3>
+          <head>XLV.</head>
+          <p>
+ Vinum et liquamen absque loco aegrotantium
+nullus contingat.</p>
+        </div3>
+<div3>
+          <head>XLVI.</head>
+          <p>
+ Si aliquis eorum qui peregre mittuntur, in
+itinere, vel in navi aegrotaverit, et habuerit necessitatem
+sive desiderium comedendi liquamen de piscibus,
+<pb n="0069D"/>
+vel aliarum rerum, quae in monasterio comedere
+consueverunt, non manducabit cum fratribus
+caeteris, sed separatim: et dabitur ei a ministris ad
+omnem abundantiam, ne in ullo frater languidus
+contristetur.</p>
+        </div3>
+<div3>
+          <head>XLVII.</head>
+          <p>
+ Aegrotantem absque concessione majoris
+nullus audeat visitare; nec propinquus quidem atque
+germanus sine imperio Praepositi domus ingrediendi
+habebunt potestatem.
+<pb n="0070A"/>
+</p>
+        </div3>
+<div3>
+          <head>XLVIII. </head>
+          <p>
+Si unum ex his ab aliquo fuerit praetermissum
+atque neglectum, increpatione solita emendabitur.</p>
+        </div3>
+<div3>
+          <head>XLIX.</head>
+          <p>
+ Si quis accesserit ad ostium monasterii volens
+saeculo renuntiare, et fratrum aggregari numero,
+non habebit intrandi libertatem, sed prius nuntiabitur
+Patri monasterii, et manebit paucis diebus foris
+ante januam, et docebitur orationem Dominicam ac
+psalmos, quantos poterit ediscere: et diligenter sui
+experimentum dabit, ne forte mali quidpiam fecerit
+et turbatus ad horam timore discesserit, aut sub aliqua
+potestate sit: et utrum possit renuntiare parentibus
+suis, et propriam contemnere facultatem. Si
+enim viderint aptum ad orationem et ad omnia, tunc
+docebitur et reliquas monasterii disciplinas, quas
+<pb n="0070B"/>
+servare debeat et facere, quibusque servire, sive in
+collecta omnium fratrum, sive in domo cui tradendus
+est, sive in vescendi ordine; ut instructus, atque
+perfectus in omni opere bono, fratribus copuletur.
+Tunc nudabunt eum vestimentis saecularibus, et induent
+habitu monachorum, tradentque ostiario, ut
+orationis tempore adducat cum in conspectum omnium
+fratrum: sedebitque in loco, in quo ei praeceptum
+fuerit. Vestimenta autem, quae secum detulerat,
+accipient qui huic rei <emph>63</emph> praepositi sunt, et inferent
+in repositorium, et erunt in potestate principis monasterii.</p>
+        </div3>
+<div3>
+          <head>L.</head>
+          <p>
+ Nemo manens in monasterio suscipiendi quempiam
+ad vescendum habeat potestatem; sed mittet
+eum ad ostium xenodochii, ut suscipiatur ab his qui
+<pb n="0070C"/>
+huic rei praepositi sunt.</p>
+        </div3>
+<div3>
+          <head>LI.</head>
+          <p>
+ Quando ad ostium monasterii aliqui venerint,
+si clerici fuerint aut monachi, majori honore suscipiantur:
+lavabuntque pedes eorum, juxta [ <hi>Al.</hi> servabunt]
+Evangelii praeceptum, et deducent ad locum
+xenodochii, praebebuntque omnia quae apta sunt usui
+monachorum. Quod si voluerint orationis tempore
+atque collectae venire ad conventum fratrum, et
+[ <hi>Al.</hi> si] ejusdem fidei fuerint, janitor vel minister
+xenodochii nuntiabit Patri monasterii, et sic deducentur
+ad orandum. Si homines saeculares, aut debiles,
+aut vasa infirmiora, id est, mulierculae venerint
+ad ostium, et orandum, suscipient singulos in
+diversis locis, juxta ordinem propositi et sexus sui;
+praecipueque feminas majori honore et diligentia
+<pb n="0070D"/>
+curabunt, cum omni timore Dei, et locum separatum
+ab omni virorum vicinia eis tribuent, ut nulla sit
+occasio blasphemandi. Quod si ad vesperam venerint,
+abigere eas nefas est; sed accipient, ut diximus,
+separatum locum et clausum cum omni disciplina
+atque cautela: ut grex fratrum libere suo officio
+serviat, et nulli detur offendiculum detrahendi.</p>
+        </div3>
+<div3>
+          <head>LII.</head>
+          <p>
+ Si quis ante ostium steterit monasterii, dicens
+se velle videre fratrem suum vel propinquum, janitor
+<pb n="0071A"/>
+nuntiabit Patri monasterii, et ille accitum interrogabit
+Praepositum domus, utrumnam apud eum
+sit; et permittente eo, accipiet comitem egressionis
+suae, cujus fides probata est, et sic mittetur ad fratrem
+videndum, vel ad proximum. Si forte ei aliquid
+attulerit ciborum, quibus in monasterio vesci licitum
+est, suscipere ipse non poterit, sed vocabit
+janitorem, et ille allata accipiet, quae si talia fuerint
+[ <hi>Al.</hi> quae], ut cum pane vescenda sint, nihil eorum
+is cui allata sunt, accipiet: sed cuncta ad loca
+aegrotantium deferentur. Si vero sint tragematia,
+vel poma, dabit ei janitor ex his comedere quae poterit;
+et caetera ad cellam languentium deportabit.
+Ipse autem nihil ex his quae allata sunt gustare <emph>64</emph> 
+poterit, sed reddere ei qui attulit, sive lapsania,
+<pb n="0071B"/>
+quod genus herbarum est viliorum, sive panes, sive
+olera praemordica. Eos autem cibos, quos allatos
+a parentibus vel propinquis diximus tales esse qui
+comedi cum pane debeant, is cui allati sunt deducetur
+a Praeposito domus ad cellam aegrotantium,
+et ibi semel tantum ex his comedet: caetera autem
+erunt in manu ministri aegrotantium. Ipse quoque
+minister de his comedere non poterit.</p>
+        </div3>
+<div3>
+          <head>LIII.</head>
+          <p>
+ Si fuerit nuntiatum, quod de propinquis eorum
+atque cognatis qui in monasterio commorantur,
+aliquis aegrotet, janitor primum nuntiabit Patri monasterii,
+et ille accitum interrogabit Praepositum domus.
+Videbuntque virum, cujus fides et disciplina
+probata sit, et mittent cum eo, ut visitet aegrotantem,
+tantumque accipiet viatici, quantum Praepositus
+<pb n="0071C"/>
+domus ejus decreverit.</p>
+        </div3>
+<div3>
+          <head>LIV.</head>
+          <p>
+ Quod si necessitas impulerit, ut foris maneat,
+et vescatur in paterna sive propinquorum domo, nequaquam
+hoc faciat; sed manebit vel in Dominico,
+vel in monasterio ejusdem fidei. Et si eis affines vel
+cognati praeparaverint cibos, et apposuerint, non accipient
+omnino, nec vescentur nisi his, quae in monasterio
+comedere consueverunt. Non gustabunt
+liquamen, nec vinum bibent, nec aliud quidpiam,
+quorum edendi consuetudinem non habent. Si a
+parentibus quidpiam acceperint, tantum comedent
+quantum in via sufficiat; caetera quae remanserint,
+dabunt Praeposito domus suae, et ille deportabit ea
+in cellam languentium.</p>
+        </div3>
+<div3>
+          <head>LV.</head>
+          <p>
+ Si propinquus alicujus, aut consanguineus
+mortuus fuerit, prosequendi funus non habebit licentiam
+<pb n="0071D"/>
+[ <hi>Al.</hi> potestatem], nisi Pater monasterii
+praeceperit.</p>
+        </div3>
+<div3>
+          <head>LVI.</head>
+          <p>
+ Nullus solus foras mittatur ad aliquod negotium,
+nisi juncto ei altero.</p>
+        </div3>
+<div3>
+          <head>LVII.</head>
+          <p>
+ Quando autem reversi fuerint in monasterium,
+si viderint ante ostium quaerentem aliquem
+suorum affinium de his, qui in monasterio commorantur,
+non audebunt ire ad eum, et nuntiare, vel
+vocare. Et omnino quidquid foris gesserint, et audierint,
+in monasterio narrare non poterunt.
+<pb n="0072A"/>
+</p>
+        </div3>
+<div3>
+          <head>LVIII. </head>
+          <p>
+Si signum datum fuerit, ut egrediantur ad
+opus, Praepositus antecedet eos; et nullus in monasterio
+remanebit, nisi is cui Pater praeceperit. Et <emph>65</emph> 
+ hi qui pergunt, non interrogabunt quo vadant.</p>
+        </div3>
+<div3>
+          <head>LIX.</head>
+          <p>
+ Cumque universae domus in unum fuerint
+congregatae, prioris domus Praepositus omnes antecedet,
+et pergent juxta ordinem domorum et hominum
+singulorum. Nec loquentur mutuo, sed unusquisque
+de Scripturis aliquid meditabitur. Si forte
+eis aliquis occurrerit, et voluerit cum aliquo eorum
+loqui, janitor monasterii, qui huic operi delegatus
+fuerit, occurret, et respondebit ei, eoque utentur
+nuntio. Si janitor coram non fuerit, Praepositus
+domus, vel alius cui hoc fuerit injunctum, occurrentibus
+respondebit.
+<pb n="0072B"/>
+</p>
+        </div3>
+<div3>
+          <head>LX. </head>
+          <p>
+Operantes nihil loquentur saeculare; sed aut
+meditabuntur ea quae scripta sunt, aut certe silebunt.</p>
+        </div3>
+<div3>
+          <head>LXI.</head>
+          <p>
+ Nemo palliolum lineum tollet secum vadens
+ad operandum, nisi forte concessione majoris: ipsoque
+palliolo in monasterio ambulans post collectam
+nullus utetur.</p>
+        </div3>
+<div3>
+          <head>LXII.</head>
+          <p>
+ Operans non sedebit sine majoris imperio.</p>
+        </div3>
+<div3>
+          <head>LXIII.</head>
+          <p>
+ Ductores fratrum in itinere, si necessarium
+habuerint aliquem mittere, sine Praepositi
+jussione non poterunt. Quod si ipse qui ductor est,
+cogeretur [ <hi>Al.</hi> cogitur] necessitate ire ad aliquem
+locum, officium suum ei qui post se est in ordine,
+delegabit.</p>
+        </div3>
+<div3>
+          <head>LXIV.</head>
+          <p>
+ Missi fratres, vel foris constituti, si absque
+<pb n="0072C"/>
+monasterio vescentur, hebdomadarius qui
+eos sequitur, dabit cibos, absque coctione pulmenti;
+et ipse aquam circumferet et juxta vitrum: nullusque
+surgendi, vel hauriendi, vel bibendi habebit
+potestatem.</p>
+        </div3>
+<div3>
+          <head>LXV.</head>
+          <p>
+ Quando revertuntur in monasterium, nemo
+ex ordine remanebit.</p>
+        </div3>
+<div3>
+          <head>LXVI.</head>
+          <p>
+ Cum ad domus suas pervenerunt, ferramenta
+quibus opus fecerunt, et gallicas tradent ei,
+qui secundus est post Praepositum domus; et ille
+inferet ea vespere in cellulam separatam, ibique
+concludet. Omnia autem ferramenta, hebdomade
+completa, reportabuntur in unam domum: et rursus
+qui succedunt hebdomade, singulis domibus noverint
+quid destribuant.</p>
+        </div3>
+<div3>
+          <head>LXVII.</head>
+          <p>
+ Levitonarium et quidquid in veste est
+<pb n="0072D"/>
+monachorum, nemo lavet in die dominica, praeter
+nautas et pistrinarios.</p>
+        </div3>
+<div3>
+          <head>LXVIII.</head>
+          <p>
+ Nec vadant ad lavandum <emph>66</emph> nisi omnibus
+unum signum insonuerit; sequenturque Praepositum
+suum, et lavabunt taciti cum disciplina.</p>
+        </div3>
+<div3>
+          <head>LXIX.</head>
+          <p>
+ Nemo Iavet retractis in altum vestibus plus
+quam statutum est; cumque laverint, omnes pariter
+revertentur. Si quis remanserit eo tempore quo ibitur
+ad lavandum, vel in praesenti non fuerit, commonebit
+Praepositum suum, et ille mittet cum eo
+<pb n="0073A"/>
+alterum: et sic loto vestimento revertentur domum.</p>
+        </div3>
+<div3>
+          <head>LXX.</head>
+          <p>
+ Vesperi sicca levitonaria tollent, et dabunt
+secundo, id est ei qui post Praepositum est, et ille
+reponet ea in cellula.</p>
+        </div3>
+<div3>
+          <head>LXXI.</head>
+          <p>
+ Quod si sicca non fuerint, altera die
+expandentur ad solem, donec siccentur: nec dimittentur
+in ardore solis plus quam in horam tertiam;
+cumque collecta fuerint, leviter mollientur.</p>
+        </div3>
+<div3>
+          <head>LXXII.</head>
+          <p>
+ Nec tenebunt ea singuli apud se, sed dabunt,
+ut reponantur in cellam usque ad sabbatum.</p>
+        </div3>
+<div3>
+          <head>LXXIII.</head>
+          <p>
+ Nullus de horto tollat olera, nisi ab hortulano
+acceperit.</p>
+        </div3>
+<div3>
+          <head>LXXIV.</head>
+          <p>
+ Palmarum folia, ex quibus texuntur sportae,
+nemo suo jure tollet, absque eo cui palmae creditae
+sunt.
+<pb n="0073B"/>
+</p>
+        </div3>
+<div3>
+          <head>LXXV. </head>
+          <p>
+Nullus uvas aut spicas adhuc immaturas
+comedere audeat praeter ordinem disciplinae: et omnino
+de omnibus quae in agro sunt, vel in pomariis,
+nemo comedat separatim, antequam cunctis fratribus
+ pariter exhibeantur.</p>
+        </div3>
+<div3>
+          <head>LXXVI.</head>
+          <p>
+ Qui coquet <note>( <hi>Al.</hi> coquent)</note>, antequam fratres
+comedant, non gustabit <note>( <hi>Al.</hi> audebunt edere)</note>.</p>
+        </div3>
+<div3>
+          <head>LXXVII.</head>
+          <p>
+ Qui super palmas est non comedet de
+fructibus earum, nisi prius fratres comederint.</p>
+        </div3>
+<div3>
+          <head>LXXVIII.</head>
+          <p>
+ Si jussi fuerint palmarum fructus colligere,
+praepositus colligentium dabit in eodem loco
+singulis ad vescendum modica: et cum ad monasterium
+venerint, inter caeteros fratres partes suas
+accipient. Si autem invenerint sub arboribus poma
+cecidisse, comedere non audebunt, sed reperta in
+<pb n="0073C"/>
+transitu juxta radices arborum collocabunt. Ipse
+quoque, qui caeteris colligentibus distribuit, gustare
+non poterit; sed portabit ad dispensatorem, qui cum
+caeteris dederit fratribus, et ipsi tribuat partem suam.</p>
+        </div3>
+<div3>
+          <head>LXXIX.</head>
+          <p>
+ Nullus in cellula sua reponat aliquid ad
+vescendum, absque his quae a dispensatore acceperit.</p>
+        </div3>
+<div3>
+          <head>LXXX.</head>
+          <p>
+ De parvulis autem panibus, qui dantur domorum
+Praepositis, ut his eos distribuant, qui nolunt
+in commune <emph>67</emph> vesci cum caeteris, et quasi majori
+abstinentiae se dedicant, ita observare debebunt, ut
+nulli dent juxta gratiam, ne proficiscenti quidem
+peregre. Nec ponantur in medium: sed quando comedere
+volunt, cum disciplina dabuntur in cellulis,
+et cum his nihil aliud comedent, nisi salem tantum.
+<pb n="0073D"/>
+Praeter monasterii autem coquinam nullus coquendi
+cibos potestatem habeat. Et si quando foris vadant,
+hoc est in agros ad operandum, accipiant olera sale
+acetoque condita, et in longos usus aestatis tempore
+praeparata.</p>
+        </div3>
+<div3>
+          <head>LXXXI.</head>
+          <p>
+ Nemo in domo et in cellula sua habeat
+<pb n="0074A"/>
+praeter ea quae in commune monasterii lege praecepta
+sunt: non tunicam laneam, non pallium,
+non pellem intonsis arietum lanis molliorem;
+non paucos nummos, non pulvillum quidem ad
+caput, aut aliud variae supellectilis: exceptis his, quae
+a Patre monasterii per domorum Praepositos dividentur,
+id est, armatura sua, levitonariis duobus, et
+uno attrito ex usu, sabano <note>( <hi>Scil.</hi> linteo)</note> longiore
+quod collo humerisque circumdat; pellicula quae
+pendet ex latere, gallicis et cucullis duobus, zona
+et bacello. Praeter haec quidquid inveneris, absque
+contradictione auferes.</p>
+        </div3>
+<div3>
+          <head>LXXXII.</head>
+          <p>
+ Nullus habeat separatim mordacem parvulam
+<note>( <hi>Leg.</hi> pavulam)</note> ad evellendas spinas, si forte
+calcaverit, absque Praeposito domus et secundo:
+<pb n="0074B"/>
+pendeatque in fenestra in qua codices collocantur.</p>
+        </div3>
+<div3>
+          <head>LXXXIII.</head>
+          <p>
+ Si quis de altera domo transfertur in
+alteram, exceptis his quae supra diximus, secum
+transferre nihil poterit.</p>
+        </div3>
+<div3>
+          <head>LXXXIV.</head>
+          <p>
+ Nullus neque exeundi in agrum, neque
+ambulandi in monasterio, neque extra murum monasterii
+foras habeat facultatem, nisi interrogaverit
+Praepositum, et ille concesserit.</p>
+        </div3>
+<div3>
+          <head>LXXXV.</head>
+          <p>
+ Cavendum ne quis de domo in alteram
+domum verba transferat, nec de monasterio in monasterium,
+nec de monasterio in agrum, nec de
+agro in monasterium.</p>
+        </div3>
+<div3>
+          <head>LXXXVI.</head>
+          <p>
+ Si quis ambulaverit in via, vel navigaverit,
+aut operatus fuerit foris, non loquatur in monasterio
+quae ibi geri viderit.
+</p>
+          <p>
+            <pb n="0074C"/> <emph>68</emph> LXXXVII. Nemo dormiens supponat, nisi
+reclinet in cellula sua, quae ei fuerit mancipata.
+Nec in cella, nec in domatibus, in quibus vitandorum
+aestuum causa nocte requiescunt, nec in agris
+cum ad dormiendum se collocaverit, alteri non loquetur,
+postquam obdormierit. Si post somnum
+noctu evigilaverit, oret; si sitire coeperit, jejunii
+autem instat dies, bibere non audebit.</p>
+        </div3>
+<div3>
+          <head>LXXXVIII.</head>
+          <p>
+ Praeter psiathium, id est, mattam,
+in loco cellulae ad dormiendum nihil aliud omnino
+substernet.</p>
+        </div3>
+<div3>
+          <head>LXXXIX.</head>
+          <p>
+ Cellulam alterius, nisi prius ad ostium
+percusserit, introire illicitum est.</p>
+        </div3>
+<div3>
+          <head>XC.</head>
+          <p>
+ Ad cibum non pergent nisi generali sonitu
+convocentur; nec ambulabunt in monasterio priusquam
+<pb n="0074D"/>
+commune signum intonuerit.</p>
+        </div3>
+<div3>
+          <head>XCI.</head>
+          <p>
+ Absque cucullo et pellicula nemo ambulet
+in monasterio, nec pergat ad collectam, nec ad
+vescendum.</p>
+        </div3>
+<div3>
+          <head>XCII.</head>
+          <p>
+ Vespere ad ungendas et molliendas ab
+opere manus oleo, absque altero ire non poterit.
+<pb n="0075A"/>
+Totum autem corpus nemo unguet, nisi causa infirmitatis;
+nec lavabitur aqua nudo corpore, nisi languor
+perspicuus sit.</p>
+        </div3>
+<div3>
+          <head>XCIII.</head>
+          <p>
+ Nullus lavare alterum poterit, aut ungere,
+nisi ei fuerit imperatum.</p>
+        </div3>
+<div3>
+          <head>XCIV.</head>
+          <p>
+ Nemo alteri loquatur in tenebris: nullus
+in psiathio cum altero dormiat: manum alterius
+nemo teneat; sed sive steterit, sive ambulaverit,
+sive sederit, uno cubito distet ab altero.</p>
+        </div3>
+<div3>
+          <head>XCV.</head>
+          <p>
+ Spinam de pede alterius, excepto domus
+Praeposito, et secundo, et alio cui jussum fuerit,
+nemo audebit evellere.</p>
+        </div3>
+<div3>
+          <head>CXVI.</head>
+          <p>
+ Nullus attondeat caput absque majoris arbitrio.</p>
+        </div3>
+<div3>
+          <head>XCVII.</head>
+          <p>
+ Mutare de his quae a Praeposito acceperit,
+<pb n="0075B"/>
+cum altero non audebit: nec accipiet melius, et dabit
+deterius: aut e contrario dans melius, et deterius
+accipiens. Et in vestimento et in habitu suo
+nihil novi praeter caeteros causa decoris inveniet.</p>
+        </div3>
+<div3>
+          <head>XCVIII.</head>
+          <p>
+ Omnes pelles ligatae erunt, et pendebunt
+ex humeris.</p>
+        </div3>
+<div3>
+          <head>XCIX.</head>
+          <p>
+ Cuculli singulorum habebunt et monasterii
+signa et domus. <emph>69</emph>
+</p>
+        </div3>
+<div3>
+          <head>C.</head>
+          <p>
+ Nemo vadens ad collectam aut ad vescendum
+dimittat codicem non ligatum. Codices qui in
+fenestra, id est intrinsecus parietis reponuntur ad
+vesperum, erunt sub manu secundi, qui numerabit
+eos, et ex more concludet.</p>
+        </div3>
+<div3>
+          <head>CI.</head>
+          <p>
+ Nullus vadat ad collectam vel ad vescendum
+habens galliculas in pedibus, vel palliolo lineo invittatus,
+<pb n="0075C"/>
+sive in monasterio, sive in agris.</p>
+        </div3>
+<div3>
+          <head>CII.</head>
+          <p>
+ Qui vestimentum suum plus quam usque ad
+meridiem, quando fratres convocantur ad cibum, in
+sole esse permiserit, negligentiae increpabitur.</p>
+        </div3>
+<div3>
+          <head>CIII.</head>
+          <p>
+ Et si unum de his quae supradicta sunt, contemptum
+praeterierit, correptione simili corrigetur.</p>
+        </div3>
+<div3>
+          <head>CIV.</head>
+          <p>
+ Galliculas, et si quid aliud jungendum est
+vel componendum, absque eo cui hoc ministerium
+delegatur a Praeposito domus, facere nullus audebit.</p>
+        </div3>
+<div3>
+          <head>CV.</head>
+          <p>
+ Si quis fratrum laesus fuerit aut percussus, et
+tamen lectulo non discumbet [ <hi>Al.</hi> decumbit], sed
+deambulat invalidus, et aliqua re indigebit, vestimento
+videlicet, vel palliolo, et caeteris utensilibus,
+Praepositus domus ejus vadet ad eos, quibus fratrum
+vesticulae commissae sunt, et accipiet et dabit.
+<pb n="0075D"/>
+Cumque sanus fuerit, reportabit absque ulla mora.</p>
+        </div3>
+<div3>
+          <head>CVI.</head>
+          <p>
+ Nemo ab altero accipiet quidpiam, nisi Praepositus
+jusserit.</p>
+        </div3>
+<div3>
+          <head>CVII.</head>
+          <p>
+ Clausa cella nullus dormiat, nec habebit cubiculum
+quod claudi possit, nisi forte aetati alicujus
+vel infirmitati Pater monasterii concesserit.</p>
+        </div3>
+<div3>
+          <head>CVIII.</head>
+          <p>
+ In villam nullus vadat nisi missus, exceptis
+armentariis, et bubulcis, et agricolis.
+<pb n="0076A"/>
+</p>
+        </div3>
+<div3>
+          <head>CIX. </head>
+          <p>
+Sub nudum dorsum asini duo pariter non
+sedebunt, nec super tegmine plaustri.</p>
+        </div3>
+<div3>
+          <head>CX.</head>
+          <p>
+ Si asino sedens venerit aliquis, excepta infirmitate,
+desiliet ante fores monasterii, et sic asinum
+praecedens, funiculo ducet ad manum.</p>
+        </div3>
+<div3>
+          <head>CXI.</head>
+          <p>
+ Ad tabernulas [ <hi>Al.</hi> officinas] diversarum artium
+soli pergent Praepositi, ut accipiant quod necessarium
+est.</p>
+        </div3>
+<div3>
+          <head>CXII.</head>
+          <p>
+ Ipsi [ <hi>Al.</hi> ipse] quoque ante meridiem, quando
+fratres ad vescendum vocantur, ire non poterunt,
+nisi forte quaevis incumbat necessitas, et consilio
+Patris monasterii mittet hebdomadarius, ut deferat
+quod necesse est. Et omnino absque <emph>70</emph> jussione
+majoris in alteram cellam nullus audebit introire.</p>
+        </div3>
+<div3>
+          <head>CXIII.</head>
+          <p>
+ Commendatum etiam aliquid a germano
+<pb n="0076B"/>
+fratre nullus accipiet.</p>
+        </div3>
+<div3>
+          <head>CXIV.</head>
+          <p>
+ Nihil in cella sua absque Praepositi jussione
+quispiam condet, nec poma quidem vilissima, et
+caetera hujusmodi.</p>
+        </div3>
+<div3>
+          <head>CXV.</head>
+          <p>
+ Si Praepositus domus alterius quoquam profectus
+fuerit, alius Praepositus dux erit ejusdem
+gentis, et tribus geret curam proficiscentis, et ejus
+utetur potestatibus, ac sollicite omnia faciet: doctrinamque
+duorum jejuniorum ita dividet, ut unam
+in sua domo, alteram in proficiscentis exerceat.</p>
+        </div3>
+<div3>
+          <head>CXVI.</head>
+          <p>
+ Quando farinam conspergunt aqua, et massam
+subigunt, nemo loquatur alteri. Mane quoque
+quando tabulis ad furnum vel ad clibanos deportant
+panes, simile habebunt silentium, et tantum de Psalmis
+et de Scripturis aliquid decantabunt [ <hi>Al.</hi> meditabuntur],
+<pb n="0076C"/>
+donec opus impleatur. Si quid necessarium
+habuerint, non loquentur, sed signum dabunt
+his qui possunt afferre, quibus indigent.</p>
+        </div3>
+<div3>
+          <head>CXVII.</head>
+          <p>
+ Quando ad miscendam farinam vocati fuerint,
+nullus resideat in loco panes coquentium; exceptis
+his qui coctioni sufficient, et quibus jussum
+est, nemo residebit.</p>
+        </div3>
+<div3>
+          <head>CXVIII.</head>
+          <p>
+ In navibus quoque similis disciplina est.
+Nemo autem a terra solvet funiculum absque jussione
+Patris, ne lembum quidem.</p>
+        </div3>
+<div3>
+          <head>CXIX.</head>
+          <p>
+ In loco sentinae et interiore parte navis,
+caeteris fratribus super transtra et tabulata quiescentibus,
+nullus dormiat, et saeculares homines dormire
+secum in navi nemo patietur. Vasa infirmiora cum
+caeteris eis non navigabunt; nisi forte Pater monasterii
+<pb n="0076D"/>
+praeceperit [ <hi>Al.</hi> praecepit].</p>
+        </div3>
+<div3>
+          <head>CXX.</head>
+          <p>
+ Nullus in domo sua audebit focum facere,
+nisi in commune omnibus succendatur.</p>
+        </div3>
+<div3>
+          <head>CXXI.</head>
+          <p>
+ Qui una oratione de sex orationibus vespertinis
+tardius venerit, vel qui mussitaverit, et locutus
+fuerit ad alterum vel subriserit in reliquis
+orationibus, constituto ordine aget poenitentiam.</p>
+        </div3>
+<div3>
+          <head>CXXII.</head>
+          <p>
+ Quando domi sedebunt, non eis liceat loqui
+<pb n="0077A"/>
+aliquid saeculare; sed si quid Praepositus de
+Scripturis docuerit, vicissim inter se ruminent, et
+referant quae quis audierit, vel quae memoriter teneant. <emph>71</emph>
+</p>
+        </div3>
+<div3>
+          <head>CXXIII.</head>
+          <p>
+ Nemo quidquam operis faciet, nec
+scyphos plenos aqua circumferet, nec funiculum quidem
+torquebit, nisi Praepositus jusserit.</p>
+        </div3>
+<div3>
+          <head>CXXIV.</head>
+          <p>
+ Nemo juncos infusos in aqua sibi tollet
+ad operandum, nisi magister hebdomadis ei dederit.</p>
+        </div3>
+<div3>
+          <head>CXXV.</head>
+          <p>
+ Qui vas fictile fregerit, et juncos tertio
+infuderit, aget poenitentiam vespere in sex orationibus.</p>
+        </div3>
+<div3>
+          <head>CXXVI.</head>
+          <p>
+ Post sex orationes quando ad dormiendum
+omnes separantur, nulli licebit, excepta causa
+necessitatis, egredi cubiculum suum.
+<pb n="0077B"/>
+</p>
+        </div3>
+<div3>
+          <head>CXXVII. </head>
+          <p>
+Si frater dormierit, omnis eum fraternitas
+prosequatur. Nemo permaneat absque majoris
+imperio, nec psallat nisi ei jussum fuerit: nec post
+alterum psalmum jungat alterum sine Praepositi voluntate.</p>
+        </div3>
+<div3>
+          <head>CXXVIII.</head>
+          <p>
+ Duo simul tempore luctus non psallent,
+nec pallio circumdabuntur lino [ <hi>Forte</hi> lineo]. Nec
+quisquam erit qui psallenti non respondeat, sed jungetur
+et gradu, et voce consona.</p>
+        </div3>
+<div3>
+          <head>CXXIX.</head>
+          <p>
+ Qui est infirmus, in funere habebit ministrum
+qui eum sustentet, et omnino ad quemcumque
+locum missi fuerint fratres, de hebdomadariis
+habebunt eos qui aegrotantibus serviant, si forte in
+itinere vel in agro languor obrepserit.</p>
+        </div3>
+<div3>
+          <head>CXXX.</head>
+          <p>
+ Nemo ante Praepositum et ducem suum
+<pb n="0077C"/>
+ambulet: nullus remaneat ab ordine suo.</p>
+        </div3>
+<div3>
+          <head>CXXXI.</head>
+          <p>
+ Si quis aliquid perdiderit, ante altare publice
+corripietur. Si vero de propriis vesticulis fuerit
+quod perditum est, tribus hebdomadis non accipiet;
+et in quarta acta poenitentia dabitur ei quod
+amiserit.</p>
+        </div3>
+<div3>
+          <head>CXXXII.</head>
+          <p>
+ Qui invenerit aliquid, per tres dies ante
+collectam fratrum suspendet, [ <hi>Forte</hi> ut] et tollat qui
+cognoverit.</p>
+        </div3>
+<div3>
+          <head>CXXXIII.</head>
+          <p>
+ Cunctis increpationibus atque doctrinis,
+quarum scripta est et constituta, correptio Praepositi
+<pb n="0078A"/>
+sufficiet, et quid autem novi fuerit in delicto: referet
+ad principem monasterii. <emph>72</emph>
+</p>
+        </div3>
+<div3>
+          <head>CXXXIV.</head>
+          <p>
+ Lotum in domo nullus faciat absque
+eo; et omne quod novum est illius sententia disponetur.</p>
+        </div3>
+<div3>
+          <head>CXXXV.</head>
+          <p>
+ Omnis correptio ita fiat, ut distincti
+sint qui corripiuntur; stentque in majori collecta, et
+in vescendi loco.</p>
+        </div3>
+<div3>
+          <head>CXXXVI.</head>
+          <p>
+ Qui absque commonitione fratrum recesserit,
+et postea acta poenitentia venerit, non erit in
+ordine suo absque majoris imperio.</p>
+        </div3>
+<div3>
+          <head>CXXXVII.</head>
+          <p>
+ Praepositus domus et dispensator si
+una nocte absque fratribus dormierit: et postea acta
+poenitudine ad conventum venerit fratrum, non ei
+permittetur, ut introeat domum, aut stet in ordine
+<pb n="0078B"/>
+suo absque majoris imperio.</p>
+        </div3>
+<div3>
+          <head>CXXXVIII.</head>
+          <p>
+ Omne quod in conventu fratrum audierunt
+disputatum, necessitate cogentur, ut inter se
+replicent, jejuniorum maxime tempore, quando a
+suis docentur Praepositis.</p>
+        </div3>
+<div3>
+          <head>CXXXIX.</head>
+          <p>
+ Qui rudis monasterium fuerit ingressus,
+docebitur prius quae debeat observare: et cum doctus
+ad universa consenserit, dabunt ei viginti Psalmos
+et duas Epistolas Apostoli, aut alterius Scripturae
+partem. Et si litteras ignoraverit, hora prima,
+et tertia, et sexta vadet ad eum qui docere potest,
+et qui ei fuerit delegatus, et stabit ante illum, et discet
+studiosissime, cum omni gratiarum actione.</p>
+        </div3>
+<div3>
+          <head>CXL.</head>
+          <p>
+ Postea vero scribentur ei elementa, syllabae,
+verba, ac nomina; et etiam nolens legere compelletur,
+<pb n="0078C"/>
+et omnino nullus erit in monasterio, qui non
+discat litteras, et de Scripturis aliquid teneat: qui
+minimum usque ad novum Testamentum et Psalterium.</p>
+        </div3>
+<div3>
+          <head>CXLI.</head>
+          <p>
+ Ad collectam, et ad psallendum et orandum
+nullus sibi occupationes inveniat, quibus se dicat
+occupatum, quasi ire non possit.</p>
+        </div3>
+<div3>
+          <head>CXLII.</head>
+          <p>
+ Et si in navi fuerit, et in monasterio, et in
+agro, et in itinere, et in quolibet ministerio, orandi
+et psallendi tempora non praetermittat.
+</p>
+        </div3>
+      </div1>
+
+<div1>
+        <head>PRAECEPTA ET INSTITUTA S. P. N. PACHOMII.</head>
+
+<pb n="0077"/>
+<p>Quomodo collecta fieri debeat, et fratres congregandi sint ad audiendum sermonem Dei, juxta praecepta majorum, et
+doctrinam sanctarum Scripturarum, ut liberentur de errore animae, et glorificent Deum in luce viventium, et [ <hi>Al.</hi> 
+ut] sciant quomodo oporteat in domo Dei conversari sine ruina et scandalo, ut non inebrientur aliqua passione, sed
+stent in mensura veritatis, et traditionibus apostolorum et prophetarum; et solemnitatum ordinem teneant, imitantes
+conversationem [ <hi>Al.</hi> congregationem] eorum in domo Dei, et jejunia atque orationes ex more complentes. Qui
+enim bene ministrant sequuntur regulam Scripturarum.</p>
+<p>
+          <pb n="0077D"/> <emph>73</emph> CXLIII. Hoc est ergo ministerium quod Ecclesiae
+ministri exercere [ <hi>Al.</hi> implere] debebunt.
+<pb n="0078D"/>
+Congregent fratres orationis tempore, et omnia faciant,
+quae rite complenda sunt, nullam [ <hi>Al.</hi> ut nullam]
+<pb n="0079A"/>
+detrectationi occasionem tribuant, nec sinant
+ambulare quempiam contrarium disciplinae.</p>
+<div3>
+          <head>CXLIV.</head>
+          <p>
+ Si codicem postulaverint, deferant eis.</p>
+        </div3>
+<div3>
+          <head>CXLV.</head>
+          <p>
+ Si quis de foris venerit vespere, et non
+occurrerit accipere opus quod altera die facturus est,
+mane ei tribuatur.</p>
+        </div3>
+<div3>
+          <head>CXLVI.</head>
+          <p>
+ Si defecerit opus quod habebat in manibus,
+referat ad majoris scientiam [ <hi>Al.</hi> sententiam],
+et quod ille praeceperit, faciat.</p>
+        </div3>
+<div3>
+          <head>CXLVII.</head>
+          <p>
+ Qui minister est habeat studium ne quid
+operis pereat in monasterio in ulla omnino arte quae
+exercetur a fratribus. Quod si quid perierit, et negligentia
+fuerit dissipatum, increpabitur a Patre minister
+operum singulorum, et ipse rursus increpabit
+alium, qui opus perdiderit: dumtaxat juxta voluntatem
+<pb n="0079B"/>
+et sententiam principis, absque quo nullus increpandi
+fratrem habebit potestatem.</p>
+        </div3>
+<div3>
+          <head>CXLVIII.</head>
+          <p>
+ Si vestimentum ad solem expansum
+tertius invenerit dies, dominus pro eo increpabitur,
+et aget poenitentiam publicam in collecta.
+Pellicula et galliculae, et cingulum, et si quid aliud
+perierit, qui perdiderit increpabitur.</p>
+        </div3>
+<div3>
+          <head>CXLIX.</head>
+          <p>
+ Si quis tulerit rem non suam, portet [ <hi>Al.</hi> 
+ponetur] supra humeros ejus, et aget poenitentiam
+publice in collecta, stabitque in vescendi loco.</p>
+        </div3>
+<div3>
+          <head>CL.</head>
+          <p>
+ Si inventus fuerit unus e fratribus aliquid per
+contentionem agens, vel contradicens majoris imperio,
+increpabitur <emph>74</emph> juxta mensuram peccati sui.</p>
+        </div3>
+<div3>
+          <head>CLI.</head>
+          <p>
+ Qui mentitur, aut qui odio quemquam habere
+fuerit deprehensus, aut inobediens, aut plus joco
+<pb n="0079C"/>
+quam honestum est deditus, aut otiosus, aut dure
+respondens, aut habens consuetudinem fratribus detrahendi,
+vel his qui foris sunt, et omnino quidquid
+contra regulam Scripturarum est et monasterii disciplinam,
+audiet Pater monasterii, et vindicabit juxta
+mensuram opusque peccati.</p>
+        </div3>
+<div3>
+          <head>CLII.</head>
+          <p>
+ Praepositus domus culpae et increpationi
+subjacebit, si ante tres dies non nuntiaverit Patri;
+sive in via, sive in agro, sive monasterio quid perierit:
+agetque publice poenitentiam juxta ordinem
+constitutum. Et si homo fugerit, et ante tres horas
+non nuntiaverit Patri, reus erit perditionis ejus: nisi
+tamen eum rursus invenerit.</p>
+        </div3>
+<div3>
+          <head>CLIII.</head>
+          <p>
+ Haec est ultio in eum qui fratrem de domo
+perdiderit: tribus diebus aget publicam poenitentiam,
+<pb n="0079D"/>
+quod si eadem hora nuntiaverit Patri, in qua fugit,
+reus non erit.</p>
+        </div3>
+<div3>
+          <head>CLIV.</head>
+          <p>
+ Peccatum si in domo sua Praepositus viderit,
+et non statim increpaverit delinquentem, nec
+nuntiaverit Patri monasterii, ipse increpationis ordini
+subjacebit.</p>
+        </div3>
+<div3>
+          <head>CLV.</head>
+          <p>
+ Per domos singulas vespere sex orationes
+<pb n="0080A"/>
+psalmosque complebunt, juxta ordinem majoris collectae,
+quae a cunctis fratribus in commune celebratur.</p>
+        </div3>
+<div3>
+          <head>CLVI.</head>
+          <p>
+ Per singulas hebdomadas binae disputationes,
+id est catecheses, a Praeposito complebuntur.</p>
+        </div3>
+<div3>
+          <head>CLVII.</head>
+          <p>
+ Nullus in domo quippiam faciet, nisi quod
+Praepositus jusserit.
+</p>
+          <p> <emph>75</emph> CLVIII. Si omnes fratres qui in una domo sunt,
+viderint Praepositum nimium negligentem, aut dure
+increpantem fratres, et mensuram monasterii excedentem,
+referent ad Patrem, et ab eo increpabitur.
+Ipse autem Praepositus nihil faciet, nisi quod
+Pater jusserit, maxime in re nova. Nam quae ex more
+descendit, servabit regulas monasterii.</p>
+        </div3>
+<div3>
+          <head>CLIX.</head>
+          <p>
+ Praepositus non inebrietur: non sedeat in
+humilioribus locis juxta vasa monasterii, ne rumpat
+<pb n="0080B"/>
+vincula, quae Deus in coelo condidit, ut observentur
+in terris. Ne lugeat in die festo Domini Salvatoris.
+Dominetur carni suae juxta mensuram Sanctorum.
+Non inveniatur in excelsis cubilibus imitans [ <hi>Al.</hi> imitatus]
+morem gentilium. Non sit duplicis fidei. Non
+sequatur cordis sui cogitationes, sed legem Dei. Non
+resistat sublimioribus tumenti animo potestatibus.
+Non fremat, neque hirriat super humiliores. Non
+transferat terminos. Non sit fraudulentus, neque in
+cogitationibus verset dolos. Ne negligat peccatum
+animae suae. Ne vincatur carnis luxuria. Non ambulet
+negligenter. Non cito loquatur verbum otiosum.
+Non ponat scandalum ante pedes caeci. Non doceat
+voluptatem animam suam. Non resolvatur [ <hi>Al.</hi> solvatur]
+risu stultorum ac joco. Non rapiatur cor ejus
+<pb n="0080C"/>
+ab his qui inepta loquuntur et dulcia. Non vincatur
+muneribus. Non parvulorum sermonem ducat. Ne
+affligatur in tribulatione. Ne timeat mortem, sed
+Deum. Ne praevaricator sit propter imminentem [ <hi>Al.</hi> 
+eminentem] timorem. Non relinquat verum lumen
+propter modicos cibos. Non nutet ac fluctuet in operibus
+suis. Non mutet sententiam, sed firmi sit solidique
+decreti, justeque cuncta considerans, judicans
+in veritate, absque appetitu gloriae, manifestus Deo
+et hominibus, et a fraude procul [ <hi>Al.</hi> elongans se
+a fraude]. Ne ignoret conversationem Sanctorum,
+nec ad eorum scientiam caecus existat. Nulli noceat
+per superbiam: nec <emph>76</emph> sequatur concupiscentias
+oculorum suorum. Non eum superent incentiva
+vitiorum. Veritatem numquam praetereat. Oderit injustitiam:
+<pb n="0080D"/>
+secundum [ <hi>Al.</hi> sed] personam numquam
+judicet pro muneribus, nec condemnet animam innocentem
+per superbiam. Non rideat inter pueros. Non
+deserat veritatem timore superatus. Non comedat
+panem de fraudulentia. Non desideret alienam terram.
+Non opprimat animam propter aliorum spolia.
+Non despiciat eos qui indigent misericordia. Ne falsum
+<pb n="0081A"/>
+dicat testimonium seductus lucro. Ne mentiatur
+propter superbiam. Ne contendat contra veritatem
+ob tumorem animi. Ne deserat justitiam propter lassitudinem.
+Ne perdat animam suam propter verecundiam.
+Ne respiciat dapes lautioris mensae. Ne
+pulchra vestimenta desideret. Ne se negligat, ut
+semper dijudicet cognitiones suas. Ne inebrietur
+vino; sed humilitatem habeat junctam veritati.
+Quando judicat, sequatur praecepta majorum et legem
+Dei, quae in toto orbe praedicata est. Si quidquam
+de his praeterierit, reddetur ei mensura juxta quam
+mensus est, et recipiet secundum opera sua, quia
+moechatus est in ligna sua et lapides: et propter
+fulgorem auri, et splendorem argenti dimisit judicium,
+<pb n="0082A"/>
+et desiderio temporalis lucri laqueis se induit
+ethnicorum <note>(Jerem. III)</note>. Et veniet ei contritio Heli
+et filiorum ejus <note>(I Reg. IV)</note>; maledictio David, quam
+imprecatus est Doech <note>(Psal. LI.)</note>: signum quo donatus
+est Cain <note>(Gen. IV)</note>; sepultura asini, de qua loquitur
+Hieremias <note>(Jerem. XXII)</note>: perditio qua peccatores
+terrae hiatus absorbuit <note>(Num. XVI)</note>, et interitus Chananaeorum,
+et contritio hydriae ad fontem, et arenarum
+comminutio in littoribus et saxis, quae
+fluctibus verberantur <note>(Eccles. XII)</note>; et confractio
+virgae gloriosae de Isaia, ut sit quasi caecus manu
+palpans parietem <note>(Isai. V et LIX)</note>. Haec omnia ei evenient,
+qui non servavit veritatem in judicio, et inique
+[ <hi>Al.</hi> iniquae] egit in omnibus quae ei credita sunt.
+</p>
+        </div3>
+      </div1>
+
+<div1>
+        <head>PRAECEPTA ATQUE JUDICIA S. P. N. PACHOMII.</head>
+
+<pb n="0081"/>
+<p>
+          <pb n="0081B"/> <emph>77</emph> CLX. <hi>Plenitudo legis charitas, scientibus tempus,
+quia jam instet hora, ut de somno consurgamus,
+et vicinior sit salus [Al.</hi> salus nostra] <hi>quam eo tempore
+quo credidimus. Nox praecessit, dies appropinquavit:
+deponamus opera tenebrarum <note>(Rom. XIII)</note>
+          </hi>; quae
+sunt contentiones, detractiones, odia, et tumentis
+animi superbia. Qui facilis est ad detrahendum, dicitque
+quod non est, si in hoc peccato fuerit deprehensus,
+<pb n="0081C"/>
+monebunt eum secundo; et si audire contempserit,
+separabitur extra conventum fratrum
+septem diebus, et panem tantum cum aqua accipiet,
+donec polliceatur atque confirmet se ab hoc vitio
+recessurum, et sic dimittetur ei.</p>
+<div3>
+          <head>CLXI.</head>
+          <p>
+ Iracundus et furiosus si frequenter irascitur
+sine causa et propter rem inanem et vacuam, per
+sex vices commonebitur, in septima facient eum
+consurgere de ordine sessionis suae, et inter ultimos
+collocabitur: docebuntque eum ut ab hac mentis
+perturbatione mundetur; cumque tres dignos testimonio
+testes, qui pro eo polliceantur, nequaquam
+simile quid esse facturum, adduxerit, recipiet sessionem
+suam. Alioquin si permanserit in vitio, moretur
+inter ultimos perdito priore loco.
+<pb n="0081D"/>
+</p>
+        </div3>
+<div3>
+          <head>CLXII. </head>
+          <p>
+Qui falsum cupit probare contra alterum,
+ut opprimat innocentem, tertio commonebitur; et
+postea reus erit iniquitatis, sive de prioribus sit,
+sive de inferioribus.</p>
+        </div3>
+<div3>
+          <head>CLXIII.</head>
+          <p>
+ Qui habet pessimam consuetudinem, ut
+fratres suos sermone sollicitet, et pervertat animas
+simpliciorum, tertio commonebitur; si contempserit,
+et obstinato animo in duritia perseveraverit, separabunt
+eum extra monasterium, et verberabitur ante
+<pb n="0082B"/>
+fores: dabuntque ei ad vescendum foris panem et
+aquam, donec mundetur a sordibus.</p>
+        </div3>
+<div3>
+          <head>CLXIV.</head>
+          <p>
+ Qui habet consuetudinem murmurandi, et
+quasi gravi opere se opprimi queritur, docebunt
+eum quinquies, quod sine causa murmuret, et ostendent
+perspicuam veritatem. Si et post hoc inobediens
+fuerit, et est perfectae aetatis, ita eum habebunt ut
+unum de <emph>78</emph> aegrotantibus, et ponetur in loco infirmorum;
+<pb n="0082C"/>
+ibique aletur otiosus, donec redeat ad veritatem.
+Sin autem justa est illius querela, et a majore
+inique opprimitur; qui eum scandalizaverit, eidem
+sententiae subjacebit.</p>
+        </div3>
+<div3>
+          <head>CLXV.</head>
+          <p>
+ Si inobediens quis fuerit, aut contentiosus,
+aut contradictor, aut mendax, et est perfrictae
+frontis, decies commonebitur, ut desistat a vitiis: si
+audire noluerit, monasterii legibus increpabitur. At
+si per alterius culpam ad haec vitia devolvitur, et hoc
+fuerit comprobatum: ille qui causa exstitit, reus erit
+ultionis.</p>
+        </div3>
+<div3>
+          <head>CLXVI.</head>
+          <p>
+ Si deprehensus fuerit aliquis e fratribus
+libenter cum pueris ridere et ludere, et habere amicitias
+aetatis infirmae, tertio commonebitur, ut recedat
+ab eorum necessitudine, et memor sit honestatis
+<pb n="0082D"/>
+et timoris Dei; si non cessaverit, corripietur, ut dignus
+est, correptione severissima.</p>
+        </div3>
+<div3>
+          <head>CLXVII.</head>
+          <p>
+ Qui contemnunt praecepta majorum et
+regulas monasterii, quae Dei praecepto constitutae
+sunt, et parvi pendunt seniorum consilia, corripientur
+juxta ordinem constitutum, donec corrigantur.</p>
+        </div3>
+<div3>
+          <head>CLXVIII.</head>
+          <p>
+ Qui judex est omnium peccatorum, et
+perversitate mentis, vel negligentia reliquerit veritatem,
+viginti viri sancti et timentes Deum, sive decem,
+<pb n="0083A"/>
+et usque ad quinque, de quibus omnes dent
+testimonium, sedebunt et judicabunt eum, et regradabunt
+in ultimum gradum donec corrigatur.</p>
+        </div3>
+<div3>
+          <head>CLXIX.</head>
+          <p>
+ Qui conturbat fratrum animos, et facilis
+ad loquendum est, lites serens ac jurgia, decies
+commonebitur. Et si non fuerit emendatus, corripietur
+ordine monasterii, donec corrigatur.</p>
+        </div3>
+<div3>
+          <head>CLXX.</head>
+          <p>
+ Qui viderit de majoribus et Praepositis
+ fratrem suum in tribulatione, et noluerit causam
+tribulationis inquirere, eumque contempserit, quaeretur
+causa a supradictis judicibus inter fratrem atque
+Praepositum; et si deprehendatur negligentia
+Praepositi vel superbia coangustatum fratrem, et judicasse
+eum <emph>79</emph> non secundum veritatem, sed secundum
+personam, regradabitur de solio suo, donec
+<pb n="0083B"/>
+corrigatur et ab injustitiae sordibus emundetur: quia
+non consideravit veritatem, sed personas, et servivit
+pravitati animi sui, et non Dei judicio.</p>
+        </div3>
+<div3>
+          <head>CLXXI.</head>
+          <p>
+ Si quis promiserit se observare regulas
+monasterii, et facere coeperit, easque dimiserit;
+postea autem reversus egerit poenitentiam, obtendens
+infirmitatem corpusculi, per quam non possit implere
+quod dixerat, faciant eum inter languentes commorari,
+et pascetur inter otiosos, donec, acta poenitentia,
+impleat quod promisit [ <hi>Al.</hi> promiseris].</p>
+        </div3>
+<div3>
+          <head>CLXXII.</head>
+          <p>
+ Pueri si in domo fuerint dediti lusibus et
+<pb n="0084A"/>
+otio, et correpti non possint emendari, debet Praepositus
+usque ad dies triginta ipse eos monere et
+corripere. Si viderit in pravitate persistere, et non
+renuntiaverit Patri, et aliquod peccatum in eis
+fuerit deprehensum, ipse pro eis culpae subjacebit,
+juxta quod peccatum fuerit inventum.
+</p>
+          <p> <emph>80</emph> CLXXIII. Omnes autem pueri qui non timent
+confundi pro peccato, et per imprudentiam judicium
+Dei non cogitant, et correpti verbo non emendaverint,
+verberentur quamdiu disciplinam accipiant et
+timorem.</p>
+        </div3>
+<div3>
+          <head>CLXXIV.</head>
+          <p>
+ Qui injuste judicaverit, juste ab aliis
+condemnabitur.</p>
+        </div3>
+<div3>
+          <head>CLXXV.</head>
+          <p>
+ Si unus e fratribus, vel duo, vel tres
+scandalizati ab aliquo recesserint de domo, et postea
+<pb n="0084B"/>
+venerint, ventilabitur inter eos et scandalizantem
+ante judicium; et si reus inventus fuerit, monasterii
+regulis emendabitur.</p>
+        </div3>
+<div3>
+          <head>CLXXVI.</head>
+          <p>
+ Qui consentit peccantibus, et defendit
+alium delinquentem, maledictus erit apud Deum et
+homines, et corripietur increpatione severissima
+[ <hi>Al.</hi> pessima]. Quod si per ignorantiam deceptus
+est, et non ita putavit, ut verum est, ignoscetur ei.
+Et omnis qui peccat per ignorantiam, facile accipiet
+veniam: qui autem sciens peccaverit, sustinebit increpationem
+juxta mensuram operis sui.
+</p>
+        </div3>
+      </div1>
+
+<div1>
+        <head>PRAECEPTA AC LEGES S. P. N. PACHOMII.</head>
+
+<pb n="0083"/>
+<p>De sex orationibus vespertinis, et de collecta quae per singulas domos fit sex orationum.</p>
+<div3>
+          <head>CLXXVII. </head>
+<p>
+            <pb n="0083C"/>Viginti quinque orgyas Praepositus domus
+ac secundus debebunt de palmarum foliis
+texere, ut ad exemplum eorum operentur et caeteri.
+Quod si non fuerint in praesenti, qui loco eorum
+praefuerit, huic operi atque mensurae studium commodabit.</p>
+        </div3>
+<div3>
+          <head>CLXXVIII.</head>
+          <p>
+ Postquam acciti fuerint veniant ad collectam;
+et antequam vocentur, cellula nullus exibit.
+Si qui haec praecepta contempserint, increpationi
+solitae subjacebunt.</p>
+        </div3>
+<div3>
+          <head>CLXXIX.</head>
+          <p>
+ Ne plus operis fratres compellantur
+facere: sed moderatus labor omnes ad operandum
+provocet. Sitque inter eos pax et concordia, et
+libenter majoribus subjiciantur, sedentes, ambulantes,
+ac stantes in ordine suo, et invicem de humilitate
+<pb n="0083D"/>
+certantes [ <hi>Al.</hi> curantes].</p>
+        </div3>
+<div3>
+          <head>CLXXX.</head>
+          <p>
+ Si quid peccatum fuerit, Patres monasteriorum
+emendare poterunt, et constituere quod
+sequi debeant.</p>
+        </div3>
+<div3>
+          <head>CLXXXI.</head>
+          <p>
+ Praepositus autem domus, et qui secundus
+ab eo est, hoc tantum habebit juris, ut compellat
+<pb n="0084C"/>
+fratres in collecta domus, sive in collecta majore,
+hoc est omnium fratrum, subjacere poenitentiae.</p>
+        </div3>
+<div3>
+          <head>CLXXXII.</head>
+          <p>
+ Quod si Praepositus peregre fuerit,
+qui secundus est locum ejus obtinebit, tam in poenitentia
+fratris recipienda, quam in quocumque alio
+eorum, quae in domo [ <hi>Al.</hi> domino] necessaria sunt.</p>
+        </div3>
+<div3>
+          <head>CLXXXIII.</head>
+          <p>
+ Si quis absque conscientia duorum ierit
+ad alteram domum, vel alterius domus fratrem, codicem
+legendum mutuum postulare [ <hi>Al.</hi> postulaverit],
+vel quodlibet aliud, et in hoc inventus fuerit, monasterii
+ordine increpabitur.</p>
+        </div3>
+<div3>
+          <head>CLXXXIV.</head>
+          <p>
+ Qui vult sine macula et absque contemptu
+in domo cui deputatus est, esse [ <hi>Al.</hi> vivere],
+omnia quae praecepta sunt coram Deo observare debebit.
+<pb n="0084D"/>
+</p>
+        </div3>
+<div3>
+          <head>CLXXXV. </head>
+          <p>
+Quidquid necessarium est in monasterio,
+sive in agro, si Praepositus domus occupatus
+est, secundus impleat.</p>
+        </div3>
+<div3>
+          <head>CLXXXVI.</head>
+          <p>
+ Sex orationes facere vespertinas, juxta
+exemplum majoris collectae, <emph>81</emph> in qua omnes
+fratres pariter congregantur, summae delectationis
+<pb n="0085A"/>
+est, et ita facile fiunt, ut nullum onus habeant, et
+[ <hi>Fort.</hi> ut] ex onere nascatur taedium.</p>
+        </div3>
+<div3>
+          <head>CLXXXVII.</head>
+          <p>
+ Si quis de foris venerit, et aestu laboraverit,
+aliique fratres orationem celebrabunt [ <hi>Al.</hi> 
+celebraverint]; si ire non potest, non cogetur.</p>
+        </div3>
+<div3>
+          <head>CLXXXVIII.</head>
+          <p>
+ Quando Praepositi domorum fratres
+de conversatione sanctae vitae docebunt, absque gravissima
+ necessitate nullus aberit.</p>
+        </div3>
+<div3>
+          <head>CLXXXIX.</head>
+          <p>
+ Majores qui cum fratribus mittuntur
+foras, quamdiu ibi fuerint, habebunt jus Praepositorum,
+et eorum cuncta regentur [ <hi>Al.</hi> gerentur] arbitrio,
+docebuntque fratres per constitutos dies. Et
+si forsitan aliquid inter eos ortum fuerit simultatis,
+audient ipsi majores [ <hi>Al.</hi> audientur a majoribus], et
+dijudicabunt causam, et dignum culpa increpabunt,
+ut ad imperium eorum statim pacem pleno corde
+consocient.</p>
+        </div3>
+<div3>
+          <head>CXC.</head>
+          <p>
+ Si quis ex fratribus contra Praepositum domus
+suae habuerit tristitiam, aut ipse Praepositus
+contra fratrem aliquam querimoniam, probatae fratres
+conversationis et fidei eos audire debebunt, et
+dijudicabunt inter eos. Si tamen absens est Pater
+monasterii, vel aliquo <emph>82</emph> profectus, primum quidem
+<pb n="0086A"/>
+exspectabunt eum; sin autem diutius foris viderint
+commorari, tunc audient inter Praepositum et fratrem,
+ne diu suspenso judicio tristitia major oriatur.
+Et ille qui Praepositus est, et ille qui subjectus, et
+hi qui audiunt, juxta timorem Dei cuncta faciant, et
+non dent in ullo occasionem discordiae.</p>
+        </div3>
+<div3>
+          <head>CXCI.</head>
+          <p>
+ Igitur qui animo uno esse concupiscunt, et
+vivere mente communi disposuerunt, consiliis majorum
+inserviant: quod ex consiliis processerit Patrum,
+id faciant.</p>
+        </div3>
+<div3>
+          <head>CXCII.</head>
+          <p>
+ <hi>De vesticulis.</hi> Si quis ab [ <hi>Al.</hi> de] his quae
+praecepta sunt, amplius habuerit, absque commonitione
+majoris, deferet ad custodem cellae, et introeundi,
+vel postulandi ea non habebit potestatem;
+sed erunt sub Praepositi, et ejus qui secundus est,
+arbitrio.</p>
+        </div3>
+<div3>
+          <head>CXCIII.</head>
+          <p>
+ <hi>De puellarum disciplina.</hi> Nemo ad eas vadat
+visitandas, etc.</p>
+        </div3>
+<div3>
+          <head>CXCIV.</head>
+          <p>
+ Quicumque de his mandatis aliquid praeterierit
+absque ulla dubitatione negligentiae et contemptus,
+aget poenitentiam, ut possidere valeamus regna
+coelorum.
+</p>
+        </div3>
+      </div1>
+
+<div1>
+        <head>MONITA S. PACHOMII.</head>
+
+<pb n="0085"/>
+<p>
+          <pb n="0085C"/>Honora Deum et valebis. Memor esto gemitus quos
+perpessi sunt Sancti. Efficiamur unanimes, permanentes
+in quo vocati sumus; pro omnibus curam gerentes,
+ut hanc quam arripuimus vitam perficere
+valeamus, et cursum institutionis nostrae Deo placitum
+perficere mercamur; ut ne similes inveniamur,
+qui in vanis et caducis rebus laetantur; ne quando
+mens nostra recti itineris lineam derelinquens, in
+peccatum corruat, et spe aeterna fraudetur. Intellectu
+namque est optimum cognoscere voluntatem Dei.
+Omnium enim superior efficitur homo, qui obedierit
+veritati. Omnium enim malorum pejus est, legi
+Dei resistere, et acquiescere propriae voluntati.
+Qui enim suam perficit voluntatem, a divina cognitione
+fraudabitur: nec poterit perficiendo propriam
+<pb n="0085D"/>
+voluntatem, viam Sanctorum incedere; et
+in novissimo interitum et planctum inveniet. Nunc
+igitur tempus placendi Domino: quia salus in tempore
+tribulationis acquiritur. Ne ergo tantummodo
+credulitatem fidei in tempore laetitiae teneamus, et in
+tempore tribulationis ab eadem recedamus. Scriptum
+est enim: <hi>Si voveris votum Domino, ne moram feceris
+reddere illud <note>(Eccles. V)</note>
+          </hi>, et in tribulatione ne deficias;
+sed patiens esto, et obsecra Dominum. Immobilis
+enim fidei plenitudo tribuetur a Deo, quam per
+Spiritum sanctum acquisierunt prophetae, in qua et
+apostoli confirmati sunt, qui propter fidem diversas
+tribulationes <emph>83</emph> persecutionum excipientes ad promissa
+<pb n="0086C"/>
+praemia pervenerunt. Hoc ergo scientes ne circumferamur
+errorum seductione decepti; sed potius
+firmi et immobiles maneamus, ut cogitationum pervagationes,
+quae velut aquae effervescunt, divinae legis
+assidua memoria refrenemus, per quam carnalis
+concupiscentiae legem destruentes, omne quod Deo
+placitum est exquirere valeamus: et custodiamur
+illaesi a curis saecularibus, omnique elatione, quae
+est insania pessima, pejor omnium malorum. Dominum
+semper prae oculis habentes, reminiscamur passionem
+crucis ejus ac mortis, per quem redempti ac
+vivificati sumus. Odiamus ergo mundum et omnia
+quae in eo sunt, odiamus etiam omnem requiem corporalem. <emph>84</emph> 
+ Abrenuntiemus huic vitae, ut Deo vivere
+valeamus.</p>
+<p>
+          <pb n="0086D"/>Memores ergo simus, charissimi, professionis nostrae,
+quemadmodum Deo polliciti sumus deservire:
+hoc ipsum enim exquiritur a nobis in die judicii.
+Esuriamus, sitiamus, nuditatem perferamus, vigilemus,
+et in psalmis atque orationibus positi ex intimo
+corde ingemiscentes lacrymas effundamus: nosmetipsos
+cauta discussione probantes, si vel in aliquo
+digni Deo pro ejus immensa clementia inveniri mereamur.
+Tribulationis angustiam non refugiamus, ut
+consolationis Dominicae requiem consequamur; et
+immortalis vitae ac sempiternae requiem percipere
+mereamur.
+
+</p>
+      </div1>
+</body>
+  </text>
+</TEI>

@@ -1,0 +1,1133 @@
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+        schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+     <fileDesc>
+         <titleStmt>
+              <title>Libellus precum</title>
+              <author ref="http://viaf.org/viaf/61539765">Beda<date>672-735</date>
+        </author>
+         </titleStmt>
+         <editionStmt>
+              <edition>early modern edition, no apparatus</edition>
+              <editor>Jacques-Paul Migne</editor>
+         </editionStmt>
+         <publicationStmt>
+                 <publisher>J. P. Migne</publisher>
+                 <pubPlace>Parisiis</pubPlace>
+                 <date>1850</date>
+              </publicationStmt>
+          <seriesStmt>
+           <title>Patrologia Latina, vol. 94</title>
+           <idno>Beda.LibPre</idno>
+          </seriesStmt>
+          <notesStmt>
+  			<note/>
+ 		  <note>XML corrections by Jan Ctibor in 2023: isolated heads moved to corresponding divs</note>
+      </notesStmt>
+  		<sourceDesc>
+    		<p>Patrologia Latina</p>
+  		</sourceDesc>
+ 	</fileDesc>
+      <encodingDesc>
+         <projectDesc>
+        <p>this file was encoded in TEI xml for the University of Zurich's <emph>Corpus Corporum</emph> project (www.mlat.uzh.ch) by Ph. Roelli in 2019</p>
+      </projectDesc>
+          <editorialDecl>
+             <normalization>
+          <p>Classical Latin orthography</p>
+        </normalization>
+          </editorialDecl>
+      </encodingDesc>
+ 	  <profileDesc>
+		<creation>
+ 		<date/>
+  		</creation>
+  	  <langUsage>
+  		<language ident="lat">latin</language>
+  	  </langUsage>
+  	  <textClass>
+  		<keywords>
+ 		 <list>
+ 		  <item/>
+		  <item/>
+	  	 </list>
+  		</keywords>
+  		<keywords scheme="genre">
+  		 <list>
+   			<item/>
+  		</list>
+  		</keywords>
+  		<keywords scheme="period">
+ 		 <list>
+   			<item/>
+  		 </list>
+  		</keywords>
+ 	   </textClass>
+ 	</profileDesc>
+ </teiHeader>
+<text>
+ <body>	
+
+<div1>
+        <head> <hi>ADMONITIO PRAEVIA.</hi> </head>
+<p>
+          <pb n="0515B"/> <hi>Bedae venerabilis Homiliis subjicere libet libellum
+precum ab eo compositum, quem eruimus ex veteri Corbeiensi
+codice ante annos octingentos scripto, atque
+adeo ad auctoris ipsius aetatem proxime accedente. Constat
+praecipue ex libri Psalmorum versiculis, quos auctor
+excerpsit ex S. Hieronymi versione secundum Hebraicam
+veritatem; in qua sanctus doctor versiculos
+ipsos per cola et commata distinxit: id quod a Beda
+etiam observatum nobis non retinere religio fuit. Ex hoc
+autem libro colligere possumus qualis praesertim fuerit
+orandi modus patribus nostris, qui orationum praecipuum
+fontem ex Psalmorum libro derivabant. Erunt
+forte qui haec leviora existimabunt: verum nihil parvipendendum
+in magnis viris, apud quos vel levissima
+magni sunt ponderis. Porro codicis scriptor Bedae praefationem
+ad calcem libri collocaverat, quam nos suo
+loco restituimus.</hi> </p>
+</div1>
+
+<div1>
+        <head>PRAEFATIO.</head>
+<p>Angelica admonitione perdocemur Deum coeli semper
+<pb n="0515C"/>
+benedicere, ejusque mirabilia attentius enarrare,
+Raphaele Tobi et suis ita perorante. <hi>Benedicite,</hi> inquit, <hi>Deum coeli, et coram omnibus viventibus confitemini
+illi 
+ <note>(Tob. XII, 6)</note>
+          </hi>. Et post pauca: <hi>Vos autem,</hi> inquit, <hi>benedicite Deum et enarrate omnia mirabilia ejus <note>(Ibid. XX)</note>
+          </hi>.
+Et Psalmista: <hi>Confitebor tibi, Domine, in
+<pb n="0516B"/>
+toto corde meo, narrabo omnia mirabilia tua <note>(Psal.
+IX, 2)</note>
+          </hi>. Et iterum: <hi>Benedicam Dominum in omni tempore,
+semper laus ejus in ore meo <note>(Psal. XXXIII, 2)</note>
+          </hi>.
+Et iterum: <hi>Narrantes laudes Domini et virtutes et
+mirabilia ejus quae fecit <note>(Psal. LXXVII, 4)</note>
+          </hi>. Itemque: <hi>Annuntiate inter gentes gloriam ejus, in omnibus populis
+mirabilia ejus. Confitemini et invocate nomen
+ejus. Annuntiate inter gentes opera ejus. Cantate et
+psallite ei, narrate omnia mirabilia ejus. Mementote
+mirabilium ejus quae fecit 
+ <note>(Psal. IX, 12)</note>
+          </hi>. Quocirca
+reus fiam, si confiteri Domino ejusque mirabilia
+enarrare cessem. Unius etenim officio displicuere
+novem. Aggrediar pro viribus de pluribus pauca, de
+maximis modica, de innumerabilibus miraculis metrico
+carmine contingere aliqua, auctoritate scilicet
+sanctorum Patrum fretus, qui multa in laudibus divinis
+metrice adplauserunt, ex quibus praefulgidorum
+virorum, Hilarii videlicet Pictavensis, Sedulii quoque
+ac Juvenci presbyterorum, nec non et Aratoris Romanae
+Ecclesiae subdiaconi, atque Eldelmi et Prosperi
+<pb n="0516C"/>
+discurrens virentia prata, paradisigenas inde sumens
+comptis floribus herbas, quibusdam flosculis
+meae imbecillitatis pro viribus locis et suis opportunitatibus
+interpolatis, hanc tantillam intexui coronam
+vernantem.</p>
+</div1>
+
+<div1>
+        <head>INCIPIT VENERABILIS BEDAE LIBELLUS PRECUM.</head>
+
+<pb n="0515"/>
+<l>
+<pb n="0515D"/>Beatus vir qui non abiit in consilio impiorum,</l>
+<l rend="indent">et in via peccatorum non stetit</l>
+<l rend="indent">et in cathedra derisorum non sedit;</l>
+<l>Sed in lege Domini fuit voluntas ejus,</l>
+<l rend="indent">Et in lege ejus meditabitur die ac nocte.</l> 
+<l>Et erit tanquam lignum transplantatum</l>
+<l rend="indent">juxta rivulos aquarum, quod fructum</l>
+<l rend="indent">suum dabit in tempore suo</l>
+<l>Et folium ejus non defluet,</l>
+<l rend="indent">Et omne quod fecerit prosperabitur.</l> 
+<l>Nunc ergo reges intelligite,</l>
+<l rend="indent">erudimini judices terrae.</l> 
+<l>Servite Domino in timore,</l>
+<l rend="indent">
+<pb n="0516D"/>Et exsultate ei in tremore.</l> 
+<l>Adorate pure, ne forte irascatur,</l>
+<l rend="indent">Et pereatis de via.</l> 
+<l>Misérere mei, et exaudi orationem meam.</l> 
+<l>Verba mea auribus percipe Domine.</l> 
+<l rend="indent">Intellige murmur meum, Rex meus</l>
+<l rend="indent">Et Deus meus, quia te deprecor.</l> 
+<l>Domine deduc me in justitia tua propter</l>
+<l rend="indent">insidiatores meos. Dirige ante</l>
+<l rend="indent">faciem tuam viam meam.</l> 
+<l>Domine, ne in furore tuo arguas me,</l>
+<l rend="indent">neque in ira tua corripias me.</l> 
+<l>Miserere mei, Domine, quoniam infirmus sum,</l>
+<l rend="indent">
+<pb n="0517A"/>Sana me, Domine, quoniam conturbata sunt</l>
+<l rend="indent">ossa mea.</l> 
+<l>Et anima mea turbata est valde,</l>
+<l rend="indent">et tu, Domine, usquequo.</l> 
+<l>Revertere, Domine, erue animam meam</l>
+<l rend="indent">propter misericordiam tuam.</l> 
+<l>Domine Deus meus in te speravi, salva me</l>
+<l rend="indent">ab omnibus persequentibus, et libera me.</l> 
+<l>Ne forte capiat ut leo animam meam, et</l>
+<l rend="indent">laceret, et non sit qui eripiat.</l> 
+<l>Domine, Dominator noster, quam grande est</l>
+<l rend="indent">nomen tuum in universa terra!</l> 
+<l>Laetabor et gaudebo in te:</l>
+<l rend="indent">Canam nomini tuo, Altissime,</l>
+<l>Usquequo exaltabitur inimicus meus</l>
+<l rend="indent">
+<pb n="0517B"/>super me? Convertere et exaudi me.</l> 
+<l rend="indent">Domine Deus meus.</l> 
+<l>Inlumina oculos meos, ne unquam</l>
+<l rend="indent">obdormiam in morte,</l>
+<l>Nequando dicat inimicus meus,</l>
+<l rend="indent">Praevalui adversus eum.</l> 
+<l>Exsultabit Jacob et laetabitur Israel,</l>
+<l rend="indent">timentes autem Dominum</l>
+<l rend="indent">glorificat Deus.</l> 
+<l>Custodi me, Domine Deus, quoniam speravi in te,</l>
+<l rend="indent">Dicens Deo, Deus meus es tu, bene mihi</l>
+<l rend="indent">non est sine te.</l> 
+<l>Custodi me quasi pupillam intus in oculo,</l>
+<l rend="indent">in umbra alarum tuarum protege me.</l> 
+<l>Ego autem in justitia videbo faciem tuam.</l> 
+<l>
+<pb n="0517C"/>Diligam te, Domine, fortitudo mea,</l>
+<l rend="indent">et redemptor meus.</l> 
+<l>Ab occultis meis munda me, Domine,</l>
+<l rend="indent">et ab alienis parce servo tuo.</l> 
+<l>Nos autem nominis Domini Dei nostri</l>
+<l rend="indent">recordabimur.</l> 
+<l>Exaltare, Domine, in fortitudine tua,</l>
+<l rend="indent">cantabimus et psallemus</l>
+<l rend="indent">virtutes tuas.</l> 
+<l>Tu autem, Domine, ne longe sis a me, fortitudo</l>
+<l rend="indent">mea, in auxilium meum festina,</l>
+<l>Erue a gladio animam meam.</l> 
+<l rend="indent">Salva me ex ore leonis.</l> 
+<l>Et benignitas et misericordia subsequentur me omnibus diebus</l>
+<l rend="indent">
+<pb n="0517D"/>vitae meae.</l> 
+<l>Et accipiam benedictionem a Domino.</l> 
+<l rend="indent">Ad te, Domine, animam meam levabo.</l> 
+<l>Vias tuas, Domine, ostende mihi, et</l>
+<l rend="indent">semitas tuas doce me.</l> 
+<l>Deduc me, Domine, in veritate tua</l>
+<l rend="indent">et doce me, quia tu es Deus</l>
+<l rend="indent">Salvator meus.</l> 
+<l>Peccatorum adolescentiae</l>
+<l rend="indent">meae, et scelerum meorum</l>
+<l rend="indent">ne memineris.</l> 
+<l>Secundum magnam misericordiam</l>
+<l rend="indent">tuam, recordare mei.</l> 
+<l>Propter nomen tuum</l>
+<l rend="indent">
+<pb n="0518A"/>propitiare iniquitati meae,</l>
+<l rend="indent">quoniam grandis est.</l> 
+<l>Respice in me et miserere mei.</l> 
+<l rend="indent">De angustiis meis educ me.</l> 
+<l>Vide humilitatem meam</l>
+<l rend="indent">et laborem meum, et porta</l>
+<l rend="indent">omnia peccata mea.</l> 
+<l>Custodi animam meam, redime me,</l>
+<l rend="indent">et miserere mei.</l> 
+<l>Dominus lux mea, et salutare meum,</l>
+<l rend="indent">quem timebo.</l> 
+<l>Audi, Domine, vocem te invocantis.</l> 
+<l rend="indent">miserere mei,</l>
+<l rend="indent">et exaudi me.</l> 
+<l>Ne abscondas faciem tuam</l>
+<l rend="indent">
+<pb n="0518B"/>a me, ne declines in furore</l>
+<l rend="indent">a servo tuo.</l> 
+<l>Auxilium meum fuisti,</l>
+<l rend="indent">ne derelinquas me, et ne dimittas</l>
+<l rend="indent">me, Deus salvator meus.</l> 
+<l>Ostende mihi, Domine, viam tuam.</l> 
+<l rend="indent">Deduc me in semita recta,</l>
+<l rend="indent">propter insidiatores meos.</l> 
+<l>Ne tradas me, Domine,</l>
+<l rend="indent">animae tribulantium me.</l> 
+<l>Ego autem credo, quod videam bona Domini</l>
+<l rend="indent">in terra viventium.</l> 
+<l>Audi, Domine, deprecationem meam,</l>
+<l rend="indent">cum clamavero ad te.</l> 
+<l>Ne tradas me cum peccatoribus</l>
+<l rend="indent">
+<pb n="0518C"/>et cum operantibus iniquitatem.</l> 
+<l>Deus fortitudo mea, et scutum.</l> 
+<l rend="indent">Adorate Dominum in decore sancto.</l> 
+<l>Audi, Domine, et miserere mei.</l> 
+<l>Domine, esto adjutor, et laudet te</l>
+<l rend="indent">gloria mea, et non taceat.</l> 
+<l>Domine Deus meus in aeternum confitebor tibi.</l> 
+<l>In te, Domine, speravi, non confundar in aeternum,</l>
+<l rend="indent">in tua justitia salva me.</l> 
+<l>Inclina ad me aurem tuam, velociter</l>
+<l rend="indent">exaudi me.</l> 
+<l>Quia fortitudo mea es. In manus tuas</l>
+<l rend="indent">commendabo spiritum meum. In manu tua</l>
+<l rend="indent">tempora mea.</l> 
+<l>Libera me de manu inimicorum meorum</l>
+<l rend="indent">
+<pb n="0518D"/>et persequentium me.</l> 
+<l>Ostende faciem tuam super servum tuum.</l> 
+<l>Beatus, cui dimissa est iniquitas,</l>
+<l rend="indent">et absconditum est peccatum.</l> 
+<l>Peccatum meum notum facio tibi,</l>
+<l rend="indent">et iniquitatem meam non abscondo.</l> 
+<l>Tu es protectio mea.</l> 
+<l rend="indent">Ab hoste custodies me.</l> 
+<l>Ecce oculi Domini super timentes eum, et super</l>
+<l rend="indent">exspectantes misericordiam ejus.</l> 
+<l>Fiat misericordia tua, Domine, super nos,</l>
+<l rend="indent">sicut speravimus in te.</l> 
+<l>Benedicam Dominum in omni tempore,</l>
+<l rend="indent">semper laus ejus in ore meo.</l> 
+<l>
+<pb n="0519A"/>Magnificate Dominum mecum,</l>
+<l rend="indent">et exaltemus nomen ejus pariter.</l> 
+<l>Quaesivi Dominum, et exaudivit me.</l> 
+<l rend="indent">et de omnibus angustiis meis</l>
+<l rend="indent">liberavit me.</l> 
+<l>Gustate et videte, quoniam bonus est Dominus.</l> 
+<l rend="indent">Beatus vir qui sperat in eo.</l> 
+<l>Timete Dominum omnes sancti ejus.</l> 
+<l rend="indent">Quoniam non est inopia timentibus eum.</l> 
+<l>Quaerentibus autem Dominum</l>
+<l rend="indent">non deerit omne bonum.</l> 
+<l>Dominus custodit omnia ossa eorum,</l>
+<l rend="indent">unum ex his non confringetur.</l> 
+<l>Redimet Dominus animas servorum suorum.</l> 
+<l>Judica, Domine, adversarios meos,</l>
+<l rend="indent">
+<pb n="0519B"/>pugna contra pugnantes me.</l> 
+<l>Apprehende scutum et hastam,</l>
+<l rend="indent">et consurge in auxilium meum,</l>
+<l rend="indent">Dic animae meae, Salus tua ego sum.</l> 
+<l>Anima autem mea exsultabit in Domino,</l>
+<l rend="indent">laetabitur in salute tua.</l> 
+<l>Confitebor tibi in ecclesia grandi,</l>
+<l rend="indent">et lingua mea meditabitur justitiam</l>
+<l rend="indent">tuam, tota die laudem tuam.</l> 
+<l>Domine, in coelo misericordia tua Deus.</l> 
+<l rend="indent">Quam pretiosa misericordia tua Deus!</l> 
+<l>Quoniam tecum est fons vitae, et in lumine tuo</l>
+<l rend="indent">videbimus lumen.</l> 
+<l>Attrahe misericordiam tuam scientibus te,</l>
+<l rend="indent">et justitiam tuam rectis corde.</l> 
+<l>
+<pb n="0519C"/>Ne veniat mihi pes superbiae,</l>
+<l rend="indent">et manus impiorum non me</l>
+<l rend="indent">commoveat.</l> 
+<l>Puer siquidem fui, et non vidi</l>
+<l rend="indent">justum derelictum.</l> 
+<l>Quia Dominus diligit judicium, et non derelinquet sanctos suos. In aeternum custoditi sunt,</l>
+<l rend="indent">et auxiliabitur eis Dominus.</l> 
+<l>Domine, ne in ira tua arguas me,</l>
+<l rend="indent">neque in furore tuo corripias me</l>
+<l>Te enim exspectabam, Domine, tu exaudies,</l>
+<l rend="indent">Domine Deus meus: quia sequebar bonum.</l> 
+<l>Ne derelinquas me, Domine Deus meus,</l>
+<l rend="indent">ne elongeris a me.</l> 
+<l>Festina in auxilium meum, Domine,</l>
+<l rend="indent">
+<pb n="0519D"/>Deus salutis meae.</l> 
+<l>Praestolatio mea tu es. Ab omnibus iniquitatibus meis libera me. Opprobrium</l>
+<l rend="indent">stulto ne ponas me. Tolle a me</l>
+<l rend="indent">plagas tuas.</l> 
+<l>Exspectans exspectavi Dominum, et inclinatus est,</l>
+<l rend="indent">et exaudivit clamorem meum.</l> 
+<l>Domine ad adjuvandum me festina, gaudeant</l>
+<l rend="indent">et laetentur in te qui quaerunt te.</l> 
+<l>Auxilium meum et salutare meum,</l>
+<l rend="indent">Deus meus, ne moreris.</l> 
+<l>Ego dixi, Domine, miserere mei, sana animam</l>
+<l rend="indent">meam, quia peccavi tibi.</l> 
+<l rend="indent">Tu autem, Domine, miserere mei.</l> 
+<l>
+<pb n="0520A"/>Sicut areola praeparata ad irrigationes aquarum, sic anima mea praeparata est ad te Deus.</l> 
+<l>Judica me, Deus, et discerne causam meam</l>
+<l rend="indent">a gente non sancta, a viro doloso</l>
+<l rend="indent">et iniquo salva me.</l> 
+<l>Tu enim es fortitudo mea, quare</l>
+<l rend="indent">projecisti me?</l> 
+<l>Surge, auxiliare nobis, et redime nos</l>
+<l rend="indent">propter misericordiam tuam.</l> 
+<l>Thronus tuus, Deus, in saeculum aeternum.</l> 
+<l>Propterea populi confitebuntur tibi</l>
+<l rend="indent">in saeculum et in aeternum.</l> 
+<l>Deus noster, spes et fortitudo, auxilium</l>
+<l rend="indent">in tribulationibus inventus es validum.</l> 
+<l rend="indent">
+<pb n="0520B"/>Rex magnus super omnem terram.</l> 
+<l>Canite Domino nostro, canite, canite, regi</l>
+<l rend="indent">nostro canite.</l> 
+<l>Quia ipse est Deus noster in saeculum et in perpetuum</l>
+<l rend="indent">Ipse erit lux nostra in monte.</l> 
+<l>Verumtamen Deus redimet animam meam</l>
+<l rend="indent">de manu inferi, cum assumpseris me.</l> 
+<l>Fortis Dominus Deus locutus est: non propter</l>
+<l rend="indent">victimas arguam te, et holocaustomata tua coram me sunt semper.</l> 
+<l>Non accipiam de domo tua vitulum, neque.</l> 
+<l rend="indent">de gregibus hircos.</l> 
+<l>Mea sunt enim omnia animalia silvarum.</l> 
+<l rend="indent">Scio omnes aves montium, et universitas</l>
+<l rend="indent">agri mecum est.</l> 
+<l>
+<pb n="0520C"/>Si esuriero, non dicam tibi, meus est enim</l>
+<l rend="indent">orbis terrae, et plenitudo ejus.</l> 
+<l>Immola Deo laudem, et redde</l>
+<l rend="indent">Altissimo voto tua.</l> 
+<l>Et invoca me in die tribulationis,</l>
+<l rend="indent">liberabo te, et glorificabis me.</l> 
+<l>Qui immolat confessionem, glorificat me,</l>
+<l rend="indent">et qui ordinate ambulat, ostendam ei</l>
+<l rend="indent">salutare meum.</l> 
+<l>Miserere mei, Deus, secundum magnam</l>
+<l rend="indent">misericordiam tuam.</l> 
+<l>Juxta multitudinem miserationum</l>
+<l rend="indent">tuarum dele iniquitates meas.</l> 
+<l>Multum lava me ab iniquitate mea,</l>
+<l rend="indent">et a peccato meo munda me,</l>
+<l rend="indent">
+<pb n="0520D"/>et omnes iniquitates meas dele.</l> 
+<l>Cor mundum crea in me Deus, et spiritum</l>
+<l rend="indent">stabilem renova in visceribus meis.</l> 
+<l>Ne projicias me a facie tua, et Spiritum sanctum</l>
+<l rend="indent">tuum ne auferas a me.</l> 
+<l>Redde mihi laetitiam Jesu tui, et Spiritu</l>
+<l rend="indent">potenti confirma me.</l> 
+<l>Libera me de sanguinibus, Deus Deus salutis meae,</l>
+<l rend="indent">laudabit lingua mea justitiam tuam.</l> 
+<l>Domine, labia mea aperies, et os meum annuntiabit laudem tuam.</l> 
+<l>Sacrificium Deo spiritus contribulatus, cor contritum et humiliatum, Deus, non despicies.</l> 
+<l>Misericordia Dei tota est die</l>
+<l>
+<pb n="0521A"/>Ego sicut oliva virens in domo Dei</l>
+<l rend="indent">speravi in misericordia Dei in saeculum.</l> 
+<l>Exsultabit Jacob et laetabitur Israel.</l> 
+<l>Deus, in nomine tuo salvum me fac, et in fortitudine tua ulciscere me.</l> 
+<l>Deus, exaudi orationem meam, et ne despexeris</l>
+<l rend="indent">deprecationem meam, attende mihi,</l>
+<l rend="indent">et exaudi me.</l> 
+<l>Ego autem fiduciam habebo tui, in quacunque</l>
+<l rend="indent">die territus fuero. Ego in te confidam.</l> 
+<l>Non timebo quid faciat mihi caro;</l>
+<l rend="indent">hoc scio quia tu es Deus meus.</l> 
+<l>Miserere mei Deus, miserere mei,</l>
+<l rend="indent">quoniam in te confidit anima mea.</l> 
+<l>Et in umbra alarum tuarum spero</l>
+<l rend="indent">
+<pb n="0521B"/>donec transeant insidiae.</l> 
+<l>Invocabo Deum altissimum, Deum</l>
+<l rend="indent">ultorem meum.</l> 
+<l>Mittet de coelo et salvabit me</l>
+<l rend="indent">vere Deus judicans in terra.</l> 
+<l>Eripe me de inimicis meis, Deus meus,</l>
+<l rend="indent">et a resistentibus mihi protege me.</l> 
+<l>Fortitudinem meam ad te servabo,</l>
+<l rend="indent">quoniam tu Deus elevator meus, Dei mei</l>
+<l rend="indent">misericordia praeveniet me.</l> 
+<l>Quoniam factus es fortitudo mea, et refugium in die tribulationis meae.</l> 
+<l>Tibi cantabo, quoniam Deus adjutor meus.</l> 
+<l rend="indent">fortitudo mea, Deus meus, misericordia mea.</l> 
+<l>Da nobis auxilium in tribulatione;</l>
+<l rend="indent">
+<pb n="0521C"/>vana est enim salus ab homine.</l> 
+<l>In Deo faciemus virtutem, et ipse</l>
+<l rend="indent">conculcabit tribulantes nos.</l> 
+<l>Exaudi, Deus, laudationem meam.</l> 
+<l>De novissimo terrae ad te clamabo,</l>
+<l rend="indent">cum triste fuerit cor meum.</l> 
+<l>Cum fortis elevabitur adversum me,</l>
+<l rend="indent">tu eductor meus fuisti, spes mea,</l>
+<l rend="indent">turris munitissima a facie judicii.</l> 
+<l>Habitabo in tabernaculo tuo jugiter,</l>
+<l rend="indent">sperabo in protectione alarum tuarum.</l> 
+<l>Tu enim Deus, exaudisti orationem meam,</l>
+<l rend="indent">dedisti haereditatem timentibus nomen tuum.</l> 
+<l>Misericordia et veritas servabunt te.</l> 
+<l>Ab ipso enim praestolatio mea. Ipse est</l>
+<l rend="indent">
+<pb n="0521D"/>fortitudo mea et salus mea,</l>
+<l rend="indent">susceptor meus, non timebo.</l> 
+<l>Deus, fortitudo mea tu es, de luce consurgam</l>
+<l rend="indent">ad te, anima mea ( <hi>sic</hi> ). Desideravit</l>
+<l rend="indent">te caro mea.</l> 
+<l>Sic in sancto apparui tibi, ut viderem</l>
+<l rend="indent">fortitudinem tuam et gloriam tuam.</l> 
+<l>Melior est misericordia tua quam vitae:</l>
+<l rend="indent">labia mea laudabunt te.</l> 
+<l>Sic benedicam tibi, vita mea. In nomine</l>
+<l rend="indent">tuo levabo manus meas, quia fuisti</l>
+<l rend="indent">auxilium meum: in umbra alarum</l>
+<l rend="indent">tuarum laudabo.</l> 
+<l>Audi. Deus, vocem loquentis. A timore</l>
+<l rend="indent">
+<pb n="0522A"/>inimici serva vitam meam.</l> 
+<l>Audi nos, Deus salvator noster, spes</l>
+<l rend="indent">omnium finium terrae.</l> 
+<l>Omnis terra adoret te, et canat</l>
+<l rend="indent">tibi, canat nomini tuo.</l> 
+<l>Benedicite, populi, Deo nostro, et auditam</l>
+<l rend="indent">facite vocem laudis ejus.</l> 
+<l>Qui posuit animam meam ad vitam.</l> 
+<l>Benedictus Dominus qui non abstulit orationem meam et misericordiam suam a me.</l> 
+<l>Deus misereatur nostri, et benedicat nos.</l> 
+<l rend="indent">Illustret faciem suam super nos.</l> 
+<l rend="indent">Benedicat nobis Deus.</l> 
+<l>Exsurgat Deus et dissipentur inimici ejus,</l>
+<l rend="indent">et fugiant qui oderunt eum a facie ejus.</l> 
+<l>
+<pb n="0522B"/>Justi autem laetentur, exsultent in conspectu Dei, et gaudeant in laetitiam.</l> 
+<l>Exaudi, Domine, quoniam bona est misericordia</l>
+<l rend="indent">tua, secundum multitudinem miserationum</l>
+<l rend="indent">tuarum respice ad me.</l> 
+<l>Et ne abscondas faciem tuam a servo</l>
+<l rend="indent">tuo: quoniam tribulor, cito exaudi me.</l> 
+<l>Accede ad animam meam, et redime eam</l>
+<l rend="indent">propter inimicos libera me.</l> 
+<l rend="indent">Salus tua, Deus suscepit me.</l> 
+<l>Deus, ut liberes me, ut auxilieris mihi,</l>
+<l rend="indent">festina.</l> 
+<l>Gaudeant et laetentur in te omnes</l>
+<l rend="indent">qui quaerunt te.</l> 
+<l>Ego autem egenus et pauper sum,</l>
+<l rend="indent">
+<pb n="0522C"/>festina pro me.</l> 
+<l>Auxilium meum, et salvator meus,</l>
+<l rend="indent">Domine, ne moreris.</l> 
+<l>In te, Domine, speravi, non confundar</l>
+<l rend="indent">in aeternum, in tua justitia erue me</l>
+<l rend="indent">et libera me.</l> 
+<l>Inclina ad me aurem tuam, et salva me</l>
+<l>Deus meus, salva me de manu impii,</l>
+<l rend="indent">de manu iniqui et nocentis: quia tu es</l>
+<l rend="indent">exspectatio mea, Domine.</l> 
+<l>Deus, ne elongeris a me, Deus meus,</l>
+<l rend="indent">in auxilium meum festina.</l> 
+<l>Erit nomen tuum in aeternum. Ultra solem</l>
+<l rend="indent">perseverabit nomen tuum.</l> 
+<l>Mihi autem propinquare Deo bonum est,</l>
+<l rend="indent">
+<pb n="0522D"/>Posui in Domino Deo spem meam.</l> 
+<l>Deus autem rex meus ab initio.</l> 
+<l>Ne tradas bestiis animam eruditam</l>
+<l rend="indent">lege tua, vitam pauperum tuorum ne obliviscaris in perpetuum.</l> 
+<l>Ego autem annuntiabo in sempiternum,</l>
+<l rend="indent">cantabo Deo Jacob.</l> 
+<l>Cum surrexerit ad judicandum Deus,</l>
+<l rend="indent">ut salvos faciat omnes mites terrae.</l> 
+<l>Voce mea ad Dominum clamavi, voce</l>
+<l rend="indent">ad Deum et exaudivit me.</l> 
+<l>In die tribulationis meae Deum exquisivi</l>
+<l>Ipse vero misericors propitiabitur</l>
+<l rend="indent">iniquitati, et non disperdet.</l> 
+<l>
+<pb n="0523A"/>Ne recorderis veterum nostrarum iniquitatum,</l>
+<l rend="indent">cito occumbent misericordiae tuae,</l>
+<l rend="indent">quia attenuati sumus nimis.</l> 
+<l>Auxiliare nobis, Deus Jesus noster, propter</l>
+<l rend="indent">gloriam nominis tui, et libera nos,</l>
+<l rend="indent">et propitiare peccatis nostris</l>
+<l rend="indent">propter nomen tuum.</l> 
+<l>Suscita fortitudinem, et veni ut salvos</l>
+<l rend="indent">facias nos.</l> 
+<l>Domine exercituum, converte nos, et ostende
+faciem tuam, et salvi erimus.</l> 
+<l>Laudate Deum, fortitudinem nostram.</l> 
+<l>Judicate, pauperi et pupillo, egeno</l>
+<l rend="indent">et inopi juste facite.</l> 
+<l>Salvate inopem, et pauperem</l>
+<l rend="indent">
+<pb n="0523B"/>de manu impiorum liberate.</l> 
+<l>Deus, ne taceas, ne sileas, et non acquiescas,</l>
+<l rend="indent">Deus, et sciant quia nomen tuum est, Deus noster.</l> 
+<l>Tu solus excelsus super omnem terram.</l> 
+<l>Domine Deus exercituum, exaudi orationem.</l> 
+<l>Domine exercituum, beatus homo qui</l>
+<l rend="indent">confidit in te.</l> 
+<l>Converte nos, Deus Jesus noster, et solve iram</l>
+<l rend="indent">tuam adversum nos, noli in aeternum</l>
+<l rend="indent">irasci nobis.</l> 
+<l>Ostende nobis, Domine, misericordiam tuam,</l>
+<l rend="indent">et salutare tuum da nobis.</l> 
+<l>Inclina, Domine, aurem tuam, et exaudi me:</l>
+<l rend="indent">quoniam egenus et pauper sum ego.</l> 
+<l>Miserere mei, Domine, quoniam ad te clamabo</l>
+<l rend="indent">
+<pb n="0523C"/>tota die; laetifica animam servi tui,</l>
+<l rend="indent">quia ad te animam meam levo.</l> 
+<l>Exaudi, Domine, vocem meam, et ausculta vocem</l>
+<l rend="indent">deprecationum mearum.</l> 
+<l>In die tribulationis invocabo te,</l>
+<l rend="indent">quoniam exaudies me.</l> 
+<l>Doce me, Domine, viam tuam, et ambulem</l>
+<l rend="indent">in veritate tua.</l> 
+<l>Unicum fac cor meum, ut timeat nomen tuum</l>
+<l rend="indent">in sempiternum.</l> 
+<l>Tu autem, Domine, misericors, clemens,</l>
+<l rend="indent">respice in me, et miserere mei.</l> 
+<l rend="indent">Da fortitudinem servo tuo, et salva</l>
+<l rend="indent">filium ancillae tuae.</l> 
+<l>Fac mecum signum in bonitate, ut videant</l>
+<l rend="indent">
+<pb n="0523D"/>qui oderunt me, et confundantur.</l> 
+<l>Quia tu, Domine, auxiliatus es mihi,</l>
+<l rend="indent">et consolatus es me.</l> 
+<l>Et cantabunt quasi in choris omnes</l>
+<l rend="indent">fontes mei in te.</l> 
+<l>Ingrediatur ante te oratio mea,</l>
+<l rend="indent">inclina aurem tuam ad laudationem meam.</l> 
+<l>Ego autem ad te, Domine, clamavi, et mane</l>
+<l rend="indent">oratio mea praeveniet te.</l> 
+<l>Confitebuntur coeli mirabilia tua, Domine,</l>
+<l>Misericordia et veritas praeibunt</l>
+<l rend="indent">faciem tuam.</l> 
+<l>Appareat apud servos tuos opus tuum,</l>
+<l rend="indent">et gloria tua super filios eorum.</l> 
+<l>
+<pb n="0524A"/>Et sit decor Domini Dei nostri super nos, et opus</l>
+<l rend="indent">manuum nostrarum confirma</l>
+<l>Tu enim es, Domine, spes mea: quoniam laetificasti
+me, Domine, in opere tuo.</l> 
+<l>Testimonia tua fidelia facta sunt</l>
+<l rend="indent">nimis.</l> 
+<l>Misericordia tua, Domine, sustentabat me.</l> 
+<l>Venite, adoremus, et curvemur,</l>
+<l rend="indent">flectamus genua ante faciem Domini</l>
+<l rend="indent">factoris nostri; quia ipse est Dominus Deus noster.</l> 
+<l>Gloria et decor ante vultum ejus.</l> 
+<l>Qui diligitis Dominum, odite malum.</l> 
+<l rend="indent">Custodit Dominus animas sanctorum suorum.</l> 
+<l rend="indent">De manu impiorum eruet eos.</l> 
+<l>Recordatus est misericordiae suae.</l> 
+<l>
+<pb n="0524B"/>Exaltate Dominum Deum nostrum.</l> 
+<l>Servite Domino in laetitia. Ingredimini</l>
+<l rend="indent">coram eo in laude.</l> 
+<l>Scitote quoniam Dominus ipse est Deus. Ipse</l>
+<l rend="indent">fecit nos et nos ipsius sumus.</l> 
+<l>Misericordiam et judicium cantabo tibi, Domine.</l> 
+<l rend="indent">Psallam et erudiar in via perfecta</l>
+<l rend="indent">quando venies ad me.</l> 
+<l>Domine, exaudi orationem meam,</l>
+<l rend="indent">Et clamor meus ad te perveniat</l>
+<l>Non abscondas faciem tuam a me</l>
+<l rend="indent">in die tribulationis meae, inclina</l>
+<l rend="indent">ad me aurem tuam.</l> 
+<l>In quacunque die invocavero te,</l>
+<l rend="indent">velociter exaudi me.</l> 
+<l>
+<pb n="0524C"/>Benedic, anima mea, Domino, et omnia</l>
+<l rend="indent">interiora mea nomini sancto ejus.</l> 
+<l>Benedic, anima mea, Domino, et noli oblivisci</l>
+<l rend="indent">omnium retributionum ejus.</l> 
+<l>Qui propitiatur cunctis iniquitatibus</l>
+<l rend="indent">tuis, et sanat omnes languores tuos.</l> 
+<l>Qui redimit de corruptione vitam tuam,</l>
+<l rend="indent">et coronat te misericordia et</l>
+<l rend="indent">miserationibus.</l> 
+<l>Benedic, anima mea, Domino, Domine Deus meus,</l>
+<l rend="indent">magnificatus es nimis.</l> 
+<l>Sit gloria Domini in saeculum saeculi. Laetabitur</l>
+<l rend="indent">Dominus in operibus suis.</l> 
+<l>Quaerite Dominum et virtutem ejus.</l> 
+<l rend="indent">Quaerite faciem ejus semper.</l> 
+<l>
+<pb n="0524D"/>Recordamini mirabilium quae fecit.</l> 
+<l>Beati qui custodiunt judicium, et</l>
+<l rend="indent">faciunt justitiam in omni tempore.</l> 
+<l>Salva nos, Domine Deus, ut confiteamur</l>
+<l rend="indent">nomini sancto tuo, et canamus laudantes</l>
+<l rend="indent">te. Benedictus Dominus Deus Israel.</l> 
+<l>Confitemini Domino quoniam bonus, quoniam</l>
+<l rend="indent(1)">in aeternum</l>
+<l rend="indent">misericordia ejus.</l> 
+<l>Confiteantur Domino misericordiae ejus,</l>
+<l rend="indent">et mirabilia ejus in filios hominum.</l> 
+<l>Quia satiavit animam vacuam, et animam</l>
+<l rend="indent">esurientem implevit bonis.</l> 
+<l>Da nobis auxilium in tribulatione.</l> 
+<l rend="indent">
+<pb n="0525A"/>Vana est enim salus ab homine.</l> 
+<l>In Deo erimus fortes, et ipse superabit</l>
+<l rend="indent">hostes nostros.</l> 
+<l rend="indent">Tu autem, Domine, fac mecum propter nomen tuum,</l>
+<l rend="indent">quoniam bona est misericordia tua.</l> 
+<l>Libera me, quoniam egenus et pauper sum.</l> 
+<l>Adjuva me, Domine Deus meus, salvum me</l>
+<l rend="indent(1)">fac secundum</l>
+<l rend="indent">misericordiam tuam.</l> 
+<l>Dominare in medio inimicorum tuorum.</l> 
+<l>Confitebor Domino in toto corde. Gloria</l>
+<l rend="indent">et decor opus ejus, opus manuum ejus</l>
+<l rend="indent">veritas et judicium.</l> 
+<l>Beatus vir qui timet Dominum, in mandatis</l>
+<l rend="indent">
+<pb n="0525B"/>ejus cupit nimis.</l> 
+<l>Sit nomen Domini benedictum, amodo</l>
+<l rend="indent">usque in aeternum.</l> 
+<l>Non nobis, Domine, non nobis, sed nomini</l>
+<l rend="indent">tuo da gloriam.</l> 
+<l>Propter misericordiam et veritatem.</l> 
+<l>Obsecro, Domine, salva animam meam,</l>
+<l rend="indent">et nomen Domini invocabo.</l> 
+<l>Gloriosa in conspectu Domini mors sanctorum</l>
+<l rend="indent(1)">ejus,</l>
+<l rend="indent">et veritas Domini in aeternum.</l> 
+<l>Domine, Deus meus es, non timebo quid faciat</l>
+<l rend="indent">mihi homo.</l> 
+<l>Dominus mihi auxiliator, et ego despiciam</l>
+<l rend="indent">odientes me.</l> 
+<l>
+<pb n="0525C"/>Melius est sperare in Domino, quam sperare</l>
+<l rend="indent">in principibus.</l> 
+<l>Confitebor tibi, Domine, quoniam exaudisti me,</l>
+<l rend="indent">et factus es mihi in salutem.</l> 
+<l>Confitebor tibi in directione cordis,</l>
+<l rend="indent">cum didicero judicia justitiae tuae.</l> 
+<l rend="indent">Ne errare me facias a mandatis tuis.</l> 
+<l>Revela oculos meos, et videbo</l>
+<l rend="indent">mirabilia in lege tua.</l> 
+<l>Viam mendacii aufer a me,</l>
+<l rend="indent">et legem tuam dona mihi.</l> 
+<l>Inclina cor meum ad testimonia tua</l>
+<l rend="indent">et non ad avaritiam.</l> 
+<l>Inveniant mihi misericordiae tuae,</l>
+<l rend="indent">Domine, et salus tua juxta eloquium tuum.</l> 
+<l>
+<pb n="0525D"/>Haec est consolatio mea in afflictione</l>
+<l rend="indent">mea, quia eloquium tuum vivificabit me.</l> 
+<l>Misericordia tua completa est.</l> 
+<l rend="indent">Praecepta tua doce me.</l> 
+<l>Antequam audirem ego ignoravi.</l> 
+<l>Bonus, beneficus, doce me praecepta tua.</l> 
+<l>Sit, obsecro, misericordia tua in consolatione mea, sicut locutus es servo tuo.</l> 
+<l>Secundum misericordiam tuam vivifica me,</l>
+<l rend="indent">et custodiam testimonia oris tui.</l> 
+<l>Nisi quod lex tua meditatio mea,</l>
+<l rend="indent">forte periissem in pressura mea.</l> 
+<l>Quam dulce gutturi eloquium tuum</l>
+<l rend="indent">super mel ori meo!</l> 
+<l>
+<pb n="0526A"/>Voluntaria oris mei complaceant tibi, Domine.</l> 
+<l>Et secundum judicia tua doce me. Confirma</l>
+<l rend="indent">me secundum verbum tuum, et vivam.</l> 
+<l>Auxiliare mihi, et salvus ero.</l> 
+<l>Fac cum servo tuo juxta misericordiam</l>
+<l rend="indent">tuam, et praecepta tua doce me.</l> 
+<l>Respice ad me, et miserere mei,</l>
+<l rend="indent">et doce me praecepta tua.</l> 
+<l>Justus es, Domine, et rectum judicium tuum,</l>
+<l>Vocem meam audi juxta misericordiam tuam,</l>
+<l rend="indent">secundum judicium tuum vivifica me.</l> 
+<l>Vide afflictionem meam, et eripe me.</l> 
+<l rend="indent">Juxta misericordiam tuam vivifica me.</l> 
+<l>Pax multa diligentibus legem tuam,</l>
+<l rend="indent">et non est illis scandalum.</l> 
+<l>
+<pb n="0526B"/>Ingrediatur laus mea coram te, Domine,</l>
+<l rend="indent">secundum verbum tuum doce me.</l> 
+<l>Veniat deprecatio mea ante vultum tuum,</l>
+<l rend="indent">secundum eloquium tuum libera me.</l> 
+<l>Domine, libera animam meam a labio mendacii</l>
+<l rend="indent">et a lingua dolosa.</l> 
+<l>Levavi oculos meos in montes, unde</l>
+<l rend="indent">veniat auxilium mihi.</l> 
+<l>Sit bene his qui diligunt te.</l> 
+<l>Miserere nostri, Domine, miserere nostri.</l> 
+<l>Auxilium nostrum in nomine Domini, qui</l>
+<l rend="indent">fecit coelum et terram.</l> 
+<l>Benefac, Domine, bonis et rectis corde.</l> 
+<l>Converte, Domine, captivitatem nostram,</l>
+<l rend="indent">sicut rivum in austro.</l> 
+<l>
+<pb n="0526C"/>Nisi Dominus custodierit civitatem,</l>
+<l rend="indent">frustra vigilant qui custodiunt eam.</l> 
+<l>Beatus omnis qui timet Dominum,</l>
+<l rend="indent">qui ambulat in viis ejus.</l> 
+<l>Benedictio Domini super nos.</l> 
+<l>Domine, exaudi orationem meam,</l>
+<l>Fiant aures tuae intendentes</l>
+<l rend="indent">ad orationem servi tui.</l> 
+<l>Domine, non est exaltatum cor meum,</l>
+<l rend="indent">neque elati sunt oculi mei.</l> 
+<l>Haec requies mea in sempiternum.</l> 
+<l>Quoniam ibi mandavit Dominus benedictionem,</l>
+<l rend="indent">et vitam usque in saeculum.</l> 
+<l>Qui statis in domo Domini,</l>
+<l>Laudate Dominum, quoniam bonus est Dominus.</l> 
+<l>
+<pb n="0526D"/>Confitemini Deo coeli, quoniam in aeternum</l>
+<l rend="indent">misericordia ejus.</l> 
+<l>Beatus homo qui timet Dominum.</l> 
+<l>Confitebor tibi, Domine, in toto corde meo.</l> 
+<l>Domine, misericordia tua in aeternum.</l> 
+<l rend="indent">Opera manuum tuarum ne dimittas.</l> 
+<l>Si ascendero in coelum, ibi es tu,</l>
+<l rend="indent">si jacuero in inferno, ades.</l> 
+<l>Erue me, Domine, ab homine malo,</l>
+<l rend="indent">a viris iniquis serva me.</l> 
+<l>Exaudi vocem meam clamantis ad te.</l> 
+<l>Dirigatur oratio mea sicut incensum</l>
+<l rend="indent">in conspectu tuo.</l> 
+<l>Pone. Domine, custodiam ori meo.</l> 
+<l>
+<pb n="0527A"/>Serva paupertatem labiorum meorum.</l> 
+<l>Educ de carcere animam meam,</l>
+<l rend="indent">ut confiteatur nomini tuo.</l> 
+<l>Domine, exaudi orationem meam.</l> 
+<l>Exaudi me in justitia tua, et non venias</l>
+<l rend="indent">ad judicandum cum servo tuo.</l> 
+<l>Quia non justificabitur in conspectu</l>
+<l rend="indent">tuo omnis vivens.</l> 
+<l>Fac me audire misericordiam tuam.</l> 
+<l rend="indent">In te confido.</l> 
+<l>Notam fac mihi viam in qua ambulo,</l>
+<l rend="indent">quoniam ad te levavi animam meam.</l> 
+<l>Libera me de inimicis meis, Domine: a te</l>
+<l rend="indent">protectus sum. Doce me ut faciam</l>
+<l rend="indent">voluntatem tuam, quia Deus meus es.</l> 
+<l>
+<pb n="0527B"/>Spiritus tuus bonus deducet me in terram</l>
+<l rend="indent">rectam, propter nomen tuum, Domine,</l>
+<l rend="indent">vivificabis me in justitia tua.</l> 
+<l>Ego enim sum servus tuus.</l> 
+<l>Benedictus Dominus fortis meus,</l>
+<l rend="indent">misericordia mea, et fortitudo mea.</l> 
+<l>Auxiliator meus, et salvator meus.</l> 
+<l>In omni die benedicam tibi. Laudabo nomen</l>
+<l rend="indent">tuum in sempiternum jugiter.</l> 
+<l>Laudem Domini loquetur os meum, et benedicet omnis caro nomini sancto ejus</l>
+<l rend="indent">in aeternum et jugiter.</l> 
+<l>Lauda, anima mea, Domino. Laudabo Dominum</l>
+<l rend="indent">in vita mea.</l> 
+<l>Cantabo Domino quandiu sum.</l> 
+<l>
+<pb n="0527C"/>Laudate Dominum, quoniam bonum est.</l> 
+<l>Placeat Domino in his qui timent eum,</l>
+<l rend="indent">et exspectant misericordiam ejus.</l> 
+<l>Mittet Verbum suum et solvet illam.</l> 
+<l>Laudate Dominum de coelis, laudate eum</l>
+<l rend="indent">in excelsis.</l> 
+<l>Laudate eum, omnes angeli ejus; laudate</l>
+<l rend="indent">eum, omnis exercitus ejus.</l> 
+<l>Laudate eum, sol et luna; laudate eum,</l>
+<l rend="indent">omnes stellae et lumen.</l> 
+<l>Laudate eum, coeli coelorum, et aquae quae</l>
+<l rend="indent">super coelos sunt, laudent nomen Domini.</l> 
+<l>Quia ipse mandavit et creata sunt.</l> 
+<l>Laudate Dominum, reges terrae et omnes populi, principes et universi judices terrae.</l> 
+<l>
+<pb n="0527D"/>Juvenes et virgines, senes cum pueris</l>
+<l rend="indent">laudent nomen Domini.</l> 
+<l>Quoniam sublime nomen ejus solius.</l> 
+<l>Gloria ejus in coelo et in terra.</l> 
+<l>Et exaltavit cornu populi sui.</l> 
+<l rend="indent">Laus in omnibus sanctis ejus.</l> 
+<l>Cantate Domino canticum novum, laus ejus</l>
+<l rend="indent">in congregatione sanctorum.</l> 
+<l>Exaltavit mansuetos in Jesu,</l>
+<l>Exsultabunt sancti in gloria,</l>
+<l rend="indent">laudabunt in cubilibus suis.</l> 
+<l>Exsultationes Dei in gutture eorum.</l> 
+<l>Omne quod spirat laudet Dominum.</l> 
+</div1>
+
+<div1>
+        <head>CANTICUM GRADUUM.</head>
+
+<pb n="0528A"/>
+<p>
+          <l>Ad Dominum clamaveram,</l>
+<l rend="indent">Cum tribulatus fueram,</l>
+<l rend="indent">Et exaudivit Dominus</l>
+<l rend="indent">Servum suum quantocius.</l>
+        </p>
+<p>
+          <l>Levavi oculos meos</l>
+<l rend="indent">Statim ad montes pristinos,</l>
+<l rend="indent">Unde erit Altissimo</l>
+<l rend="indent">Auxilium a Domino.</l>
+        </p>
+<p>
+          <l>Laetatus sum in omnibus</l>
+<l rend="indent">Quae dixit mihi Dominus;</l>
+<l rend="indent">Ad domum Domini ibimus,</l>
+<l rend="indent">In qua semper manebimus.</l>
+        </p>
+<p>
+          <l>
+<pb n="0528B"/>Ad te levavi oculos,</l>
+<l rend="indent">O Deus meus, internos,</l>
+<l rend="indent">Quis es in coeli culmine,</l>
+<l rend="indent">Cum angelorum agmine.</l>
+        </p>
+<p>
+          <l>Nisi quia Altissimus</l>
+<l rend="indent">Erat in nobis Dominus,</l>
+<l rend="indent">Dicat Israel omnibus</l>
+<l rend="indent">Infirmiores fuimus.</l>
+        </p>
+<p>
+          <l>Qui confidunt in Domino</l>
+<l rend="indent">Dominatore maximo,</l>
+<l rend="indent">Ut mons Sion perpetuo</l>
+<l rend="indent">Non movetur ab aliquo.</l>
+        </p>
+<p>
+          <l>In convertendo Dominus</l>
+<l rend="indent">Captivitatem protinus</l>
+<l rend="indent">Sion, satis in omnibus</l>
+<l rend="indent">
+<pb n="0528C"/>Consolati nos fuimus.</l>
+        </p>
+<p>
+          <l>Nisi Dominus aedificaverit,</l>
+<l rend="indent">Atque nos conservaverit,</l>
+<l rend="indent">Vanum est opus omnium</l>
+<l rend="indent">Domus aedificantium.</l>
+        </p>
+<p>
+          <l>Beati filii hominum,</l>
+<l rend="indent">Qui suum timent Dominum,</l>
+<l rend="indent">Quique in via angusta</l>
+<l rend="indent">Fide ambulant robusta.</l>
+        </p>
+<p>
+          <l>Saepe expugnaverunt me,</l>
+<l rend="indent">Nec potuerunt adversarii,</l>
+<l rend="indent">Sed cessaverunt continuo</l>
+<l rend="indent">Confortante me Domino.</l>
+        </p>
+<p>
+          <l>De profundis suppliciter</l>
+<l rend="indent">Clamavi ac fideliter,</l>
+<l rend="indent">
+<pb n="0528D"/>Ad te, Deus victoriae,</l>
+<l rend="indent">Pater perennis gloriae.</l>
+        </p>
+<p>
+          <l>Non est elatum</l>
+<l rend="indent">In me cor meum</l>
+<l rend="indent">Superbia, neque interius</l>
+<l rend="indent">Altus sum sensibus.</l>
+        </p>
+<p>
+          <l>Memento mei, Domine,</l>
+<l rend="indent">Deus coeli de vertice,</l>
+<l rend="indent">Cui astant millium</l>
+<l rend="indent">Millia ministrantium.</l>
+        </p>
+<p>
+          <l>Ecce quam bonum sublime,</l>
+<l rend="indent">Et quam jocundum utique,</l>
+<l rend="indent">Fratres in unum vivere,</l>
+<l rend="indent">Summaque vita sedere.</l>
+        </p>
+<p>
+          <l>
+<pb n="0529A"/>Ecce nunc omnes famuli</l>
+<l rend="indent">Stantes in domo Domini,</l>
+<l rend="indent">Benedicite Dominum,</l>
+<l rend="indent">Deum dierum omnium.</l>
+        </p>
+<p>
+          <l>Patrem precor potentiae,</l>
+<l rend="indent">Principemque scientiae,</l>
+<l rend="indent">Ut per hos ter quinos gradus</l>
+<l rend="indent">Coelos possim conscendere,</l>
+        </p>
+<p>
+          <l>Et per loca aetheria</l>
+<l rend="indent">Vehar ad refrigeria,</l>
+<l rend="indent">Ut merear praemia</l>
+<l rend="indent">Possidere eximia.</l>
+        </p>
+</div1>
+
+
+
+<div1>
+        <head>ORATIONES TRES BEDAE VENERABILIS.</head>
+        <head> <hi>Oratio prima.</hi> </head>
+<p>
+          <pb n="0529B"/>Liberator animarum, mundi Redemptor, Jesu
+Christe, Deus aeterne, rex immortalis, supplico ego
+peccator immensam clementiam tuam, ut per magnam
+misericordiam tuam, et per modulationem psalmorum,
+quam ego indignus peccator decantavi, liberes
+animam meam de peccato. Averte cor meum
+ab omnibus malis, pravis et perfidis cogitationibus,
+libera corpus meum de servitute peccati, repelle a
+me concupiscentiam carnalem, eripe me de omni impedimento
+Satanae et ministrorum ejus visibilium et
+invisibilium, infidelium tuorum inimicorum quaerentium
+animam meam. Custodi me ab his et ab omnibus
+malis, Salvator mundi, qui cum Deo Patre et
+Spiritu sancto vivis et regnas ac dominaris, Deus, per
+infinita saecula saeculorum. Amen.</p>
+</div1>
+
+<div1>
+        <head> <hi>Oratio secunda.</hi> </head>
+
+<pb n="0529C"/>
+<p>Domine Deus omnipotens, adaperi cor meum, et
+sancti Spiritus gratia illumina, ad petenda ea quae
+sunt tuae bene placita voluntati. Dirige cogitationes
+meas et sensus ad meditanda atque tractanda, qualiter
+dignis moribus et actibus, coelestis vitae gaudia
+aeterna merear. Dispone actus meos ad mandata tua,
+ut ea jugiter opere complere studeam, ut pro his
+etiam praemia sempiterna percipiam.</p>
+</div1>
+
+<div1>
+        <head> <hi>Oratio tertia post fidem catholicam:</hi> </head>
+<p>
+          <emph>Quicunque vult salvus esse.</emph>
+        </p>
+<p>Domine Deus noster, credimus in te Patrem, et
+Filium, et Spiritum sanctum. Neque enim diceret
+Veritas: <hi>Ite, baptizate gentes in nomine Patris, et
+Filii, et Spiritus sancti,</hi> nisi Trinitas esses; nec baptizari
+<pb n="0529D"/>
+nos juberes, Domine Deus, in ejus nomine, qui
+non est Dominus Deus. Nec diceretur voce divina, <hi>Audi, Israel, Dominus Deus tuus Dominus unus est,</hi> 
+nisi Trinitas ita esses, ut unus Dominus Deus esses,
+et nisi tu Deus Pater ipse esses, et Filius Verbum
+tuum Jesus Christus ipse esses, et donum vestrum
+Spiritus sanctus, non legeremus in litteris Veritatis: <hi>Misit Deus Filium suum.</hi> 
+ Nec tu Unigenite diceres
+de Spiritu sancto <hi>quem mittit Pater in nomine meo, et
+quem ego mittam vobis a Patre.</hi> Ad hanc regulam fidei
+dirigens intentionem meam, summa origo rerum, et
+perfectissima pulchritudo et beatissima delectatatio.
+</p>
+      </div1>
+
+<div1>
+        <head> <hi>In laudem Dei oratio pura.</hi> </head>
+<p>Adesto mihi, una spes mea, Domine Deus meus.</p>
+<p>
+          <pb n="0530A"/>Adesto lumen verum, Pater omnipotens Deus.</p>
+<p>Adesto, lumen de lumine et Verbum et Filius Dei,
+Deus omnipotens.</p>
+<p>Adesto, sancte Spiritus, Patris et Filii concordia,
+Deus omnipotens.</p>
+<p>Adesto, Deus unus omnipotens Pater et Filius et
+Spiritus sanctus.</p>
+<p>Doce fidem, excita spem, infunde charitatem.</p>
+<p>Velle mihi adjacet, sed hoc non a me, sed a te.</p>
+<p>Mundum et terras linquere, et coelum petere.</p>
+<p>Sed imbecilla pluma est velle, sine subsidio tuo.</p>
+<p>Da fidei pennas ut volem sursum ad te.</p>
+<p>Hanc fidem in te, per te, de te confiteor.</p>
+<p>Te unum in substantia, Trinitatem in personis
+confiteor.</p>
+<p>
+          <pb n="0530B"/>Te semper idem esse, vivere, et intelligere confiteor.</p>
+<p>Et tres unum, et unum tres confiteor.</p>
+<p>Pater et Filius et Spiritus sanctus. O beata Trinitas</p>
+<p>Deus, Dominus, Paraclitus. O beata Trinitas.</p>
+<p>Charitas, gratia, communicatio. O beata Trinitas.</p>
+<p>Charitas Deus est, gratia Christus, communicatio
+Spiritus sanctus. O beata Trinitas.</p>
+<p>Genitor, Genitus, Regenerans. O beata Trinitas.</p>
+<p>Verum lumen, verum ex lumine, vera illuminatio.
+O beata Trinitas.</p>
+<p>Invisibilis invisibiliter, Visibilis invisibiliter, Invisibilis
+visibiliter. O beata Trinitas.</p>
+<p>Fons, Flumen, Irrigatio. O beata Trinitas.</p>
+<p>
+          <pb n="0530C"/>Ab Uno omnia, per Unum omnia, in Uno omnia.
+O beata Trinitas.</p>
+<p>A quo, per quem et in quo omnia. O beata Trinitas.</p>
+<p>Vivens Vita, Vita a Vivente, Vivificator Viventium.
+O beata Trinitas.</p>
+<p>Unus a se, Unus ab Uno, Unus ab Ambobus. O
+beata Trinitas.</p>
+<p>Unus a se, Unus ab altero, Unus ab utroque. O
+beata Trinitas.</p>
+<p>Omne autem, Omne semper in tribus, et omne
+Omne aequaliter in singulis. O beata Trinitas.</p>
+<p>Verus Pater, veritas Filius, veritas Spiritus
+sanctus. O beata Trinitas.</p>
+<p>Una igitur Pater, <foreign xml:lang="greek">ΛΟΓΟΣ,</foreign> Paraclitusque substantia
+<pb n="0530D"/>
+est. O beata Trinitas.</p>
+<p>Una essentia, una virtus, una bonitas omnia.
+O beata Trinitas.</p>
+<p>Deus beatitudo, in quo et a quo et per quem
+beata sunt quaecunque beata sunt. O beata Trinitas.</p>
+<p>Deus vera et summa vita, in quo et a quo et
+per quem vivunt quaecunque vere summeque vivunt
+omnia. O beata Trinitas.</p>
+<p>Deus bonum et pulchrum, in quo et a quo et
+per quem bona et pulchra sunt quaecunque bona
+et pulchra sunt omnia. O beata Trinitas.</p>
+<p>Deus cui nos fides excitat, spes erigit, charitas
+jungit. O beata Trinitas.</p>
+<p>
+          <pb n="0531A"/>Deus qui petere jubes et invenire facis et pulsantibus
+aperis. O beata Trinitas.</p>
+<p>Deus supra quem nihil, extra quem nihil, sine
+quo nihil. O beata Trinitas.</p>
+<p>Deus sub quo totum, in quo totum, cum quo
+totum. O beata Trinitas.</p>
+<p>Te invocamus, te adoramus, te laudamus, O
+beata Trinitas.</p>
+<p>Exaudi, exaudi, exaudi, o beata Trinitas.</p>
+<p>Spes nostra, salus nostra, honor noster. O beata
+Trinitas.</p>
+<p>Auge in nobis fidem, auge spem, auge charitatem.
+O beata Trinitas.</p>
+<p>Libera nos, salva nos, justifica nos. O beata
+<pb n="0531B"/>
+Trinitas.</p>
+<p>Miserere, Domine, quia misericordia tua liberavit
+nos. O beata Trinitas.</p>
+<p>Miserere, Domine, quia misericordia tua credimus
+in te. O beata Trinitas.</p>
+<p>Miserere, Domine, quia misericordia tua credimus
+te. O beata Trinitas.</p>
+<p>
+          <pb n="0532A"/>Miserere, Domine, quia misericordia tua speramus
+in te. O beata Trinitas.</p>
+<p>Miserere, Domine, quia misericordia tua amamus
+te. O beata Trinitas.</p>
+<p>Te adoramus cuncti unum Deum Patrem et
+Filium, sanctumque Spiritum. O beata Trinitas.</p>
+<p>Da peccatis veniam, praesta aeternam vitam,
+dona pacem et gloriam. O beata Trinitas.</p>
+<p>O beata et benedicta et gloriosa Trinitas, Pater
+et Filius et Spiritus sanctus. O beata Trinitas.</p>
+<p>O beata, benedicta, gloriosa Unitas Pater, Filius,
+et Spiritus sanctus. O beata Trinitas.</p>
+<p>O vera, summa, sempiterna Trinitas Pater, et
+Filius, et Spiritus sanctus. O beata Trinitas.</p>
+<p>
+          <pb n="0532B"/>O vera, summa, sempiterna Unitas, Pater,
+et Filius, et Spiritus sanctus. O beata Trinitas.</p>
+<p>Miserere nobis, miserere nobis, miserere nobis.
+O beata Trinitas.</p>
+<p>Tibi laus, tibi gloria, tibi gratiarum actio in saecula
+sempiterna. Amen.
+
+</p>
+      </div1>
+</body>
+  </text>
+</TEI>

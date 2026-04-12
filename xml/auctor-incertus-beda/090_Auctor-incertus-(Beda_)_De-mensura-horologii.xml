@@ -1,0 +1,243 @@
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+        schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+     <fileDesc>
+         <titleStmt>
+              <title>De mensura horologii</title>
+              <author>Auctor incertus (Beda?)<date/> </author>
+         </titleStmt>
+         <editionStmt>
+              <edition>early modern edition, no apparatus</edition>
+              <editor>Jacques-Paul Migne</editor>
+         </editionStmt>
+         <publicationStmt>
+                 <publisher>J. P. Migne</publisher>
+                 <pubPlace>Parisiis</pubPlace>
+                 <date>1850</date>
+              </publicationStmt>
+          <seriesStmt>
+           <title>Patrologia Latina, vol. 90</title>
+           <idno>AuInBe.DeMeHo</idno>
+          </seriesStmt>
+          <notesStmt>
+  			<note/>
+ 		  <note>XML corrections by Jan Ctibor in 2023: isolated heads moved to corresponding divs</note>
+      </notesStmt>
+  		<sourceDesc>
+    		<p>Patrologia Latina</p>
+  		</sourceDesc>
+ 	</fileDesc>
+      <encodingDesc>
+         <projectDesc>
+        <p>this file was encoded in TEI xml for the University of Zurich's <emph>Corpus Corporum</emph> project (www.mlat.uzh.ch) by Ph. Roelli in 2019</p>
+      </projectDesc>
+          <editorialDecl>
+             <normalization>
+          <p>Classical Latin orthography</p>
+        </normalization>
+          </editorialDecl>
+      </encodingDesc>
+ 	  <profileDesc>
+		<creation>
+ 		<date/>
+  		</creation>
+  	  <langUsage>
+  		<language ident="lat">latin</language>
+  	  </langUsage>
+  	  <textClass>
+  		<keywords>
+ 		 <list>
+ 		  <item/>
+		  <item/>
+	  	 </list>
+  		</keywords>
+  		<keywords scheme="genre">
+  		 <list>
+   			<item/>
+  		</list>
+  		</keywords>
+  		<keywords scheme="period">
+ 		 <list>
+   			<item/>
+  		 </list>
+  		</keywords>
+ 	   </textClass>
+ 	</profileDesc>
+ </teiHeader>
+<text>
+ <body>	
+<div1>
+        <head>De mensura horologii</head>
+<p>
+          <pb n="0951D"/>Si quem delectat horologium componere, sive metallinum,
+sive ligneum, quod ad instar perpendicularis
+videtur formari, praeter quod illud rotundum est,
+istud vero sena latera habet, in quibus ordo horarum
+<pb n="0952D"/>
+totius anni binis mensibus insignitur. Longitudo
+namque quinque digitorum creditur sufficiens esse,
+plus minusve. Grossitudo quoque, si unumquodque
+latus sufficit ad gnomonem et inscriptionem Kalendarum,
+<pb n="0953A"/>
+satis videtur. Prima linea quae ascribitur XII
+Kal. Januarii atque Julii secundum placitum habeat
+initium: ipsum tamen spatium sex aequis spatiis dividatur,
+vel partibus, a primo puncto quod in una regione
+habetur, usque ad umbilicum. Secunda vero,
+quae XII Kalend. Augusti et Maii assignatur, a medio
+sextae horae spatio primi ordinis sortiatur terminum.
+Tertia, quae Aprilis et Septembris iisdem (ut supra
+titulatur) Kalendis, relicto dodrante penultimae secundi
+ordinis horae, quadrantem sumit exordium.
+Quarta penultimi spatii tertiae seriei, vindicat trientem.
+Quinta penultimi spatii quarti ordinis, quintam
+arripit partem. Sextae lineae terminus, quartae horae
+confinio quinti ordinis coaequatur.</p>
+<p>
+          <emph> <hi>Ad meridiem inveniendum.</hi> </emph>
+        </p>
+<p>Circumscribe in plana tabula circulum, cujus centro
+rectissime infige gnomonem tantae longitudinis,
+ut umbra ejus praedictum circulum excedat; et diligenter
+<pb n="0954A"/>
+vide, quando praedicta umbra incipiat recipi
+infra ipsius circuli ambitum, et vestigia ejusdem umbrae
+se contrahentis punctis cautissime nota. Simili
+observantia vide quando iterum circuli limitem exierit
+(quod fiet transacto meridie, cum rursus declinans
+umbra inferiora receperit) et ibi similiter puncta
+affige. Postea spatium, quod est inter haec puncta, a
+centro per medium recta linea divide. Postera vero
+die causa probationis explorans, caute intuere quando
+umbra gnomonis praedictam lineam operuerit, et tunc
+certo meridiem esse non dubites. Et ut haec cautius
+perficiantur, tabulam lapideam diligenter politam tibi
+sume, et eam in loco secreto huic operi congruo
+pone. Quo facto, eamdem tabulam tali libramine,
+talique diligentia tandiu ponderando aequare non
+desistas, quousque aqua supereffusa aut aequaliter
+huic superjaceat, aut undique orbem aequaliter excedat.</p>
+</div1>
+
+
+
+
+<div1>
+        <head>CONCORDIA XII MENSIUM.</head>
+        <pb n="0953D"/>
+        <head> <hi>Januarius et postea December.</hi> </head>
+<p>Hora prima et undecima, pedes viginti novem;
+hora secunda et decima, pedes novemdecim.</p>
+<p>Hora tertia et nona, pedes septemdecim; hora
+quarta et octava, pedes quindecim.</p>
+<p>Hora quinta et septima, pedes tredecim; hora
+sexta, pedes undecim.</p>
+</div1>
+
+<div1>
+        <head> <hi>Februarius et November.</hi> </head>
+<p>Hora prima et undecima, pedes viginti septem;
+hora secunda et decima, pedes septemdecim.</p>
+<p>Hora secunda et nona, pedes quindecim; hora
+quarta et octava, pedes tredecim.</p>
+<p>Hora quinta et septima, pedes undecim; hora
+sexta pedes novem.</p>
+</div1>
+
+<div1>
+        <head> <hi>Martius et October.</hi> </head>
+<p>Hora prima et undecima, pedes viginti quinque,
+hora secunda et decima, pedes quindecim.</p>
+<p>
+          <pb n="0954D"/>Hora tertia et nona, pedes tredecim; hora quarta
+et octava, pedes undecim.</p>
+<p>Hora quinta et septima, pedes novem; hora sexta,
+pedes septem.</p>
+</div1>
+
+<div1>
+        <head> <hi>Aprilis et September.</hi> </head>
+<p>Hora prima et undecima, pedes viginti tres; hora
+secunda et decima, pedes tredecim.</p>
+<p>Hora tertia et nona, pedes undecim; hora quarta
+et octava, pedes novem.</p>
+<p>Hora quinta et septima, pedes septem; hora sexta,
+pedes quinque.</p>
+</div1>
+
+<div1>
+        <head> <hi>Maius et Augustus.</hi> </head>
+<p>Hora prima et undecima, pedes viginti et unum -
+hora secunda et decima, pedes undecim.</p>
+<p>Hora tertia et nona, pedes novem; hora quarta et
+octava, pedes septem.</p>
+<p>Hora quinta et septima, pedes quinque; hora
+sexta, pedes tres.</p>
+</div1>
+
+<div1>
+        <head> <hi>Junius et Julius</hi> </head>
+
+<pb n="0955A"/>
+<p>Hora prima et undecima, pedes novemdecim;
+hora secunda et decima, pedes novem.</p>
+<p>
+          <pb n="0956A"/>Hora tertia et nona, pedes septem, hora quarta
+et octava, pedes quinque.</p>
+<p>Hora quinta et septima, pedes tres; hora sexta,
+pedem unum.</p>
+</div1>
+
+
+
+<div1>
+        <head>DE SIGNIS ET HORIS XII MENSIUM.</head>
+        <pb n="0955"/>
+        <head> <hi>De tribus diebus periculosis.</hi> </head>
+
+<pb n="0955C"/>
+<p>Sunt tres dies in anno qui per omnia observandi
+sunt. VIII Idus April. ille dies lunis, intrante August.
+ille dies lunis, exeunte Decemb. ille dies lunis observandus
+est, in quibus omnes venae in homine et
+in pecude plenae sunt. Qui in his hominem aut pecus
+percusserit, aut statim, aut tertio die morietur, aut
+septimo die periclitabitur. Et si potionem acceperit,
+intra quindecim dies morietur. Et si masculus aut
+femina in his diebus nascuntur, mala morte morientur.
+Et si de auca in his diebus aliquis manducaverit,
+intra quindecim vel quadraginta dies morietur.</p>
+</div1>
+
+<div1>
+        <head> <hi>De Aegyptiacis diebus.</hi> </head>
+<l>Si tenebrae Aegyptus Graio sermone vocantur,</l>
+<l>Inde dies mortis, tenebrosos jure vocamus.</l> 
+<l>Bis deni, binique dies scribuntur in anno,</l>
+<l>In quibus una solet mortalibus hora timeri:</l>
+<l>
+<pb n="0956C"/>Mensis quisque duos captivos possidet horum,</l>
+<l>Nec simul hos junctos, homines ne peste trucident.</l> 
+<l>Jani prima dies, et septima fine timetur.</l> 
+<l>Ast Februi quarta est, praecedit tertia finem.</l> 
+<l>Martis prima necat, cujus sic cuspide quarta est.</l> 
+<l>Aprilis decima est, undeno et fine timetur.</l> 
+<l>Tertius est Maio, lupus est, et septimus anguis.</l> 
+<l>Junius in decimo, quindenum fine salutat.</l> 
+<l>Tredecimus Julii decimo innuit ante Kalendas.</l> 
+<l>Augusti nepa prima fugat de fine secundam.</l> 
+<l>Tertiam Septembris vulpis ferit e pede denam.</l> 
+<l>Tertius Octobris, gladius decem in ordine nectit.</l> 
+<l>Quinta Novembris acus vix tertia mansit in urna.</l> 
+<l>Dat duodena cohors septem decemque Decembris.</l> 
+<l>His caveas, ne quid proprio de sanguine demas,</l>
+<l>Nullum opus incipias, nisi forte ad gaudia tendat,</l>
+<l>Et caput et finem mensis in corde teneto,</l>
+<l>Ne medio ima ruas, sed clara per aethera vivas.</l> 
+
+</div1>
+</body>
+  </text>
+</TEI>

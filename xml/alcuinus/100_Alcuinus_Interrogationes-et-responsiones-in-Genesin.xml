@@ -1,0 +1,3899 @@
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+        schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+     <fileDesc>
+         <titleStmt>
+              <title>Interrogationes et responsiones in Genesin</title>
+              <author ref="http://viaf.org/viaf/96533523">Alcuinus<date>730-804</date>
+        </author>
+         </titleStmt>
+         <editionStmt>
+              <edition>early modern edition, no apparatus</edition>
+              <editor>Jacques-Paul Migne</editor>
+         </editionStmt>
+         <publicationStmt>
+                 <publisher>J. P. Migne</publisher>
+                 <pubPlace>Parisiis</pubPlace>
+                 <date>1851</date>
+              </publicationStmt>
+          <seriesStmt>
+           <title>Patrologia Latina, vol. 100</title>
+           <idno>Alcuin.InEtReI</idno>
+          </seriesStmt>
+          <notesStmt>
+  			<note/>
+ 		  </notesStmt>
+  		<sourceDesc>
+    		<p>Patrologia Latina</p>
+  		</sourceDesc>
+ 	</fileDesc>
+      <encodingDesc>
+         <projectDesc>
+        <p>this file was encoded in TEI xml for the University of Zurich's <emph>Corpus Corporum</emph> project (www.mlat.uzh.ch) by Ph. Roelli in 2019</p>
+      </projectDesc>
+          <editorialDecl>
+             <normalization>
+          <p>Classical Latin orthography</p>
+        </normalization>
+          </editorialDecl>
+      </encodingDesc>
+ 	  <profileDesc>
+		<creation>
+ 		<date/>
+  		</creation>
+  	  <langUsage>
+  		<language ident="lat">latin</language>
+  	  </langUsage>
+  	  <textClass>
+  		<keywords>
+ 		 <list>
+ 		  <item/>
+		  <item/>
+	  	 </list>
+  		</keywords>
+  		<keywords scheme="genre">
+  		 <list>
+   			<item/>
+  		</list>
+  		</keywords>
+  		<keywords scheme="period">
+ 		 <list>
+   			<item/>
+  		 </list>
+  		</keywords>
+ 	   </textClass>
+ 	</profileDesc>
+ </teiHeader>
+<text>
+<body>
+
+<note>
+        <div1>
+          <head>MONITUM PRAEVIUM.</head>
+
+<pb n="0515A"/>
+<p>De Siguulfo seu Sigulpho, cujus interrogationibus
+Alcuinus hic respondet, in praefatione generali, ubi
+et de aliis Alcuini discipulis actum est, nonnulla diximus.
+Causam, finem, modumque hasce quaestiones
+de libro Geneseos movendi, tractandi, atque resolvendi
+ex ipsa epistola ad Sigulphum, commentario
+huic praefixa, lector intelliget, ex qua simul manifestum
+est, verum hujus opusculi auctorem esse Alcuinum.
+De ultima nihilominus quaestione, quae <i>de Benedictionibus
+patriarcharum</i> instituitur, aliquandiu
+dubitatum fuit utrum Alcuino tribui debeat vel possit.
+Cum enim illa quaestio caeteris multo prolixius deducta
+sit, atque tam secundum historicum quam secundum
+spiritualem sensum examinetur; in nonnullis
+quoque codicibus mss. a reliquo corpore avulsa, proprioque
+titulo descripta habeatur, factum est ut postea
+sub alieno, nunc sancti Augustini, nunc Eucherii
+Lugdunensis, nunc aliorum nomine compareret; a
+<pb n="0515B"/>
+novissimis tamen Operum sancti Augustini editoribus
+Benedictinis congr. sancti Mauri eadem commentatio,
+tanquam partus huic sancto Patri suppositus, in
+appendicem tom. III Operum rejecta, veroque suo
+auctori Alcuino restituta est. Vid. supra epist. 143
+(nunc 187), et illius notas. Ipse vero Alcuinus illius
+commentationis priorem partem, quae magis litteralis
+et historica est, pene integram ex Quaestionibus sancti
+Hieronymi in Genesin; postremum ex libris Moralium
+sancti Gregorii Magni papae mutuatus est,
+prout suis locis annotavimus. Ex editione Augustiniana
+in fine addidimus, quae alibi desiderantur.</p>
+<p>Primus, quem scimus, has Interrogationes et Responsiones
+de Genesi publici juris fecit Menardus
+Moltherus anno 1525, in 8<super>o</super> Haganoae; ubi iteratis
+typis anno 1529 in eadem forma comparuit sub hoc
+titulo: <i>Albini, Caroli illius Magni olim praeceptoris,
+in Genesin Quaestiones.</i> Huic suae editioni Moltherus
+epistolam dedicatoriam praefixit ad cl. virum D. Laurentium
+<pb n="0515C"/>
+Truchsess a Bomersfelden sanctae Moguntinensis
+Ecclesiae decanum. Inde quae ad commentationem
+tum hujus opusculi, tum ipsius auctoris pertinent,
+huc ob illius editionis raritatem transcribere
+operae pretium fuerit.</p>
+<p> « Videbatur mihi non indecens, inquit editor eruditus,
+ut ad te, cui ingenium dextrum et semper expromptum
+est, Albini in Genesin Quaestiones mitterentur,
+ut quanto intervallo a prisca illa studiorum
+simplicitate nostro saeculo quidam, qui simplicem
+<pb n="0516A"/>
+illum sacrae Scripturae sensum huc illucque, sursum
+deorsum, veluti austri nimboso impetu ferunt et vertunt,
+absint, intelligeres. Nec est ut auctorem commendem;
+commendat ipsum antiquitas, conditioque;
+quippe Caroli illius Magni praeceptor fuit in disciplinis
+liberalibus . . . Hoc exemplar cum mihi insignes pietate
+et humanitate viri Joannes Enolfus decanus, et
+Pancratius Thiel scholasticus regalis ecclesiae divi
+Ciriaci prope Vangionum Wormatiam commodato
+dedissent (pertinet enim ad ejusdem ecclesiae bibliothecam),
+ut avidus fenerator nolui monetam vetustam
+condere . . . Possem ex scribentibus quibusdam quosdam
+integros locos hinc sumptos demonstrare: sed
+hoc nolim sic accipi, quasi diligentiam illorum reprehendere
+vel cornicem cum suis plumis exornatum
+denudare velim; sed ut verissimum agnoscamus,
+quod ille ait: nullum esse jam dictum, quod non dictum
+sit prius. Proinde nil tam accurate scribitur,
+quod a veteribus illis viris, utique emunctae naris,
+<pb n="0516B"/>
+exactissimo judicio, et extremis censurarum limis
+non fuerit scriptum expolitumque. »  Haec Moltherus.</p>
+<p>Ex laudata hac editione Moltheriana opusculum
+hocce in veterum quorumdam theologorum elenchum,
+cui titulus: <foreign xml:lang="greek">ΜΙΚΡΟΠΡΕΣΒΥΤΙΚΟΝ,</foreign> edit. Basileae
+anno 1550 relatum est, et ibidem pag. 445 et seqq.
+habetur. Rursus post annos quinque in eadem urbe
+insertum fuit Orthodoxographiae veterum sanctorum
+Patrum. Posthac Magarinus de la Bigne illud tom. IX
+Bibl. Patrum editionis Parisiensis de anno 1579 inseri
+curavit, ac demum Cl. Andreas Quercetanus
+ope codd. mss. VV. CC. Thuani et Puteanorum fratrum
+emendatius et auctius reddidit.</p>
+<p>In nostra hac editione duos optimae notae codices
+mss. saec. IX in nostra sancti Emmerami bibliotheca
+servatos prae manibus habuimus, eorumque ope variantes
+lectiones adnotatae; menda plurima priorum
+editionum sublata, et non paucae lacunae expletae
+sunt. Variantes lectiones et suppleta in textu uncinis
+inclusimus.</p>
+</div1>
+      </note>
+
+<div1>
+        <head> <B>305</B> PRAEFATIO ALCUINI.</head>
+
+<pb n="0516C"/>
+<p>Dilectissimo in Christo fratri Singuulfo presbytero
+Alcuinus salutem.</p>
+<p>Quia individuus et fidelis mihi, charissime frater,
+socius tanto tempore [ <i>Al.,</i> tantopere] fuisti, et quia te
+sacrae lectionis studiosissimum esse novi, paucas interrogationes
+de libro Geneseos, quas, ut recordor,
+per vices a me exquisisti, pariter congregatas tuo
+<pb n="0517A"/>
+nomini dicavi, ut haberes unde tuam posses memoriam
+recreare, quae saepe perdit quod servare debet,
+nisi in thesauro litterarum reconditum teneat, maxime
+nobis, qui saeculi occupationibus distrahimur,
+et diversis itinerum molestiis fatigamur. Et quod
+[ <i>Ms.,</i> quia] pondera librorum nobiscum portari nequeunt,
+ideo aliquoties brevitati studendum est, ut
+sit levi pondere pretiosa sapientiae margarita, et habeat
+fessus ex itinere viator quo se recreet, licet ex
+pondere portantis manus non gravetur. Sunt in eodem
+libro difficillimae quaestiones plurimae, quas ad
+praesens tangere non libuit, vel etiam non licuit; vel
+quod de illis me non interrogasti. Hae etiam maxime
+historicae sunt et simplici responsione contentae: illae
+vero majoris inquisitionis, longiorisque tractatus indigent
+<pb n="0517B"/>
+[ <i>Cod. ms.,</i> et longiorem habere indigent tractatum].
+His tantum, dilectissime frater, esto contentus:
+et siquid in eis perperam dixerim, tu frater
+[ <i>Ms.,</i> fraterno stylo] nos corrigere studeas; siquid
+vero bene, non mihi, sed largitori gratias age; qui
+et te proficere, et me tibi sufficere ex donis suis faciat,
+sine quo nihil possumus, in quo omnia possibilia
+sunt credenti; qui creditam suae nobis pecuniae largitionem,
+in laudem nos et gloriam sui nominis multiplicare
+faciat.</p>
+<p> <i>Interrogatio</i> 1. Quomodo convenit quod in Genesi
+legitur: <i>Requievit Deus die septimo ab omnibus operibus
+suis <note>(Gen. II, 2)</note>
+          </i>, et in Evangelio. <i>Pater meus
+usque modo operatur et ego operor <note>(Joan. V, 17)</note>
+          </i>?-- <i>Responsio.</i> 
+Requievit a novarum conditione et creatione
+<pb n="0517C"/>
+creaturarum, non a conditarum gubernatione.
+Et ideo Deus [tunc] creator in sex dierum creatione
+putandus est, nunc vero gubernator in totius mundi
+creaturis [ <i>Ms.,</i> naturis].</p>
+<p> <i>Inter.</i> 2. Quot creaturas rationales [ <i>Ms.,</i> rationabiles]
+condidit Deus?-- <i>Resp.</i> Duas. Angelos et homines:
+et coelum angelis, et terram hominibus habitationem.</p>
+<p> <i>Inter.</i> 3. Quare angelicum peccatum silentio in
+Genesi absconditum est et hominis patefactum?-- <i>Resp.</i> 
+Quia angelicum vulnus Deus non praedestinavit
+curare, hominis vero sanare praedestinavit.</p>
+<p> <i>Inter.</i> 4. Cur summi angeli peccatum insanabile
+fuit, et hominis sanabile?-- <i>Resp.</i> [Quia] angelus
+sui sceleris inventor fuit, homo vero alterius fraude
+<pb n="0517D"/>
+seductus [fuit]. <i>Item,</i> quanto sublimior angelus in
+gloria, tanto major in ruina: homo vero quanto fragilior
+in natura, tanto facilior ad veniam.</p>
+<p> <i>Inter.</i> 5. Cur homo suae potestatis auctor est creatus?-- <i>Resp.</i> 
+Ut sibi ipse auctor esset [sive] ad vitam,
+sive ad mortem. Si vero necessitate [ <i>Ms.,</i> necessitati]
+esset subjectus, tunc nec boni operis haberet
+gloriam, nec mali poenam: sed esset quasi unus
+[ <i>Al.,</i> unum] ex pecoribus.</p>
+<p> <i>Inter.</i> 6. Cur [enim] in paradiso lignum vitae et lignum
+scientiae boni et mali creatum est?-- <i>Resp.</i> Ut
+per illud potuisset homo immortalis esse, per hoc
+vero mortalis; ligno vitae quasi medicina, ut incorruptibilis
+<pb n="0518A"/>
+esset, utebatur [ <i>Ms.,</i> uteretur]: ligno autem
+scientiae boni et mali, quasi ut veneno, ut moreretur.</p>
+<p> <i>Inter.</i> 7. Quare Adam mundi dominus legem accepit?-- <i>Resp.</i> 
+Ut non tanto extolleretur dominio, sed
+in observatione mandati sciret se subjectum Creatori
+[ <i>Ms.,</i> Conditori] suo.</p>
+<p> <i>Inter.</i> 8. Quid est, quod <i>Deus inspiravit in faciem
+Adae spiraculum vitae <note>(Gen. II, 7)</note>
+          </i>?-- <i>Resp.</i> Inspiratio
+Dei [in] faciem hominis traditio [ <i>Ms.,</i> conditio] est
+animae rationalis.</p>
+<p> <B>306</B> <i>Inter.</i> 9. Cur homo sexto die creatus est,
+cum propter rationem nobilior caeteris esset creaturis,
+quae ante [ <i>Edit.,</i> se] [sex diebus] factae sunt?-- <i>Resp.</i> 
+Ut primum Creator mundum quasi domum praepararet,
+<pb n="0518B"/>
+et post introduceret habitatorem, id est,
+dominum domus.</p>
+<p> <i>Inter.</i> 10. Quare Creator in Adae [delicto ( <i>Edit.,</i> 
+maledicto)] terrae maledixit et non aquis <i>
+            <note>(Gen. III,
+17)</note>
+          </i>?-- <i>Resp.</i> 
+Quia de terrae fructu [ <i>Ms.,</i> de terra
+fructum] contra interdictum manducavit homo, non
+de aquis bibit; et quod [ <i>Ms.,</i> quia] praedestinavit
+Deus in aquis abluere peccatum, quod de fructu terrae
+contraxit homo.</p>
+<p> <i>Inter.</i> 11. Quare terrestria animalia plus maledictionis
+habent quam aquatilia?-- <i>Resp.</i> Quia plus
+de maledicta terra vivunt quam aquatilia; et ideo
+Christus post resurrectionem de pisce manducare
+voluit, non de aliquo animali terrestri <i>
+            <note>(Luc. XXIV, 43)</note>
+          </i>.</p>
+<p> <i>Inter.</i> 12. Quare ipse Creator hominis peccatum
+<pb n="0518C"/>
+per seipsum expiare voluit, et non per angelum?-- <i>Resp.</i> 
+Quia non sufficiebat unius angeli meritum ad
+redemptionem totius generis humani; nec tantum
+sceleris [ <i>Ms.,</i> scelus] incurrisset diabolus in nece angeli,
+quantum incurrit in nece Creatoris.</p>
+<p> <i>Inter.</i> 13. Cur diabolus tam infestus est hominum
+saluti?-- <i>Resp.</i> Propter odium in Creatorem et invidiam
+in hominem, et desperationem suae salutis.</p>
+<p> <i>Inter.</i> 14. Quare Deus in principio [humano generi]
+legem non dedit quam postea per Moysen tradidit?-- <i>Resp.</i> 
+Quia in hominibus primis diu lex
+bonae naturae servabatur; at ubi naturalis lex evanuit,
+oblata consuetudine peccandi, data est lex litterae
+per Moysen, ut bona quae sciebantur auctoritatem
+haberent, et quae latere coeperant, manifestarentur;
+<pb n="0518D"/>
+et ut terror disciplinae corrigeret delinquentes,
+et fidem reformaret in Deum.</p>
+<p> <i>Inter.</i> 15. Ut quid Abel sacrificium susceptum est,
+et Cain refutatum <i>
+            <note>(Gen. IV, 4)</note>
+          </i>?-- <i>Resp.</i> [Quia] Abel
+Deo optima et naturalia offerebat, Cain vero viliora
+et humana inventione excogitata, ut putatur.</p>
+<p> <i>Inter.</i> 16. Cur Abel in Evangelio singulariter justus
+nominatur <i>
+            <note>(Matth. XXIII, 35)</note>
+          </i>?-- <i>Resp.</i> [Quia] tria
+maxima [ <i>Al.,</i> maximae] justitiae praeconia in eo esse
+leguntur, virginitas, sacerdotium [et] martyrium
+[ <i>Al.,</i> virginitatis sacerdotum et martyrum], in quibus
+primus Christi figuram gessit, qui fuit virgo, sacerdos
+et martyr.</p>
+<p>
+          <pb n="0519A"/> <i>Inter.</i> 17. Quare Enoch tanto tempore servabatur
+a morte <i>
+            <note>(Gen. V, 23)</note>
+          </i>?-- <i>Resp.</i> Ut ostenderetur quid
+omnes homines potuissent, si non peccassent.</p>
+<p> <i>Inter.</i> 18. Cur idem Enoch moriturus est <i>
+            <note>(Apoc.
+XI, 3)</note>
+          </i>?-- <i>Resp.</i> Ut debitum solvat humanae naturae,
+et quod Christus voluit [ <i>Ms.,</i> noluit], nullus possit, id
+est, non mori.</p>
+<p> <i>Inter.</i> 19. Quot modis est operatio divina?-- <i>Resp.</i> 
+Quatuor. Primo, quod in verbi [Dei] dispensatione
+omnia aeterna sunt. Secundo, quod in materia informi <i>qui vivit in aeternum, creavit omnia simul 
+ <note>(Eccl.
+XVIII, 1)</note>
+          </i>. Tertio, quod per opera dierum sex varias
+distinxit creaturas. Quarto, quod ex primordialibus
+seminibus non incognitae oriuntur naturae, sed notae
+saepius, ne pereant, reformantur.</p>
+<p>
+          <pb n="0519B"/> <i>Inter.</i> 20. Quae creaturae de nihilo factae sunt?-- <i>Resp.</i> 
+Coelum, terra, angeli, lux, aer, aqua [et] anima
+hominis.</p>
+<p> <i>Inter.</i> 21. Quot elementis mundus constat?-- <i>Resp.</i> 
+Quatuor: igne, aere, aqua, terra.</p>
+<p> <i>Inter.</i> 22. Quae est singulorum natura elementorum?-- <i>Resp.</i> 
+Ignis calidae et aridae est naturae; aer
+[vero] calidae et humidae; aqua humidae et frigidae;
+terra frigidae et aridae [ <i>Ed.,</i> aqueae] est naturae.</p>
+<p> <i>Inter.</i> 23. Cujus naturae coelum esse fertur?-- <i>Resp.</i> 
+Igneae, rotundae atque volubilis.</p>
+<p> <i>Inter.</i> 24. Si volubile [est] cur non cadit?-- <i>Resp.</i> 
+Rueret [vero] propter nimiam celeritatem, ut sapientes
+mundi dixerunt, si non planetarum occursu [ <i>Edit.</i> 
+hoc cursu] moderaretur.</p>
+<p>
+          <pb n="0519C"/> <i>Inter.</i> 25. Cur Deus senario numero mundi creationem
+[ <i>Ms.,</i> creaturas] perfecit?-- <i>Resp.</i> Quia ille
+numerus perfectus juxta arithmeticae disciplinae rationem
+legitur esse; et ut ostenderet Deus omnia perfecta
+et valde bona se condidisse.</p>
+<p> <B>307</B> <i>Inter.</i> 26. Quid est: <i>In principio creavit
+Deus coelum et terram?--Resp.</i> In Filio perfecit
+[ <i>Ms.,</i> fecit] Deus coelum et terram?</p>
+<p> <i>Inter.</i> 27. Cur dictum est, <i>plantaverat Deus paradisum
+a principio <note>(Gen. II, 8)</note>
+          </i>?-- <i>Resp.</i> Hieronymus
+vult [quod] ante conditionem coeli et terrae paradisum
+plantatum esset [ <i>Edit.,</i> esse].</p>
+<p> <i>Inter.</i> 28. Quid in coeli terraeque nomine significatur,
+quando dicitur: <i>In principio fecit Deus coelum
+<pb n="0519D"/>
+et terram <note>(Gen. I, 1)</note>
+          </i>?-- <i>Resp.</i> Informis illa materia,
+quam de nihilo fecit Deus, appellata est primo coelum
+et terra: non quia jam hoc erat, sed quia jam hoc
+esse poterat. Nam secundo die coelum istud sidereum
+factum esse legitur, et tertio die terram apparuisse
+et vestiri floribus coepisse. Sive, in coeli et terrae
+nomine spirituales et terrenae creaturae intelligi possunt.</p>
+<p> <i>Inter.</i> 29. Quid est: <i>Spiritus Domini ferebatur super
+aquas <note>(Gen. I, 2)</note>
+          </i>?-- <i>Resp.</i> Non pervagatione
+[ <i>Edit.,</i> per vagationem], sed potestate, et regentis
+imperio, ad formandum et vivificandum informem
+materiam, quae hoc loco aquae nomine significatur
+[ <i>Ms.,</i> significari potest].</p>
+<p> <i>Inter.</i> 30. Quid est: <i>Terra autem erat invisibilis et
+<pb n="0520A"/>
+incomposita <note>(Ibid. ex vers. LXX)</note>
+          </i>?-- <i>Resp.</i> Invisibilis
+propter obscuritatem; incomposita propter deformitatem.</p>
+<p> <i>Inter.</i> 31. Quid est quod dicitur: <i>Dixit Deus,
+fiat lux <note>(vers. 3)</note>
+          </i>?-- <i>Resp. Dixit,</i> pro fecit, scriptor
+posuit, ut celeritatem vel facilitatem operis Dei ostenderet.</p>
+<p> <i>Inter.</i> 32. Quid est: <i>Appellavit Deus lucem diem <note>(vers. 5)</note>
+          </i> 
+?-- <i>Resp.</i> Id est, appellari fecit.</p>
+<p> <i>Inter.</i> 33. Quare prima die lux creata legitur?-- <i>Resp.</i> 
+Congruit operibus Dei, ut prima die a [ <i>Ms.,</i> de]
+luce aeterna lux temporalis primo fieret, ut esset unde
+caetera quae crearet, apparerent.</p>
+<p> <i>Inter.</i> 34. Quid est: <i>Factum est vespere et mane
+dies unus <note>(vers. 5)</note>
+          </i>?-- <i>Resp.</i> Id est finis operis perfecti,
+<pb n="0520B"/>
+et initium operis incoepti.</p>
+<p> <i>Inter.</i> 35. Quid est: <i>Vidit Deus, quod esset bonum?--Resp.</i> 
+Id est, in ea bonitate placuit ut maneret, in
+qua placuit ut fieret, quod fecit.</p>
+<p> <i>Inter.</i> 36. Quare de solo homine dictum est: <i>Faciamus
+hominem <note>(Gen. I, 26)</note>
+          </i>; de aliis autem creaturis
+legitur: <i>Dixit Deus?--Resp.</i> Ut videlicet, quae
+[ <i>Ms.,</i> quia] rationabilis creatura condebatur, cum
+consilio facta videretur, et ut ejus nobilitas ostenderetur.</p>
+<p> <i>Inter.</i> 37. Cur plurali numero dixit: <i>Faciamus?--Resp.</i> 
+Ut ostenderetur trium una operatio personarum.</p>
+<p> <i>Inter.</i> 38. In quo est homo conditoris sui imago?-- <i>Resp.</i> 
+In interiori homine.</p>
+<p>
+          <pb n="0520C"/> <i>Inter.</i> 39. Cur utrumque, imago et similitudo?-- <i>Resp.</i> 
+Imago in aeternitate, similitudo in moribus.</p>
+<p> <i>Inter.</i> 40. Cur iterum dixit: <i>Creavit Deus hominem
+ad imaginem suam <note>(vers. 27)</note>
+          </i>; cum antea dixisset: <i>ad imaginem nostram?--Resp.</i> 
+ Ut utrumque,
+et pluralitas personarum, et unitas substantiae insinuaretur.</p>
+<p> <i>Inter.</i> 41. Quare de solo homine creato non dicitur
+singulariter: <i>Vidit Deus quod esset bonum,</i> sicut de
+caeteris creaturis dictum est?-- <i>Resp.</i> Quia postquam
+homo creatus est, dicebantur omnia valde bona,
+quasi ante essent singula bona: propter hominem
+autem omnia valde bona, quod [ <i>Ms.,</i> quia] omnia
+in decorem hominis creata essent [ <i>Ms.,</i> sunt];
+<pb n="0520D"/>
+homo vero in gloriam et laudem Conditoris sui factus
+est.</p>
+<p> <i>Inter.</i> 42. Quid est quod legitur [ <i>Ms.,</i> dixit]: <i>Requievit
+Deus die septimo ab omnibus operibus suis <note>(Gen. II, 2)</note>
+          </i> 
+?-- <i>Resp.</i> Si [enim] dividas septenarium
+numerum in unum et sex, erunt duo primi numeri
+perfecti: unitas vero in seipsa natura et potestate
+perfecta est; senarius vero numerus primus opere
+et actu perfectus est, et partibus suis impletur: nam
+unum, duo, tria faciunt sex. Significatur ergo [ <i>Ms.,</i> 
+vero] [in] requie diei septimi, quod Deus ante creationem
+mundi in seipso natura et potestate perfectus
+est, et aeternaliter in seipso habet requiem; creaturae
+vero actu ab ipso creationis accepto habent per ipsum
+<pb n="0521A"/>
+in suis naturis perfectionem quamdam, et [ <i>Ms.
+omittit</i> et] requiem in operatione <B>308</B> obedientiae, et
+maxime rationabiles creaturae in [ <i>Ms. om.</i> in] eo
+bono beatae sunt, ut in conditore suo requiescant.</p>
+<p> <i>Inter.</i> 43. Cur de die sabbati dicitur: <i>Benedixit
+Deus diei septimo et sanctificavit illum <note>(vers. 3)</note>
+          </i>, cum
+de aliis diebus non legatur hoc eum dixisse?-- <i>Resp.</i> 
+Ut ostenderet sanctorum requiem post sex hujus saeculi
+aetatum labores, in aeterno sabbato et benedicta
+requie quieturam [ <i>Ms.,</i> quieturos], sicut dicturus
+est: <i>Venite, benedicti Patris mei, percipite regnum <note>(Matth. XXV, 34)</note>
+          </i>.
+Ideo et ille dies sine vespera legitur,
+quod ultima requies sanctorum sempiterna est.</p>
+<p> <i>Inter.</i> 44. Cur dixit: <i>Istae sunt generationes coeli
+et terrae <note>(Gen. II, 4)</note>
+          </i>?-- <i>Resp.</i> Contra eos [facit] qui
+<pb n="0521B"/>
+mundum sine initio et semper fuisse affirmant.</p>
+<p> <i>Inter.</i> 45. Cur [dixit: <i>In] die quo fecit coelum et
+terram <note>(vers. 4)</note>
+          </i>, et non: <i>in diebus?--Resp.</i> Diem
+(vero) pro toto tempore primordialis creaturae posuit,
+sicut et Apostolus: <i>Ecce (nunc) dies salutis <note>(II Cor. VI, 2)</note>
+          </i>,
+diem totum tempus intelligi voluit,
+quo sancti in hac vita pro aeterna salute laborant.</p>
+<p> <i>Inter.</i> 46. Quid est [quod dicit]: <i>Omne virgultum
+agri <note>(Gen. II, 5)</note>
+          </i> antequam oriretur in terra?-- <i>Resp.</i> 
+Ut celeritatem operis Dei insinuaret; id est,
+antequam aliqui fructus ex terra crescendo orirentur
+aut germinarent, repente omnes campi et colles herbis
+erant et arboribus cooperti.</p>
+<p> <i>Inter.</i> 47. Quid est: <i>Non enim pluerat Dominus
+Deus super terram <note>(vers. 5)</note>
+          </i>?-- <i>Resp.</i> Ut intelligeretur
+<pb n="0521C"/>
+quantum prima terrae germinatio a moderna distabat,
+quae morulis ad pluviarum irrigationem vix tandem
+et tarde perficitur: illa vero ad jubentis imperium
+mox exorta apparuit.</p>
+<p> <i>Inter.</i> 48. Quid est [iterum, quod dixit]: <i>Fons
+ascendebat de terra irrigans universa super faciem</i> 
+[Ms., <i>universam superficiem] terrae <note>(Gen. II, 6)</note>
+          </i>?-- <i>Resp.</i> 
+Aut de solo dicit paradiso, qui uno fonte irrigari
+creditur; aut, si de tota terra intelligendum est,
+omnem aquarum abundantiam intelligi voluit.</p>
+<p> <i>Inter. 49. Formavit igitur (Dominus) Deus hominem
+de limo terrae <note>(Gen. II, 7)</note>
+          </i>. Quid igitur? Num non
+ante, die sexto, homo legitur esse creatus?-- <i>Resp.</i> 
+Jam stricte [ <i>Ms.,</i> strictim; <i>al. omitt.</i> ] prius per anticipationem
+<pb n="0521D"/>
+de hominis creatione dixit, quam modo
+per recapitulationem plenius exponere aggressus est.</p>
+<p> <i>Inter.</i> 50. Quid est, quod dixit: <i>Formavit igitur
+Dominus Deus hominem de limo terrae, et inspiravit
+in faciem ejus spiraculum vitae?--Resp.</i> Quia videlicet
+in corporis et animae substantiam factus est, e
+quibus corpus de limo (terrae) formatum est; anima
+vero de nihilo Deo inspirante creata.</p>
+<p> <i>Inter.</i> 51. Quid est, quod dixit [ <i>Ms.,</i> dicitur]: <i>Et
+posuit Deus hominem in paradiso voluptatis, ut operaretur
+et custodiret illum <note>(Gen. II, 15)</note>
+          </i>? [Nunquid homini
+laborare in paradiso opus fuit]; aut a quo
+custodire illum [ <i>Edit.,</i> illud; <i>al.</i> custodiri ille] debuit?-- <i>Resp.</i> 
+Non enim [homini erat] laboris afflictio
+in paradiso, sed voluntatis exhilaratio; cum ea
+<pb n="0522A"/>
+quae Deus creaverat humani operis adjutorio laetius
+feraciusque [ <i>Ms.,</i> veracius] provenirent. <i>Et custodiret
+illum,</i> ut custodiret eumdem paradisum sibi ipsi,
+et [ <i>Ms.,</i> ne] si aliquid amitteret, ut inde mereretur
+expelli.</p>
+<p> <i>Inter.</i> 52. Cur dictum est: <i>Lignum scientiae boni
+et mali <note>(Gen. II, 9)</note>
+          </i>?-- <i>Resp.</i> Non quod ipsum
+lignum in sua natura rationale esset, vel scientiam
+boni et mali habuisset; sed quod homo in eo experiri
+et scire potuit quid esset inter obedientiae bonum
+et inobedientiae malum.</p>
+<p> <i>Inter.</i> 53. Quid significat in eo quod dixit: <i>Morte
+morieris <note>(vers. 17)</note>
+          </i>?-- <i>Resp.</i> Duplicem hominis mortem
+designat, id est, animae et corporis. Animae mors est,
+dum propter peccatum quodlibet animam Deus deserit.
+<pb n="0522B"/>
+Corporis mors est, dum propter necessitatem
+quamlibet corpus deseritur ab anima. Et hanc
+duplam hominis mortem Christus sua simpla [morte]
+destruxit. Nam sola carne mortuus est ad tempus,
+anima vero nunquam, quia nunquam peccavit.</p>
+<p> <i>Inter.</i> 54. Unde dicitur: <i>Adduxit ea ad Adam, ut
+videret quid vocaret ea <note>(Gen. II, 19)</note>
+          </i>?-- <i>Resp.</i> Non
+circuitu locali adducens, sed occulto nutu suae potentiae
+voluit ut venirent.</p>
+<p> <B>309</B> <i>Inter.</i> 55. Cur voluit Deus ut homo cunctis
+animantibus nomina imponeret?-- <i>Resp.</i> Ut homo
+intelligeret seipsum, quanto melior esset cunctis animantibus
+ex rationis discretione, et eo magis conditorem
+suum diligeret, quo se meliorem aliis viventibus
+intelligeret.</p>
+<p>
+          <pb n="0522C"/> <i>Inter.</i> 56. Cur dicitur: <i>Adae vero non inveniebatur
+adjutor similis ejus <note>(Gen. II, 20)</note>
+          </i>?-- <i>Resp.</i> Quia inter
+omnia animantia terrae nullum rationale inveniebatur,
+nisi ille solus.</p>
+<p> <i>Inter.</i> 57. Cur mulier de latere viri dormientis aedificata
+legitur, et non de terra plasmata, sicut vir <i>
+            <note>(vers. 22)</note>
+          </i> 
+?-- <i>Resp.</i> Certe mysterii causa significans,
+quod Christus propter Ecclesiam in cruce dormivit,
+ex cujus latere fons salutis nostrae manavit.</p>
+<p> <i>Inter.</i> 58. Quomodo convenit Christo quod dictum
+est: <i>Propter hoc relinquet homo patrem et matrem, et
+adhaerebit uxori suae <note>(Gen. II, 24)</note>
+          </i>?-- <i>Resp.</i> Reliquit
+patrem, quia non in ea forma apparuit hominibus,
+qua aequalis est Patri. Reliquit matrem dum synagogam
+deseruit Judaeorum, de qua secundum carnem
+<pb n="0522D"/>
+natus est, ut adhaereret Ecclesiae, quam ex gentibus
+congregavit.</p>
+<p> <i>Inter.</i> 59. Quare non erubescebant Adam et Eva,
+dum nudi erant <i>
+            <note>(Gen. II, 25)</note>
+          </i>?-- <i>Resp.</i> Quia nullam legem
+senserunt in membris suis repugnantem legi mentis
+suae: nihil enim putabant velandum, quia nihil senserunt
+refrenandum. Nam in poenam peccati evenit
+homini, ut ipsa sua caro rebellis ei esset in motibus suis,
+quia ipse rebellis erat creatori suo in actibus suis.</p>
+<p> <i>Inter.</i> 60. Unde <i>serpens callidior</i> dicitur <i>cunctis animantibus
+terrae <note>(Gen. III, 1)</note>
+          </i>?-- <i>Resp.</i> Non ex sua natura,
+sed ex diabolici spiritus inflatione. Utebatur
+enim serpente diabolus quasi organo ad perpetrandam
+calliditatis suae malitiam.</p>
+<p>
+          <pb n="0523A"/> <i>Inter.</i> 61. Cur tentari Deus hominem permisit,
+quem consentire praesciebat?-- <i>Resp.</i> Quia magnae
+laudi [ <i>Ms.,</i> laudis] non esset, si ideo homo non peccasset,
+quia malefacere non potuisset. Nam et hodie
+sine intermissione [per universum] genus humanum
+ex insidiis diaboli [homines] tentantur [ <i>Edit.,</i> tentatur],
+ut ex eo virtus tentati probetur, et palma non
+consentientis gloriosior appareat.</p>
+<p> <i>Inter.</i> 62. Si serpens sonum verborum ejus qui per
+eum loquebatur intelligere potuit?-- <i>Resp.</i> Non
+est credibile eum intelligere potuisse quae per eum
+diabolus agebat; sed sicut daemoniacus et mente captus
+loquitur quae nescit, ita serpens verba edebat
+quae non intelligebat.</p>
+<p> <i>Inter.</i> 63. Cur mulier ad interrogata serpenti respondet
+<pb n="0523B"/>
+[ <i>Ms.,</i> respondit] <i>
+            <note>(Gen. III, 2)</note>
+          </i>?-- <i>Resp.</i> Ut
+praevaricatio ejus esset inexcusabilis, cum nullo
+modo dicere potuit se oblitam esse mandati quod serpenti
+prodidit.</p>
+<p> <i>Inter.</i> 64. Cur homo factus est in liberum arbitrium?-- <i>Resp.</i> 
+Quia noluit creator hominem cujuslibet
+servum creare, quem ad imaginem suam fecit,
+quatenus ex voluntario bono laudabilis appareret,
+vel appetitu malo damnabilis.</p>
+<p> <i>Inter.</i> 65. Quae est libertas vera?-- <i>Resp.</i> Maxima
+[autem] libertas est servire justitiae, et a peccato esse
+liberum.</p>
+<p> <i>Inter.</i> 66. Quomodo potuit mulier credere serpentis
+sermonibus, quod divinitus a re bona fuisset
+prohibita?-- <i>Resp.</i> Quia forte ante inerat menti illius
+<pb n="0523C"/>
+amor quidam propriae potestatis, et quaedam de [se]
+superba praesumptio, quae per illam tentationem fuerat
+vincenda et humilianda.</p>
+<p> <i>Inter.</i> 67. Cur mulier consideravit lignum post serpentis
+persuasionem <i>
+            <note>(Gen. III, 6)</note>
+          </i>?-- <i>Resp.</i> Ut exploraret
+si quid in eo mortiferum esset; dum autem
+nihil in eo tale reperiret, confidentius gustavit ex eo.</p>
+<p> <i>Inter.</i> 68. [Sed] unde vir consentit feminae?-- <i>Resp.</i> 
+Quia forte illam eo cibo mortuam non esse
+cernebat; et potuit fieri, ut putaverint alicujus significationis
+causa dixisse creatorem: <i>Si manducaveritis
+ex eo, morte moriemini <note>(Gen. II, 17)</note>
+          </i>.</p>
+<p> <i>Inter.</i> 69. Ad quid aperti sunt oculi eorum <i>
+            <note>(Gen.
+III, 7)</note>
+          </i>?-- <i>Resp.</i> [Quo] nisi ad invicem concupiscendum?
+quod eis ad poenam mox post peccatum
+<pb n="0523D"/>
+evenit.</p>
+<p> <B>310</B> <i>Inter.</i> 70. Cur ad folia ficulni [ <i>Ms.,</i> ficulneae]
+turbati cucurrerunt [ <i>Ms.,</i> concurrerunt] <i>
+            <note>(Gen.
+III, 7)</note>
+          </i>?-- <i>Resp.</i> Quia gloriam simplicis castitatis
+amiserunt, ad duplicem libidinis pruriginem confugerunt.
+[Ideo Dominus Jesus dixit Nathanaeli: <i>Cum
+esses sub ficu, vidi te <note>(Joan. I, 48)</note>
+          </i>, id est, cum esses
+sub ficu originalis peccati, per misericordiam vidi te,
+et ideo descendi liberare te.]</p>
+<p> <i>Inter.</i> 71. Quid est quod post meridiem abscondit
+se Adam et uxor ejus <i>
+            <note>(Gen. III, 8)</note>
+          </i>?-- <i>Resp.</i> Id est,
+post beatam [ <i>Edit.,</i> beatae] paradisiacae felicitatis
+lucem in hujus saeculi caliginosam miseriam [ <i>Edit.,</i> 
+caligine a miseria] se absconderunt.</p>
+<p>
+          <pb n="0524A"/> <i>Inter.</i> 72. Cur Deus quasi nesciens interrogavit,
+ubi esset Adam <i>
+            <note>(Gen. III, 9)</note>
+          </i>?-- <i>Resp.</i> Non utique
+ignorando quaesivit, sed increpando admonuit ut attenderet
+ubi esset, et unde cecidisset.</p>
+<p> <i>Inter.</i> 73. Unde [se] a Domini praesentia abscondi
+posse putabat?-- <i>Resp.</i> Haec ei insipientia de peccati
+poena accidit, ut eum hoc latere putet [ <i>Ms.,</i> eum
+latere velle quem], quem latere nihil potest.</p>
+<p> <i>Inter.</i> 74. Cur Adam peccatum in mulierem detorsit <i>
+            <note>(Gen. III, 12)</note>
+          </i> 
+?-- <i>Resp.</i> Ad cumulum peccati sui superbe
+respondit, [et] non humiliter; quasi querimoniam
+in Deum dirigeret cur ei talem dedisset sociam,
+unde ei peccati occasio esset. Similiter et mulier suae
+culpae causam in creatorem refert, quare [ <i>Al.,</i> quia]
+serpentem, per quem deciperetur [in paradiso]
+<pb n="0524B"/>
+creaverit.</p>
+<p> <i>Inter.</i> 75. Quare non est interrogatus serpens cur
+hoc fecerit?-- <i>Resp.</i> Quia forte id non sua natura
+vel voluntate fecerat, sed diabolus de illo et per illum
+fuerat operatus. Ideo dicitur ei: <i>Super pectus tuum
+gradieris et terram comedes <note>(Gen. III, 14)</note>
+          </i>, siquidem in
+pectore calliditas nequitiarum ejus indicatur; qui et
+terram devorat, dum luxuria et libidine peccantium
+pascitur et delectatur [ <i>Al.,</i> dilatatur]. Nam [et] sicut
+diabolus per serpentem loquebatur, ita et in serpente
+maledicitur.</p>
+<p> <i>Inter.</i> 76. Quid est semen mulieris, vel [semen]
+serpentis <i>
+            <note>(vers. 7)</note>
+          </i>?-- <i>Resp.</i> Semen mulieris est totum
+genus humanum; semen serpentis, originalis peccati
+primordium: quae duo semina ex praecepto divino
+<pb n="0524C"/>
+continuum inter se odium gerere debent, ut non faciamus
+quae diabolus vult, quia ille nunquam vult
+nobis profutura.</p>
+<p> <i>Inter.</i> 77. Quid est caput serpentis et calcaneum
+mulieris <i>
+            <note>(Gen. III, 15)</note>
+          </i>?-- <i>Resp.</i> Caput serpentis est
+illicitae suggestionis cogitatio, quod nos omni intentione
+conterere atque allidere debemus ad petram,
+qui est Christus. Calcaneum mulieris est extremum
+vitae nostrae tempus, quo diabolus nos acrius impugnare
+satagit, cui si viriliter resistimus, victoriam
+perseverantiae cum salute nostra accipiemus.</p>
+<p> <i>Inter.</i> 78. Quaeritur, dum dicitur: <i>Et sub viri potestate
+eris <note>(Gen. III, 16; Gal. V, 6; I Joan. IV, 18)</note>
+          </i>, si
+ante peccatum [quoque] mulier sub potestate viri
+esset?-- <i>Resp.</i> Fuit utique, sed ea servitute, quae
+<pb n="0524D"/>
+per dilectionem operatur, et foras mittit timorem;
+post vero, conditionali servitutis timore, quae per
+disciplinam operatur.</p>
+<p> <i>Inter.</i> 79. Cur spinas et tribulos germinavit terra <i>
+            <note>(Gen. III, 18)</note>
+          </i> 
+?-- <i>Resp.</i> Per peccatum enim hominis
+terra maledicta est, ut spinas pareret et venenosas
+herbas ad poenam vel [ad] exercitationem mortalium,
+ut ante oculos homo semper habeat originale crimen
+et vel sic admonitus [aliquando] se avertat a
+peccatis.</p>
+<p> <i>Inter.</i> 80. Cur Deus fecit homini tunicas pelliceas <i>
+            <note>(vers. 21)</note>
+          </i> 
+?-- <i>Resp.</i> Ut eos mortales fuisse
+insinuaret.</p>
+<p> <i>Inter.</i> 81. Quomodo Dominus Deus dixit de homine
+<pb n="0525A"/>
+post peccatum: <i>Ecce Adam factus est quasi unus ex
+nobis <note>(vers. 22)</note>
+          </i>?-- <i>Resp.</i> Propter sanctam Trinitatem
+plurali numero dixit <i>ex nobis;</i> sicut et in creatione
+ejus: <i>Faciamus hominem ad imaginem <note>(Gen. I, 26)</note>
+          </i>.
+Hic utitur voce deterrentis, ad incutiendum aliis, ne
+peccarent, timorem; vel sensu exprobrantis, quia non
+solum non fuerat factus qualis fieri voluerit, sed nec
+illud quod factus fuerat, conservaverit.</p>
+<p> <i>Inter.</i> 82. Quid est Cherubin, vel <i>flammeum gladium
+atque versatilem, ad custodiendum viam ligni vitae</i> posuit <i>
+            <note>(Gen. III, 24)</note>
+          </i> 
+?-- <i>Resp.</i> Id est, per angelicum <B>311</B> 
+ ministerium ignea quaedam custodia: quae tamen
+bene, quod versatilis dicitur, significat quandoque
+illam removendam esse a paradisi januis.</p>
+<p> <i>Inter.</i> 83. Unde noverat Cain Dominum ad munera
+<pb n="0525B"/>
+ejus non respexisse, et ad munera Abel respexisse <i>
+            <note>(Gen. IV, 5)</note>
+          </i> 
+?-- <i>Resp.</i> Igne misso de coelis, ut creditur,
+hostiam Abel suscepit, ut saepissime factum offerentibus
+viris sanctis legimus; Cain vero ipse sacrificium
+suum consumere igne debebat.</p>
+<p> <i>Inter.</i> 84. Quid est, [quod] Dominus dixit ad Cain: <i>Nonne si bene egeris recipies, sin autem male, statim
+in foribus peccatum tuum aderit 
+ <note>(vers. 7)</note>
+          </i>?-- <i>Resp.</i> Id
+est, si pura mente obtuleris sacrificium, recipies,
+respiciente Deo ad te et ad sacrificium tuum; sin
+autem male egeris, intrantem te vel exeuntem semper
+peccatum tuum comitabitur, et desinet Dominus
+custodire introitum tuum et exitum tuum.</p>
+<p> <i>Inter.</i> 85. Quomodo intelligendum [sit] <i>sub te erit
+appetitus tuus [Ms.,</i> ejus], <i>et tu dominaberis illius</i> 
+<pb n="0525C"/> <i>
+            <note>(vers. 7)</note>
+          </i> 
+?-- <i>Resp.</i> Tu quia liberis es arbitrii, non habet
+peccatum super te dominium, sed tu super illud;
+et in tua potestate est sive compescere, sive concupiscere
+illud.</p>
+<p> <i>Inter.</i> 86. Quare Dominus interrogavit Cain: <i>Ubi
+est Abel frater tuus <note>(vers. 9)</note>
+          </i>?-- <i>Resp.</i> Non tanquam
+ignarus, sed tanquam judex reum, quem puniat. Cui
+Cain ad cumulum peccati sui fallaciter ac superbe
+respondit.</p>
+<p> <i>Inter.</i> 87. Quomodo vox sanguinis Abel clamat ad
+Dominum <i>
+            <note>(vers. 10)</note>
+          </i>?-- <i>Resp.</i> [Id est] homicidii illius
+reatus in conspectu [justi] judicis apparebat.</p>
+<p> <i>Inter.</i> 88. Unde Cain maledicitur in peccato suo,
+[in peccato vero Adae terra maledicitur] [ <i>Edit.,</i> cum
+prius terra in opere Adae sit maledicta]?-- <i>Resp.</i> 
+<pb n="0525D"/>
+Quia Cain sciebat damnationem praevaricationis primae,
+et non timuit originali peccato fratricidii [ <i>Edit.,</i> 
+homicidii fratris] superaddere scelus; ideo majore
+maledictione dignus habebatur.</p>
+<p> <i>Inter.</i> 89. Quod est signum Cain, quod posuit [ei]
+Deus, ut non occideretur <i>
+            <note>(vers. 15)</note>
+          </i>?-- <i>Resp.</i> Ipsum
+videlicet signum, quod tremens et gemens, vagus et
+profugus semper viveret; nec audere eum uspiam orbis
+terrarum sedes habere quietas. Et forte [idcirco]
+civitatem condidit, in qua salvari posset <i>
+            <note>(vers. 17)</note>
+          </i>.</p>
+<p> <i>Inter.</i> 90. Cur ipse se morte damnavit dicendo: <i>Omnis qui inveniet me, occidet me 
+ <note>(vers. 14)</note>
+          </i>?-- <i>Resp.</i> 
+Desperando dixit, vel ut compendio mortis cruciatus
+evaderet praesentes.</p>
+<p>
+          <pb n="0526A"/> <i>Inter.</i> 91. Quomodo septuplum punietur, qui occiderit
+Cain <i>
+            <note>(vers. 24)</note>
+          </i>?-- <i>Resp.</i> Solet [enim] septenarius
+numerus in Scripturis sanctis saepissime pro
+plenitudine cujuslibet rei poni: quasi dixisset gravissima
+ultione puniendum esse, qui [nec] tantae
+damnationis acerbitate admonitus a sanguine effundendo
+[voluit ( <i>Edit.,</i> nollet)] manus cohibere.</p>
+<p> <i>Inter.</i> 92. Quid est, quod legitur Lamech dixisse,
+cum occideret Cain: <i>Septuplum de Cain vindicetur, de
+Lamech autem septuagies septies <note>(vers. 24)</note>
+          </i>?-- <i>Resp.</i> 
+Quia homicidii peccatum [ <i>Ms.,</i> reatum] septima generatione
+diluvio vindicatum esse legitur; adulterii
+vero scelus, quod primus omnium Lamech in duabus
+commisit uxoribus, non nisi sanguine Christi expiandum
+esse, qui septuagesima et septima generatione
+<pb n="0526B"/>
+venit in mundum.</p>
+<p> <i>Inter.</i> 93. Unde evenit diabolo prima [ <i>Ms.,</i> primo]
+mala voluntas?-- <i>Resp.</i> Cum [vero] causa miseriae
+malorum angelorum quaeritur, ea merito occurrit,
+quia noluerunt ad illum custodire fortitudinem suam,
+qui est summum bonum, sed aversi sunt ab illo et
+ad seipsos conversi sunt [et] sua propria delectati
+potestate. Et iste primus defectus est et prima inopia
+rationalis creaturae. Et hoc vitium quid aliud,
+nisi superbia, nuncupatur?</p>
+<p> <i>Inter.</i> 94. Quid est malum?-- <i>Resp.</i> Malum [vero]
+nihil est per se, nisi privatio boni: sicut tenebrae
+nihil sunt, nisi absentia lucis.</p>
+<p> <i>Inter.</i> 95. Cur per tres filios Noe secunda origo
+saeculi surrexit <i>
+            <note>(Gen. VI)</note>
+          </i>?-- <i>Resp.</i> Ut tres partes
+<pb n="0526C"/>
+mundi a trium generatione implerentur. Porro Sem
+in filiis suis Asiam, [et] Cham Libyam, [et] Japhet
+Europam possidebat.</p>
+<p> <i>Inter.</i> 96. De quibus dixit: <i>Cum coepissent homines
+multiplicari super terram et filias procreassent.</i> [Et
+iterum] <i>videntes Filii Dei filias hominum quod</i> <B>312</B> <i>essent pulchrae 
+ <note>(Gen. VI, 1, 2)</note>
+          </i>?-- <i>Resp.</i> Filias hominum,
+progeniem Cham; et filios Dei sobolem Seth
+[ <i>Ms.,</i> Sem] appellare Scriptura voluit. Hi avita benedictione
+religiosi; illae paterna maledictione impudicae
+[ <i>Ms.,</i> illi . . . impudici]: sed postquam filii Seth
+[ <i>Ms.,</i> Sem] concupiscentia victi ex filiabus Cham
+connubia junxerunt, ex tali conjunctione homines immenso
+corpore, viribus superbi, moribus [inconditi],
+quos Scriptura gigantes nominat, procreati sunt.</p>
+<p>
+          <pb n="0526D"/> <i>Inter.</i> 97. Quid est, quod dixit: <i>Non permanebit
+spiritus meus in homine in aeternum, quia caro est <note>(Gen. VI, 3)</note>
+          </i> 
+?-- <i>Resp.</i> Spiritus [enim] hoc loco iram
+significat, et caro fragilitatem humanae naturae;
+quasi dixisset: [quia] fragilis est in hominibus conditio,
+non ad aeternos [eos] servabo cruciatus, sed
+hinc [ <i>Ms.,</i> hic] restituam quod merentur.</p>
+<p> <i>Inter.</i> 98. Quid significat praefinitus ille numerus: <i>Eruntque dies illius centum viginti anni [Ms.,</i> 
+ annorum]?-- <i>Resp.</i> 
+Datus est ille numerus ad agendam
+poenitentiam humano generi; sed contemptores praevenit
+vindicta: nam post centum annos venit diluvium.</p>
+<p> <i>Inter.</i> 99. Quid est, quod Deus dicit: <i>Poenitet me
+fecisse hominem.</i> Et iterum: <i>Tactus dolore cordis [sui]
+<pb n="0527A"/>
+intrinsecus <note>(vers. 6)</note>
+          </i>. Nunquid in Deum poenitentia
+aut dolor cordis cadere potest?-- <i>Resp.</i> Non Deum
+de facto suo poenitet, nec [ <i>Ms.,</i> aut] dolet Deus sicut
+homo, cui est de omnibus rebus tam fixa sententia,
+quam certa praescientia: sed utitur Scriptura sancta
+usitatis nobis verbis intelligibilibus, ut coaptet se
+nostrae parvitati, quatenus ex cognitis incognita cognoscamus.</p>
+<p> <i>Inter. 100. Noe vir justus et perfectus erat <note>(vers. 9)</note>
+          </i>.
+Si nullus sine peccato, quomodo aliquis perfectus
+esse potest?-- <i>Resp.</i> Perfecti hic [ <i>Edit.,</i> hinc] [aliqui]
+dicuntur, non sicut perficiendi sunt sancti in
+illa immortalitate, qua aequabuntur angelis Dei; sed
+sicut esse possunt in hac peregrinatione perfecti.</p>
+<p> <i>Inter.</i> 101. Quid est, quod dixit Deus ad Noe:
+<pb n="0527B"/> <i>Finis universae carnis venit 
+ <note>(vers. 13)</note>
+          </i>?-- <i>Resp.</i> [Universae
+carnis] significat omnium mortalium [ <i>Edit.,</i> 
+omnes mortales], praeter illos qui in arca salvandi
+erant. Illi igitur quasi seminarium secundae originis
+servati sunt.</p>
+<p> <i>Inter. 102. Disperdam eos cum terra.</i> Quomodo
+cum terra, dum terra postea remansit?-- <i>Resp.</i> 
+Tradunt [enim] doctores terrae vigorem et fecunditatem
+longe inferiorem esse post diluvium quam
+ante; et idcirco hominibus carnem [ <i>Ms.,</i> carnes]
+edere licentiam esse datam; et ante [etiam] diluvium
+fructibus terrae solummodo victitasse homines.</p>
+<p> <i>Inter.</i> 103. Quae sunt ligna levigata, de quibus
+arca praecipitur fieri <i>
+            <note>(vers. 14)</note>
+          </i>?-- <i>Resp.</i> Fortia et
+<pb n="0527C"/>
+insolubilia, de quibus alia translatio dicit, quadrata,
+ut arca nec ventorum vi, nec aquarum inundatione
+solveretur.</p>
+<p> <i>Inter. 104. Et bitumine linies.</i> Quae est natura bituminis?-- <i>Resp.</i> 
+Bitumen est ferventissimum et
+violentissimum gluten, cujus est haec virtus, ut ligna,
+[quae cum bitumine] oblinita [fuerint], nec vermibus
+exedi, nec solis ardore, nec flatibus ventorum, nec
+aquarum possint inundatione dissolvi.</p>
+<p> <i>Inter.</i> 105. Qualem ergo arcae speciem vel formam
+debemus intelligere <i>
+            <note>(vers. 15)</note>
+          </i>?-- <i>Resp.</i> Ut videtur
+habuit quatuor angulos ex imo assurgentes, et iisdem
+paulatim usque ad summum in angustum attractis
+in spatium unius cubiti fuit collecta [ <i>Ms.,</i> ut videtur
+quatuor angulis eam ex imo adsurgentem . . . fuisse
+collectam]. Sic [enim] refertur quod in fundamentis
+<pb n="0527D"/>
+trecenti cubiti in longitudine et in latitudine quinquaginta
+sint; et in altitudine triginta, sed collecta
+in cacumen angustum, ita ut cubitus sit longitudinis
+et latitudinis. Et vere nulla potuit tam conveniens et
+congrua arcae species dari, quam ut summo velut
+[e] tecto quodam angusto culmen [ <i>Ms.,</i> culmine] diffunderet
+imbrium ruinas, et ima in aquis quadrata
+stabilitate consistens nec impulsu ventorum, nec
+impetu fluctuum, nec inquietudine animalium, quae
+intrinsecus erant, aut inclinari posset, aut mergi.</p>
+<p> <i>Inter.</i> 106. Quomodo eam bicameratam et tricameratam
+intelligere debemus <i>
+            <note>(vers. 16)</note>
+          </i>?-- <i>Resp.</i> Bicameratam
+in inferioribus, tricameratam vero in superioribus,
+ita ut quinque habitationum distinctiones
+<pb n="0528A"/>
+in ea esse advertamus; inferiora <B>313</B> ejus loca
+stercoribus et spurcitiis esse deputata, ne animalia
+et praecipue homines fimi fetore vexarentur. Huic
+autem superior et contigua camera conservandis
+pabulis animalium deputaretur. In hos ergo usus inferiores
+partes, quae bicameratae dicuntur, tradunt
+fuisse distinctas: superiores vero partes, quae tricameratae
+dicuntur, ad habitaculum primo bestiis vel
+animalibus immitioribus, vel serpentibus deputatas
+[esse]. Ab his vero congrua in superioribus loca
+mitioribus animantibus, stabulaque fuisse: supra
+omnia vero in excelso hominibus sedem locatam;
+ut pote sicut honore et sapientia antecedit, ita et
+loco cuncta praecelleret animalia. Et sic quinque
+mansiones in ea esse intelliguntur; prima, stercorina;
+<pb n="0528B"/>
+secunda, apothecaria; tertia, feris animantibus;
+quarta, mansuetis; quinta, hominibus.</p>
+<p> <i>Inter.</i> 107. Quomodo de ostio quod in latere arcae
+aedificabatur, intelligendum est?-- <i>Resp.</i> Tradunt
+[autem etiam] ostium, quod ex latere factum est,
+eo loci fuisse, ut inferiora, quae dixit bicamerata infra
+se haberet; et quae dixit tricamerata, superiora a
+loco ostii appellata sunt. Et inde ingressa animalia
+universa, per sua quaeque loca, secundum quae supra
+diximus, congrua discretione distincta [ <i>Ms.,</i> disrepta]
+sunt.</p>
+<p> <i>Inter.</i> 108. Quid habet mysterii mensura arcae?-- <i>Resp.</i> 
+Habet [enim] mysterium perfectum corporis
+Christi. Sexies enim trecenti habent intra se quinquaginta,
+et decies triginta. Sic enim humanum corpus,
+<pb n="0528C"/>
+si jacentem metiaris hominem, sexies habet
+longitudo latitudinem, et decies altitudinem. Nam
+longitudo jacentis hominis a vertice usque ad vestigia
+metienda est, et a latere usque in latus, et altitudo
+a dorso in ventrem. Quae figura apte Christo
+convenire noscitur, propter longanimitatem omnia
+sufferentis fidei et amplitudinem charitatis, et sublimitatem
+spei aeternae.</p>
+<p> <i>Inter.</i> 109. Ad quid fenestra in summitate arcae
+jubetur fieri?-- <i>Resp.</i> Ut haberet unde emittere potuisset
+[ <i>Al.,</i> emitti possent] aves ad explorandam
+terrae siccitatem.</p>
+<p> <i>Inter.</i> 110. Quid sibi vult: <i>Duo et duo, septena et
+septena <note>(Gen. VII, 2)</note>
+          </i>. An quatuor ex immundis et
+quatuordecim ex mundis animalibus intelligere debemus
+<pb n="0528D"/>
+introducenda esse?-- <i>Resp.</i> Non duo et duo
+propter quatuor, sed propter masculum et feminam.
+Nam de immundis tantummodo duo, et de mundis
+solummodo septem.</p>
+<p> <i>Inter.</i> 111. Cur immunda pari numero posuit,
+munda vero impari?-- <i>Resp.</i> Ut haberet Noe unde
+hostias Deo immolaret ex mundis.</p>
+<p> <i>Inter.</i> 112. Unde pulchriora [ <i>Ms.</i> pluriora] fuerunt
+munda, quam immunda?-- <i>Resp.</i> Propter futurum
+humano generi usum, quia ex mundis debebatur hominibus,
+ut pulchriora [ <i>Ms.,</i> plura] essent quae prodessent
+quam quae nocerent.</p>
+<p> <i>Inter.</i> 113. Quaeri [enim] solet, utrum in tanta capacitate
+arca describitur [esse], ut animalia tanta et
+<pb n="0529A"/>
+tot, cum mansiunculis convenientibus sibi et escis
+eorum, ferre potuerit?-- <i>Resp.</i> Hanc quaestionem
+Origenes solvit cubito geometrico, asserens cubitum
+geometricum tantum valere, quantum nostri cubiti
+sex valent.</p>
+<p> <i>Inter.</i> 114. Quid est quod dictum est ingressa esse
+omnia animalia [ad Noe] in arcam <i>
+            <note>(vers. 9)</note>
+          </i>?-- <i>Resp.</i> 
+Non Noe colligente, sed Deo jubente. Sicut dictum
+est in prima creatione: <i>Adduxit ea ad Adam, ut videret
+quid vocaret ea <note>(Gen. II, 19)</note>
+          </i>. Sic divino nutu
+coacta animalia, sponte praefinito numero veniebant
+ad arcam.</p>
+<p> <i>Inter.</i> 115. Quid de piscibus vel alitibus [ <i>Ms.,</i> volatilia],
+quae in aquis vel super aquas vivere possunt,
+intelligi debet; si in arca essent, an non; vel de
+<pb n="0529B"/>
+sectibilibus minutissimis, quales [sunt] sciniphes et
+muscae et caetera talia?-- <i>Resp.</i> Hanc [vero] quaestionem
+sanctus Augustinus, libro XV <i>
+            <note>(Cap. 27, num.
+4)</note>
+          </i> De Civitate Dei, ita solvit:  « Quaeri solet de minutissimis
+bestiolis, non solum quales sunt mures et
+stelliones, verum etiam quales locustae, scarabaei,
+muscae denique et pulices, utrum non ampliori numero
+in arca illa fuerint, quam qui est definitus cum
+hoc imperaret Deus. Prius admonendi sunt quos haec
+movent, sic accipiendum quod dictum est: <i>Quae
+reptant [Ms.,</i> repunt] <i>super terram <note>(Gen. VI, 20)</note>
+          </i>; ut
+necesse non fuerit conservari in arca, quae possunt
+in aquis vivere, non <B>314</B> solum mersa, sicut pisces,
+verum etiam supernatantia sicut multae alites. Deinde
+cum dicitur, <i>Masculus et femina</i> [erunt], profecto intelligitur
+<pb n="0529C"/>
+ad reparandum [sexum]. Quis non videat
+quantum [ad genus ( <i>Edit.,</i> quantum genus dici per
+hoc potest. Nec) dicitur pertinere ( <i>Apud S. Aug.
+l. cit.:</i> ad reparandum genus dici, ac per hoc); ac
+per hoc nec] illa necesse fuerat ibi esse, quae possunt
+sine concubitu de quibusque rebus vel rerum
+corruptionibus nasci; vel si fuerunt sicut in domibus
+consueverunt esse, sine ullo numero definito esse
+potuisse. Aut si mysterium sacratissimum quod agebatur,
+et tantae rei figura etiam veritate facti aliter
+non posset impleri, nisi ut omnia ibi certo illo numero
+essent, quae vivere in aquis, illius natura prohibente,
+non possent, non fuit ista cura illius hominis
+vel illorum hominum, sed divina. Non enim ea
+<pb n="0529D"/>
+Noe capiens intromittebat, sed venientia et intrantia
+permittebat. Ad hoc enim valet quod dictum est, <i>intrabunt
+ad te,</i> scilicet non in hominis actu, sed Dei
+[ <i>Ms.,</i> divino] nutu. » </p>
+<p> <i>Inter.</i> 116. Quomodo [enim] posteaquam clausum
+est ostium et nullus hominum extra arcam fuit, includi
+et bituminari extrinsecus ostium potuit?-- <i>Resp.</i> 
+Hoc sine dubio divini [ <i>Ms.,</i> divinae virtutis
+opus] operis fuit, ne ingrederentur aquae per aditum,
+quod [ <i>Forte,</i> quem] humana non munierat manus.</p>
+<p> <i>Inter.</i> 117. Quomodo Leones in arca vel aquilae,
+qui consuerunt carnibus vivere, pasci potuerunt?-- <i>Resp.</i> 
+Forte et alia animalia [praeter numerum definitum]
+propter aliorum escam, in arcam fuerunt
+missa; vel aliqua cibaria praeter carnes a viro sapiente
+<pb n="0530A"/>
+vel Deo demonstrata [ <i>Ms.,</i> demonstrante]
+quae talium quoque animantium escis convenirent;
+quod magis credibile est.</p>
+<p> <i>Inter.</i> 118. De quibus animantibus dictum est: <i>In
+quibus erat spiritus vitae <note>(vers. 15)</note>
+          </i>?-- <i>Resp.</i> Non
+solum de hominibus, sed etiam de caeteris omnibus,
+quae vitali aura vescuntur.</p>
+<p> <i>Inter.</i> 119. Si [enim] aqua [Olympum] transcendit
+quindecim cubitis, cujus altitudo hunc aerem turbulentum,
+ut fertur, transcendit, ubi dicitur nec nubes
+videri, nec ventos sentiri?-- <i>Resp.</i> Si [enim] terra
+spatium illius tranquilli aetheris invadere potuit, cur
+non et aqua crescendo? Sunt tamen quidam qui putant
+nec terrae inaequalitatem talem [esse], nec montium
+altitudinem tantam ante diluvium fuisse sicut
+<pb n="0530B"/>
+nunc est.</p>
+<p> <i>Inter.</i> 120. Quid de pace et concordia, et unde se
+invicem non debellarent diversi generis animantia,
+sentiendum est?-- <i>Resp.</i> Sicut [enim] Dei nutu adducebantur
+in arcam, ita et Dei nutu conservabantur
+in arca. Sive enim mansiunculis secundum genera
+sua dividerentur, sive junctim manerent, Dei [tamen]
+potentia gubernabantur.</p>
+<p> <i>Inter.</i> 121. Quid de potu animalium sentiendum
+est, de quo nihil dicit Scriptura?-- <i>Resp.</i> Sunt [quidam]
+qui putant unius diei escam in arca vel potum
+in multos profuisse dies animantibus, vel forsitan
+in totum annum. Sed dimittamus incertas conjecturas
+et concedamus divinae potentiae facere de creaturis
+suis quod voluit.</p>
+<p>
+          <pb n="0530C"/> <i>Inter.</i> 122. Quaeritur ubi corvus requieverit, si
+columba non invenit ubi requiesceret?-- <i>Resp.</i> Potuit
+corvus cadaveri cujuslibet animantis insidere,
+quod columba naturaliter refugit.</p>
+<p> <i>Inter.</i> 123. Quare magis terrena animalia perierunt
+cum homine quam aquatilia?-- <i>Resp.</i> Propter maledictionem
+terrae, de qua vescebantur animalia terrae.</p>
+<p> <i>Inter.</i> 124. Quid de animalibus sentiri debet quorum
+natura nec semper in aridis, nec semper in humidis
+vivere potest, sicut sunt lutri [et] vituli marini,
+et multa avium genera, quae in aquis victum requirunt,
+sed in aridis dormiunt [nutriunt] et requiescunt?-- <i>Resp.</i> 
+Potuit [enim] virtus divina utramvis
+eorum naturam, donec diluvium transiret, temperare,
+ut aut in humido tantum, aut in arido tantum
+<pb n="0530D"/>
+vivere possent: nisi forte extra arcam in aliqua ejus
+parte loca illis praeparata essent, unde et in aquis
+vivere et in aridis requiescere potuissent.</p>
+<p> <B>315</B> <i>Inter.</i> 125. De quo spiritu dixit: <i>Adduxit
+Deus Spiritum et imminutae sunt aquae <note>(Gen. VIII, 1)</note>
+          </i>?-- <i>Resp.</i> 
+Bene [enim] de illo spiritu intelligi potest,
+de quo dictum est: <i>Spiritus Domini [Ms.,</i> Dei] <i>ferebatur
+super aquas <note>(Gen. I, 2)</note>
+          </i>. Tunc enim ferebatur,
+ut congregatis aquis in suum locum terra appareret:
+nunc autem adductus dicitur, ut ablatis e medio
+aquis diluvii faciem terrae revelaret. Potest et spiritus
+nomine ventus intelligi juxta illud Psalmistae:
+[ <i>Et] stetit spiritus procellae <note>(Psal. CVI, 25)</note>
+          </i>, cujus
+crebris flatibus aqua cogeretur recedere.</p>
+<p>
+          <pb n="0531A"/> <i>Inter.</i> 126. Quo [enim] reversae sunt aquae, dum
+dicitur: <i>Reversae sunt aquae de terra, euntes et recedentes
+[Ms.,</i> redeuntes] <i>
+            <note>(Gen. VIII, 3)</note>
+          </i>?-- <i>Resp.</i> Videtur
+juxta litteram quod omnes fluviorum ac rivorum
+decursus per occultas terrae venas ad matricem
+abyssum redeant, juxta illud Salomonis: <i>Ad locum
+unde exeunt flumina revertuntur, ut iterum fluant <note>(Eccle. I, 7)</note>
+          </i>.</p>
+<p> <i>Inter.</i> 127. Cur quadragenario numero pluvia mundabat,
+et iterum post quadraginta dies dicitur Noe
+fenestram [arcae] aperuisse <i>
+            <note>(vers. 6)</note>
+          </i>?-- <i>Resp.</i> Quadragenarius
+[vero] numerus tribulationem poenitentiae
+ostendit. Quod vero post quadraginta dies fenestram
+[arcae] aperuit Noe, significat jejunio coelum
+reserari. Ideo Moyses et Elias, [etiam] et ipse Salvator
+<pb n="0531B"/>
+quadragenario numero jejunia consecrarunt,
+tanquam tribus temporibus necessaria, ante legem,
+sub lege, sub gratia.</p>
+<p> <i>Inter</i> 128. Quare columba ramum olivae reportat <i>
+            <note>(vers. 11)</note>
+          </i> 
+?-- <i>Resp.</i> Columba Spiritus sancti, expulso
+alite teterrimo, ad Noe post diluvium, quasi ad
+Christum post baptismum devolat, et ramos [ <i>Ms.,</i> 
+ramo, <i>omitt.</i> portans] refectionis ac luminis portans,
+pacem orbi annuntiat.</p>
+<p> <i>Inter.</i> 129. Si Deus omnia fecerat bona, et etiam
+valde bona <i>
+            <note>(Gen. I)</note>
+          </i>, quid est quod munda et immunda
+nominavit animalia: nunquid immundum bonum esse
+potest?-- <i>Resp.</i> Etiam quod immundum dicitur,
+in sua natura bonum est: ad comparationem vero
+alterius naturae melioris quasi immundum putatur.</p>
+<p>
+          <pb n="0531C"/> <i>Inter.</i> 130. Cur bos melior est leone?-- <i>Resp.</i> 
+Quia ejus natura melius convenit hominis necessitati
+subvenire, propter quem creata sunt omnia animalia.</p>
+<p> <i>Inter.</i> 131. Cur [enim] homo in terrorem caeteris
+animantibus positus est <i>
+            <note>(Gen. IX, 2)</note>
+          </i>?-- <i>Resp.</i> In
+solatium transactae vindictae, et ne pauci homines a
+pluribus opprimerentur bestiis; et ut scirent se irrationabilibus
+dominari debere, non rationabilibus.
+Unde et primi patres nostri pastores pecorum, non
+reges hominum fuisse leguntur.</p>
+<p> <i>Inter.</i> 132. Cur esus carnium post diluvium homini
+conceditur et non ante <i>
+            <note>(vers. 3)</note>
+          </i>?-- <i>Resp.</i> Propter
+infecunditatem terrae, ut aestimatur, et hominis
+fragilitatem.</p>
+<p>
+          <pb n="0531D"/> <i>Inter.</i> 133. Cur arcus in signum securitatis datur <i>
+            <note>(vers. 13)</note>
+          </i> 
+?-- <i>Resp.</i> Quia praescivit creator formidabiles
+[hominum animos] ne iterum diluvio delerentur,
+dum saepius inundationes pluviarum cernerent.</p>
+<p> <i>Inter.</i> 134. Cur idem signum securitatis in coelo
+positum est?-- <i>Resp.</i> Ut ab omnibus inspici potuisset;
+et ut pro quacunque tribulatione oculos cordis
+ad eum attollamus qui habitat in coelis.</p>
+<p> <i>Inter.</i> 135. Cur signum illud diversi coloris datur
+hominibus?-- <i>Resp.</i> Propter securitatem et timorem:
+unde et in arcu idem color aquae et ignis [simul]
+ostenditur, quia ex parte est caeruleus et ex parte
+rubicundus. Ergo utriusque judicii testis est unius
+<pb n="0532A"/>
+videlicet facti, et alterius faciendi, id est, quia mundus
+judicii igne cremabitur [nam] aqua diluvii non
+delebitur.</p>
+<p> <i>Inter.</i> 136. An pluviae ante diluvium essent?-- <i>Resp.</i> 
+Videtur non esse, quia arcus non erat nisi ex
+radiis solis et humida nube. Potest autem fieri, ut
+ex roris et fontium [sicut in Aegypto] irrigatione
+terra fecundaretur.</p>
+<p> <B>316</B> <i>Inter.</i> 137. Post diluvium quare vir justus Noe
+inebriatus esse legitur [ <i>Ms.,</i> Ante diluvium quare
+Noe vir justus incoriatus esse non legitur.] <i>
+            <note>(Gen.
+IX, 21)</note>
+          </i>?-- <i>Resp.</i> Forte, ut beatus Hieronymus dicit,
+vino inebriari posse nesciebat. Nec enim ante diluvium
+legitur, vino homines usos. Ideo de Noe specialiter
+dicitur: <i>Plantavit [autem] Noe vineam.</i> </p>
+<p>
+          <pb n="0532B"/> <i>Inter.</i> 138. Cur nudatio femorum post ebrietatem
+secuta est?-- <i>Resp.</i> Quia saepius satietatem libido
+subsequitur.</p>
+<p> <i>Inter.</i> 139. Cur Cham in posteris maledicebatur <i>
+            <note>(vers. 25)</note>
+          </i> 
+?-- <i>Resp.</i> Quia peccantibus et non poenitentibus
+futura imminet poena. Saepe quidem reproborum
+nequitiae hic [quidem] inultae proficiunt, sed
+in posterum feriuntur. Prophetatum quippe [ <i>Ms.,</i> 
+quoque] est, quod terram Chanaan, ejectis [inde] et
+debellatis Chananaeis accepturi forent filii Israel, qui
+venirent de semine Sem <i>
+            <note>(Gen. V)</note>
+          </i>.</p>
+<p> <i>Inter.</i> 140. Quem hominem vult fratrem intelligi,
+dum dicitur: <i>Sanguinem hominis requiram de manu
+fratris sui <note>(Gen. VI)</note>
+          </i>?-- <i>Resp.</i> Omnem hominem voluit
+[ <i>Ms.,</i> vult] fratrem intelligi, secundum cognationem
+<pb n="0532C"/>
+ex uno ductam.</p>
+<p> <i>Inter.</i> 141. Quomodo divisus est orbis a filiis et
+nepotibus Noe?-- <i>Resp.</i> Sem, ut aestimatur, Asiam,
+Cham Africam, [et] Japhet Europam sortitus est.</p>
+<p> <i>Inter.</i> 142. Quot gentes singuli eorum procrearunt?-- <i>Resp.</i> 
+De Japhet nati sunt filii quindecim, de
+Cham triginta [ <i>Ms,</i> XXXVI], de Sem viginti septem:
+simul septuaginta duo, de quibus ortae sunt gentes
+septuaginta duae, inter quas misit Dominus discipulos
+septuaginta duos.</p>
+<p> <i>Inter.</i> 143. Cur dictum est: <i>Dilatet Deus Japhet,
+et habitet in tabernaculis Sem <note>(Gen. IX, 27)</note>
+          </i>?-- <i>Resp.</i> 
+De Sem Hebraei, de Japhet populus gentium nascitur.
+Quia igitur lata est multitudo credentium, a latitudine
+<pb n="0532D"/>
+[ <i>Edit.,</i> altitudine], quae Japhet dicitur, latitudo
+nomen accepit. Quod additur, <i>Habitet in tabernaculis
+Sem,</i> de nobis prophetatur, qui in eruditione
+scientiae Scripturarum, ejecto Israele, versamur.</p>
+<p> <i>Inter.</i> 144. Quid est quod dicitur in Genesi: <i>De
+terra illa exivit [Ms.,</i> egressus est] <i>Assur, et aedificavit
+Niniven et Robooth civitatem</i> [Vulgata: <i>et plateas
+civitatis</i> ] <i>
+            <note>(Gen. X, 11)</note>
+          </i>?-- <i>Resp.</i> Non duas significat
+civitates. <i>Robooth</i> namque <i>platea</i> dicitur. Est autem
+sensus: hic aedificavit Niniven et plateas civitatis.</p>
+<p> <i>Inter.</i> 145. Quomodo <i>Nemroth gigas venator robustus
+contra Dominum</i> dicitur <i>
+            <note>(Gen. X, 8, 9)</note>
+          </i>?-- <i>Resp.</i> 
+Id est, hominum terrenorum suppressor et
+exstinctor. Erigebat ergo cum suis populis turrem
+contra Dominum, in qua est impia significata superbia.
+<pb n="0533A"/>
+[Quoniam dominatio imperantis in lingua est,
+ibi est dominata superbia] ut non intelligeretur jubens
+homini, qui noluit intelligere ut obediret Deo
+jubenti. Sic illa conjuratio dissoluta est, cum quisque
+ab eo quem non intelligebat, abscederet; nec
+se, nisi ei cum quo loqui poterat, aggregaret. Itaque
+per linguas divisae sunt gentes dispersaeque per
+terras.</p>
+<p> <i>Inter.</i> 146. Cui dicit [ <i>Ms.,</i> dixit] Deus: <i>Descendamus
+et confundamus linguas eorum <note>(Gen. XI, 7)</note>
+          </i>?-- <i>Resp.</i> 
+Descendere Dei est humanos actus inspicere,
+vel eorum sensibus propinquare. Quod vero
+plurali numero dixit: <i>descendamus,</i> et iterum [singulari] <i>Confudit Deus labium universae terrae,</i> 
+ distinctione
+personarum sanctam Trinitatem, et operationis
+<pb n="0533B"/>
+unitatem in majestate divina voluit ostendere.
+Sicut in exordio humanae creationis dictum est: <i>Faciamus
+hominem ad imaginem et similitudinem nostram.</i> 
+Et iterum: <i>Fecit Deus hominem ad similitudinem
+suam <note>(Gen. I, 26, 27)</note>
+          </i>. Ut Trinitas in personis,
+et unitas in potentia esse credatur.</p>
+<p> <i>Inter.</i> 147. An credibile est tantae stultitiae fuisse
+homines, ut in coelum altitudinem aedificii cujuslibet
+erigere se posse putarent <i>
+            <note>(Gen. XI, 4)</note>
+          </i>?-- <i>Resp.</i> 
+Solet [enim] superbiam stultitia sequi et humilitatem
+sapientia. Ideo turris hic superbiae loco posita est.
+Fecit ergo superbia diversitates linguarum [humilitas
+Christi congregavit diversitates linguarum] et
+quos turris dissociaverat, Ecclesia collegit.</p>
+<p> <i>Inter.</i> 148. Quis primo omnium hominibus dominari
+<pb n="0533C"/>
+et regnum dilatare studuit?-- <i>Resp.</i> Nemroth
+gigas, ut in sacra legitur historia, qui exstruendae
+turris et condendae Babyloniae auctor exstiterat.</p>
+<p> <B>317</B> <i>Inter.</i> 149. An unum opus est turris et civitas
+[ <i>Ms.,</i> civitatis], vel duo?-- <i>Resp.</i> [Veluti] aestimatur a
+pluribus [arcem ( <i>Ita restituitur lectio ex</i> mss.) esse civitatis
+Babyloniae turrem illam]. Et ideo civitas illa
+Babylon dicitur, id est, confusio, quia confusum est
+[ibi] labium universae terrae, et in linguas varias loquela
+hominum divisa. Hujus [enim] civitatis, id
+est, Babylonis admirabilem constructionem gentium
+commendat historia; cujus nimia disponebatur altitudo,
+sive unius turris [ejus] quam praecipuam moliebantur
+inter alias erigere in coelum, sive omnium
+turrium, quae per numerum singularem ita significatae
+<pb n="0533D"/>
+sunt, ut dicitur miles, et intelliguntur millia militum
+[ <i>Querc.,</i> cum multos milites intelligimus].</p>
+<p> <i>Inter.</i> 150. In qua familia illa permansit lingua, quae
+primitus Adam [ <i>Edit.,</i> a Deo] data fuerat?-- <i>Resp.</i> 
+Ut putatur in familia Heber, ex quo Hebraei dicti
+sunt in ea parte hominum, quae Dei portio permansit,
+in qua et nasciturus erat Christus. Oportuit enim ut
+in ea lingua salus mundo primo praedicaretur, per
+quam primum mors intraverat in mundum. Ostendit
+quoque titulus in cruce Salvatoris scriptus, hanc esse
+omnium linguarum primam.</p>
+<p> <i>Inter.</i> 151. Si Deus requievit ab omnibus operibus
+suis in die septimo, unde subito tanta apparuit diversitas
+linguarum?-- <i>Resp.</i> Non in hac divisione linguarum
+novum quid condere Creatorem aestimatur, sed dicendi
+<pb n="0534A"/>
+modos et formas in diversis loquelarum [ <i>Ms.,</i> 
+linguarum] generibus divisit. Unde easdem syllabas
+et ejusdem potestatis litteras, [licet] aliter conjunctas,
+in diversis gentium linguis inveniemus; saepe etiam
+[et] eadem nomina vel verba aliud quid significantia
+in alia lingua, atque aliud in alia. Ubi dicimus in
+Psalmo: <i>In virga ferrea <note>(Psal. II, 9)</note>
+          </i>, in Graeco habetur, <foreign xml:lang="greek">ἐν ῥάβδῳ σιδηρᾷ.</foreign>
+ Igitur in Latino <i>sidera</i> non <i>ferrea</i> 
+significat sicut in Graeco, sed astra.</p>
+<p> <i>Inter.</i> 152. Quid est quod legitur de Aran fratre
+Abraham: <i>Mortuus est Aran ante Thare patrem suum
+in Ur Chaldaeorum <note>(Gen. XI, 28)</note>
+          </i>?-- <i>Resp.</i> Ur [vero]
+ignis dicitur, et Chaldaei ignem colunt pro Deo;
+Thare vero, ut Hebraei tradunt, cum filiis suis in
+ignem missus est a Chaldaeis, quia ignem adorare
+<pb n="0534B"/>
+nolebat, in quo igne Aran consumptus est. Et hoc
+est quod nunc dicitur: <i>Mortuus est ante conspectum
+Thare patris sui,</i> sicut Hieronymus in Libro Hebraicarum
+Quaestionum refert <note>(Patr. tom. XXIII, col. 957)</note>,
+ita dicens:  « Vera est [igitur] Hebraeorum illa traditio,
+quod egressus est Thare cum filiis suis de igne
+Chaldaeorum, et quod Abraham Babylonio vallatus
+incendio, quia illud adorare nolebat, Dei sit auxilio
+liberatus. Et ex illo tempore ei dies vitae et tempus
+reputatur aetatis, ex quo confessus est Deum spernens
+idola Chaldaeorum. »  Et ita solvitur obscurissima
+quaestio de Abraham. Legitur enim Thare cum septuaginta
+[ <i>Ms.</i> LXXV] esset annorum, genuisse Abraham,
+et vixisse, postquam genuit Abraham, centum triginta
+quinque annos, et fuisse omnes [dies] Thare
+<pb n="0534C"/>
+ducenti quinque anni. Item legimus in Genesi: <i>Erat
+autem Abraham septuaginta quinque annorum, cum
+egressus esset ex Charra <note>(Gen. XII, 4)</note>
+          </i>; videlicet mortuo
+patre ejus Thare. Igitur ab anno nativitatis Abraham,
+usque ad annum, quo egressus est ex Charra,
+anni sunt centum triginta quinque: sed ei non computantur
+anni qui transacti sunt antequam exiret de
+igne Chaldaeorum Dei liberatus protectione. Haec Hieronymus.</p>
+<p> <i>Inter.</i> 153. Quomodo intelligendum est quod dicitur: <i>Pater Melchae ipse est Pater Jeschae 
+ <note>(Gen. XI, 29)</note>
+          </i>.
+Vel qui [ <i>Ms.,</i> quae] fuit Jescha?-- <i>Resp.</i> Thare genuit
+Abraham, Nachor et Aran: Aran vero genuit
+Lot, et Melcham et Sarri, cognomento Jescham, et
+acceperunt uxores, Abraham Sarri, Nachor vero
+<pb n="0534D"/>
+Melcham. Necdum autem inter patruos et fratrum
+filios nuptiae lege prohibitae fuerant.</p>
+<p> <i>Inter.</i> 154. Quid in tribus illis egressionibus intelligendum
+est, in quibus praecipitur a Domino Abrahae
+ut egrediatur <i>de terra sua et de cognatione sua, et de
+domo patris sui <note>(Gen. XII, 1)</note>
+          </i>?-- <i>Resp.</i> Nihil aliud,
+nisi nobis [ <i>Edit.,</i> non] egrediendum esse de terreno
+homine, et de cognatione vitiorum nostrorum, et de
+domo patris, id est, mundo, qui diaboli domus dicitur,
+ut in Psalmo: <i>Obliviscere populum tuum et domum
+patris tui <note>(Psal. XLIV, 11)</note>
+          </i>.</p>
+<p> <B>318</B> <i>Inter.</i> 155. Quantae promissiones Domini
+fuerunt ad Abraham?-- <i>Resp.</i> Duae. Una scilicet
+quod terram Chanaan possessurus sit in semine suo:
+<pb n="0535A"/>
+quod significatur cum dictum est: <i>Vade in terram,
+quam demonstravero</i> [Ms., <i>monstravero] tibi, et faciam
+te in gentem magnam <note>(Gen. XII, 2)</note>
+          </i>. Alia vero longe
+praestantior, quod pater est non unius gentis Israeliticae
+solum, sed et omnium gentium, quae fidei ejus
+vestigia sequuntur, quod his verbis promittitur: <i>Et
+benedicentur in te omnes gentes</i> [terrae; illi scilicet in
+semine Abraham benedicentur] qui Abrahae fidem
+imitantur.</p>
+<p> <i>Inter.</i> 156. Quomodo Sarra, cum a Pharaone rapta
+fuisset, consequens est, ut violata non fuerit <i>
+            <note>(vers.
+15)</note>
+          </i>?-- <i>Resp.</i> Quia, juxta librum Esther, quaecunque
+mulierum placuisset regi apud veteres, sex mensibus
+ungebatur oleo myrteo, et sex mensibus in pigmentis
+variis erat et curationibus feminarum, et tunc demum
+<pb n="0535B"/>
+ingrediebatur ad regem <i>
+            <note>(Esther. II, 12)</note>
+          </i>. Atque
+ita potest [ <i>Al.,</i> poterat] fieri, ut Sarra, postquam
+placuerat regi, dum per annum ad regem ei praeparatur
+introitus, Abrahae Pharao multa donaverit, et
+Pharao postea percussus sit a Domino, illa adhuc intacta
+ab ejus concubitu permanente.</p>
+<p> <i>Inter.</i> 157. Utrum convenerit Abrahae tam sancto
+viro, ut celaret Sarram esse uxorem suam, et non magis
+poneret in Deo spem suam, ne occideretur a rege <i>
+            <note>(Gen. XII, 13)</note>
+          </i> 
+?-- <i>Resp.</i> Ostenditur [enim] in isto
+ejus facto quod homo non debet tentare Dominum
+Deum suum, quando habet quid faciat ex rationabili
+consilio. Fecit enim quod potuit pro vita sua; quod
+autem non potuit, illi commisit in quem speravit, cui
+etiam pudicitiam conjugis commendavit. Nec enim
+<pb n="0535C"/>
+fides [ac spes] fefellit. Namque Pharao a Deo territus
+multisque propter eum [ <i>Ms.,</i> eam] malis afflictus, ubi
+ejus uxorem [divinitus] esse didicit, illaesam cum honore
+reddidit viro suo.</p>
+<p> <i>Inter. 158. Et erit semen tuum sicut stellae coeli
+et sicut arena quae est in littore maris <note>(Gen. XII, 17)</note>
+          </i>.
+Qui significati sunt in stellis, et qui in arena?-- <i>Resp.</i> 
+In stellis [coeli] pauciores firmioresque [et]
+clariores intelliguntur; in arena autem maritimi littoris,
+magna multitudo infirmorum atque carnalium.</p>
+<p> <i>Inter.</i> 159. Quid est <i>Razim</i> et <i>Zozim [Ms.</i> Raphim; <i>al.,</i> 
+ Rafim Zuzim] <i>
+            <note>(Gen. XIV, 5)</note>
+          </i>?-- <i>Resp. Razim</i> 
+gigantes, <i>Zozim</i> terribiles interpretantur, [significant]
+robustos quosque in Arabia.</p>
+<p>
+          <pb n="0535D"/> <i>Inter.</i> 160. Dixit [ergo] Deus ad Abraham: <i>Leva
+oculos tuos et vide a loco in quo tu nunc es, et ad Aquilonem
+et ad Austrum, ad Orientem et ad Mare</i> [Vulgata, <i>Occidentem], quia omnem terram, quam tu vides,
+tibi dabo, et semini tuo 
+ <note>(Gen. XIII, 14)</note>
+          </i>. Si enim terra
+tantum promittebatur [ei], quam tunc in uno loco
+stans videre potuit per quatuor climata mundi; angusta
+videtur esse terra promissionis?-- <i>Resp.</i> Non
+hoc [loco] solum terrae [ei] promissum est, quod videre
+potuit. Non enim dictum est, tantum terrae tibi
+dabo quantum vides; sed: <i>Tibi dabo terram, quam
+vides,</i> cum et ulterior undique dabatur. Et idcirco
+subjunxit: <i>Surge et perambula terram in latitudine et
+longitudine [ejus</i> ] <i>
+            <note>(vers. 17)</note>
+          </i>, ut perambulando perveniret
+ad ea, quae oculis uno loco stans videre non
+<pb n="0536A"/>
+potuisset. Significabatur autem ea terra, quam carnale
+semen ejus accepturum erat; [nam illud spiritale
+totius mundi latitudinem possessurum erit.]</p>
+<p> <i>Inter.</i> 161. Quid [dum dixit Deus]: <i>Ad Orientem
+et ad Mare [Al.</i> meridiem], dictum est?-- <i>Resp.</i> Solet
+[enim] Scriptura sancta, dum de plagis terrae promissionis
+loquitur, Mare pro Occidente ponere, ab eo,
+quod Palestinae regio Mare in Occidentis plaga habeat.</p>
+<p> <i>Inter.</i> 162. Qui sunt expediti, de quibus dictum
+est: <i>Numeravit expeditos vernaculos suos <note>(Gen. XIV,
+14)</note>
+          </i>?-- <i>Resp.</i> Expeditos dixit [juvenes] ad bellum
+promptos, et qui non fuerunt uxorati, de quibus in
+sequentibus dicit: <i>Exceptis his quae comederunt juvenes <note>(vers. 24)</note>
+          </i>.</p>
+<p> <i>Inter. 163. Et persecutus est usque ad Dan. (vers.
+<pb n="0536B"/>
+14)</i>. Qui locus est <i>Dan?--Resp. Dan</i> Phoenices oppidum
+est, quod nunc <i>Paneas</i> dicitur, ubi unus de
+fontibus Jordanis oritur, qui dicitur <i>Dan;</i> alter vero <i>Jor:</i> 
+ et his duobus fontibus, qui haud procul a se
+distant, in unum rivulum foederatis, Jordanis appellatur: <B>319</B> 
+ et sicut ex duobus fontibus unus fluvius,
+ita ex nominibus una appellatio procreatur.</p>
+<p> <i>Inter.</i> 164. Quis est iste <i>Melchisedech</i> rex Salem,
+quem Apostolus dicit sine patre et sine matre esse <i>
+            <note>(Gen. XIV, 18; Hebr. VII, 3)</note>
+          </i> 
+?-- <i>Resp.</i> Ideo dixit Apostolus
+eum absque patre et absque matre, quia genealogiam
+ejus sancta Scriptura non narrat. Aiunt enim
+Hebraei, hunc Melchisedech mutato nomine Sem esse
+filium Noe, et supputantes annos vitae ipsius ostendunt,
+eum usque ad Isaac tempora vixisse; omnesque
+<pb n="0536C"/>
+primogenitos pontifices fuisse, [et] hostias Deo immolasse
+usque ad tempora Aaron et legis caeremonias;
+et haec esse primogenita, quae vendidit Esau fratri
+suo Jacob. Qui etiam Melchisedech jure de triumphis
+abnepotis [ <i>Ms.,</i> nepotis] sui decimas accepisset [ <i>Edit.,</i> 
+accepit]. Porro Salem eam ipsam esse volunt, quae
+postea Jerusalem dicta est. Haec etiam primo Jebus,
+ut referunt, postea Salem, deinde Jerusalem dicta
+est. Iste autem Melchisedech figuraliter Christum significat
+secundum apostolum, quia Christus sine
+matre in coelis, et sine patre in terris, offerens Deo
+pro nobis in terris sui corporis panem et sui sanguinis
+vinum; ad quem dicitur: <i>Tu es sacerdos in aeternum
+secundum ordinem Melchisedech (Hebr. V, 6;
+<pb n="0536D"/>
+Psal. CIX, 4)</i>.</p>
+<p> <i>Inter.</i> 165. Quis fuit Damascus Eliezer, de quo
+dixit Abraham: <i>Haeres meus erit <note>(Gen. XV, 2, 3)</note>
+          </i>?-- <i>Resp.</i> 
+Filius procuratoris Abrahae, qui postea, ut
+aiunt, Damascum condidit, et nomen civitati dedit,
+regnumque in ea obtinuit.</p>
+<p> <i>Inter.</i> 166. Nunquid convenit fidei Abrahae ut signum
+quasi dubius quaereret a Domino dicens: <i>Domine
+Deus, unde scire possum quod possessurus sum
+eam <note>(Gen. XV, 8)</note>
+          </i>?-- <i>Resp.</i> Non quasi dubius, de promissione
+Dei, anne fieret, sed quomodo futurum esset
+exquirebat.</p>
+<p> <i>Inter.</i> 167. Quid igitur in illo mystico signo de
+posteritate generis sui Abrahae intelligendum erat?
+vel cur trium annorum animalia illi erant sumenda?
+<pb n="0537A"/>
+vel cur animalia dividit et volucres non dividit <i>
+            <note>(vers.
+9)</note>
+          </i>?-- <i>Resp.</i> Trium [enim] annorum animalia tres
+temporum articulos designant, quibus populus ad
+summum honoris culmen adolevit. A temporibus vero
+patriarchae Abrahae per repromissiones usque ad
+tempora Moysis conjunctus est Deo. A temporibus
+autem Moysis legislatoris, a Deo legis acceptione, et
+miraculorum ostensione, triumphisque et terrae repromissionis
+ingressione glorificatus; a temporibus
+vero David regio honore, et templi civitatisque Jerusalem
+instructione elevatus est. Porro aries regiam
+et sacerdotalem dignitatem; vacca sub legis littera
+servientem; capra etiam eamdem gentem peccatricem
+esse designat. Aves vero spirituales et Dei electos
+praefigurabant. Divisiones itaque [ <i>Ms.,</i> namque]
+<pb n="0537B"/>
+animalium, schismata inter carnales semper esse
+ostendunt; in eo [vero] quod aves non divisit, pax
+et unitas spiritualium intelligitur. Quod circa vesperam
+pavor irruit super Abraham, terrorem significat
+in die judicii, qui separabit spiritales a carnalibus,
+alios statuens ad dextram, alios ad sinistram <i>
+            <note>(Matth.
+XXV)</note>
+          </i>. Aves vero quae super cadavera volitant, daemonia
+[ <i>Ms.,</i> daemoniacae potestates] sunt, quae carnalibus
+insidere quaerunt: quas devotus doctor sedula
+admonitione abigere debet.</p>
+<p> <i>Inter.</i> 168. Quid est quod dictum est ad Abraham: <i>Scito praenoscens, quod peregrinum futurum sit semen
+tuum in terra non sua, et subjicient eos servituti
+[et] affligent quadringentis annis 
+ <note>(vers. 13)</note>
+          </i>. Unde isti
+quadringenti anni computati sunt servitutis.-- <i>Resp.</i> 
+<pb n="0537C"/>
+Non sic accipiendum est, tanquam in illa durissima
+servitute quadringentos annos Dei populus fuerit,
+sed quia scriptum est: <i>In Isaac vocabitur tibi semen <note>(Gen. XXI, 12)</note>
+          </i>.
+Ex anno nativitatis Isaac usque ad
+annum egressionis ex Aegypto computantur anni
+quadringenti quinque. Cum ergo de quadringentis
+triginta detraxeris viginti quinque, qui sunt a promissione
+usque ad natum Isaac, non mirum est si
+quadringentos et quinque annos summa solida quadringentos
+voluit appellare Scriptura, quae solet
+tempora ita nuncupare, ut quod de summa perfectionis
+numeri paululum excrescit, aut infra est,
+non computetur. Non itaque, quod ait, <i>in servitutem
+redigent eos et nocebunt illis,</i> ad quadringentos annos
+referendum est, tanquam per tot annos <B>320</B> eos
+<pb n="0537D"/>
+habuerint in servitute: sed referendi sunt quadringenti
+anni ad id quod dictum est: <i>Peregrinum erit
+semen tuum in terra non propria;</i> quia sive in terra
+Chanaan, sive in Aegypto peregrinum erat illud semen,
+antequam haereditate sumerent terram ex promissione
+Dei, quod factum est postquam ex Aegypto
+liberati sunt, ut hyperbaton hic intelligatur, et ordo
+sit verborum: <i>Sciendo scies, quia peregrinum erit semen
+tuum in terra non propria quadringentis annis.</i> 
+Illud autem interpositum intelligatur: <i>Et in servitutem
+redigent eos, et nocebunt illis,</i> ita ut ad quadringentos
+annos ista interpositio non pertineat. In extrema
+enim parte [annorum] summae hujus, hoc est
+[ <i>Ms.,</i> hoc interest], post mortem Joseph, factum est
+<pb n="0538A"/>
+ut in Aegypto populus Dei duram perageret servitutem.</p>
+<p> <i>Inter.</i> 169. Quare dictum est in Genesi de filiis
+Abraham: <i>Quarta progenie revertentur huc <note>(Gen. XV,
+16)</note>
+          </i>? Et in Exodo legitur: <i>Quinta generatione ascenderunt
+filii Israel de terra Aegypti <note>(Exod. XIII, 18,
+juxta LXX)</note>
+          </i>?-- <i>Resp.</i> Egressi sunt filii Israel quarta
+generatione de terra Aegypti. Replica generationem
+Levi. Levi genuit Gath; Gath genuit Amram [ <i>Ed.,</i> 
+Abram]; Amram genuit Aaron [ <i>Edit.,</i> Aran]; Aaron
+[genuit] Eleazar; Eleazar [genuit] Phinees. Gath
+cum patre suo Levi ingressus est Aegyptum; [rursum
+Eleazar cum patre suo Aaron regressus est ab
+Aegypto]. A Gath usque ad Eleazar computantur
+quatuor generationes. Quod autem secundum Exodum
+<pb n="0538B"/>
+quinta generatione egressi sunt filii Israel de
+terra Aegypti, tribus Judae ordo [ibi] numeratur [ <i>Ed.,</i> 
+numeretur]. Judas genuit Phares; Phares [genuit]
+Esron; Esron genuit Aram; Aram [genuit] Aminadab;
+Aminadab [genuit] Naasson; Naasson [genuit]
+Salmon. Phares cum patre suo [Juda] ingressus est
+Aegyptum; Naasson princeps Juda in deserto describitur,
+cujus filius Salmon terram promissionis
+introiit. Computa a Phares usque ad Naasson, et invenies
+generationes quinque.</p>
+<p> <i>Inter. 170. Semini tuo dabo terram hanc, a fluvio
+Aegypti usque ad flumen magnum Euphratem <note>(Gen.
+XV, 18)</note>
+          </i>. De quo dixit Aegypti fluvio?-- <i>Resp.</i> Non
+[ergo] a fluvio magno Aegypti, hoc est, Nilo; sed a
+parvo, qui dividit [inter] Aegyptum et Palaestinam, [ubi
+<pb n="0538C"/>
+est civitas <i>Rinocurura</i> ].</p>
+<p> <i>Inter.</i> 171. Quomodo defenditur Abraham adulterii
+reus non esse, dum vivente legitima uxore sua conjunctus
+est ancillae suae <i>
+            <note>(Gen. XV)</note>
+          </i>?-- <i>Resp.</i> Nondum
+promulgata erat unius uxoris lex evangelica. Habebat
+quoque promissionem a Deo multiplicandi seminis
+sui, sed necdum sciebat, ex qua uxore, quia
+postea dictum est ei, de Sarra habere filium. Nam
+propterea sic propagandi voluntas pia fuit, quia concumbendi
+voluntas [ <i>Al.,</i> voluptas] libidinosa non
+fuit. Etiam et Sarra, cum prolem de se habere non
+potuit, de ancilla habere voluit. Consentiebat [uterque]
+in facto, quia [uterque Sarram] sterilem [ <i>Edit.,</i> 
+quia se sterilem] esse sciebat.</p>
+<p> <i>Inter.</i> 172. Quomodo manus omnium contra Ismaelem,
+<pb n="0538D"/>
+et manus ejus contra omnes <i>
+            <note>(Gen. XVI, 7,
+12)</note>
+          </i>?-- <i>Resp. Invenit [enim] angelus Domini</i> Agar <i>super fontem aquae in deserto</i> 
+ ad fontem <i>in via Assur,</i> 
+quae per eremum ducit ad Aegyptum, [ire festinabat]: <i>Et vocavit nomen ejus Ismael,</i> 
+ quia exaudivit Dominus
+humilitatem [ejus] (Ismael interpretatur exauditio
+Domini [ <i>Ms.,</i> Dei]): <i>Hic erit ferus homo, manus
+ejus super omnes, et manus omnium super eum, et
+contra faciem omnium fratrum suorum habitabit.</i> Significat
+autem semen ejus habitaturum in eremo,
+id est, Sarracenos vagos, incertisque sedibus, qui
+universas gentes, quibus desertum ex latere jungitur,
+incursant et impugnant, [et impugnantur ab omnibus].</p>
+<p>
+          <pb n="0539A"/> <i>Inter.</i> 173. Quae littera adjecta est nomini Abraham
+et Sarrai; vel quae mutationis nominum illis
+causa fuit?-- <i>Resp.</i> Dixit Dominus ad Abraham: <i>Ecce testamentum meum tecum, et eris pater multitudinis
+gentium, et non vocabitur nomen tuum Abram;
+sed erit nomen tuum Abraham, quia patrem [multarum]
+gentium posui te 
+ <note>(Gen. XVII, 4 et 15)</note>
+          </i>. Dicunt
+autem Hebraei quod Deus ex nomine suo, quod apud illos
+tetragramum [ <i>Ms.,</i> tetragrammaton] est,   [ <i>Ms.,</i> e]
+litteram Abrahae et Sarrae addiderit. Dicebatur enim
+primum Abram, quod interpretatur <i>pater excelsus;</i> 
+et postea <B>321</B> vocatus est Abraham, <i>pater multarum.</i> 
+Nam <i>gentium</i> non habetur in nomine, sed subauditur.
+Nec mirandum quare, cum apud Graecos et
+quosdam alios <i>a</i> littera videatur addita, nos   [ <i>Ms.,</i> e]
+<pb n="0539B"/>
+litteram Hebraeam additam dixerimus; idioma enim
+linguae [illius] est per   [ <i>Ms.,</i> e] quidem scribere,
+sed per <i>a</i> legere; sicut e contra <i>a</i> litteram saepe per <i>e</i> 
+ pronuntiant. Et dixit Deus ad Abraham: <i>Sarri [ms.,</i> 
+Sarrai] <i>uxor tua, non vocabis eam Sarri, sed Sarra
+erit nomen ejus <note>(Gen. XVII, 15)</note>
+          </i>. Errant [ <i>Ms.,</i> Et sunt],
+qui putant primum Sarra per unum <i>r</i> scriptum
+fuisse, et postea ei alterum <i>r</i> additum, quia <i>r</i> apud
+Graecos centenarius numerus est. Sarri [ <i>Ms.,</i> Sarrai]
+ergo primum vocata est per   [ <i>Ms.,</i> per sin, res,
+joth] sublato jod, id est, iota elemento, additum est <i>e,</i> 
+ quod per <i>a</i> legitur, et vocata est Sarra. Causa autem
+nominis mutati haec est quod antea dicebatur <i>princeps [mea</i> 
+], unius tantummodo domus materfamilias;
+postea vero dicitur absolute <i>princeps.</i> </p>
+<p>
+          <pb n="0539C"/> <i>Inter.</i> 174. Quare Abraham circumcisionem accepit <i>
+            <note>(vers. 24)</note>
+          </i> 
+?-- <i>Resp.</i> Idcirco Abrahae commendata
+[ <i>Ms.,</i> data] est circumcisio, ut sub lege esset, sicut
+[et] Adam, ne de ligno manducaret, ut comprobaretur,
+si compleret hoc, an non? Credens enim
+filium se habiturum, per cujus generationem omnibus
+gentibus benedictio futura esset, et in cujus nepotibus
+castitatis et sobrietatis unicum mansisset
+exemplar: unde in ea parte corporis signum fidei
+accepit, unde [et] filius fidei [ <i>Edit.,</i> Dei], non carnis
+nasciturus erat; nec truncata corporis parte deformior,
+sed fidei in Deum signo gloriosior. Igitur pro
+Deo aliquid perdere lucrum est, non damnum. Ita
+Abraham fidei suae signum accipiens non deformatus
+<pb n="0539D"/>
+est, sed melioratus. Si enim Adam pactum Dei custodisset,
+Abraham hoc pactum non accepisset. Sed
+quia ille in hoc membro culpam inobedientiae primo
+agnovit, decuit ut iste in hoc membro signum obedientiae
+secundo [ <i>Al.,</i> secundus] acciperet; ut ostenderetur
+obedientes quandoque generasse filios ad
+vitam, dum olim praevaricatores generarunt ad mortem.</p>
+<p> <i>Inter.</i> 175. Nunquid [dubitanti animo] dixit: <i>Putasne
+centenario nascetur filius, et Sarra nonagenaria
+pariet <note>(vers. 17)</note>
+          </i>?-- <i>Resp.</i> Non verba haec dubitantis
+diffidentiam ostendunt, sed admirantis gaudium. Ideo
+prae gaudio ridentis Abrahae filius dicebatur Isaac.
+[Nam] risus iste in bono accipi debet, ut in Evangelio:
+<pb n="0540A"/> <i>Beati qui lugent nunc, quoniam ipsi ridebunt <note>(Matth. V)</note>
+          </i>.</p>
+<p> <i>Inter.</i> 176. Quare [autem] Sarram ridentem redarguit
+Dominus, (cum Abraham riserit et illum
+non redarguit) <i>
+            <note>(Gen. XVIII, 13)</note>
+          </i>?-- <i>Resp.</i> [Quia] risus
+Abrahae admirationis et laetitiae fuit: Sarrae autem
+dubitationis et diffidentiae, quod ab illo dijudicari
+potuit, qui corda hominum novit. Unde haec eadem
+Sarra ridens corripitur, correpta protinus fecundatur,
+et contra spem ex divina promissione accepit,
+quod habituram se ex humana ratione dubitavit.</p>
+<p> <i>Inter.</i> 177. Quot in Veteri Testamento propriis nominibus
+nominati sunt, antequam nascerentur?-- <i>Resp.</i> 
+Quatuor: Ismael, Isaac, Salomon et Josias,
+<pb n="0540B"/>
+certis quibusdam ex causis.</p>
+<p> <i>Inter.</i> 178. Quaeritur, cum tres viri essent, qui
+Abrahae apparuerunt, quomodo singulariter Dominum
+appellat dicens: <i>Domine, si inveni gratiam ante
+te <note>(vers. 3)</note>
+          </i>?-- <i>Resp.</i> Igitur in angelis Dominum
+sentiens, Domino potius, quam angelis loqui elegit.
+Et quidem aliquando imaginibus, et ante corporeos
+oculos, ad tempus ex aere assumptis per angelos loquitur
+Deus, sicut nunc Abraham non solum tres
+viros videre potuit, sed etiam terreno habitaculo
+recipere et eorum usibus etiam cibos adhibere. Nisi
+enim angeli, cum quaedam nobis in terra nuntiant,
+ad tempus ex aere corpus assumerent, exterioribus
+profecto nostris obtutibus non apparerent. Nec cibos
+cum Abraham sumerent, nisi propter nos solidum
+<pb n="0540C"/>
+aliquid ex coelesti elemento gestarent. Nec mirum
+quod illi ipsi qui suscepti sunt, modo angeli, modo
+Dominus [ <i>Edit.,</i> Domini] vocantur; quia angelorum
+vocabulo exprimuntur, qui exterius ministrabant,
+et appellatione Domini ostenditur, qui eis interius
+praeerat: ut per hoc praesidentis imperium, et per
+illud claresceret officium ministrantium.</p>
+<p> <B>322</B> <i>Inter.</i> 179. Quid est clamor Sodomorum; vel
+quid est, quod Dominus dixit: <i>Descendam et videbo,
+utrum clamorem qui venit ad me, opere compleverint <note>(Gen. XVIII, 20, 21)</note>
+          </i> 
+?-- <i>Resp.</i> Peccatum cum voce
+est culpa in actione; peccatum vero cum clamore
+est culpa cum libertate et jactantia. Quod autem
+dixit: <i>Descendam et videbo,</i> et [caetera] hujusmodi,
+omnipotens Dominus et omnia sciens; cur ante probationem
+<pb n="0540D"/>
+quasi dubitat, nisi ut gravitatis nobis
+exemplum proponat, ne mala hominum ante praesumamus
+credere quam probare? Et ecce ut per angelos
+ad cognoscenda mala descendit, mox facinorosos
+percutit. Atque ille patiens, ille mitis, [ille],
+de quo scriptum est: <i>Tu autem [Domine] cum tranquillitate
+judicas <note>(Sap. XII, 18)</note>
+          </i>. Ille de quo rursum
+scriptum est: <i>Dominus patiens est,</i> cum [in] tanto
+crimine involutos inveniens, quasi patientiam praetermisit,
+et diem extremi judicii exspectare ad vindictam
+noluit, sed eos igne judicii ante diem judicii
+praevenit. Ecce malum, et quasi cum difficultate credidit
+cum audivit; et tamen sine tarditate percussit,
+cum verum cognoscendo reperit: ut nobis videlicet
+<pb n="0541A"/>
+daret exemplum, quia majora crimina et tarde credenda
+sunt cum audiuntur, et citius punienda, cum
+veraciter agnoscuntur.</p>
+<p> <i>Inter.</i> 180. Quare Abraham dixit: <i>Pulvis sum et
+cinis <note>(Gen. XVIII, 27)</note>
+          </i>, cum tantas promissiones a Deo
+accepisset?-- <i>Resp.</i> Sublimitatem promissionum humilitatis
+temperavit subjectione. Apte [ <i>Ms.,</i> aperte]
+enim intelligitur in quo loco se posuerat, qui pulverem
+se ac cinerem etiam tum cum Deo loqueretur,
+aestimabat. Si igitur se ita despicit, qui usque ad honorem
+divinae collocutionis [ <i>Ms.,</i> contemplationis]
+ascendit, sollicita intentione pensandum est, qua
+poena illi feriendi sunt, qui ad summa non proficiunt,
+et tamen de minimis extolluntur.</p>
+<p> <i>Inter.</i> 181. Quaeri solet utrum quod de Sodomis
+<pb n="0541B"/>
+dixit Deus, non se perdere locum, si invenirentur illic
+centum vel decem justi <i>
+            <note>(vers. 26, 32)</note>
+          </i>, speciali quadam
+sententia de illa civitate, an de omnibus intelligendum
+sit generaliter, parcere Deum loco, in quocunque
+vel decem justi fuerint?-- <i>Resp.</i> Non est
+[quidem] necesse, ut hoc de omni loco accipere
+compellamur. Verumtamen de Sodomis potuit sic
+dici, quia sciebat Deus, ibi non esse vel decem, et
+ideo sic respondebatur Abrahae, ut significaretur nec
+tot ibi posse inveniri, ad exaggerationem iniquitatis
+illorum.</p>
+<p> <i>Inter.</i> 182. Quare Abraham in tribus viris illis, si
+Deum intellexit vel angelos, et iterum Lot in duobus,
+eos humano cibo vesci putabat?-- <i>Resp.</i> Fortasse
+prius eos homines esse arbitrati sunt, in quibus
+<pb n="0541C"/>
+Deum loqui intellexerunt; quibusdam divinae majestatis
+existentibus et apparentibus signis, postea
+fuisse angelos cognoverunt, cum eis videntibus in
+coelum issent. Sed intuendum est hic quantum bonum
+sit hospitalitas. Hospitalem domum ingressi
+sunt angeli, clausas hostium [ <i>Ms.,</i> hospitibus] domos
+ingressus est ignis.</p>
+<p> <i>Inter.</i> 183. Si judicium Dei justum est, quare infantes
+in Sodomis [simul] cum parentibus cremati
+sunt?-- <i>Resp.</i> Ut nimis impium facinus Sodomitarum
+possit adverti, peccatum eorum pervenit usque
+ad necem filiorum, ne de origine illorum aliquod signum
+remaneret. Nonne provisum est illis, ne diu
+viventes exempla sequerentur patrum; et levius in
+futuro crucientur, vel omnino non, aliena causa occisi.
+<pb n="0541D"/>
+Parentes [enim] tam pro se quam pro his rei
+sunt. Ergo mors filiorum crimen est parentum, et
+ideo futuri sunt accusatores parentum. Est qualecunque
+beneficium reum non esse, qui gloriosus non
+est: prodest enim pauperem non esse, qui rex esse
+non potest.</p>
+<p> <i>Inter.</i> 184. Quaeritur quare Lot cum jussus esset
+ad montem fugere, Segor praetulerit, ut ibi salvaretur;
+et rursum de Segor ad montem migrasset <i>
+            <note>(Gen.
+XIX, 20)</note>
+          </i>?-- <i>Resp.</i> Tradunt Hebraei quod Segor frequenter
+terrae motu subruta, Bale primum, et postea
+Salissa appellata sit, timueritque Lot dicens: Si
+cum caeterae adhuc urbes starent, ista saepe subversa
+est, quanto magis nunc in communi ruina
+<pb n="0542A"/>
+non poterit liberari? Et hanc occasionem infidelitatis,
+etiam in filias coitus principium dedisse certum
+est. Qui enim caeteras <B>323</B> viderat subrui civitates,
+et hanc [stare, seque auxilio Dei erutum ( <i>In edit.,
+mendose,</i> et hanc fuisse, quae Dei auxilio eruta est)];
+utique de eo quod sibi concessum audierat, ambigere
+non debuit.</p>
+<p> <i>Inter.</i> 185. Cur igitur angeli, quasi hospites coacti,
+domum Lot introisse dicuntur?-- <i>Resp.</i> Ut tentata
+esset charitas Lot, probata et remunerata:
+et ut ostenderetur quantum esset hospitalitatis bonum.
+Hospitalem vero domum angeli ingressi sunt
+ad liberandum hospitem suum: clausas autem hospitibus
+domos ignis ingressus [est] ad perdendos peccatores
+in eis. Idcirco hospites non sunt evitandi, sed
+<pb n="0542B"/>
+ultro invitandi.</p>
+<p> <i>Inter.</i> 186. Quaeritur quare de coelo vindicta data
+est super habitatores impios civitatum illarum <i>
+            <note>(Gen.
+XIX, 24)</note>
+          </i>?-- <i>Resp.</i> Quia clamor peccantium in coelum
+ascendisse dicitur; idcirco de coelo puniendi
+erant.</p>
+<p> <i>Inter.</i> 187. Cur sulphureo igne puniebantur?-- <i>Resp.</i> 
+Ut putidissimus libidinis ardor putidissimo
+flammarum ardore puniretur.</p>
+<p> <i>Inter.</i> 188. Cur [autem] uxor Lot in statuam salis
+conversa est <i>
+            <note>(vers. 26)</note>
+          </i>.-- <i>Resp.</i> Ad condimentum
+fidelium; quia punitio impii eruditio est
+justi.</p>
+<p> <i>Inter.</i> 189. Quo consilio filiae Lot concubitum
+patris petierunt <i>
+            <note>(vers. 31, 33)</note>
+          </i>; vel ab incestu
+<pb n="0542C"/>
+purgari possunt, dum hoc scientes fecerunt; ille
+vero [quasi] nesciens?-- <i>Resp.</i> Videtur [namque]
+filias Lot quaedam didicisse de saeculi [ <i>Ms.</i> mundi]
+consummatione, quae immineret per ignem: sed
+tanquam puellae non intelligebant perfecte, quae didicerant.
+[Nescierunt] quod Sodomiticis igne vastatis
+multum adhuc spatium integrum resideret in
+mundo suspicatae sunt, tale aliquid factum, quale
+in temporibus Noe audierant, et ob reparandam
+mortalium posteritatem solas se esse cum parente
+servatas. Recuperandi igitur humani generis desiderium
+sumunt, atque instaurandi saeculi ex sese
+dandum opinantur exordium. Et quanquam grave
+eis crimen [videatur] furari concubitum patris, gravior
+tamen eis impietas videbatur, si humanae, ut
+<pb n="0542D"/>
+putabant, posteritatis spem servata castitate delessent.
+Propter hoc ergo consilium ineunt, minore, ut
+arbitror, culpa [spe tamen] argumentoque majore,
+patris moestitiam vel rigorem vino molliunt et resolvunt:
+singulis ingressae noctibus, singulae suscipiunt
+ab ignorante conceptum; ultra non repetunt, nec
+requirunt. Ubi hinc libidinis culpa, ibi incesti crimen
+arguitur; quomodo dabitur in vitio, quod non
+iteratur in facto?</p>
+<p> <i>Inter.</i> 190. Si Lot [quasi] incestus [ <i>Al.,</i> incertus] in
+hoc facto culpandus est, an non?-- <i>Resp.</i> Culpandus
+est quidem in hoc facto Lot, quantum ebrietatis
+[ <i>Ms.,</i> ebrietas] ignorantia meretur. Nam et hanc
+lex aeterna condemnat, quae cibum et potum non
+<pb n="0543A"/>
+nisi ad salutem corporis sumere mandat. Et hinc
+diligentius intendendum est, quantum sit ebrietatis
+malum; et valde timendum est illis, quibus hoc
+malum in usu est. Nam in crimine ebrietas decipit,
+quem Sodoma non decepit. Uritur ille flamma mulierum,
+quem flamma sulphurea non ussit. Erat
+ergo Lot arte, non voluntate deceptus; ideo medius
+quidam [ <i>Ms.,</i> quidem] inter peccatores et justos:
+quippe qui ex Abrahae cognatione [ <i>Ms.,</i> stirpe] descenderat,
+in Sodomis tamen habitaverit. Nam et
+hoc quod evadit e Sodomis, sicut Scriptura indicat,
+magis ad honorem Abrahae, quam ad meritum pertinet
+Lot.</p>
+<p> <i>Inter.</i> 191. Quare diebus Noe peccatum mundi
+aqua ulciscitur, hoc vero Sodomitarum igne punitur?-- <i>Resp.</i> 
+<pb n="0543B"/>
+Quia illud naturale libidinis cum feminis
+peccatum quasi leviori elemento damnatur: hoc
+vero contra naturam libidinis peccatum cum viris,
+acrioris elementi vindicatur incendio: et illic terra
+aquis abluta revirescit; hic flammis cremata aeterna
+sterilitate arescit.</p>
+<p> <i>Inter.</i> 192. Cur Abraham Sarram uxorem suam,
+sororem suam secundo esse dixit <i>
+            <note>(Gen. XX, 2)</note>
+          </i>?-- <i>Resp.</i> 
+Quia ex priori Pharaonis correptione certus
+erat de Dei defensione, quod violari non potuit;
+incertus de sua vita, an illorum evaderet manus.
+Et miranda est Sarae pulchritudinis forma, quae in
+tanta aetate tantum amari potuit [ <i>Ms.,</i> poterat], ut
+vir suus propter ejus pulchritudinem se periclitari
+metueret.</p>
+<p>
+          <pb n="0543C"/> <B>324</B> <i>Inter.</i> 193. Cur dixit Deus ad Abimelech: <i>Peperci
+tibi, ut non peccares in me <note>(Gen. XX, 6)</note>
+          </i>?-- <i>Resp.</i> 
+Ut adverteretur, in Deum peccari, quando talia committuntur,
+quae putent homines leviter habenda,
+tanquam in carne peccata.</p>
+<p> <i>Inter.</i> 194. Cur non [mox] Abimelech mortuus
+est, dum dixit ei Deus: <i>Ecce tu morieris <note>(Ibid.
+v. 3)</note>
+          </i>?-- <i>Resp.</i> Utique Deus praedixit, quod sine
+dubio futurum fuisset, si in hac admonitione, a peccato
+abstinendo, non caveretur.</p>
+<p> <i>Inter.</i> 195. Quare Abraham in die ablactationis
+Isaac, et non in die nativitatis vel circumcisionis
+fecit convivium grande <i>
+            <note>(Gen. XXI, 8)</note>
+          </i>?-- <i>Resp.</i> Propter
+significationem spiritualem: tunc enim gaudium
+habendum est de uno viro spirituali, quando solido
+<pb n="0543D"/>
+veritatis cibo, [et] non lacte carnalis intelligentiae
+pascitur.</p>
+<p> <i>Inter.</i> 196. De quo ludo arguit Sarra Ismael filium
+Agar <i>
+            <note>(Ibid. v. 9, 10)</note>
+          </i>?-- <i>Resp.</i> Dupliciter [itaque]
+hoc ab Hebraeis exponitur; sive quod idolothytum
+fecerit; juxta illud [quod alibi scriptum est]: <i>Sedit
+populus manducare et bibere et surrexerunt ludere <note>(Exod. XXXII, 6)</note>
+          </i>;
+sive quod adversum Isaac, quasi
+majoris aetatis, joco sibi et ludo primogenita vindicaret:
+quod [ <i>Edit.,</i> quando] quidem Sarra audiens
+non tulit. Et hoc ex ipsius approbatur sermone
+[dicentis ei]: <i>Ejice ancillam hanc cum filio suo;
+non enim erit haeres filius ancillae cum filio meo Isaac.</i> </p>
+<p> <i>Inter.</i> 197. Post quot annos puer ablactari solet?-- <i>Resp.</i> 
+<pb n="0544A"/>
+Inter Hebraeos [autem] varia opinio est,
+asserentibus aliis quinto [ <i>Ms.,</i> quarto] anno; aliis
+duodecimo ablactationis tempus impleri.</p>
+<p> <i>Inter.</i> 198. Si tredecim [ <i>Al.,</i> quatuordecim] annorum
+erat Ismael quando natus est Isaac, adjunctisque
+aetati [ <i>Ms.,</i> hac aetate] ablactationis annis,
+quomodo convenit tantae aetatis adolescentem matris
+sedisse in cervicibus, dum dicitur: <i>Sumpsit Abraham
+panes et utrem aquae et dedit Agar, ponens super
+humerum ejus et parvulum, et dimisit eam <note>(Gen. XXI,
+14)</note>
+          </i>?-- <i>Resp.</i> Omnis [igitur] filius secundum idioma
+linguae Hebraeorum, ad comparationem parentum, infans
+vocatur et parvulus. Et est sensus: Posuit
+Abraham panes et utrem super humerum Agar, et
+hoc facto dedit puerum matri, hoc est, in manu
+<pb n="0544B"/>
+ejus eum tradidit, commendavit, et ita emisit e
+domo. Quod in sequentibus declaratur, dum dicitur: <i>Surge, tolle puerum, et tene manum ejus 
+ <note>(Ibid. v.
+18)</note>
+          </i>; non ut eum de terra [velut] jacentem tolleret,
+sed quasi comitem manu teneret. Quod autem manu
+parentis tenetur, sollicitus monstratur affectus.</p>
+<p> <i>Inter.</i> 199. Quid est quod dicitur, matrem flevisse,
+et Deum vocem pueri exaudisse <i>
+            <note>(Ibid. v.
+16, 17)</note>
+          </i>?-- <i>Resp.</i> [Quia] mater non suam mortem,
+sed filii deplorabat, pepercitque Deus puero, pro
+quo fletus matris erat [ <i>Ms.,</i> fuerat].</p>
+<p> <i>Inter.</i> 200. Quomodo ad puteum juramenti agrum
+plantaverat Abraham <i>
+            <note>(Ibid., v. 29 seq.)</note>
+          </i>, si in terra
+illa, quemadmodum Stephanus ait in Actis <i>(VII, 5)</i>:
+Non acceperat haereditatem nec spatium pedis?-- <i>Resp.</i> 
+<pb n="0544C"/>
+Ea est intelligenda haereditas quam Deus
+fuerat munere suo gratuito daturus, non ista quae
+pretio empta est. Intelligitur autem spatium circa
+puteum ad illud emptionis pactum pertinere, in quo
+fuerant agnae septem datae, quando Abimelech et
+Abraham sibi [etiam] juraverunt.</p>
+<p> <i>Inter.</i> 201. Quid illud: <i>Tentavit Deus Abraham <note>(Gen. XXII, 1)</note>
+          </i>?
+Et Jacobus apostolus dicit: <i>Deus neminem
+tentat <note>(Jac. I, 13)</note>
+          </i>. Quomodo utrumque intelligendum
+est?-- <i>Resp.</i> Duobus [enim] modis tentatio
+in Scripturis solet intelligi. Una est quae per
+Deum fit probationis causa, ut justificetur homo et
+coronetur; de qua et dicitur: <i>Tentat vos Dominus
+Deus vester, ut sciat si diligatis eum <note>(Deut. XIII, 3)</note>
+          </i>,
+hoc est, ut scire vos faciat. Alia est, de qua Jacobus
+<pb n="0544D"/>
+dicit: <i>Deus neminem tentat <note>(Jacob. I, 13)</note>
+          </i>; qua peccato
+implicamur. De illa Apostolus dicit: <i>Ne forte
+tentaverit vos is qui tentat <note>(I Thess. III, 5)</note>
+          </i>. Igitur
+Abraham a Deo tentatus est, ut probaretur, justificaretur,
+coronaretur, et ut ejus obedientia tali probata
+examine posteris innotesceret.</p>
+<p> <i>Inter.</i> 202. De quo dixit [Deus] Abrahae: <i>Super
+unum montium, quem monstravero tibi <note>(Gen. XXII, 2)</note>
+          </i>?-- <i>Resp.</i> 
+Aiunt [ergo] Hebraei hunc montem esse, in
+quo postea templum conditum est, [in area urnae
+Jebusaei].</p>
+<p> <B>325</B> <i>Inter.</i> 203. Cur in tentatione Abrahae Deus
+dixit: <i>Tolle filium tuum charissimum, quem diligis,
+Isaac <note>(Gen. XXI, 12)</note>
+          </i>?-- <i>Resp.</i> Ut ex charitatis admonitione,
+<pb n="0545A"/>
+et nominis recordatione tentationis pondus
+accumularetur, et paternus affectus torqueretur
+ex memoria promissionis: cum ante Deus dixisset
+ad eum: <i>In Isaac vocabitur tibi semen.</i> Quasi [ <i>Ms.,</i> 
+quia] si ille occideretur, tota spes promissionis [ <i>Ms.,</i> 
+promissionum] frustraretur.</p>
+<p> <i>Inter.</i> 204. Et cur non statim licuit ei occidere
+filium, sed triduana itineris mora, eum immolaturus,
+secum ducere jussus est?-- <i>Resp.</i> Quatenus longitudine
+temporis, tentationis quoque augeretur incrementum.
+Nam per triduum iter protenditur, et per totum
+triduum crescentibus curis paterna viscera cruciantur:
+ut omni hoc spatio tam prolixo intueretur filium
+pater, cibum cum eo sumeret, ut [tot] noctibus
+puer penderet in amplexibus patris, inhaereret pectori,
+<pb n="0545B"/>
+cubitaret in gremio; quatenus per singula
+momenta in paterno affectu dolor occidendi filii accumularetur.</p>
+<p> <i>Inter.</i> 205. Si Abraham indubitanter et firmo
+animo cogitabat mactare puerum Domino in holocaustum,
+quid est quod dixit pueris suis: <i>Vos exspectate
+hic: ego et puer, cum adoraverimus, revertemur
+ad vos <note>(Gen. XXII, 5)</note>
+          </i>?-- <i>Resp.</i> [Igitur et dubitanti
+animo mactare puerum cogitabat, et indubitanti
+animo in Deum resuscitari credebat eum.] Idcirco
+utrumque laudis [ <i>Ms.,</i> laudabilis] est et in constantia
+offerendi, et in fide resuscitandi. Sciebat certissime
+Deum fallere non posse: et licet puer occideretur,
+promissionem tamen Dei salvam permanere. Unde
+<pb n="0545C"/>
+et Paulus apostolus per Spiritum sanctum didicerat,
+quid animi habuisset Abraham intra se, dum fidem
+ejus laudat [ <i>Ms.,</i> laudavit] dicens: Fide Abraham
+non haesitavit, cum unicum offerret, in quo acceperat
+promissionem [ <i>Ms.,</i> repromissiones], [cogitans] quia
+a mortuis eum resuscitare potens est Deus <i>
+            <note>(Rom. IV,
+20)</note>
+          </i>.</p>
+<p> <i>Inter.</i> 206. Unde aries iste, qui pro Isaac immolatus
+est <i>
+            <note>(Gen. XXII, 13)</note>
+          </i>, venerit, solet quaeri: an [de]
+terra ibi subito creatus esset, vel aliunde ab angelo
+allatus?-- <i>Resp.</i> Aries iste non putativus [ <i>Ms.,</i> putatus],
+sed verus esse credendus est. Ideo magis a
+doctoribus aestimatur, aliunde eum angelum attulisse,
+quam ibi de terra, post sex dierum opera,
+Dominum procreasse.</p>
+<p>
+          <pb n="0545D"/> <i>Inter.</i> 207. Quare appellavit Abraham nomen loci
+illius: <i>Dominus vidit <note>(Ibid. v. 14)</note>
+          </i>; cum nusquam sit
+quod Dominus non videat?-- <i>Resp. Vidit</i> pro <i>apparuit</i> 
+dixit: hoc est, videri fecit, sicut ibi: <i>Et nunc
+cognovi quia times Deum,</i> id est, feci ut cognoscaris
+[ <i>Ms.,</i> cognoscatur; <i>al.,</i> cognoscar], eo genere locutionis,
+dum per efficientem significatur id quod efficitur:
+sicut pigrum frigus dicimus, eo quod [pigros]
+faciat. Illud autem quod dixit: <i>Unde usque hodie
+dicitur Dominus in montem videbit.</i> Exinde apud Hebraeos
+proverbium venit [ <i>Ms.,</i> exiit] ut si quando in
+angustia constituti sunt, [et] Domini quoque optant
+auxilio sublevari, dicunt: <i>In monte Dominus videbit,</i> 
+hoc est, sicut Abrahae, miserebitur et nostri. Unde
+<pb n="0546A"/>
+et in signum dati arietis solent etiam nunc cornu
+clangere.</p>
+<p> <i>Inter.</i> 208. Vocavit [autem] angelus Domini Abraham
+secundo de coelo dicens: <i>Quia fecisti rem hanc
+et non pepercisti filio tuo unigenito propter me <note>(Ibid.,
+v. 16)</note>
+          </i>. Nunquid Abraham propter angelum non pepercit
+filio suo, et non propter Deum?-- <i>Resp.</i> [Aut
+enim] angeli nomine Dominus Christus significatus
+est, qui sine dubio Deus est, et manifeste a propheta
+dictus est, <i>magni consilii angelus.</i> Aut [quia] Deus
+[erat] in angelo; et [ <i>Edit.,</i> aut] ex persona Dei angelus
+loquebatur, sicut in prophetis etiam fieri solet.
+Nam in consequentibus hoc magis videtur apparere,
+ubi legitur: [ <i>Et] vocavit angelus Domini Abraham
+iterum de coelo, dicens: Per memetipsum juravi, dicit
+<pb n="0546B"/>
+Dominus.</i> </p>
+<p> <i>Inter.</i> 209. Quid est quod secundo ad Abraham
+eaedem et non aliae promissiones factae sunt <i>
+            <note>(Ibid.,
+v. 17)</note>
+          </i>?-- <i>Resp.</i> Significat duplex semen Abrahae
+futurum esse, unum carnale, aliud spirituale. Ideo
+dixit ei Dominus: [sic] erit semen tuum, sicut stellae
+coeli, et sicut arena maris: in stellis coeli, spirituales;
+in arena maris, carnales [volens intelligi ( <i>Edit.,</i> 
+intelliguntur)].</p>
+<p> <i>Inter.</i> 210. Cur [enim] nominavit Scriptura filios
+Nachor fratris Abrahae <i>
+            <note>(Ibid., vers. 20)</note>
+          </i>?-- <i>Resp.</i> 
+Quia de illis, vel de illorum stirpe aliquid celebre
+postea gestum esse legitur. Itaque Hus [ <i>Ms.,</i> Chus]
+unus erat, de cujus stirpe Job descendit. <B>326</B> Sic
+enim scriptum est in exordio voluminis ejus: <i>Vir
+<pb n="0546C"/>
+fuit in terra Hus</i> [Ms., <i>Chus] nomine Job.</i> Male igitur
+aestimabant [ <i>Ms.,</i> aestimant] quidam, Job de genere
+Esau natum, in cujus genere est Balam [ <i>Ms.,</i> de
+gente Esau. Secundus natu est de Melcha Buzi, ex
+cujus genere est Balam, etc.] ille divinus, ut Hebraei
+tradunt, qui in libro Job dicitur Heliu: primum vir
+sanctus [et] propheta Dei, postea per inobedientiam
+et desiderium munerum excaecatus, dum Israel maledicere
+coepit, divini vocabulo nuncupatus. [Diciturque
+in eodem libro: Et iratus Heliu filius Barachiel
+Buzites. De hujus videlicet Buzi radice descendens
+Cham vel pater ejus Damasci. Ipsa enim vocatur
+Aran, quae hic pro Syria scripta est et ipso nomine
+legitur in Isaia. Caseth quoque quartus est, a quo
+Casiadei, id est Chaldaei, postea vocati sunt. Bathuel,
+<pb n="0546D"/>
+de quo Rebecca et Laban pater Liae et Rachel.]</p>
+<p> <i>Inter.</i> 211. Cur una civitas Hebron tribus appellata
+est nominibus, videlicet, Hebron, Arbe, [et]
+Mambre <i>
+            <note>(Gen. XXIII, 2)</note>
+          </i>?-- <i>Resp. Hebron</i> [civitas] a
+Gigantibus, a quibus quondam condita est: et <i>Arbe</i> 
+a numero, videlicet quatuor, [habet nomen], quod
+ibi quatuor patriarchae sepulti sunt; Adam magnus
+humani generis pater; Abraham, [et] Isaac [et] Jacob.
+Haec eadem a quodam amicorum Abraham <i>Mambre</i> 
+ vocata est.</p>
+<p> <i>Inter.</i> 212. [Quaeritur] quid significat quod Abraham
+puero suo dicit: <i>Pone manum tuam super femur
+meum, et jura per Dominum Deum coeli (Gen. XXIV,
+<pb n="0547A"/>
+2, 3)</i>?-- <i>Resp.</i> Tradunt Hebraei quod in sanctificatione
+ejus, hoc est circumcisione, juraverit. Sed melius
+intelligendum est jurasse in semine Abrahae, hoc est
+Christo. Quia ipse Dominus Deus coeli in ea carne
+tum venturus erat, quae de illo femore propagata
+est.</p>
+<p> <i>Inter.</i> 213. Quomodo servus Abrahae in petitione
+signi augurationis vitio culpandus non est <i>
+            <note>(vers. 14)</note>
+          </i>?-- <i>Resp.</i> 
+Aliud est [enim] mirum aliquid petere,
+quod ipso miraculo significatur [ <i>Ms.,</i> quod pro ipso
+miraculo signum sit]; aliud [est etiam] humanos errores
+superstitiosa vanitate in auspiciis, augurationibus
+[et] divinationibus observare. Quaedam enim
+pacta [ <i>Ms.,</i> facta] sunt diabolicae familiaritatis, et
+non sine grandi peccato fiunt, quando fiunt. Illud
+<pb n="0547B"/>
+igitur superius petitionis genus comprobatio [ <i>Ms.,</i> 
+computatio fidei] seu conjunctio fidei est ad Deum;
+hoc posterius infidelitatis conjunctio ad diabolum.</p>
+<p> <i>Inter.</i> 214. Quid hoc, proficiscente Rebecca: <i>Soror
+nostra es, crescas in millia millium et haereditatem
+obtineat</i> [Ms., <i>possideat] semen tuum portas inimicorum
+suorum <note>(vers. 60)</note>
+          </i>? Num prophetae fuerunt, quia
+[ <i>Ms.,</i> qui] hoc dixerunt quod in futuro factum est
+[ <i>Ms.,</i> quod futurum factum fuerat]?-- <i>Resp.</i> Non
+prophetae fuerunt, aut vanitate tam magna optaverunt,
+sed eos, quae promiserat Deus Abrahae, latere
+non potuerunt.</p>
+<p> <i>Inter.</i> 215. Quae est exercitatio Isaac, qua se
+exercere dicitur in campo ad vesperam <i>
+            <note>(vers. 63)</note>
+          </i>?-- <i>Resp.</i> 
+Significat [autem] illa exercitatio orationem,
+<pb n="0547C"/>
+secundum illud quod Christus orabat in
+monte: ut etiam hinc Isaac typum Domini gesserit <i>
+            <note>(vers. 62)</note>
+          </i>.</p>
+<p> <i>Inter.</i> 216. Quae est illa terra Austri, ubi habitabat
+Isaac, revertente servo patris sui cum Rebecca?-- <i>Resp.</i> 
+[Terra Austri] significat terram illam [ <i>Ms.,</i> 
+Gerara] unde a patre ad immolandum [quondam]
+fuerat adductus <i>
+            <note>(vers. 65)</note>
+          </i>.</p>
+<p> <i>Inter.</i> 217. Quid est theristrum, quo se operuit
+Rebecca?-- <i>Resp.</i> Pallii genus est, ut nunc sunt
+Arabica vestimenta [ <i>Ms.,</i> teristrum pallium dicitur,
+genus etiam nunc Arabici vestimenti], quibus mulieres
+provinciae illius velantur.</p>
+<p> <i>Inter.</i> 218. Cur Abraham post promissum sibi et
+<pb n="0547D"/>
+natum Isaac, in quo ei multiplicatio prolis, et benedictio
+gentium promissa est a Deo, aliam voluit ducere
+uxorem <i>
+            <note>(Gen. XXV, 1)</note>
+          </i>?-- <i>Resp.</i> Non propter
+incontinentiam, cum jam esset grandaevus; sed sicut
+Agar et Ismael significant carnales Veteris Testamenti;
+sic Cethura et filii ejus significant haereticos,
+qui se ad Novum Testamentum pertinere existimant.
+Sed utraeque concubinae dicuntur; sic enim
+dicitur: <i>Filiis [autem] concubinarum largitus est
+munera <note>(vers. 6)</note>
+          </i>. Sola Sarra uxor semper vocatur.</p>
+<p> <i>Inter.</i> 219.--Quae est [ista] Cethura, aut unde genus
+duxit [ <i>Ms.,</i> ducens]?-- <i>Resp.</i> [Cethura interpretatur
+copulata, aut vincta; quam ob causam] suspicantur
+Hebraei <B>327</B> eamdem esse Agar quae, Sarra mortua,
+ex concubina transierit in uxorem [ <i>Al.,</i> facta sit
+<pb n="0548A"/>
+uxor]. Et sic videtur [depositi jam] Abrahae aetas
+excusari, ne senex post mortem uxoris vetulae novis
+nuptiis arguatur lascivisse. [Fertur] quoque quia
+filii Abrahae, qui ei de Cethura nati sunt, [occupaverunt
+terram quae Arabia vocatur, usque ad maris
+Rubri] littora. Dicitur autem unus ex posteris Abrahae,
+qui appellatur Asser [ <i>Ms.,</i> appellabatur Assur],
+duxisse adversus Lubian [ <i>Ms.,</i> Laban] exercitum,
+et ibi devictis hostibus consedisse, ejusque posteros
+ex nomine Atavi Africam nuncupasse. Alios quoque
+filios Abrahae ex Cethura occupasse Judeae regiones
+[ <i>Ms.,</i> Indiam regionem] aestimatur.</p>
+<p> <i>Inter.</i> 220. Quomodo convenit Abrahae tam sancto
+viro quod dicitur: <i>Et deficiens mortuus est <note>(Gen.
+XXV, 8)</note>
+          </i>?-- <i>Resp.</i> In Hebraeo non habetur <i>deficiens,</i> 
+<pb n="0548B"/>
+sed a Septuaginta Interpretibus additum est.</p>
+<p> <i>Inter.</i> 221. Quid [est] quod plenus dierum dicitur?-- <i>Resp.</i> 
+Quod lucis et diei operibus plenus occubuerit.</p>
+<p> <i>Inter.</i> 222. Quid est quod dicit Scriptura de filiis
+Ismael: <i>Habitaverunt ab Ebila usque ad Sur, quae est
+contra faciem Aegypti <note>(vers. 18)</note>
+          </i>?-- <i>Resp.</i> Ebila est
+regio quam circumfluit [ <i>Ms.,</i> circuit] Phison ex paradiso
+fluens, dicta a quodam Ebila nepote Noe: et
+est solitudo contra faciem Aegypti. Sur quoque est
+solitudo inter Cades et Barad, extendens desertum
+usque ad mare Rubrum et Aegypti confinia.</p>
+<p> <i>Inter.</i> 223. Quid est quod dicitur de Ismaele <i>
+            <note>(vers.
+16)</note>
+          </i>, quod duodecim generasset principes, vel duces
+[qui regionibus vel tribubus nomina dederunt ( <i>omissa
+<pb n="0548C"/>
+in ms.</i> )]?-- <i>Resp.</i> Significat quod singuli filiorum
+Ismaelis [regionibus vel tribubus nomina dederunt],
+e quibus primogenitus ejus fuit Nabaioth [ <i>Ms.,</i> Nabaoth; <i>al.,</i> 
+ Nabeoth], a quo omnis regio ab Euphrate
+ad mare Rubrum Nabathena usque hodie dicitur,
+quae pars est Arabiae. Nam et familiae eorum
+oppidaque et pagi ac munita castella, et tribus horum
+appellatione celebrantur. Ab uno ex his Cedaar in
+deserto, Eoduma alia regio, et Hemanea [ <i>Ms.,</i> Themana]
+ad austrum et Cedema ad Orientem dicitur.</p>
+<p> <i>Inter.</i> 224. Quid est quod dicitur de eodem Ismaele: <i>Coram omnibus fratribus suis obiit 
+ <note>(vers. 17)</note>
+          </i>? vel qui
+sunt fratrum nomine dicti [ <i>Ms.,</i> censiti]?-- <i>Resp.</i> 
+Id est, in manibus omnium liberorum [ <i>Ms.,</i> filiorum]
+suorum mortuus est, superstitibus omnibus liberis,
+<pb n="0548D"/>
+et nullo prius morte praerepto. Fratres autem pro
+filiis appellari, ad Jacob Laban demonstrat dicens: <i>Ponatur coram [fratribus meis et] fratribus tuis, ut
+judicent inter nos 
+ <note>(Gen. XXXI, 37)</note>
+          </i>. Nec enim legimus
+alios fratres Jacob ibi habere, exceptis liberis suis.</p>
+<p> <i>Inter.</i> 225. Quaeritur quo ierit Rebecca interrogare
+Dominum, cum parvuli [ejus] in utero collidebantur <i>
+            <note>(Gen. XXV, 22)</note>
+          </i> 
+?-- <i>Resp.</i> Forte ad locum ubi aram
+constituerat Abraham, orare venit: vel [etiam] erant
+aliqui [tales] in eo tempore homines Dei, in quibus
+posset Deus interrogari.</p>
+<p> <i>Inter.</i> 226. An secundum historiam vel etiam
+allegoriam intelligendum est quod Dominus respondit
+Rebeccae: <i>Duae gentes sunt in utero tuo et duo
+<pb n="0549A"/>
+populi ex ventre tuo dividentur, populusque populum
+superabit, et major serviet minori <note>(vers. 23)</note>
+          </i>?-- <i>Resp.</i> 
+Secundum utrumque modum: spiritualiter vero sic
+solet intelligi quod dictum est, [ut] in Esau figuratus
+sit major populus Dei, hoc est, Israeliticus secundum
+carnem; per Jacob autem figuratus est ipse Jacob
+in populo Christiano, secundum spiritualem progeniem
+propagato [ <i>Ms.,</i> quam propagavit]. Sed
+etiam historica proprietate invenitur hoc responsum
+esse completum, ubi populus Israel, hoc est, Jacob
+minor filius superavit Idumaeos, quos [ <i>Ms.,</i> hoc est,
+gentem quam . . . ] propagavit Esau, eosque fecit tributarios
+per David, quod diu fecit scilicet usque
+[ <i>Ms.,</i> quandiu fuerunt usque . . . ] ad regem sub quo
+Idumaei rebellaverunt, et jugum Israeliticum a cervice
+<pb n="0549B"/>
+sua deposuerunt.</p>
+<p> <i>Inter.</i> 227. Quae sunt primogenita quae Esau vendidit
+Jacob fratri suo <i>
+            <note>(vers. 31)</note>
+          </i>?-- <i>Resp.</i> Tradunt
+Hebraei omnes primogenitos fungi solitos officio sacerdotali
+[ <i>Ms.,</i> sacerdotum] antequam Aaron in sacerdotem
+[ <i>Ms.,</i> sacerdotium] eligeretur; et habuisse vestimenta
+sacerdotalia, quibus induti victimas Deo
+offerebant: et haec esse vestimenta <B>328</B> Esau, quibus
+Rebecca induit Jacob filium suum, quorum
+odore pater oblectatus benedictionis initium astruit <i>
+            <note>(Gen. XXVII, 15)</note>
+          </i>.</p>
+<p> <i>Inter.</i> 228. Si viri justi voluntas bona est, quid est
+quod Isaac non Esau, quem voluit, sed Jacob, quem
+noluit, benedixit?-- <i>Resp.</i> Justi hominis, quantum
+ad conscientiam pertinet, voluntas bona est; quantum
+<pb n="0549C"/>
+autem ad praescientiam [ <i>Ms.,</i> praesentiam] immunis
+est ab adversis. Deus enim solus est qui de
+futuris judicat. Ac per hoc Isaac justus, quantum ad
+praesentem statum [ <i>Ms.,</i> humanitatem] pertinet, dignum
+esse majorem filium benedictione putabat [magis].
+Sed Deus, occultorum cognitor, minorem mereri
+benedictionem ostendit, [ut in benedictione non
+hominis ostenderit esse beneficium, sed Dei ( <i>Edit.,</i> 
+ut benedictionem non hominis, sed Dei ostenderet)].
+Ideo dictum est in Numeris ad Moysen et Aaron sacerdotem: <i>Ponite nomen meum super filios Israel,
+ego Dominus benedicam eos 
+ <note>(Num. VI, 27)</note>
+          </i>. Sacerdotis
+est benedicere, Dei est effectum tribuere benedictionis.
+Unde intellexit Isaac per spiritum prophetiae,
+a Deo benedictionem super minorem filium praedestinatam,
+<pb n="0549D"/>
+dicens: <i>Benedixi ei, et erit benedictus <note>(Gen.
+XXVII, 33)</note>
+          </i>.</p>
+<p> <i>Inter.</i> 229. Quid est quod Jacob dixit: <i>Terribilis
+est locus iste, non est hic aliud nisi domus Dei et porta
+coeli <note>(Gen. XXVIII, 17)</note>
+          </i>?-- <i>Resp.</i> Haec verba ad prophetiam
+pertinent, quod [ <i>Ms.,</i> quia] futurum erat in
+terra promissionis, Deum verum timere et colere,
+tabernaculumque ei fieri: eumque, qui est super
+omnia benedictus Deus, pedibus [suis] ambulare in
+ea. Portam autem coeli sic intelligere debemus, tanquam
+inde fiat aditus credentibus ad capessendum
+regnum coelorum.</p>
+<p> <i>Inter.</i> 230. Cur Jacob oleum fudit super lapidem,
+quem erexit in titulum <i>
+            <note>(vers. 18)</note>
+          </i>?-- <i>Resp.</i> Non ex
+<pb n="0550A"/>
+idololatria [ <i>Ms.,</i> non idololatriae fecit simile]: nec
+enim tunc, nec postea frequentavit lapidem adorando,
+aut ei sacrificando; sed signum fuit prophetiae evidentissimae
+[ <i>Ms.,</i> in prophetia evidentissima] constitutum,
+quod [ <i>Ms.,</i> quae] pertinet ad unctionem. Unde
+et Christi nomen a chrismate est.</p>
+<p> <i>Inter.</i> 231. [Quaerendum est] quomodo dictum sit: <i>Servivit Jacob pro Rachel septem annis, et videbantur
+illi pauci dies 
+ <note>(Gen. XXIX, 20)</note>
+          </i>; cum magis [etiam]
+breve tempus longum esse soleat amantibus?-- <i>Resp.</i> 
+Dictum est [ergo] propter laborem servitutis,
+quem facilem et levem amor faciebat.</p>
+<p> <i>Inter.</i> 232. Post servitutem septem annorum Jacob,
+soceri sui fraude deceptus, copulatus est Liae;
+an etiam post alios septem servitutis annos Rachel
+<pb n="0550B"/>
+accepturus erat?-- <i>Resp.</i> Non [igitur], ut quidam
+male aestimant, post septem annos alios Rachel accepit
+uxorem; sed post septem dies nuptiarum primae;
+nam sequitur: <i>Et ingressus est ad Rachel, et dilexit
+Rachel magis quam Liam, et servivit ei septem annis
+aliis <note>(vers. 30)</note>
+          </i>.</p>
+<p> <i>Inter.</i> 233. [An] duae ancillae Bala et Zelpha uxores,
+an concubinae dicendae sunt <i>
+            <note>(Gen. XXX, 4, 9)</note>
+          </i>?-- <i>Resp.</i> 
+Forte omnis concubina, uxor; non autem
+[omnis] uxor concubina, more loquendi in Scripturis
+[ <i>Ms.,</i> Scripturarum], appellatur, id est, ut Sarra
+et Rebecca, [Lia] et Rachel concubinae dici non possint:
+Agar vero et Cethura, et Bala et Zelpha et
+uxores et concubinae.</p>
+<p> <i>Inter.</i> 234. Quomodo pro aspectu virgarum variarum
+<pb n="0550C"/>
+varii pecorum fetus nascebantur <i>
+            <note>(vers. 38)</note>
+          </i>?-- <i>Resp.</i> 
+Observabat Jacob tempora quibus pecora
+ascendebantur, et post calorem diei ad potandum
+avida pergebant: discolores virgas hic ponebat in
+canalibus, et admissis arietibus et hircis in ipsa potandi
+aviditate oves et capras faciebat ascendi, ut ex
+duplici desiderio, dum avide bibunt et ascenduntur
+a maribus, tales fetus conciperent, quales umbras
+arietum et hircorum desuper ascendentium in aquarum
+speculo contemplabantur. Ex virgis enim in
+canalibus positis varius [etiam] erat imaginum color.
+Nec mirum hanc in conceptu feminarum esse naturam,
+ut quales perspexerint, sive mente conceperint.
+in extremo voluptatis aestu, quo concipiunt, talem
+<pb n="0550D"/>
+sobolem procreent, cum hoc ipsum etiam in equarum
+gregibus apud Hispanos dicatur fieri. Et Quintilianus
+in ea controversia: in qua accusabatur matrona
+quaedam, quae Aethiopem pepererat [ <i>Ms.,</i> 
+quod . . . pepererit], pro defensione illius argumentetur,
+in hoc conceptu [ <i>Ms.,</i> hanc conceptus] esse naturam,
+quam supra <B>329</B> diximus. Et multa dicuntur
+similia [ <i>Ms.,</i> similiter] fieri in animalium fetibus.
+[Sed] et mulieri accidisse traditur, ut scriptum reperitur
+in libris antiquissimi et peritissimi medici Hippocratis,
+quae suspicione adulterii fuerat punienda,
+cum pulcherrimum puerum peperisset, utriusque
+parentis generi [ <i>Ms.,</i> utrique parenti generique] dissimilem,
+nisi memoratus medicus solvisset quaestionem,
+illis admonitis, quaererent, si forte aliqua talis
+<pb n="0551A"/>
+pictura esset in cubiculo; qua inventa, mulier a
+suspicione liberata est.</p>
+<p> <i>Inter.</i> 235. Quare Jacob primi temporis sua esse
+voluit, et serotina Laban? vel [ <i>Ms.,</i> et] cur hac arte
+non sua magis omnia esse fecit?-- <i>Resp.</i> Jacob
+prudens et callidus justitiam et aequitatem in nova
+arte servabat. Si enim omnes agnos et haedos varios
+pecora procreassent, erat aliqua suspicio [doli], et
+aperte huic rei Laban invidus contraiisset. Ergo ita
+omnia temperavit, ut ipse fructum sui laboris acciperet,
+et Laban non penitus spoliaretur. Si quando
+oves et caprae primo tempore ascendebantur, quia
+vernus est fetus, ante ipsas ponebat virgas, ut varia
+soboles nasceretur. Quaecunque oves et caprae sero
+quaerebant mares, ante harum oculos non ponebat,
+<pb n="0551B"/>
+ut unius coloris pecora nascerentur: et quicquid
+primum nascebatur, suum erat, quia [discolor et]
+varium erat: quicquid postea, Laban: unius enim,
+tam nigri quam albi coloris, pecus oriebatur.</p>
+<p> <i>Inter.</i> 236. Cur nec Jacob fraudis in hoc [facto]
+arguendus est?-- <i>Resp.</i> Per hoc cogit inquiri prophetiam,
+et aliquam figuratam significationem res
+ista, quam sine dubio ut propheta fecit Jacob. Non
+enim tale aliquid, nisi revelatione spirituali eum fecisse
+credendum est.</p>
+<p> <i>Inter.</i> 237. Quomodo decem vicibus dicit Jacob
+socero suo, mutasse eum mercedem suam <i>
+            <note>(Gen. XXXI,
+41)</note>
+          </i>?-- <i>Resp.</i> Hic est sensus, quod per singulos fetus
+semper Laban conditionem mutaverit. Si videbat
+varium nasci pecus [post fetum] dicebat: Nolo [ <i>F.,</i> 
+<pb n="0551C"/>
+volo] in futurum varia mihi nascantur. Rursum cum
+vidisset unius coloris nasci pecora [Jacob quoque,
+hoc audito, virgas in canalibus non ponebat] dicebat:
+futuros fetus unius coloris pecora mihi procreabunt.
+Et quid plura? usque ad decem vices semper
+[a Laban pecoris sui] Jacob mutata conditio est:
+et quodcunque sibi proposuerat Laban, ut nasceretur,
+in contrarium colorem vertebatur. Ne cui autem
+in sex annis decem pariendi vices incredibiles videantur,
+lege Virgilium, in quo dicitur:
+<l>Bis gravidae pecudes . . . . .</l> 
+Natura autem Italicarum ovium et Mesopotamiae una
+esse perhibetur.</p>
+<p> <i>Inter.</i> 238. Quare constituit Jacob lapidem super
+titulum <i>
+            <note>(vers. 45)</note>
+          </i>?-- <i>Resp.</i> Diligenter animadvertendum
+<pb n="0551D"/>
+est quod istos titulos in rei cujuscunque testimonium
+constituebant, non ut eos pro diis colerent,
+sed ut eis aliquid significarent.</p>
+<p> <i>Inter.</i> 239. Quid est quod <i>Jacob juravit per timorem
+patris sui Isaac <note>(vers. 53)</note>
+          </i>?-- <i>Resp.</i> Per Deum
+utique, quem timebat Isaac pater ejus, jurare intelligitur.
+Quem timorem etiam superius commendavit,
+cum diceret: <i>Deus patris mei Abrahae, et timor
+patris mei Isaac <note>(vers. 42)</note>
+          </i>.</p>
+<p> <i>Inter.</i> 240. Quae sunt castra Dei, quae vidit Jacob
+in itinere <i>
+            <note>(Gen. XXXII, 1, 2)</note>
+          </i>?-- <i>Resp.</i> Nulla dubitatio
+est quin angelorum fuerit multitudo. Ea quippe
+in Scripturis militia coeli nominari solet.</p>
+<p> <i>Inter.</i> 241. Quomodo fidem habuit Jacob, quandoquidem
+<pb n="0552A"/>
+tantum timuit Esau fratrem suum <i>
+            <note>(vers. 7)</note>
+          </i>?-- <i>Resp.</i> 
+Satis in verbis ejusdem Jacob, quae sequuntur,
+et humana infirmitas, et fides pietatis apparet;
+ut et Deus liberaret eum et quae promisit impleret.
+Admonendi sumus tamen [ <i>Ms.,</i> enim] hoc exemplo,
+ut quamvis credamus in Deum, faciamus tamen quae
+facienda sunt [ab hominibus] in praesidium salutis:
+ut praetermittentes ea Deum tentare non videamur.</p>
+<p> <i>Inter.</i> 242. Quomodo ergo Jacob ab eo postulat
+benedici, cui luctando praevaluit <i>
+            <note>(vers. 26)</note>
+          </i>?-- <i>Resp.</i> 
+Magna [haec] est de Christo prophetia. Duplex enim <B>330</B> 
+ [hic] Jacob intelligitur, id est, carnalis et spiritualis.
+Praevaluit enim Jacob Christo, vel potius
+praevalere visus est super eos Israelitas, a quibus
+<pb n="0552B"/>
+crucifixus est Christus; et ab eo benedicitur [Israeliticus]
+in eis qui crediderunt in Christum; ex quibus
+erat qui dicebat: <i>Et ego Israelita ex genere Abrahae,
+ex tribu Benjamin <note>(Rom. XI, 1)</note>
+          </i>. Unus ergo atque
+idem Jacob et claudus et benedictus: claudus in latitudine
+femoris, tanquam in multitudine generis,
+de quo dictum est: <i>et claudicaverunt a semitis suis <note>(Psal. XVII, 26)</note>
+          </i>.
+Benedictus autem in eis, de quibus
+dictum est: <i>Reliquiae per electionem gratiae salvae
+factae sunt <note>(Rom. XII, 5)</note>
+          </i>.</p>
+<p> <i>Inter.</i> 243. Quae est causa immutati nominis Jacob,
+ut Israel vocaretur <i>
+            <note>(Gen. XXXII, 28)</note>
+          </i>?-- <i>Resp.</i> Varia
+hujus nominis interpretatio aestimatur; sed beatus
+Hieronymus taliter de ejus interpretatione dixit:
+<pb n="0552C"/>
+sensus itaque hic est: non vocabitur nomen tuum
+supplantator, hoc est, Jacob; sed vocabitur princeps
+cum Deo, hoc est, Israel. Quomodo enim ego princeps
+sum, sic [et] tu, qui mecum luctari potuisti,
+princeps vocaberis. Si autem cum Deo sive angelo
+(quoniam plerique varie interpretantur) pugnare potuisti,
+quanto magis cum hominibus, hoc est, [cum]
+Esau, [quem] formidare non debes.</p>
+<p> <i>Inter.</i> 244. Quid [sibi vult] quod Jacob ait [fratri
+suo]: <i>Sic vidi faciem tuam, quasi viderem faciem Dei <note>(Gen. XXXIII, 10)</note>
+          </i>.
+Utrum paventis et perturbati animi
+verba usque in hanc adulationem proruperunt?-- <i>Resp.</i> 
+Haec verba fraterna sunt et benigno animo
+dicta, quoniam post benignam susceptionem metus
+ipse transierat. Et fortassis Dei nomine angelorum
+<pb n="0552D"/>
+aliquem vel sanctorum [ <i>Ms.,</i> vel aliquem sanctum]
+hoc loco intelligere debemus, secundum Apostolum,
+qui dixit: <i>Etsi sunt qui dicuntur dii, sive in coelo, sive
+in terra, quemadmodum sunt dii multi et domini multi <note>(I Cor. VIII, 5)</note>
+          </i>.</p>
+<p> <i>Inter.</i> 245. Quomodo promisit Jacob fratri suo, ut
+sequeretur vestigia ejus cum alio itinere tenderet <i>
+            <note>(Gen. XXXIII, 14)</note>
+          </i> 
+?-- <i>Resp.</i> Forte ad horam sequebatur.
+Vel primo [veraci animo] promiserat, sed aliud
+postea [cogitando [ <i>Edit.,</i> cogitabat] delegit].</p>
+<p> <i>Inter.</i> 246. Quomodo duo filii Jacob tantam caedem
+et depraedationem per se in terra aliena facere potuerunt <i>
+            <note>(Gen. XXXIV, 25)</note>
+          </i> 
+?-- <i>Resp.</i> Multitudo [enim]
+non parva erat cum Jacob, qui plurimum ditatus
+<pb n="0553A"/>
+fuit: sed filii ejus in hoc facto nominantur, qui ejusdem
+facti principes et auctores fuerunt.</p>
+<p> <i>Inter.</i> 247. Quid est quod Jacob dixit domui suae: <i>Projicite deos alienos qui in medio sunt vestri 
+ <note>(Gen.
+XXXV, 2)</note>
+          </i>? Et iterum: <i>Dederunt ei omnes deos alienos,
+quos habebant, et inaures quae in auribus eorum
+erant <note>(vers. 4)</note>
+          </i>. Quae si ornamenta erant, ad idololatriam
+non pertinebant?-- <i>Resp.</i> Intelligendum est,
+has inaures phylacteria fuisse deorum alienorum.
+Nam Rebeccam a servo Abrahae inaures accepisse
+Scriptura testatur: quod non fieret, si eis inaures
+habere ornamenti gratia non liceret. Ergo illae inaures,
+quaecunque [ <i>Edit.,</i> quae cum] idolis datae sunt,
+ut dictum est, idolorum phylacteria fuerunt.</p>
+<p> <i>Inter.</i> 248. Quare secundo dicitur ad Jacob <i>(vers.
+<pb n="0553B"/>
+10)</i>: <i>Non vocaberis Jacob, sed Israel erit nomen
+tuum: et appellavit eum Israel?--Resp.</i> Dudum nequaquam
+ei ab angelo nomen imponitur, sed quod
+imponendum sit ei a Deo praedicitur. Quod igitur
+[ibi] futurum promittitur, hinc dicitur expletum. Nimirum
+nomen hoc ad illam recte intelligitur pertinere
+promissionem, ubi sic videbitur Deus, quomodo
+non est ante a patribus suis visus.</p>
+<p> <i>Inter.</i> 249. Quae est Effrata, ubi Jacob Rachel uxorem
+suam condidisse dicitur <i>
+            <note>(vers. 19, 20)</note>
+          </i>?-- <i>Resp.</i> 
+Effrata et Bethleem unius verbi vocabulum est sub
+interpretatione consimili: siquidem in frugiferam
+domum, et domum panis vertitur, propter eum panem
+qui de coelo descendisse dicitur.</p>
+<p> <i>Inter.</i> 250. Ubi est turris gregis, juxta quam dicitur
+<pb n="0553C"/>
+Jacob habitasse <i>
+            <note>(vers. 21)</note>
+          </i>?-- <i>Resp.</i> Juxta Bethleem,
+ubi [vel] angelorum grex in Domini ortu cecinit:
+vel ubi Jacob pascens pecora sua loco nomen
+imposuit: vel, quod verius est, quod vaticinio futurorum
+tunc mysterium monstrabatur [ <i>Ms.,</i> quia
+vaticinatio futurorum jam tunc per mysterium monstrabatur].</p>
+<p> <i>Inter.</i> 251. Quid est quod de Isaac dicitur: <i>Et
+consumptus aetate mortuus est, et appositus populo
+suo <note>(Gen. XXXV, 29)</note>
+          </i>? Quomodo consumptus, vel cui
+populo appositus? <B>331</B> -- <i>Resp.</i> Consumptus aetate,
+id est, perfectus aetate. Verum angelorum populo vel
+sanctarum animarum apponuntur, qui hanc vitam
+Deo placentes finiunt. Tunc dicuntur apponi, quando
+nulla jam remanet sollicitudo tentationum, et periculum
+<pb n="0553D"/>
+peccatorum. Quod intuens Scriptura ait: <i>Ante
+mortem ne laudes hominem quemquam <note>(Eccli. XI,
+30)</note>
+          </i>.</p>
+<p> <i>Inter.</i> 252. Quomodo Scriptura dicit, post mortem
+Isaac patris sui, Esau abscessisse de terra Chanaan,
+et habitasse in monte Seir <i>
+            <note>(Gen. XXXVI, 8)</note>
+          </i>;
+cum veniente de Mesopotamia Jacob legatur <i>
+            <note>(Gen.
+XXXII, 3)</note>
+          </i> eum misisse nuntios ad fratrem suum in
+terra Seir, regionis Edom, cum ibi habitaret tunc
+temporis [ <i>Ms.,</i> eumque ibi habitasse tunc temporis]?-- <i>Resp.</i> 
+In promptu est cogitare quod scilicet Esau,
+posteaquam in Mesopotamiam frater ejus abscessit,
+<pb n="0554A"/>
+noluit habitare cum parentibus suis, [sive] ex illa
+commutatione [ <i>Ms.,</i> commotione] qua dolebat se
+benedictione fraudatum; sive causa uxorum suarum,
+quas odiosas videbat esse parentibus, et coeperat
+habitare in monte Seir. Deinde post reditum
+Jacob fratris sui, facta inter eos concordia, reversus
+est et ipse ad parentes; et cum mortuum patrem
+simul sepelissent, quia eos plurimum ditatos
+terra illa, sicut scriptum est, minime capiebat, abscessit
+rursus in Seir, et ibi propagavit gentem Idumaeorum.</p>
+<p> <i>Inter. 253. Erant [autem] filii Jacob duodecim <note>(Gen. XXXV, 22)</note>
+          </i>; et computatis omnibus, Benjaminque,
+et addidit: <i>Hi filii Jacob, qui nati sunt ei in Mesopotamia
+Syriae <note>(vers. 26)</note>
+          </i>; dum constat Benjamin
+<pb n="0554B"/>
+natum esse in Chananaea, quomodo tunc duodecim
+nasci dicuntur in Mesopotamia?-- <i>Resp.</i> Nulla
+est [ergo] facilior solutio hujus quaestionis, quam
+ut per synecdochen accipiatur. Ubi enim major pars
+est aut fortior [ <i>Ms.,</i> potior], solet ejusdem nomine
+etiam illud comprehendi quod ad ipsum nomen
+[non] pertinet.</p>
+<p> <i>Inter.</i> 254. Quomodo impletum somnium Joseph,
+quo dicit se vidisse solem et lunam, et undecim stellas
+adorasse se <i>
+            <note>(Gen. XXXVII, 9)</note>
+          </i>; dum constat, eo
+regnante in Aegypto, matrem ejus Rachel multo
+ante esse defunctam; imo nec patrem [ejus] legimus
+eum adorasse?-- <i>Resp.</i> [Ergo] in Christo facilius
+[ <i>Edit.,</i> facile] est somnii intelligere perfectionem:
+huic enim <i>datum est nomen, quod est super
+<pb n="0554C"/>
+omne nomen, ut in nomine ejus</i> [Ms., <i>Jesu] flectatur
+omne genu coelestium, terrestrium et infernorum <note>(Philip.
+II, 10)</note>
+          </i>.</p>
+<p> <i>Inter.</i> 255. Quaeritur quare Isamelitas Scriptura,
+quibus a fratribus venditus est Joseph, etiam Madianitas
+vocet <i>
+            <note>(Gen. XXXVII, 28)</note>
+          </i>; cum Ismael sit de
+Agar filius Abrahae, Madianitae vero de Cethura?-- <i>Resp.</i> 
+Quia Scriptura de Abraham dixerat <i>
+            <note>(Gen.
+XXV, 6)</note>
+          </i> quod munera dedisset filiis concubinarum
+suarum, Agar scilicet et Cethurae; et divisit [ <i>Ms.,</i> 
+dimiserit] eos ab Isaac filio suo in terra [ <i>Ms.,</i> terram]
+Orientis. Itaque unam gentem fecisse intelligendi
+sunt.</p>
+<p> <i>Inter.</i> 256. Quomodo intelligendum illud [quod]
+Jacob [dicit]: <i>Descendam ad filium meum lubens in
+<pb n="0554D"/>
+infernum <note>(Gen. XXXVII, 35)</note>
+          </i>.-- <i>Resp.</i> Perturbati et
+dolentis verba sunt, mala sua etiam hinc exaggerantis.
+Vel etiam inferni nomine sepulcrum significavit,
+quasi diceret: In luctu maneo, donec me terra
+suscipiat [sepultum], sicut illum.</p>
+<p> <i>Inter.</i> 257. Qualiter historia de Juda et tribus
+filiis ejus et uxore ejus Thamar <i>
+            <note>(Gen. XXXVIII)</note>
+          </i> intra
+tam paucos annos compleri potuit? [Cum ergo
+anno XIV aetatis suae venditus fuisse credatur;
+XIII annos peregerat in Aegypto ignotus Pharaoni;
+ad hos enim tredecim annos accesserunt VII anni
+ubertatis, et facti sunt anni XX: his adduntur duo;
+<pb n="0555A"/>
+quia secundo anno famis Jacob introivit in Aegyptum
+cum filiis suis, et inveniuntur XXII anni, quibus abfuit
+Joseph a patre et a fratribus suis. Quo medio
+tempore quomodo fieri potuerunt]?-- <i>Resp.</i> Solet
+[enim] Scriptura sancta per recapitulationem multa
+proferre. Aliquot ergo annis ante venditum Joseph
+haec fieri coepisse intelligi datur. Etiam mox, ut
+adolesceret Judas, incidit [ <i>Ms.,</i> coepit incidisse] in
+amorem ejus, quam duxit uxorem, nondum vendito
+Joseph in Aegyptum.</p>
+<p> <i>Inter.</i> 258. Cur dixit de Thamar: Depositis vestimentis
+viduitatis suae <i>
+            <note>(vers. 14)</note>
+          </i>?-- <i>Resp.</i> Ut intelligatur
+[ <i>Ms.,</i> quatenus intelligeres], ex temporibus
+patriarcharum certa et sua fuisse vestimenta
+viduarum, non utique talia qualia conjugatarum.</p>
+<p>
+          <pb n="0555B"/> <B>332</B> <i>Inter.</i> 259. Quare dixit Judas: Justior est
+Thamar quam ego <i>
+            <note>(Gen. XXXVIII, 26)</note>
+          </i>?-- <i>Resp.</i> 
+Thamar in bivio sedens vel capeto; ubi diligentius
+debet viator aspicere, quod iter gradiendi capiat;
+non ut vagam turpitudinis libidinem impleret, sed
+ut liberos a socero susciperet, justiore causa, quam
+socer: ille enim libidinis, illa liberorum gratia: et
+ideo in comparatione ejus minus male fecerat.</p>
+<p> <i>Inter.</i> 260. Si Phares inde sortitus est nomen
+divisionis, quia diviserat membranam secundam
+[ <i>Ms.,</i> secundarum], unde Zara [sic] nomen accepit <i>
+            <note>(vers. 29, 30)</note>
+          </i>?
+ <i>Resp.</i> Zara interpretatur <i>Oriens.</i> 
+Sic igitur vocatur, vel quia primus apparuit, vel
+quod plurimi ex eo nati sunt justi, sicut in Paralipomenon
+legimus <i>
+            <note>(I Par. II, 4)</note>
+          </i>.</p>
+<p>
+          <pb n="0555C"/> <i>Inter.</i> 261. Cur gentiles homines qui fuerunt in
+carcere cum Joseph, praesagia futurorum viderunt <i>
+            <note>(Gen. XL, 5)</note>
+          </i> 
+?-- <i>Resp.</i> Non pro suis meritis, sed
+ut magnificaretur Joseph, et manifestaretur qui latebat.</p>
+<p> <i>Inter.</i> 262. Quid [sunt] tres propagines <i>
+            <note>(vers. 10)</note>
+          </i>?-- <i>Resp.</i> 
+Tres [propagines sunt tres] rami.</p>
+<p> <i>Inter.</i> 263. Cur Pharao et Herodes dies nativitatis
+suae honoribus festivos habuerunt <i>
+            <note>(vers. 20)</note>
+          </i>?-- <i>Resp.</i> 
+Eo quod putaverunt quod hora nativitatis
+eorum eos [ <i>Ms.</i> se] ordinasset in regnum: similem
+rem facientes adoratione, ut quorum erat par impietas,
+esset una solemnitas.</p>
+<p> <i>Inter.</i> 264. Quid est quod Pharao dixit: <i>Putabam
+<pb n="0555D"/>
+me stare super flumen <note>(Gen. XLI, 1)</note>
+          </i>?-- <i>Resp.</i> 
+Id [ <i>Ms.,</i> Idem] est quod in alio loco legitur: <i>Ecce
+ego super fontem aquae sto <note>(Gen. XXIV, 13)</note>
+          </i>. Hoc genere
+locutionis et in psalmo dicitur: <i>Qui fundavit
+terram super aquam</i> [Ms., <i>aquas</i> ]. [Non coguntur
+homines putare sicut navem natare terram super
+aquas]. Secundum hanc [enim] locutionem [recte]
+intelligitur, quod altior sit terra quam aqua. Altius
+quippe ab aquis sustollitur, ubi habitant terrena
+animalia.</p>
+<p> <i>Inter.</i> 265. Quomodo multitudo [frugum] arenae
+[multitudini] comparatur <i>
+            <note>(Gen. XLI, 49)</note>
+          </i>?-- <i>Resp.</i> 
+Quia sicut arena innumerabilis est, ita multitudo
+frugum usitato numero comprehendi non potest
+[ <i>Ms.,</i> poterat].</p>
+<p>
+          <pb n="0556A"/> <i>Inter.</i> 266. Quomodo de viro sancto Joseph intelligere
+debemus, quod inebriasset fratres suos <i>
+            <note>(Gen.
+XLIII, 34)</note>
+          </i> -- <i>Resp.</i> Ebrietas secundum Hebraeam
+linguam [ <i>Ms.,</i> idioma Hebraicae linguae] pro satietate
+ponitur, sicut in psalmo: <i>Visitasti terram et inebriasti
+eam.</i> Et iterum: <i>Inebriabuntur ab ubertate domus
+tuae.</i> </p>
+<p> <i>Inter.</i> 267. Quid sibi vult quod Joseph toties fratres
+suos ludificavit, et tanta exspectatione suspendit,
+antequam manifestare se voluisset?-- <i>Resp.</i> 
+Tribulabat eos, non ut se vindicaret [in eis], sed ut
+illos purgaret a crimine transacti sceleris in eum:
+vel magis, ut hac dilatione accumularetur gaudium
+eorum, dum viderent tantam gloriam ejus, quem
+[a se] exstinctum esse arbitrabantur.</p>
+<p>
+          <pb n="0556B"/> <i>Inter.</i> 268. Quomodo dicitur: <i>Filii ejus et filiae
+descenderunt cum Jacob in Aegyptum <note>(Gen. XLVI,
+7)</note>
+          </i>, cum Jacob plures non habuerit filias, quam Dinam
+tantummodo?-- <i>Resp.</i> Aut [etiam] neptes filiarum
+nomine intelligere debemus; aut pluralis numerus
+pro singulari positus est, sicut ibi: <i>Misit in
+eis muscam caninam.</i> </p>
+<p> <i>Inter.</i> 269. Quod dicit Scriptura: <i>Omnes animae
+quae egressae sunt de femoribus Jacob <note>(vers. 26)</note>
+          </i>:
+quid respondendum est eis qui hoc testimonio confirmare
+nituntur, a parentibus simul animas cum
+corporibus propagari?-- <i>Resp.</i> [Animas dictas pro
+hominibus, a parte totum significante [ <i>Edit.,</i> significata]
+locutione, nullus debet dubitare].</p>
+<p> <i>Inter. 270. Hi filii Liae, quos genuit in Mesopotamia
+<pb n="0556C"/>
+Syriae cum Dina, animae filiorum et filiarum triginta
+tres <note>(vers. 15)</note>
+          </i>. Nunquid istae omnes triginta et
+tres animae ex Lia in Mesopotamia Syriae natae sunt,
+dum ibi Jacob non plus [quam] viginti annis cum
+socero suo moratus est, et septem anni transierunt,
+antequam Liam uxorem duxisset?-- <i>Resp.</i> Ideo
+[igitur] Scriptura sancta hos omnes in Mesopotamia
+ortos esse dixit, quoniam eorum patres ibi orti
+sunt.</p>
+<p> <i>Inter.</i> 271. Si sexaginta et sex animae sunt quae
+ingressae sunt cum Jacob in Aegyptum, et ibi Joseph
+cum duobus filiis suis inventus est <i>
+            <note>(vers. 26,
+27)</note>
+          </i>, quomodo <B>333</B> septuaginta postea dicuntur
+esse animae domus Jacob?-- <i>Resp.</i> Ipso patre Jacob,
+quasi radice, adnumerato septuaginta esse noscuntur.</p>
+<p>
+          <pb n="0556D"/> <i>Inter.</i> 272. Dum hic [in Genesi] legimus septuaginta
+esse animas domus Jacob, quomodo in Actibus
+apostolorum <i>(VII, 14)</i> dicitur, in animabus septuaginta
+quinque descendisse Jacob in Aegyptum?-- <i>Resp.</i> 
+Non poterat Lucas [aliquid] contrarium scribere
+adversus eam Scripturam, quae jam fuerat
+gentibus divulgata: et utique majoris opinionis, illo
+duntaxat tempore, septuaginta Interpretum habebatur
+auctoritas, quam Lucas, qui ignotus et vilis, et
+non magnae fidei in nationibus ducebatur [ <i>Al.,</i> erat].
+Hoc, autem generaliter observandum est quod ubicunque
+sancti apostoli vel apostolici viri loquuntur
+ad populos, his plerumque testimoniis abutuntur,
+<pb n="0557A"/>
+quae jam fuerant in gentibus divulgata; licet plerique
+tradunt, Lucam [evangelistam], ut proselytum,
+Hebraeas litteras ignorasse.</p>
+<p> <i>Inter.</i> 273. Filii Jacob interrogati quid operis haberent,
+responderunt: <i>Pastores ovium sumus, sicut
+et patres nostri <note>(Gen. XLVII, 3)</note>
+          </i>. Quare patriarchas
+primos, pastores ovium, et non [reges] gentium fuisse
+legimus?-- <i>Resp.</i> Quia sine ulla dubitatione justa
+servitus, et justa est dominatio, cum pecora homini
+serviunt, et homo pecoribus dominatur. Sic enim dictum
+est homini cum crearetur: <i>Faciamus hominem
+ad imaginem et similitudinem nostram, et habeat potestatem
+piscium maris et volatilium coeli, et omnium
+quae sunt super terram <note>(Gen. I)</note>
+          </i>. Ubi insinuatur rationem
+debere dominari irrationali vitae. Servum autem
+<pb n="0557B"/>
+hominem homini vel iniquitas fecit, vel adversitas.
+Iniquitas quidem, sicut dictum est: <i>Maledictus Chanaan,
+erit servus fratribus suis <note>(Gen. IX, 25)</note>
+          </i>. Adversitas
+vero, sicut accidit ipsi Joseph, ut venditus a
+fratribus servus alienigenae fieret. Itaque primos servos,
+quibus hoc nomen in Latina lingua inductum
+est, bella fecerunt; cum [ <i>Ms.,</i> qui] enim homo ab homine
+superatus, jure belli possit occidi, quia <i>servatus</i> 
+est, <i>servus</i> est appellatus. Inde et <i>mancipia,</i> quia
+[sunt] <i>manu capta.</i> </p>
+<p> <i>Inter.</i> 274. Quae est terra Gersen [ <i>Al.,</i> Gesen] vel
+Ramesse?-- <i>Resp.</i> Judaei autumant eam, quae nunc
+Thebaida appellatur, Ramesse pagum; Arsenatem
+sic olim vocatum putant.</p>
+<p> <i>Inter.</i> 275. Quaeritur quomodo in terra Aegypti pascua
+<pb n="0557C"/>
+pecoribus inveniri potuerunt, cum ea terra pluviis
+non irrigatur; et fratres Joseph ideo terram Chanaan
+reliquisse [se] dicunt, quod herbas gregibus
+suis non invenissent <i>
+            <note>(Gen. XLVII, 4)</note>
+          </i>?-- <i>Resp.</i> Perhibetur
+ab eis qui loca sciunt, in multis Aegypti paludibus
+potuisse pascua non deesse, etiam cum fames
+esset frumentorum, quae solent Nili fluminis inundatione
+provenire. Magis enim dicuntur paludes illae
+feraces [ <i>Ms.,</i> feracius] pascua gignere, quando aqua
+Nili minus excrescit.</p>
+<p> <i>Inter.</i> 276. Quid sibi vult, a tanto viro et tali patriarcha
+tam sollicita corporis commendatio, ut non
+in terra Aegypti sepeliatur, sed in terra Chanaan
+juxta patres suos <i>
+            <note>(vers. 30)</note>
+          </i>?-- <i>Resp.</i> In his [figurae]
+sacramenta tibi quaerenda sunt, et [majoris] admirationis
+<pb n="0557D"/>
+gaudium invenies. Cadaveribus quippe mortuorum
+peccata significari in lege non est dubium. Hinc
+illa sententia ducta [ <i>Ms.,</i> dicta] est: <i>Qui baptizatur a
+mortuo, et iterum tangit illum, quid proficit lavatio ejus?
+sic et qui jejunat super peccata sua et iterum ambulans
+haec eadem facit,</i> etc. <i>
+            <note>(Eccle. XXXIV, 30, 31)</note>
+          </i>. Sepultura
+ergo mortuorum remissionem significat peccatorum.
+Eo pertinet quod dictum est: <i>Beati quorum remissae sunt
+iniquitates et quorum tecta sunt peccata <note>(Psal. XXXI, 1)</note>
+          </i>.
+Ubi ergo sepelienda erant haec significantia cadavera
+patriarcharum, nisi in ea terra ubi ille crucifixus est
+cujus sanguine facta est remissio peccatorum.</p>
+<p> <i>Inter.</i> 277. Quid est quod Jacob conversus ad caput
+lectuli sui oravit Dominum <i>
+            <note>(Gen. XLVII, 31)</note>
+          </i>?-- <i>Resp.</i> 
+<pb n="0558A"/>
+Scilicet postquam juraverat ei filius [securus] de petitione
+quam rogaverat, adoravit Deum [ <i>Ms.,</i> Dominum
+coepit adorare] contra caput lectuli sui; sanctus
+quippe et Deo obediens [ <i>Ms.,</i> deditus] vir, oppressus
+senectute, habebat lectulum ita positum, ut ipse jacens
+[habitus] absque ulla difficultate ad orationem
+esset paratus.</p>
+<p> <B>334</B> <i>Inter.</i> 278. Quid est quod Jacob dicit: <i>Duo
+filii tui Effrem et Manasses, sicut Ruben et Simeon
+erunt mihi <note>(Gen. XLVIII, 5)</note>
+          </i>?-- <i>Resp.</i> Significat: [sicut]
+Ruben et Simeon duae tribus erunt, et suis vocabulis
+vocabuntur; sic Effrem et Manasses duae tribus erunt;
+duos quoque populos procreabunt, et [sic] haereditabunt
+promissionis terram, sicut et filii mei. Reliquos
+autem filios, quos post mortem meam genueris, tui
+<pb n="0558B"/>
+erunt: [et] in nomine patrum suorum vocabuntur in
+haereditate sua; [qui] non accipient separatim terram,
+nec funiculos habebunt proprios, ut reliquae tribus:
+In tribu Effrem [ <i>Ms.</i> Effraim] et Manasse quasi
+appendices populi commiscebuntur.</p>
+<p> <i>Inter.</i> 279. Cur Jacob filio suo Joseph, quasi nescienti,
+indicare voluit, ubi et quando sepelierit matrem
+ejus <i>
+            <note>(vers. 7)</note>
+          </i>?-- <i>Resp.</i> Forte prophetice commemorare
+voluit, ibi sepultam matrem Joseph, ubi
+Christus fuerat nasciturus.</p>
+<p> <i>Inter.</i> 280. Quae est pars una quam Jacob dedit
+Joseph filio suo [extra fratres suos], quam tulisse se
+de manu Amorrhaeorum dicit in gladio et arcu suo <i>
+            <note>(vers. 22)</note>
+          </i> 
+?-- <i>Resp.</i> Significavit urbem, quae Hebraice
+Sichem dicitur, et secundum Graecam et Latinam
+<pb n="0558C"/>
+declinationem Sichima appellatur; et corrupte a plurimis
+Sichar nominatur: quae et [ <i>Al.,</i> ut] nunc Neapolis
+urbs Samaritanorum dicitur. Sichem [in] Hebraea
+lingua transfertur in humerum [ <i>Al.,</i> numerum],
+unde Septuaginta [praecipue] interpretati sunt. Quod
+autem dicit se eam [ <i>Ms.,</i> jam] in arcu et gladio possedisse,
+arcum hic et gladium justitiam vocat, per
+quam meruit, peregrinus et advena, interfecto Sichem
+et Emor, de periculo liberari. Timuit [enim],
+quod supra legimus, ne vicina oppida atque castella
+ob eversionem foederatae urbis adversum se consurgerent,
+et Dominus non dedit eis ut nocerent illi.
+[Vel certe sic intelligendum: dabo tibi Sichimam,
+quam in fortitudine mea, hoc est, in pecunia, quam
+multo labore et sudore quaesivi. Quod autem ait:
+<pb n="0558D"/>
+super fratres tuos, ostendit, absque sorte eam dedisse
+tribui Joseph, et mausoleum ejus ibi hodieque cernitur.]
+</p>
+      </div1>
+
+<div1>
+        <head>DE BENEDICTIONIBUS PATRIARCHARUM.</head>
+<p> <i>Inter.</i> 231. Quid intelligendum est de benedictionibus
+quibus Jacob patriarcha benedixit filios suos:
+an historice vel allegorice intelligendae sunt, dum dixit: <i>Congregamini filii Jacob [audite, Israel, patrem
+vestrum], ut annuntiem vobis quae ventura sunt in novissimis
+diebus 
+ <note>(Gen. XLIX, 1)</note>
+          </i>; et videtur ex his verbis
+magis allegoriam sonare quam historiam?-- <i>Resp.</i> 
+Utrumque [vero] et historiam et allegoriam.
+Historiam, de divisione terrae promissionis, quae [divisiones]
+<pb n="0559A"/>
+dividendae erant nepotibus illorum. Item
+allegoriam, de Christo et Ecclesia in novissimis quid
+futurum [ <i>Ms.,</i> futuram] temporibus. Sed prius historiae
+fundamenta ponenda sunt, ut aptius allegoriae
+culmen priori structurae superponatur.</p>
+<p> <i>Ruben primogenitus meus, tu fortitudo mea, principium
+doloris mei, prior in donis [major imperio],
+effusus es sicut aqua, non crescas: [quia] ascendisti
+cubile patris tui, et maculasti stratum ejus <note>(vers. 3, 4)</note>
+          </i>.
+ Est autem hic sensus: tu es primogenitus meus,
+major in libris, et debebas, juxta ordinem nativitatis
+tuae, haereditatem, quae primogenitis jure debebatur,
+habere, nempe sacerdotium accipere et regnum [hoc
+quippe in portando onere [ <i>Al.,</i> honore] et praevalido
+robore demonstratur]. Verum quia peccasti, et quasi
+<pb n="0559B"/>
+aqua, [quae] vasculo non tenetur, voluptatis [ <i>Ms.,</i> 
+voluntatis] effusus es impetu, idcirco praecipio tibi ut
+ultro non pecces, sisque in fratrum numero poenas
+peccati lugens [ <i>Al.,</i> luens], quod primogeniti ordinem
+perdidisti: principium autem doloris est omnis
+primogenitus, quia pro eo primum commoventur
+viscera parentum.</p>
+<p> <i>Simeon et Levi fratres, vasa iniquitatis bellantia, in
+consilium eorum ne veniat anima mea et in coetu illorum
+non sit gloria mea; quia in furore suo occiderunt
+[virum] et in voluntate sua suffoderunt murum. Maledictus
+furor eorum, quia pertinax, et indignatio illorum,
+quia dura. Dividam eos in Jacob, et dispergam
+illos in Israel <note>(vers. 5-7)</note>
+          </i>. Significat autem non sui
+fuisse consilii, quod Sichem et Emor <B>335</B> foederatos
+<pb n="0559C"/>
+viros interficerent [ <i>Al.,</i> interfecerunt], et [quia] contra
+fas, in pacis et amicitiarum tempore sanguinem
+fuderunt innocentum, et quasi quodam furore sic
+crudelitate repleti [ <i>Al.,</i> raptati] muros hospitae urbis
+everterunt [ <i>Ms.,</i> everterent] <i>
+            <note>(Gen. XXXIV)</note>
+          </i>. Unde dicit: <i>Maledictus furor eorum, quia pertinax</i> 
+ et reliqua. <i>Et dispergam eos in Israel.</i> 
+ Levi enim haereditatem
+propriam non accepit, sed in omnibus sceptris
+paucas urbes ad habitandum [ <i>Edit.,</i> inhabitandas]
+habuit. De Simeone vero in libro Jesu <i>(XIX, 1, 2)</i> 
+scriptum est, quod et ipse proprium funiculum non
+acceperit, sed de tribu Juda quiddam habuerit.</p>
+<p> <i>Juda te laudabunt fratres tui, manus tuae in cervicibus
+inimicorum tuorum: adorabunt te filii patris tui.
+Catulus leonis Juda, ad praedam, fili mi, ascendisti</i> 
+<pb n="0559D"/> <i>
+            <note>(Gen. XLIX, 8, 9)</note>
+          </i>. Sive, ut in Hebraeo scriptum est: <i>de captivitate, fili mi, ascendisti: requiescens accubuisti
+ut leo, et quasi leaena quis suscitabit eum?</i> 
+ Quia
+Juda confessio sive laus interpretatur, recte scribitur: <i>Juda confitebuntur tibi fratres tui,</i> 
+ vel <i>laudabunt
+te.</i> Et licet de Christo grande sit mysterium, tamen
+secundum litteram significat quod per stirpem David
+generantur reges, et quod adorarent eum omnes tribus.
+Non enim ait, filii matris tuae, sed, <i>filii patris
+tui.</i> Et quod sequitur: <i>Ad praedam, fili mi, ascendisti,</i> 
+ostendit eum captivos populos ducturum esse, et juxta
+intelligentiam sacratiorem, Christum ascendisse in
+<pb n="0560A"/>
+altum, et captivam duxisse captivitatem <i>
+            <note>(Ephes. IV,
+58)</note>
+          </i>; sive, quod melius puto, captivitas passionem
+ascensus resurrectionem significat. <i>Alligans ad vineam
+pullum suum et ad vitem asinam suam <note>(Gen.
+XLIX, 11)</note>
+          </i>. Quod videlicet pullum asinae, cui supersedit
+Jesus, hoc est, gentilium populum, vineae apostolorum,
+qui ex Judaeis sunt, copulaverit, et ad vitem,
+sive, ut in Hebraeo habetur [ad Soreth], id est, electam
+vitem alligaverit asinam, <i>cui supersedit,</i> Ecclesia
+ex nationibus congregata. Quod autem dicit: <i>Fili
+mi;</i> conversio est <foreign xml:lang="greek">ἀποστροφὴ</foreign> ad ipsum Judam [ <i>Al.,</i> 
+conversionem ad Christum de ipso Juda facit], quod
+Christus haec omnia sit facturus. Quod autem ait: <i>Non auferetur sceptrum de Juda et dux de femore
+ejus donec veniat ille, qui mittendus est; et ipse erit
+<pb n="0560B"/>
+exspectatio gentium.</i> 
+ Significat, quod non deficerent
+principes de tribu Juda, usque ad tempus, quo natus
+est Christus, qui missus a Patre exspectatio est gentium.</p>
+<p>[ <i>Zabulon in littore maris habitabit, et in statione
+navium, pertingens usque ad Sidonem.] Isachar asinus
+fortis, accubans inter terminos, vidit requiem,
+quod esset bona, et terram quod optima, et supposuit
+humerum suum ad portandum, factusque est tributis
+serviens <note>(vers. 13)</note>
+          </i>. [Quia] supra de Zabulon dixerat;
+[quod] maris magni littora esset possessurus; Sidonem
+quoque et reliquas [Phoenices] urbes [contingeret],
+nunc ad mediterraneam provinciam redit; et
+Isachar, quae [ <i>Al.,</i> qui] juxta Nephtalim est pulcherrimam
+[in Galilaea] regionem possessurus est, benedictione
+<pb n="0560C"/>
+sua habitatorem fecit. Asinum autem osseum
+vel fortem vocat, et humerum [dicit supposuisse] ad
+portandum, quia in labore terrae et vehendis ad mare
+[oneribus], quae in finibus suis nascebantur, plurimum
+laboraret, regibus quoque tributa comportans.
+Aiunt Hebraei, per metaphoram significari, quod
+Scripturas sanctas die ac nocte meditans studium
+suum dederit ad laborandum, et idcirco ei omnes
+serviunt, quasi magistro dona portantes.</p>
+<p> <i>Dan judicabit populum suum, sicut alia tribus in
+Israel. Fiat Dan coluber in via, cerastes in semita,
+mordens ungulas equi, ut cadat ascensor ejus retro <note>(Gen. XLIX, 16-18)</note>
+          </i>. Salutare tuum <i>exspectabo, Domine.</i> 
+Samson judex in Israel de tribu Dan fuit. Hoc
+ergo nunc dicit videns in spiritu, comam nutrire
+<pb n="0560D"/>
+Samson Nazaraeum, et de caesis hostibus triumphare:
+quod in similitudinem colubri regulique obsidentis
+vias, nullum per terram Israel transire permittat;
+sed etiam si quis temerarius virtute sua, quasi velocitate
+equi confisus, eam voluerit praedonis more
+populari, non illum effugere valebit. Totum autem
+per metaphoram serpentis et equitis loquitur [ <i>Edit.,</i> 
+quod loquitur, ad formam serpentis et equi pertinet].
+Videns ergo [ <i>Ms.,</i> autem] tam fortem Nazaraeum
+tuum, quod ipse propter [ <i>Edit.,</i> per] meretricem
+mortuus est, et moriens nostros occidit inimicos,
+putavi, o Deus! ipsum esse Christum Filium tuum;
+<pb n="0561A"/>
+verum quia mortuus est, et non resurrexit, et rursum
+ductus captus est Israel, alius mihi Salvator
+[ <i>Ed.,</i> verum, qui mortuus est et resurrexit, ille igitur
+mihi salvator, etc.] mundi et mei generis praestolandus
+est, <i>ut veniat, cui repositum est, et ipse erit
+exspectatio gentium.</i> </p>
+<p> <B>336</B> <i>Gad accinctus praeliabitur ante eum, et ipse
+accingetur retrorsum, <note>(vers. 19)</note>
+          </i> significat, quod ante
+Ruben, et dimidiam tribum Manasse, et filios, quos
+trans Jordanem [ <i>Ms.,</i> filios suos trans Jordanem] in
+possessionem dimiserat, post quatuordecim annos revertens,
+praelium adversum eos gentium vicinarum
+grande reperit et victis hostibus fortiter dimicavit.
+Lege librum Jesu Nave <i>(XIII, 7)</i> et Paralipomenon <i>(I, V, 1, 11)</i>.</p>
+<p>
+          <pb n="0561B"/> <i>Nephtalim cervus emissus, dans eloquia pulchritudinis</i> sive <i>Nephtalim ager irriguus <note>(Gen. XLIX, 21)</note>
+          </i>.
+Utrumque enim significat Hebraeum verbum Aiala
+Selvha [ <i>Edit.,</i> Silvam]. Significat autem quod aquae
+calidae in ipsa nascuntur tribu, sive quod super lacum
+Genesar fluenta [ <i>Al.,</i> fluento] Jordanis esset irriguus.
+Hebraei autem volunt propter Tiberiadem, quae legis
+videbatur habere notitiam, agrum irriguum hic intelligi
+eloquia pulchritudinis prophetarum [ <i>Ms.,</i> irriguum
+et eloquia pulchritudinis prophetari]. Cervus
+autem emissus temporaneas fruges et velocitatem
+terrae uberioris ostendit. Sed melius, si ad doctrinam
+Salvatoris cuncta referamus, quod ibi vel maxime
+docuerit Salvator, ut in Evangelio quoque scriptum
+est <i>
+            <note>(Matth. IV, 15)</note>
+          </i>.</p>
+<p>
+          <pb n="0561C"/> <i>Filius meus accrescens Joseph, filius meus accrescens
+et decorus aspectu. Filiae decurrerunt super
+murum, sed exasperaverunt eum, et jurgati sunt, invidiaeque</i> [Ita Ms.; Al. <i>invideruntque illi] habentes
+jacula. Sedit in forti arcus ejus, et dissoluta sunt
+vincula brachiorum et manuum ejus per manus potentis
+Jacob. Inde pastor egressus est, lapis Israel <note>(Gen.
+XLIX, 22-24)</note>
+          </i>. O fili Joseph, qui tam pulcher es, ut te
+tota de muris et turribus, ac fenestris puellarum
+Aegypti turba prospectaret [ <i>Ms.,</i> prospectet]; inviderunt
+tibi [et te ad iracundiam provocaverunt] fratres
+tui, habentes livoris sagittas et zeli jaculis vulnerati:
+verum [tu] arcum tuum et arma pugnandi
+posuisti in Deo, qui fortis est propugnator; et vincula
+tua, quibus te fratres ligaverunt, ab ipso soluta sunt
+<pb n="0561D"/>
+et disrupta. Ut ex tuo semine tribus nascatur Effraim
+fortis, stabilis, et instar lapidis durioris invicta, imperans
+[quoque] decem tribubus Israel.</p>
+<p> <i>Benjamin lupus rapax, mane comedit praedam et
+vespere dividet spolia <note>(vers. 27)</note>
+          </i>. Quam de Paulo apostolo
+manifestissima sit prophetia omnibus patet. In
+adolescentia enim persecutus est Ecclesiam <i>
+            <note>(Act. VIII,
+3)</note>
+          </i>; in senectute praedicator Evangelii factus est <i>
+            <note>(Gal. I, 13)</note>
+          </i>.
+Hebraei autem ita dixerunt [ <i>Ms.,</i> disserunt]:
+altare in quo immolabantur hostiae, et victimarum
+sanguis in basim illius fundebatur, in parte
+tribus Benjamin fuit [ <i>Al.,</i> fuisse]: Hoc inquiunt, ergo
+significat quod sacerdotes immolant mane hostias, ad
+vesperam dividunt ea, quae sibi a populo ex lege collecta
+<pb n="0562A"/>
+sunt, lupum sanguinarium, lupum voracem super
+altaris interpretatione ponentes, et spoliarum
+divisionem super sacerdotibus, qui servientes altari
+vivunt de altari [Hucusque ex Hieronymo]. Haec
+hactenus [ <i>Ms.,</i> autem] historice.</p>
+<p>Spiritualiter autem [in] Ruben prioris populi Judaeorum
+ostendit personam, cui a Domino per prophetam
+dicitur: Israel <i>primogenitus meus <note>(Gen. XLIX,
+3)</note>
+          </i>. Etenim juxta quod primogenitis debebatur, ipsius
+erat accipere sacerdotium et regnum. Additur: <i>Tu
+virtus mea.</i> Utique quod huic populo fundamentum
+fidei ex ipsa virtute Dei [ <i>Ms.,</i> quia ex ipso populo
+fundamentum fidei; ex ipso virtus Dei], qui est
+Christus, advenit. Quomodo autem ipse sit principium
+dolorum, nisi dum Patri Deo semper irrogat
+<pb n="0562B"/>
+injurias, convertens ad eum dorsum [et] non faciem?
+Iste prior in donis, quia ipsi primum credita sunt
+eloquia Dei, et legislatio, et testamentum [sive promissio].
+Iste major imperio, utique pro magnitudine
+virium, quia copiosius caeteris in hoc saeculo regnavit
+[ <i>Ed.,</i> Deum negavit, <i>mendose</i> ]. Effusus est autem
+sicut aqua, peccando in Christo, quae vasculo non
+tenetur; voluntatis [ <i>Al.,</i> voluptatis] effusus est impetu:
+et idcirco addidit <i>ultra non crescas.</i> [Quia peccavit,
+et Christum negavit], quapropter ipse postquam
+in universum orbem dispersus est, valde imminutus
+est. Sed quare talia meruit, ita subjecit: quia
+ascendisti cubile patris tui, et maculasti stratum
+ejus; quando [ <i>Edit.,</i> quoniam] corpus Dominicum, in
+quo plenitudo Divinitatis requiescebat, raptum in
+<pb n="0562C"/>
+cruce suspendit, et ferro commaculavit.</p>
+<p> <i>Simeon et Levi fratres vasa iniquitatis bellantia <note>(vers. 5)</note>
+          </i>. Per Simeonem et Levi scribae, et Pharisaei,
+et sacerdotes Judaici populi intelliguntur. De Simeone
+enim scribae erant Judaeorum; de tribu vero Levi
+principes sacerdotum, <B>337</B> <i>qui consilium fecerunt,
+ut Jesum dolo tenerent et occiderent.</i> De quo concilio
+dicit: <i>In concilium eorum ne veniat anima mea.</i> Horrebat
+enim tot scelera quae in novissimis temporibus
+facturi erant Judaei; quia in furore suo occiderunt
+virum, id est Christum, de quo dicitur: <i>Ecce vir
+oriens nomen ejus <note>(Zach. VI, 12)</note>
+          </i>. Et alibi: <i>Femina
+circumdabit virum <note>(Jer. XXXI, 22)</note>
+          </i>. <i>Suffoderunt murum,</i> 
+id est, spiritualem illum fortissimum murum,
+qui custodit Israelem, lancea confoderunt. <i>Maledictus
+<pb n="0562D"/>
+furor eorum, quia pertinax.</i> Utique quando furore
+accensi in ira obtulerunt Christum Pontio Pilato dicentes: <i>Crucifige, crucifige eum 
+ <note>(Joan. XIX, 6)</note>
+          </i>. <i>Et
+indignatio eorum, [quia] dura.</i> Dum Barabbam latronem
+peterent, et principem vitae crucifigendum postularent <i>
+            <note>(Matth. XXVII, 21)</note>
+          </i>.
+ <i>Dividam eos in Jacob,
+et disperdam [Ms.,</i> dispergam] [ <i>illos] in Israel,</i> quia
+nonnulli ex illis crediderunt, quidam autem in infidelitate
+permanserunt. Dicuntur enim divisi [hi, qui
+ab eis] separantur, et veniunt ad fidem; dispersi autem
+[ <i>Al.</i> ergo] sunt, quorum patria et templum subversum
+est, et per orbem terrae gens incredula [ <i>Ms.,</i> 
+incredulum genus] spargitur.</p>
+<p> <i>Juda te laudabunt fratres tui <note>(Gen., XLIX, 8)</note>
+          </i>. Per
+<pb n="0563A"/>
+hunc Judam verus confessor exprimitur Christus,
+qui ex ejus tribu secundum carnem est genitus.
+Ipsum laudant fratres sui, apostoli scilicet et omnes
+cohaeredes ejus, qui per adoptionem Filii Dei Patris
+et Christi fratres effecti sunt per gratiam, quorum ipse
+est Dominus per naturam. <i>Manus tuae in cervicibus
+inimicorum tuorum.</i> Iisdem enim manibus et eodem
+crucis trophaeo et suos textit, et inimicas adversariasque
+potestates devicit [ <i>Ms.,</i> curvavit]. Juxta
+quod et Pater promittit ei dicens: Sede ad dexteram
+meam, donec ponam inimicos tuos scabellum pedum
+tuorum. <i>Adorabunt te filii patris tui,</i> quoniam multi
+ex filiis Jacob adorantes [eum] per electionem gratiae
+salvi facti sunt. <i>Catulus leonis Juda <note>(vers. 9)</note>
+          </i>, quoniam
+nascendo parvulus factus est, sicut scriptum
+<pb n="0563B"/>
+est: <i>Parvulus natus est nobis. Ad praedam fili mi
+ascendisti,</i> id est, ascendens in crucem, captivos
+populos redemisti [et] quos adversarius [ <i>Ms.,</i> contrarius]
+ille invaserat [tu moriens eripuisti. Denique <i>rediens ab inferis ascendisti] in altum, captivam
+duxisti captivitatem. Requiescens accubuisti ut leo.</i> 
+Manifestissime Christus accubuit in passione, quando
+inclinato capite tradidit spiritum, sive quando in
+sepulcro [securus] velut quodam corporis somno
+quievit. Sed quare <i>ut leo</i> et [ <i>velut] catulus leonis?</i> In
+somno suo leo fuit, quoniam non necessitate, sed
+potestate hoc ipsum implevit, sicut ipse dicit: <i>Nemo tollet a me animam meam, sed ego ponam
+eam.</i> 
+ Quod vero addidit: <i>Et ut catulus leonis;</i> inde
+enim mortuus est, unde [et] natus. Bene [ergo]
+<pb n="0563C"/>
+Christus ut leo requievit, qui non solum mortis
+acerbitatem non timuit, sed etiam in ipsa morte
+mortis imperium vicit. Quod autem dicit: <i>Quis
+suscitabit eum?</i> Quid est aliud nisi quod ipse dicit
+[ <i>Ms.,</i> quia nullus, nisi ipse, juxta quod ipse ait]: <i>Solvite templum hoc, et in triduo suscitabo illud.
+Non deficiet dux de Juda</i> 
+ [et reliqua] <i>
+            <note>(vers. 10)</note>
+          </i>. Hoc
+manifestissime ad Judam refertur. Diu enim fuit ex
+semine illius intemerata apud Judaeos successio regni,
+donec Christus nasceretur: et hoc supra diximus. <i>Alligans ad vineam pullum suum 
+ <note>(vers. 11)</note>
+          </i>. Pullus
+suus, populus est ex gentibus, cui adhuc nunquam
+fuerat onus legis impositum. Hunc alligaverunt apostoli,
+qui ex Judaeis sunt, ad vineam de qua dicitur: <i>Vinea Domini Sabaoth [Al.,</i> 
+ copulavit ad vineam, ad
+<pb n="0563D"/>
+apostolos scilicet, qui ex Judaeis sunt. Nam vinea
+Domini Sabaoth domus Israel est]: <i>Et ad vitem,</i> 
+quae dicit: <i>Ego sum vitis vera.</i> Ad hanc ergo vitem
+alligat asinam suam, hoc est synagogam gravidam
+[ <i>Ms.,</i> tardigradam scilicet] et gravi legis pondere
+depressam. <i>Lavit in vino stolam suam.</i> [Sive] carnem
+suam in sanguine passionis; sive sanctam Ecclesiam
+illo vino, quod pro multis effunditur in remissionem
+peccatorum. <i>Et in sanguine uvae pallium
+suum.</i> Pallium, gentes sunt, quas corpori suo junxit,
+sicut scriptum est: <i>Vivo ego, dicit Dominus, nisi hos
+omnes induam sicut vestimentum. Pulchriores oculi
+ejus vino <note>(vers. 12)</note>
+          </i>. Oculi Christi apostoli sunt et
+Evangelistae, qui lumen scientiae Ecclesiae praestant
+<pb n="0564A"/>
+quorum praecepta [ <i>Al.,</i> scripta] austeritatem vini
+priscae legis superant, quia longe leviora sunt. <i>Et
+dentes lacte candidiores.</i> Dentes praeceptores sunt
+sancti, qui praecidunt ab erroribus homines, et eos
+quasi comedendo in Christi corpus transmittunt.
+Candidiores autem effecti sunt doctores ecclesiae
+lacte veteris legis.</p>
+<p> <i>Zabulon in littore maris, et in statione navium habitat</i> [Ms., <i>habitabit</i> ] <i>
+            <note>(vers. 13)</note>
+          </i>. Zabulon interpretatur
+habitaculum pulchritudinis [ <i>Al.,</i> fortitudinis], et Ecclesiam
+significat, quae in littore <B>338</B> maris habitat,
+[et] in statione navium, ut credentibus refugium
+[sit], et periclitantibus demonstret fidei portum.
+Haec contra omnes turbines saeculi inconcussa firmitate
+solida exspectat naufragium Judaeorum, et
+<pb n="0564B"/>
+haereticorum procellas, qui circumferuntur omni
+vento doctrinae, quorum etsi tunditur fluctibus, non
+tamen frangitur. <i>Pertendit autem usque ad Sidonem,</i> 
+hoc est, usque ad gentes; legitur etiam in Evangelio,
+inde assumptos esse aliquos apostolos; in ipsis locis
+Dominum saepe docuisse, sicut scriptum est: <i>Terra
+Zabulon, et terra Nephtalim, populus qui sedebat in
+tenebris, vidit lucem magnam. <note>(Matth. IV, 16; Isai.
+IX, 1, 2)</note>
+          </i>. Sidon interpretatur venator vel venatrix.
+Venatores vero qui sunt, nisi apostoli? qui, ut supra
+diximus, ex illis locis assumpti sunt; de quibus dicitur: <i>Mittam venatores multos, et venabuntur vos
+in omni monte</i> 
+ [Al., <i>loco</i> ] <i>
+            <note>(Jer. XVI, 16)</note>
+          </i>.</p>
+<p> <i>Isachar asinus fortis <note>(Gen. XLIX, 14, 15)</note>
+          </i>. Isachar
+quod interpretatur merces, refertur ad populum gentium,
+<pb n="0564C"/>
+quem Dominus pretio sanguinis sui mercatus
+est. Hic Isachar asinus fortis scribitur, quia prius
+populus gentilis, quasi brutum et luxuriosum animal
+[egerat] nullaque ratione subsistens; nunc vero
+fortis Redemptoris dominio collum submittens ad
+jugum disciplinae Evangelicae pervenit [ <i>Al.,</i> sed postmodum
+jugum. . . libenter portavit]. <i>Hic accubans
+inter terminos vidit requiem, quod esset bona; et terram,
+quod optima.</i> Inter terminos [autem] accubare,
+est praestolato mundi fine requiescere, nihilque eorum,
+quae versantur in medio, quaerere, sed ultima
+desiderare. Et fortis asinus requiem et terram optimam
+videt, cum simplex gentilitas [idcirco] se ad
+robur boni operis erigit [quia] ad aeternae vitae praemium
+tendit. Unde etiam <i>apponit humerum suum ad
+<pb n="0564D"/>
+portandum,</i> quia dum ad promissam requiem pervenire
+desiderat, cuncta mandatorum onera libenter
+portat. Unde <i>factus est tributis serviens,</i> hoc est, regi
+Christo suo fidei dona et operum bonorum offerens
+munera.</p>
+<p> <i>Dan judicabit populum suum, sicut aliae tribus
+Israel. Fiat Dan coluber in via, cerastes in semita,</i> [et reliqua] <i>
+            <note>(vers. 16)</note>
+          </i>. Dicunt quidam Antichristum
+per haec verba praedici de tribu Dan futurum, pro eo,
+quod hoc loco Dan et coluber asseritur et mordens. Unde
+inter tribus Israel primus Dan ad Aquilonem castra
+metatus est, illum significans, qui se in lateribus Aquilonis
+sedere dicit, et de quo figuraliter propheta dicit: <i>A Dan auditus est fremitus equorum ejus 
+ (Jer. VIII,
+<pb n="0565A"/>
+16)</i>: qui non solum coluber, sed etiam cerastes, sive
+cornutus vocatur. Ceras enim Graece cornu dicitur
+esse [ <i>Al.,</i> <foreign xml:lang="greek">Κέρατα . . . . .</foreign> cornua dicuntur]. Unde serpens
+ille cornutus esse perhibetur, per quem digne
+Antichristus asseritur, qui contra vitam fidelium
+cum morsu pestiferae praedicationis armabitur etiam
+cornibus potestatis [ <i>Edit.,</i> et etiam cornibus contra
+potestates]. Quis autem nescit semitam angustiorem
+esse, quam viam? Fit ergo coluber in via,
+quia in praesentis vitae latitudine eos ambulare provocat,
+quibus quasi parcendo blanditur. Sed mordet,
+cum eos quibus libertatem tribuit, erroris sui veneno
+consumit. Fit iterum cerastes in semita, quia
+quos fideles reperit, et sese inter angusta itinera
+praecepti coelestis constringere videt, non solum nequitia
+<pb n="0565B"/>
+callidae persuasionis impetit, verum etiam terrore
+potestatis perimit [ <i>Al.,</i> premit], [et] in persecutionis
+angore, post beneficia ficta [ <i>Ms.,</i> fictae] dulcedinis,
+exercet cornua potestatis. [In quo loco] equus
+[iste] hunc mundum insinuat, qui [ <i>Ms.,</i> quod] per elationem
+<pb n="0566A"/>
+suam in cursu labentium temporum spumat.
+Et quia Antichristus extrema mundi apprehendet
+[ <i>Ms.,</i> apprehendere nititur], cerastes ille equi ungulas
+mordere perhibetur. Equi enim ungulas mordere est
+extrema saeculi [feriendo] contingere. <i>Ut cadat
+ascensor ejus retro.</i> Ascensor hujus equi est, quisquis
+iniquitatibus mundi [hujus] extollitur, unde et
+retro cadere dicitur.</p>
+<p> <i>Haec commentatiuncula inter Opera S. Aug. Edit.
+Bened. S. Mauri tom. III, Append. pag. 28, ita
+finitur.</i> </p>
+<p>Ut cadat ascensor ejus retro. Plebs infidelis Judaea,
+erroris suis laqueis capta pro Christo Antichristum
+exspectat. Bene Jacob eodem loco repente
+in electorum vocem conversus est dicens: <i>Salutare
+<pb n="0566B"/>
+tuum exspectabo, Domine <note>(vers. 18)</note>
+          </i>. Id est, non sicut
+infideles Antichristum, sed eum, qui in redemptionem
+nostram venturus est, verum credo fideliter
+Christum. Amen.
+</p>
+      </div1>
+
+<div1>
+        <head> <B>339</B> DICTA BEATI ALBINI LEVITAE Super illud Geneseos: <i>Faciamus hominem ad imaginem et similitudinem nostram <note>(Gen. I, 26)</note>
+          </i>.</head>
+<pb n="0565"/>
+
+
+<note>
+          <div2>
+            <head>MONITUM PRAEVIUM.</head>
+
+<pb n="0565B"/>
+<p>Hanc commentatiunculam in ms. cod.  J. Sirmundi
+sub priori titulo repertam Quaestionibus in Genesin
+subjunxit cl. Quercetanus. Edita jam olim fuerat
+inter Opera sancti Ambrosii sub hoc titulo: <i>De dignitate
+<pb n="0565C"/>
+conditionis humanae libellus.</i> Et sancti Augustini,
+cum hac inscriptione: <i>De creatione primi
+hominis.</i> Habetur nunc in Ambros. et Aug. Opp. Append.
+Nos illam invenimus in codd. mss. Salisburgensi,
+Frisingensi et S. Emmerami, absque titulo quidem
+auctoris, attamen inter alia Alcuini opuscula comprehensam.
+In eodem cod. Salisb., n. 67 notato, habetur
+simul opusculum in quo tractatur <i>de operibus sex
+dierum et aliis juxta disputationem puerorum cum
+interrogationibus et responsionibus.</i> Ibi agitur de natura
+hominis, atque illud Gen. I, 26, <i>Faciamus hominem,</i> 
+etc., dialogice examinatur, responsiones vero
+redduntur per eadem verba quae in hac, quam prae
+oculis habes, commentatiuncula uno contextu leguntur.
+Incertum sane utrum haec verba prius, quod
+pronum est credere, dialogice disposita, postea per
+modum unius dissertationis inde avulsa fuerint;
+utrum vero prius uno contextu prolata, deinde ampliori
+dialogo incerta. Persuasum tamen mihi habeo,
+<pb n="0565D"/>
+beatum Alcuinum non tantum hujusce commentatiunculae,
+sed etiam integri illius dialogi, seu disputationis
+puerorum verum esse auctorem. Illam tamen
+dabimus inter opuscula dubia, ubi videas monitum
+praevium.</p>
+          </div2>
+        </note>
+<div2>
+          <head>DICTA BEATI ALBINI LEVITAE</head>
+<p>Tanta [ <i>Edit.,</i> tota] dignitas humanae conditionis
+esse cognoscitur, ut non solo jubentis sermone, sicut
+alia sex dierum opera, sed consilio sanctae Trinitatis
+et opere majestatis divinae creatus est [ <i>Al.,</i> sit] homo;
+ut ex primae conditionis honore intelligeret, quantum
+deberet suo Conditori, dum tantum in conditione
+mox dignitatis privilegium praestitit ei Conditor,
+ut tanto ardentius amaret Conditorem, quanto
+mirabilius se ab eo esse conditum intelligeret. Nec
+ob hoc solum quod consilio sanctae Trinitatis sic
+excellenter a Conditore conditus est, sed etiam quod
+<pb n="0566B"/>
+ad imaginem et similitudinem suam ipse Creator
+omnium eum creavit, quod nulli alii ex creaturis
+donavit. Quae imago diligentius ex interioris hominis
+nobilitate est consideranda. Primo quidem, ut
+<pb n="0566C"/>
+sicuti Deus unus semper ubique totus est, omnia
+vivificans, movens et gubernans, sicut apostolus
+confirmat, quod <i>in eo vivimus, et movemur, et sumus <note>(Act. XVII, 28)</note>
+            </i>:
+sic et anima in suo corpore ubique
+tota viget, vivificans illud, movens et gubernans. Nec
+enim in majoribus corporis sui membris major est, et
+in minoribus minor; sed in minimis tota et in maximis
+tota. Et haec est imago unitatis Dei omnipotentis, quam
+anima habet in se. Quae quoque quamdam sanctae
+Trinitatis habet imaginem. Primo in eo quia, sicut
+Deus est, vivit et sapit; ita anima secundum suum
+modum est, vivit et sapit. Est quoque et alia Trinitas
+in ea, qua ad imaginem sui Conditoris, perfectae
+quidem et summae Trinitatis, quae [est] in Patre, et
+Filio, et Spiritu sancto [ <i>Al.,</i> quae ex Patre, et Filio,
+<pb n="0566D"/>
+et Spiritu sancto], condita est. Et licet unius sit illa
+naturae, tres [tamen] in se dignitates habet, id est,
+intellectum, voluntatem et memoriam. Quod idem,
+licet aliis verbis, in Evangelio designatur, cum dicitur: <i>Diliges Dominum Deum tuum ex toto corde tuo,
+et ex tota anima tua, et ex tota mente tua 
+ <note>(Matth.
+XXII, 37)</note>
+            </i>; id est, et ex toto intellectu, et ex tota
+voluntate, et ex tota memoria. Jam [ <i>Ms.,</i> Nam] sicut
+ex Patre generatur Filius, ex Patre Filioque procedit
+Spiritus sanctus; ita ex intellectu generatur voluntas,
+ex his item ambobus procedit memoria, sicut
+facile [a sapiente quolibet] intelligi potest. Nec
+enim anima perfecta potest esse sine his tribus, nec
+horum trium unum aliquod, quantum ad suam pertinet
+beatitudinem, sine aliis duobus integrum constat.
+<pb n="0567A"/>
+Et sicut Deus Pater, Deus Filius, Deus Spiritus
+sanctus est, non tamen tres dii sunt, sed unus Deus
+tres habens personas; ita et anima intellectus, anima
+voluntas, anima memoria; non tamen animae tres in
+uno corpore, sed una anima tres habens dignitates; <B>340</B> 
+ atque in his tribus ejus imaginem mirabiliter
+gerit in sua natura noster interior homo: ex quibus
+quasi excellentioribus animae dignitatibus jubemur
+diligere Conditorem, ut quantum intelligatur, diligatur
+[ <i>Al.,</i> intelligitur. . . . . diligitur]; et quantum diligatur,
+semper in memoria habeatur. Nec solus sufficit
+de eo intellectus, nisi fiat in amore ejus voluntas:
+imo nec haec duo sufficiunt, nisi memoria addatur,
+qua semper in mente intelligentis et diligentis
+maneat Deus; ut sicut nullum potest esse momentum,
+<pb n="0567B"/>
+quo homo [non] utatur, vel fruatur Dei
+bonitate et misericordia; ita nullum debeat esse
+momentum, quo praesentem eum non habeat in memoria.
+Et haec <i>de imagine</i> habeto.</p>
+<p>Hoc vero nunc <i>de similitudine</i> aliqua intellige, quae
+in moribus [ <i>Al.,</i> minoribus] cernenda est: ut sicut
+Deus Creator, qui hominem ad similitudinem suam
+creavit, est charitas, est bonus et justus, patiens
+atque mitis, mundus, misericors, et caetera virtutum
+sanctarum insignia quae de eo leguntur: ita homo
+creatus est ut charitatem haberet, ut bonus esset et
+justus, patiens atque mitis, mundus et misericors
+foret. Quas virtutes quanto plus quisque in seipso
+<pb n="0568A"/>
+habet, tanto propius est Deo, et majorem sui Conditoris
+gerit similitudinem. Si vero, quod absit, aliquis
+per devia vitiorum et divortia criminum ab hac
+nobilissima sui Conditoris similitudine degener aberret,
+tunc fiet de eo quod scriptum est: <i>Et homo,
+cum in honore esset non intellexit, comparatus est
+jumentis insipientibus et similis factus est illis <note>(Psal.
+XLVIII, 13)</note>
+            </i>. Qui major honor potuit homini esse,
+quam ut ad similitudinem sui Factoris conderetur, et
+eisdem virtutum vestimentis ornaretur, quibus Conditor,
+de quo legitur: <i>Dominus regnavit, decore indutus <note>(Psal. XCII, 1)</note>
+            </i>,
+id est, omnium virtutum
+splendore et totius bonitatis decore ornatus? Vel
+quod majus homini potest esse dedecus, aut infelicior
+miseria, quam ut hac similitudinis gloria sui
+<pb n="0568B"/>
+Conditoris amissa, ad informem et ad irrationabilem
+brutorum jumentorum dilaberetur similitudinem?
+Eapropter quisque diligentius attendat primae conditionis
+suae excellentiam, et venerandam sanctae
+Trinitatis in seipso imaginem agnoscat, honoremque
+similitudinis divinae, ad quem creatus est, nobilitate
+morum, exercitio virtutum, dignitate meritorum
+habere contendat: ut quando appareat qualis
+sit, tunc similis ei appareat qui se mirabiliter ad similitudinem
+suam in primo Adam condidit, mirabiliusque
+in [secundo <i>Edit., mendose,</i> saeculo] reformavit.</p>
+</div2>
+</div1>
+<div1>
+        <head>DE DECEM VERBIS LEGIS SEU BREVIS EXPOSITIO DECALOGI.</head>
+<pb n="0567"/>
+
+
+<note>
+          <div2>
+            <head>MONITUM PRAEVIUM.</head>
+
+<pb n="0567C"/>
+<p>Hanc brevissimam Decalogi expositionem D. Lucas
+d' Acheri e cod. ms. S. Germani a Pratis cum aliis
+duabus epistolis B. Alcuini: <i>De comparatione Veteris
+ac Novi Testamenti,</i> et: <i>De tribus generibus visionum <note>(Vid. epist. 203 et 204)</note>
+              </i>,
+edidit tom. III Spicil., pag.
+321. Unde illam huc transcripsimus; tum, quod
+forma epistolari careat; tum, quod materia cum
+Quaestionibus in Genesin connexa sit.</p>
+</div2>
+        </note>
+<div2>
+          <head>DE DECEM VERBIS LEGIS SEU BREVIS EXPOSITIO DECALOGI.</head>
+<p>Dat igitur Dominus Moysi legem innocentiae nostrae
+et cognitionis suae, eamdemque in decem verba
+constituit, et saxeis tabulis digito suo scripsit. Et
+haec quidem praecepta ita sunt distributa, ut tria
+pertineant ad dilectionem divinae Trinitatis; septem
+vero ad amorem fraternum, quibus societas humana
+non laeditur. Primum Decalogi mandatum ad Deum
+<pb n="0567D"/>
+Patrem pertinet, dum dicit: <i>Dominus Deus tuus
+Deus unus est <note>(Exod. XX, Deut. V)</note>
+            </i>. Utique ut haec
+audiens unum Deum Patrem colas, et in multos Deos
+fornicationem tuam non effundas. Secundum praeceptum
+pertinet ad Filium, dum dicit: <i>Non assumes
+nomen Domini tui in vanum,</i> id est, ne aestimes creaturam
+esse filium Dei, quoniam omnis <B>341</B> creatura
+vanitati subjecta est; sed credas eum aequalem
+esse Patri, Deum deorum, Verbum apud Deum, per
+quem omnia facta sunt. Tertium mandatum de sabbato
+ad Spiritum sanctum pertinet, cujus donum requies
+nobis sempiterna promittitur. Nam quia Spiritus
+sanctus dicitur, propterea et septimum diem
+<pb n="0568C"/>
+sanctificavit Deus: in aliis enim diebus, operum non
+est nominata sanctificatio, nisi in sabbato, ubi dicitur: <i>Requievit Deus.</i> 
+ Proinde igitur hoc mandatum
+pertinet ad Spiritum sanctum, tam propter nomen sanctificationis,
+quam etiam propter aeternam requiem,
+ad donum sancti Spiritus pertinentem. Dicitur enim
+ibi: <i>Memento, ut diem sabbati sanctifices. Sex diebus
+operaberis, et facies omnia opera tua. Septimus
+autem dies sabbatum est Domini Dei tui, non facies
+omne opus in eo <note>(Exod. XX, 10)</note>
+            </i>. In sex dierum
+opere sex millium annorum operatio continetur:
+in septimi vero requie, beati illius regni tempus
+ostenditur, quod carnaliter Judaei celebrantes exspectant.
+Et hoc ne nos ad fidem mendacii fallentes
+aptemus, clamat per prophetam Deus: <i>Neomenias
+<pb n="0568D"/>
+et sabbata vestra odivit anima mea <note>(Isai. I, 13)</note>
+            </i>. Quomodo
+ergo sanctificata sunt vel erunt sabbata illa
+quae odivit Deus? Ergo sabbatum est sanctificatum,
+ubi post bona vitae hujus opera requies nobis aeterna
+promittitur. Ideoque quidquid agimus, si propter futuri
+saeculi requiem agimus, veraciter sabbatum observamus.</p>
+<p>Post haec tria praecepta septenarius succedit numerus
+mandatorum, ad dilectionem proximi pertinens, et
+incipit ab honore parentum, dum dicitur: <i>Honora patrem
+tuum et matrem tuam <note>(Exod. XX, 12)</note>
+            </i>; quod in
+ordine quartum est. A parentibus enim suis homo
+aperit oculos, et haec vita ab eorum dilectione sumit
+<pb n="0569A"/>
+exordium. Inde hoc mandatum primum est,
+sicut et Dominus in Evangelio dicit: <i>Honora patrem
+tuum et matrem tuam, quod est mandatum primum. <note>(Matth. XV, 4; Ephes. VI, 2)</note>
+            </i>.
+Sed quomodo primum,
+nisi sicut praedictum est in septenario numero, quia
+pertinet ad dilectionem proximi, primum est in altera
+tabula. Nam idcirco duae tabulae legis datae sunt.
+Jubetur ergo in hoc praecepto filiis honorare parentes,
+neque contumeliosos aut protervos illis existere,
+sed officio pietatis et humanitatis debitam reverentiam
+praestare. Nam qui parentibus honorem differt,
+quibus parcere poterit, qui suos odit? Quintum: <i>Non
+maechaberis <note>(Exod. XX, 14)</note>
+            </i>, id est ne quisquam praeter
+matrimonii foedus aliis feminabus misceatur ad explendam
+libidinem. Nam specialiter adulterium facit,
+<pb n="0569B"/>
+qui praeter suam ad alteram accedit. Sextum: <i>Non occides.</i> 
+ Etenim non solum opere perpetrans
+homicidium facit, sed etiam qui incurrit in eum
+esurientem vel nudum, qui mori possit, nisi indumentum,
+cibumque porrigendo subveniat, et ideo
+homicidii reus habebitur. Septimum, <i>non furtum
+<pb n="0570A"/>
+facies <note>(vers. 15)</note>
+            </i>, quod est vitium rapacitatis. Octavum: <i>falsum testimonium non dices 
+ <note>(vers. 16)</note>
+            </i>,
+quod est crimen mendacii, et falsitatis. Nonum: <i>Non concupisces uxorem proximi tui 
+ <note>(vers. 17)</note>
+            </i>. In
+hoc praecepto vetat intentionem adulterinae cogitationis.
+Nam aliud est facere aliquid tale praeter uxorem,
+aliud non appetere alienam uxorem; ideo duo
+praecepta sunt: <i>Non moechaberis,</i> et <i>non concupisces
+uxorem proximi tui.</i> Decimum: <i>Non concupisces rem
+proximi tui.</i> In quo praecepto damnat ambitionem
+saeculi, et refrenat concupiscentiam rerum. Itaque
+horum primum prohibet superstitionem, secundum
+errorem, tertium saeculi amorem, quartum impietatem,
+quintum allidit fornicationem, sextum crudelitatem,
+septimum rapacitatem, octavum perimit falsitatem,
+<pb n="0570B"/>
+nonum adulterii cogitationem, decimum
+cupiditatem. Et notandum quia sicut decem plagis
+percutiuntur Aegyptii, sic decem praecepta conscribuntur
+tabulae, quibus regitur populus Dei, et daemones
+occiduntur.
+</p>
+</div2>
+</div1>
+</body>
+</text>
+</TEI>

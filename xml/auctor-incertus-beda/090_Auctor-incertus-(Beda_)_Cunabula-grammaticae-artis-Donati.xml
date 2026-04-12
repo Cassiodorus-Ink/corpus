@@ -1,0 +1,1445 @@
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+        schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+     <fileDesc>
+         <titleStmt>
+              <title>Cunabula grammaticae artis Donati</title>
+              <author>Auctor incertus (Beda?)<date/> </author>
+         </titleStmt>
+         <editionStmt>
+              <edition>early modern edition, no apparatus</edition>
+              <editor>Jacques-Paul Migne</editor>
+         </editionStmt>
+         <publicationStmt>
+                 <publisher>J. P. Migne</publisher>
+                 <pubPlace>Parisiis</pubPlace>
+                 <date>1850</date>
+              </publicationStmt>
+          <seriesStmt>
+           <title>Patrologia Latina, vol. 90</title>
+           <idno>AuInBe.CuGrArD</idno>
+          </seriesStmt>
+          <notesStmt>
+  			<note/>
+ 		  </notesStmt>
+  		<sourceDesc>
+    		<p>Patrologia Latina</p>
+  		</sourceDesc>
+ 	</fileDesc>
+      <encodingDesc>
+         <projectDesc>
+        <p>this file was encoded in TEI xml for the University of Zurich's <emph>Corpus Corporum</emph> project (www.mlat.uzh.ch) by Ph. Roelli in 2019</p>
+      </projectDesc>
+          <editorialDecl>
+             <normalization>
+          <p>Classical Latin orthography</p>
+        </normalization>
+          </editorialDecl>
+      </encodingDesc>
+ 	  <profileDesc>
+		<creation>
+ 		<date/>
+  		</creation>
+  	  <langUsage>
+  		<language ident="lat">latin</language>
+  	  </langUsage>
+  	  <textClass>
+  		<keywords>
+ 		 <list>
+ 		  <item/>
+		  <item/>
+	  	 </list>
+  		</keywords>
+  		<keywords scheme="genre">
+  		 <list>
+   			<item/>
+  		</list>
+  		</keywords>
+  		<keywords scheme="period">
+ 		 <list>
+   			<item/>
+  		 </list>
+  		</keywords>
+ 	   </textClass>
+ 	</profileDesc>
+ </teiHeader>
+<text>
+ <body>	
+
+<div1>
+        <head>Praefatio.</head>
+<p>
+          <pb n="0613C"/>Artium Donati liber ita a plerisque vitiatus est et
+corruptus, dum unusquisque pro libitu suo, sive ex
+aliis auctoribus, quod ei visum est addidit, sive declinationes
+aut conjugationes et caeterum hujusmodi
+inseruit, ut nisi in antiquis Codicibus, vix purus et
+integer ut ab eo est editus, reperiatur. Quod ne nos
+quoque fecisse videamur, qua ex causa praesens digesserimus
+opusculum breviter in eliminari paginola
+exponendum esse censuimus. Noverunt omnes qui
+artis hujus ampliorem quam nos scientiam assecuti
+sunt quod priorem artem praedictus artigraphus ob
+instructionem puerorum, sub interrogationis et responsionis
+specie descripserit, prout scilicet ingeniis
+et studiis sui temporis sufficere judicavit. Verum
+quia nos nostrique similes adeo obtusi sumus et
+hebetes, ut plerumque quod regulariter vel interrogare
+<pb n="0614C"/>
+vel respondere possit ignoremus, libellum hunc
+juxta parvitatem sensus nostri collegimus, acutioribus
+quidem et capacioribus minime necessarium, simplicioribus
+vero et minus promptis (quantum existimamus)
+utilem, in quo et ordinem praefati artigraphi
+tam in rogando quam in respondendo tenuimus, et
+probationes quasdam parvulis et incipientibus necessarias
+ex latere copulavimus, et caetera quae hujusmodi
+instructio expetere videbatur. Quatenus
+parvuli bonae indolis ad istius artis se studium conferentes,
+ea de quibus interrogaturi essent et responsuri,
+ipsi sibi aliquatenus probare, et probando
+facilius invenire possent; et hoc quasi ludo exercitati,
+et exercitio excitati, ad majora et pleniora capienda,
+fierent promptiores.</p>
+</div1>
+
+<div1>
+        <head>INCIPIT LIBER.</head>
+
+<pb n="0613"/>
+<p>
+          <pb n="0613D"/>Partes orationis quot sunt? Octo.</p>
+<p>Quae? Nomen, pronomen, verbum, adverbium,
+participium, conjunctio, praepositio, interjectio.</p>
+<p> <hi>Donatus</hi> quae pars orationis est? Nomen quid est?
+Pars orationis cum casu, corpus aut rem proprie
+communiterve significans.</p>
+<p>Nomini quot accidunt? Sex.</p>
+<p>
+          <pb n="0614D"/>Quae? Qualitas, comparatio, genus, numerus,
+figura, casus.</p>
+<p>Qualitas nominum in quo est? Bipartita est, aut
+enim unius nomen est, et proprium dicitur; aut
+multorum, et appellativum est.</p>
+<p>Hoc nomen, proprium an appellativum? Proprium.</p>
+<p>
+          <pb n="0615A"/>Unde hoc probas? Quia non multorum, sed unius
+est.</p>
+<p> <hi>Grammaticus</hi> est proprium an appellativum? Appellativum.</p>
+<p>Unde hoc probas? Quia non unius, sed multorum
+est comparationis.</p>
+<p>Gradus quot sunt? Tres.</p>
+<p>Qui? Positivus, ut <hi>doctus;</hi> comparativus, ut <hi>doctior;</hi> 
+superlativus, ut <hi>doctissimus.</hi> </p>
+<p>Quae nomina comparantur? Appellativa duntaxat
+qualitatem aut quantitatem significantia.</p>
+<p> <hi>Donatus</hi> comparatur, aut non? Non.</p>
+<p>Unde hoc probas? Quia propria nomina minime
+comparantur.</p>
+<p> <hi>Bonus</hi> comparatur, an non? Comparatur.</p>
+<p>Unde hoc probas? Quia et appellativum est, et qualitatem
+significat.</p>
+<p>Quomodo? Ut <hi>bonus, melior, optimus.</hi> </p>
+<p> <hi>Magnus</hi> comparatur, an non? Comparatur.</p>
+<p>Unde hoc probas? Quia et appellativum est, et
+<pb n="0615B"/>
+quantitatem significat.</p>
+<p>Quomodo? Ut <hi>magnus, major, maximus.</hi> </p>
+<p> <hi>Stylus</hi> comparatur, an non? Non.</p>
+<p>Unde hoc? Quia licet appellativum sit, nec qualitatem
+tamen, nec quantitatem significat.</p>
+<p>Genera nominum quot sunt? Quatuor.</p>
+<p>Quae? Masculinum, ut <hi>hic magister;</hi> femininum, ut <hi>haec musa;</hi> 
+ neutrum, ut <hi>hoc scamnum;</hi> commune, ut <hi>hic</hi> 
+ et <hi>haec sacerdos.</hi> Est praeterea trium generum,
+quod omne dicitur, ut <hi>hic</hi> et <hi>haec</hi> et <hi>hoc felix.</hi> Est et
+epicoenum, id est, promiscuum, ut <hi>passer, aquila.</hi> </p>
+<p> <hi>Donatus,</hi> cujus generis nomen est? Masculini.</p>
+<p>Unde hoc? Quia numero singulari, casu nominativo
+pronomen ei, vel articulus praeponitur <hi>hic.</hi> </p>
+<p>Quomodo? Ut <hi>hic Donatus.</hi> </p>
+<p> <hi>Grammatica,</hi> cujus generis nomen est? Feminini.</p>
+<p>Unde hoc? Quia numero singulari, casu nominativo
+pronomen ei vel articulus praeponitur <hi>haec.</hi> </p>
+<p>
+          <pb n="0615C"/>Quomodo? Ut <hi>haec grammatica.</hi> </p>
+<p> <hi>Scamnum,</hi> cujus generis nomen est? Neutri.</p>
+<p>Unde, hoc? Quia numero singulari, casu nominativo
+pronomen ei vel articulus praeponitur <hi>hoc.</hi> </p>
+<p>Quomodo? Ut <hi>hoc scamnum.</hi> </p>
+<p> <hi>Sacerdos,</hi> cujus generis nomen est? Communis.</p>
+<p>Unde hoc? Quia simul masculinum femininumque
+significat.</p>
+<p>Quomodo? Ut <hi>hic</hi> et <hi>haec sacerdos.</hi> </p>
+<p>Felix, cujus generis nomen est? Omnis.</p>
+<p>Unde hoc? Quia sub una significatione tria genera
+comprehendit.</p>
+<p>Quomodo? Ut <hi>hic</hi> et <hi>haec</hi> et <hi>hoc</hi> felix.</p>
+<p> <hi>Passer,</hi> cujus generis nomen est? Epicoeni.</p>
+<p>Unde hoc? Quia sub una significatione marem ac
+feminam comprehendit.</p>
+<p>Quomodo? Ut <hi>hic passer.</hi> </p>
+<p> <hi>Stylus</hi> fixum, an mobile nomen est? Fixum.</p>
+<p>Unde hoc? Quia in alterum genus flecti non
+potest.</p>
+<p>
+          <pb n="0615D"/> <hi>Sanctus,</hi> fixum an mobile nomen est? Mobile.</p>
+<p>Unde hoc? Quia per tria genera moveri potest.</p>
+<p>Quomodo? Ut <hi>sanctus, sancta, sanctum.</hi> </p>
+<p> <hi>Rex,</hi> fixum an mobile nomen est? Nec in totum
+fixum, nec in totum mobile.</p>
+<p>Unde hoc? Quod in alterum genus flecti potest per
+tria genera, moveri non potest.</p>
+<p>Quomodo? Ut <hi>rex, regina.</hi> </p>
+<p>Numeri nominum quot sunt? Duo.</p>
+<p>Qui? Singularis, ut <hi>hic magister;</hi> pluraliter, ut <hi>hi
+magistri.</hi> </p>
+<p>Donatus, cujus numeri nomen est? Singularis.</p>
+<p>Unde hoc? Quia <hi>Donatus</hi> cum dico, unum, non
+plures, significo; similiter et de appellativis respondendum
+est.</p>
+<p> <hi>Artes,</hi> cujus numeri nomen est? Pluralis.</p>
+<p>Unde hoc? Quia <hi>artes</hi> cum dico, plures, non unam,
+significo.</p>
+<p>
+          <pb n="0616A"/>Figurae nominum quot sunt? Duae.</p>
+<p>Quae? Simplex, ut <hi>decens, potens;</hi> composita, ut <hi>indecens, impotens.</hi> </p>
+<p>Quot modis nomina componuntur? Quatuor.</p>
+<p>Quibus? Ex duobus integris, ut <hi>suburbanus;</hi> ex
+duobus corruptis, ut <hi>efficax, municeps;</hi> ex integro et
+corrupto, ut <hi>insulsus;</hi> ex corrupto et integro, ut <hi>nugigerulus;</hi> 
+aliquando ex compluribus, ut <hi>inexpugnabilis,
+imperterritus.</hi> </p>
+<p> <hi>Donatus,</hi> simplex an compositum nomen est?
+Simplex.</p>
+<p>Unde hoc? Quia neque ex duobus integris, neque
+ex duobus corruptis, neque ex integro et corrupto,
+neque ex corrupto et integro, neque ex compluribus
+est compositum.</p>
+<p> <hi>Suburbanus,</hi> simplex an compositum est? Compositum.</p>
+<p>Quomodo? Ex duobus integris.</p>
+<p>Quibus? Ex <hi>sub</hi> praepositione, et <hi>urbanus</hi> nomine;
+utraque enim integra perseverant, cum dicimus <hi>suburbanus.</hi> </p>
+<p>
+          <pb n="0616B"/> <hi>Municeps,</hi> simplex an compositum nomen est?
+Compositum.</p>
+<p>Quomodo? Ex duobus corruptis.</p>
+<p>Quibus? Ex <hi>munere</hi> nomine, et <hi>capio</hi> verbo; utraque
+enim corrumpuntur cum dicimus <hi>municeps.</hi> </p>
+<p> <hi>Insulsus,</hi> simplex an compositum nomen est?
+Compositum.</p>
+<p>Quomodo? Ex integro et corrupto.</p>
+<p>Quibus? Ex <hi>in</hi> praepositione, et <hi>salsus</hi> nomine;
+nam <hi>salsus</hi> corrumpunt, cum dicitur <hi>insulsus.</hi> </p>
+<p> <hi>Nugigerulus,</hi> simplex an compositum nomen est?
+Compositum.</p>
+<p>Quomodo? Ex corrupto et integro.</p>
+<p>Quibus? <hi>Nugas</hi> et <hi>gerulus;</hi> nam <hi>nugas</hi> corrumpitur,
+cum dicimus <hi>nugigerulus.</hi> </p>
+<p> <hi>Inexpugnabilis,</hi> simplex an compositum nomen
+est? Compositum.</p>
+<p>Quomodo? Ex compluribus.</p>
+<p>
+          <pb n="0616C"/>Quibus? <hi>In</hi> et <hi>ex</hi> praepositionibus, et <hi>pugnabilis</hi> 
+nomine, et haec omnia integra perseverant, cum dicimus <hi>inexpugnabilis.</hi> </p>
+<p>Imperterritus, simplex an compositum nomen
+est? Compositum.</p>
+<p>Quomodo? Ex compluribus.</p>
+<p>Quibus? <hi>In</hi> et <hi>per</hi> praepositionibus, et <hi>territus</hi> participio:
+sed in praepositio corrumpitur, cum dicimus <hi>imperterritus.</hi> </p>
+<p>Casus nominum quot sunt? Sex.</p>
+<p>Qui? Nominativus, genitivus, dativus, accusativus,
+vocativus, ablativus.</p>
+<p> <hi>Donatus,</hi> cujus casus nomen est? Nominativus.</p>
+<p>Unde hoc? Quia <hi>Donatus</hi> cum dico, eum qui sic
+vocitatus est nomino.</p>
+<p> <hi>Grammatica</hi> cujus casus nomen est? Nominativi et
+vocativi.</p>
+<p>Unde hoc? Quia <hi>grammatica</hi> cum dico, eam rem
+quae sic appellatur aut nomino prorsus, aut voco. Et
+haec quidem simpliciter dicta sint: caeterum in sententiis
+<pb n="0616D"/>
+et plena oratione, multo expeditior de cunctis
+casibus responsio est, ubi prima et tertia persona
+verbi nominativum, secundum vocativum casum
+trahit, et verbalia nomina. Alia genitivo, alia dativo,
+alia accusativo, alia ablativo casui copulantur; ut <hi>cano ego Virgilius, canit ille Virgilius, cane, Virgili;
+egeo panis, loquor tibi, voco te, doceor a te, oratore
+magistro utor.</hi> </p>
+<p>Declinantur omnia an non? Non.</p>
+<p>Unde hoc? Quod quaedam eorum sunt indeclinabilia, <hi>ut fas, nequam;</hi> 
+ quaedam declinabilia, ut <hi>magnus,
+fortis.</hi> </p>
+<p>Declinabilia nomina variantur omnia per omnes
+casus an non? Non.</p>
+<p>Unde hoc? Quod quaedam sunt aptota ut <hi>frugit,
+sinapi;</hi> quaedam monoptota, ut <hi>cornu, gelu;</hi> quaedam
+diptota, ut <hi>hujus tabi ab hac tabe; haec sors;</hi> ab <hi>hac
+sorte,</hi> alia triptota, ut <hi>musa musae, musam;</hi> alia tetraptota
+ut <hi>senatus, senatui, senatum,</hi> a <hi>senatu;</hi> alia
+<pb n="0617A"/> <hi>docto, doctum, o docte;</hi> 
+ alia hexaptota, ut <hi>unus, unius,
+uni, unum, o une,</hi> ab <hi>uno.</hi> </p>
+<p>Similiter solus <hi>Donatus</hi> variatur per omnes casus
+an non? Non.</p>
+<p>Quid ergo est? Pentaptotum.</p>
+<p>Unde hoc? Quia quinque casibus variatur.</p>
+<p>Quibus? Nominativo, genitivo, dativo, accusativo,
+vocativo.</p>
+<p>Quomodo? Ut <hi>hic Donatus, hujus Donati, huic
+Donato, hunc Donatum, o Donate.</hi> </p>
+<p>Cur non annumeras ablativum? Quia similis est
+dativo. Unde sic enim dicimus in dativo <hi>huic Donato,</hi> 
+sic et jam dicimus in ablativo <hi>ab hoc Donato.</hi> In
+hunc modum et de caeteris respondendum.</p>
+<p>Declinabilia nomina quot declinationibus inflectentur?
+Quinque.</p>
+<p>Quibus? Prima, secunda, tertia, quarta, quinta.</p>
+<p>Ubi cognoscitur declinatio? In genitivo casu singulari.</p>
+<p>Primae igitur declinationis genitivi singularis, in
+<pb n="0617B"/>
+quam syllabam desinit? In <hi>ae</hi> diphthongum, ut <hi>haec
+musa, hujus musae.</hi> Secundae, in <hi>i</hi> productam, ut <hi>hic
+Donatus, hujus Donati.</hi> Tertiae, in <hi>is</hi> correptam, ut <hi>hic
+pater, hujus patris.</hi> Quartae, in <hi>us</hi> vel in <hi>u</hi> productam,
+ut <hi>hic senatus, hujus senatus; hoc cornu, hujus cornu.</hi> 
+Quintae, in <hi>ei</hi> divisas, ut <hi>hic dies, hujus diei.</hi> </p>
+<p>Cujus declinationis est hoc nomen? Secundae.</p>
+<p>Unde hoc? Quia genitivus ejus singularis in productam
+desinit.</p>
+<p>Quomodo declinatur? Nominativo <hi>hic Donatus,</hi> genitivo <hi>hujus Donati,</hi> 
+ dativo <hi>huic Donato,</hi> accusativo <hi>hunc Donatum,</hi> 
+ vocativo, <hi>o Donate,</hi> ablativo <hi>ab hoc
+Donato.</hi> </p>
+<p>Cur non declinatur pluraliter? Quia propria nomina
+pluralitatem non recipiunt.</p>
+<p> <hi>Grammatica</hi> quomodo declinatur? Nominativo <hi>haec
+grammatica,</hi> genitivo <hi>hujus grammaticae,</hi> dativo <hi>huic
+grammaticae,</hi> accusativo <hi>hanc grammaticam,</hi> vocativo <hi>o grammatica,</hi> 
+ ablativo <hi>ab hac grammatica;</hi> et pluraliter,
+<pb n="0617C"/>
+nominativo <hi>hae grammaticae,</hi> genitivo <hi>harum
+grammaticarum,</hi> dativo <hi>his grammaticis,</hi> accusativo <hi>has grammaticas,</hi> 
+ vocativo <hi>o grammaticae,</hi> ablativo <hi>ab
+his grammaticis.</hi> </p>
+<p>Variatur in plurali numero per omnes casus, an
+non? Non.</p>
+<p>Quid ergo est? Tetraptotum.</p>
+<p>Unde hoc? Quod quatuor casibus variatur.</p>
+<p>Quibus? Nominativo, genitivo, dativo et accusativo.</p>
+<p>Quomodo? Ut <hi>hae grammaticae, harum grammaticarum,
+his grammaticis, has grammaticas.</hi> </p>
+<p>Cur non annumeras vocativum? Quia similis est
+nominativo.</p>
+<p>Unde hoc? Sicut enim dicimus in nominativo <hi>hae
+grammaticae,</hi> sic dicimus in vocativo <hi>o grammaticae.</hi> </p>
+<p>Cur non annumeras ablativum? Quia similis est
+dativo.</p>
+<p>Unde hoc? Sicut enim dicimus in dativo <hi>his grammaticis,</hi> 
+sic et jam dicimus in ablativo <hi>ab his grammaticis.</hi> </p>
+<p>
+          <pb n="0617D"/>Pax quomodo declinatur? Nominativo <hi>haec pax,</hi> 
+genitivo <hi>hujus pacis,</hi> dativo <hi>huic paci,</hi> accusativo <hi>hanc
+pacem,</hi> vocativo <hi>o pax,</hi> ablativo <hi>ab hac pace.</hi> </p>
+<p>Cur non declinatur pluraliter? Quia pluralis ejus in
+usu non est.</p>
+<p>Quot litteris scribitur hoc nomen <hi>cantor?</hi> Sex.</p>
+<p>Quae ex eis sunt vocales? <hi>a</hi> et <hi>o.</hi> </p>
+<p>Unde hoc probas? Quia et per se proferuntur, et
+per se syllabam faciunt.</p>
+<p>Quae consonantes? Caeterae omnes.</p>
+<p>Unde hoc? Quia per se non sonant, sed vocalibus
+consonant.</p>
+<p>Quae semivocales? <hi>n</hi> et <hi>s.</hi> </p>
+<p>Unde hoc? Quia per se proferuntur, sed per se
+syllabam non faciunt.</p>
+<p>Quot mutae? <hi>d</hi> et <hi>t.</hi> </p>
+<p>Unde hoc? Quia nec per se proferuntur, nec per
+se syllabam faciunt.</p>
+<p> <hi>Iuno</hi> quot litteris scribitur? Quatuor.</p>
+<p>
+          <pb n="0618A"/>Quae ex eis vocales sunt? <hi>U</hi> et <hi>o.</hi> </p>
+<p>Unde hoc? Quia et per se proferuntur, et per se
+syllabam faciunt.</p>
+<p>Cur non annumeras <hi>I?</hi> Quia loco est posita consonantis.</p>
+<p>Unde hoc? Quia cum altera vocali jungitur.</p>
+<p> <hi>Venus</hi> quot litteris scribitur? Quinque.</p>
+<p>Quae sunt ex eis vocales? <hi>E</hi> et <hi>u</hi> posterior.</p>
+<p>Unde hoc? Quia et per se proferuntur, et per se
+syllabam faciunt.</p>
+<p>Cur non annumeras <hi>u</hi> priorem? Quia loco est posita
+consonantis.</p>
+<p>Unde hoc? Quia cum alia vocali jungitur.</p>
+<p>Quot syllabis constat hoc nomen <hi>Donatus?</hi> Tribus.</p>
+<p>Antepenultima qualis est? Longa.</p>
+<p>Natura an positione? Natura.</p>
+<p>Unde hoc? Quia vocali tantum in ea producitur.</p>
+<p>Quomodo? Ut est illud:</p>
+<p>Donatus fama notus in orbe pia.</p>
+<p>Penultima qualis est? Similis.</p>
+<p>
+          <pb n="0618B"/>Et ultima qualis est? Brevis.</p>
+<p>Unde hoc? quia et correptam vocalem habet, et
+non desinit in duas consonantes, aut in unam duplicem,
+aut in aliquid quod sit pro duabus consonantibus.</p>
+<p> <hi>Aes</hi> quot syllabis constat? Una.</p>
+<p>Qualis? Longa.</p>
+<p>Natura an positione? Natura.</p>
+<p>Unde hoc? Quia duae vocales in ea junguntur et
+diphthongum faciunt.</p>
+<p>Quae? <hi>A</hi> et <hi>e.</hi> </p>
+<p> <hi>Arcus</hi> quot syllabis constat? Duabus.</p>
+<p>Prior qualis est? Longa.</p>
+<p>Natura an positione? Positione.</p>
+<p>Unde hoc? Quia correpta ejus vocalis in duas desinit
+consonantes.</p>
+<p>Quas? <hi>R</hi> et <hi>c.</hi> </p>
+<p> <hi>Axis</hi> quot syllabis constat? Duabus.</p>
+<p>Prior qualis est? Longa.</p>
+<p>
+          <pb n="0618C"/>Natura, an positione? Positione.</p>
+<p>Unde hoc? Quia correpta ejus vocalis in unam
+duplicem desinit.</p>
+<p>Quam? <hi>X.</hi> </p>
+<p> <hi>Adjutor</hi> et <hi>advena</hi> quot syllabis constant? Tribus.</p>
+<p>Antepenultimae eorum quales sunt? Longae.</p>
+<p>Natura an positione? Positione.</p>
+<p>Unde hoc? Quia correptae earum vocales in alteram
+consonantem, et alteram vocalem loco consonantis
+positam desinunt.</p>
+<p>Quas? <hi>D</hi> et <hi>i,</hi> et <hi>d</hi> et <hi>u.</hi> </p>
+<p> <hi>Major</hi> quot syllabis constat? Duabus.</p>
+<p>Prior qualis est? Longa.</p>
+<p>Natura an positione? Positione.</p>
+<p>Unde hoc? Quia correpta ejus vocalis in <hi>i</hi> solam
+loco consonantis positam desinit.</p>
+<p> <hi>Donatus</hi> igitur qui pes est? Antibacchius.</p>
+<p>Unde hoc? Quia ex duabus longis et brevi syllaba
+<pb n="0618D"/>
+constat.</p>
+<p>Quot temporum est? Quinque.</p>
+<p>Unde hoc? Quia idem pes totidem tempora occupat.</p>
+<p> <hi>Donatianus</hi> qui pes est? Nullus.</p>
+<p>Unde hoc? Quia transcendit numerum quatuor
+syllabarum.</p>
+<p>Quid ergo est? Sinzigia.</p>
+<p>Ex quibus pedibus fit? Ex spondeo et amphibrachi.</p>
+<p>Unde hoc? Quia duae syllabae longae in principio
+sitae, spondeum faciunt. Sequentes tres, quarum
+prima et ultima breves, media longa est, amphibrachim
+reddunt.</p>
+<p>Quot temporum est? Octo.</p>
+<p>Unde hoc? Quia idem pedes in sinzigia coeuntes,
+totidem tempora occupant.</p>
+<p> <hi>Aes,</hi> qui pes est? Nullus.</p>
+<p>Unde hoc? Quia ex una syllaba pes nunquam fit.</p>
+<p>Quot temporum est? Duorum.</p>
+<p>
+          <pb n="0619A"/>Unde hoc? Quia longa syllaba duo tempora
+habet.</p>
+<p> <hi>Donatus,</hi> quo accentu pronuntiandum est? Circumflexo.</p>
+<p>Unde hoc? Quia in trisyllabis et tetrasyllabis et
+deinceps, si ultima brevis fuerit, penultima vero
+natura longa, penultima circumflectenda est.</p>
+<p>Quomodo? Ut <hi>Donatus.</hi> </p>
+<p> <hi>Fax,</hi> quo accentu pronuntiandum est? Acuto.</p>
+<p>Unde hoc? Quia monosyllaba, quae correptam
+vocalem habent, acuto accentu pronuntianda sunt.</p>
+<p>Quomodo? Ut <hi>fax.</hi> </p>
+<p> <hi>Res,</hi> quo accentu pronuntiandum est? Circumflexo.</p>
+<p>Unde hoc? Quia monosyllaba, quae productam
+vocalem habent, circumflexo accentu pronuntianda
+sunt.</p>
+<p>Quomodo? Ut <hi>res.</hi> </p>
+<p> <hi>Meta,</hi> quo accentu pronuntiandum est? Circumflexo.</p>
+<p>
+          <pb n="0619B"/>Unde hoc? Quia in dissyllabis quae priorem productam
+habuerunt, et posteriorem correptam, prior
+syllaba circumflectenda est.</p>
+<p>Quomodo? Ut <hi>meta.</hi> </p>
+<p> <hi>Nepos,</hi> quo accentu pronuntiandum est? Acuto.</p>
+<p>Unde hoc? Quia in dissyllabis si posterior producta
+fuerit, prior syllaba acuenda est, sive illa correpta
+fuerit, sive producta.</p>
+<p>Quomodo? Ut <hi>nepos.</hi> </p>
+<p> <hi>Bonus,</hi> quo accentu pronuntiandum est? Acuto.</p>
+<p>Unde hoc? Quia in dissyllabis si breves ambae
+fuerint, syllaba prior acuenda est.</p>
+<p>Quomodo? Ut <hi>bonus.</hi> </p>
+<p> <hi>Tullius,</hi> quo accentu pronuntiandum est? Acuto.</p>
+<p>Unde hoc? Quia in trisyllabis et tetrasyllabis et
+deinceps, si penultima correpta fuerit, antepenultima
+acuenda est.</p>
+<p>Quomodo? Ut <hi>Tullius.</hi> </p>
+<p> <hi>Metellus,</hi> quo accentu pronuntiandum est? Acuto.</p>
+<p>
+          <pb n="0619C"/>Unde hoc? Quia in trisyllabis et tetrasyllabis et
+deinceps, si penultima positione longa fuerit, ipsa
+acuenda, et antepenultima gravi accentu pronuntianda
+est.</p>
+<p>Quomodo? Ut <hi>Metellus.</hi> </p>
+<p> <hi>Latebrae,</hi> quo accentu pronuntiandum est? Acuto.</p>
+<p>Unde hoc? Quia in trisyllabis et tetrasyllabis et
+deinceps, si penultima positione longa ex muta et
+liquida fuerit, antepenultima acuenda est.</p>
+<p>Quomodo? Ut <hi>latebrae.</hi> </p>
+<p> <hi>Micenae,</hi> quo accentu pronuntiandum est? Acuto.</p>
+<p>Unde hoc? Quia in trisyllabis et tetrasyllabis et
+deinceps, si tam penultima quam ultima natura
+longa fuerit, penultima acuenda est.</p>
+<p>Quomodo? Ut <hi>Micenae.</hi> </p>
+<p> <hi>Ego,</hi> quae pars orationis est? Pronomen.</p>
+<p>Pronomen quid est? Pars orationis quae pro nomine
+posita tantumdem pene significat, personamque
+<pb n="0619D"/>
+interdum recipit.</p>
+<p>Pronomini quot accidunt? Sex.</p>
+<p>Quae? Qualitas, genus, numerus, figura, persona,
+casus.</p>
+<p>Qualitas pronominum in quo est? Bipartita est,
+aut enim finita sunt pronomina, aut infinita.</p>
+<p>Quae sunt finita? Quae recipiunt personas, ut <hi>ego,
+tu, ille.</hi> </p>
+<p>Quae sunt infinita? Quae non recipiunt personas,
+ut <hi>quisque.</hi> </p>
+<p>Quod est hoc pronomen, finitum an infinitum?
+Finitum.</p>
+<p>Unde hoc? Quia recipit personam.</p>
+<p> <hi>Quis,</hi> finitum an infinitum pronomen est? Infinitum.</p>
+<p>Unde hoc? Quia non recipit personam.</p>
+<p>Genera pronominum quae sunt? Eadem fere quae et
+nominum; masculinum ut <hi>qui,</hi> femininum; ut <hi>quae,</hi> 
+neutrum ut <hi>quod,</hi> commune ut <hi>qualis, talis,</hi> trium
+ut <hi>ego, tu.</hi> </p>
+<p>
+          <pb n="0620A"/>Cujus generis est hoc pronomen? Omnis.</p>
+<p>Unde hoc? Quia et pro masculino et pro feminino
+et pro neutro nomine poni potest.</p>
+<p> <hi>Quis,</hi> cujus generis pronomen est? Masculini.</p>
+<p>Unde hoc? Quia pro masculino tantum nomine
+poni potest.</p>
+<p> <hi>Quae,</hi> cujus generis pronomen est? Feminini.</p>
+<p>Unde hoc? Quia pro feminino tantum nomine poni
+potest.</p>
+<p> <hi>Quid,</hi> cujus generis pronomen est? Neutri.</p>
+<p>Unde hoc? Quia pro neutro tantum nomine poni
+potest.</p>
+<p> <hi>Qualis,</hi> cujus generis pronomen est? Communis.</p>
+<p>Unde hoc? Quia et pro masculino et pro feminino
+genere nominis poni potest.</p>
+<p> <hi>Ego,</hi> fixum an mobile pronomen est? Fixum.</p>
+<p>Unde hoc? Quia in alterum genus flecti non potest.</p>
+<p> <hi>Ille,</hi> fixum an mobile pronomen est? Mobile.</p>
+<p>Unde hoc? Quia per tria genera moveri potest</p>
+<p>
+          <pb n="0620B"/>Quomodo? Ut <hi>ille, illa, illud.</hi> </p>
+<p> <hi>Talis,</hi> fixum an mobile pronomen est? Nec in totum
+fixum, nec in totum mobile.</p>
+<p>Unde hoc? Quia in alterum genus flecti potest,
+per tria genera moveri non potest.</p>
+<p>Quomodo? Ut <hi>hic talis</hi> et <hi>hoc tale.</hi> </p>
+<p>Numeri pronominum quot sunt? Duo.</p>
+<p>Qui? Singularis, ut <hi>hic;</hi> pluralis, ut <hi>hi.</hi> </p>
+<p>Cujus numeri est hoc pronomen [ <hi>ego</hi> ]? Singularis.</p>
+<p>Unde hoc? Quia pro singulari tantum nomine
+poni potest.</p>
+<p> <hi>Nos,</hi> cujus numeri pronomen est? Pluralis.</p>
+<p>Unde hoc? Quia plurali tantum nomine poni
+potest.</p>
+<p> <hi>Sui,</hi> cujus numeri pronomen est? Utriusque.</p>
+<p>Unde? Quia et pro singulari, et pro plurali nomine
+poni potest.</p>
+<p>Figurae pronominum quot sunt? Duae.</p>
+<p>Quae? Simplex, ut <hi>quot;</hi> composita, ut <hi>quotquot.</hi> </p>
+<p>
+          <pb n="0620C"/>Est hoc pronomen simplex, an compositum? Simplex
+est.</p>
+<p>Unde hoc? Quia neque ex duobus integris, neque
+ex duobus corruptis, neque ex integro et corrupto,
+neque ex corrupto et integro, neque ex compluribus
+est compositum.</p>
+<p> <hi>Quisque,</hi> simplex an compositum pronomen est?
+Compositum.</p>
+<p>Quomodo? Ex duobus integris.</p>
+<p>Quibus? <hi>Quis</hi> et <hi>que</hi> pronominibus; utraque enim
+integra perseverant, cum dicimus <hi>quotquot;</hi> similiter
+et de caeteris ad formam nominum respondendum
+est.</p>
+<p>Personae pronominum quot sunt? Tres.</p>
+<p>Quae? Prima, ut <hi>ego;</hi> secunda, ut <hi>tu;</hi> tertia, ut <hi>ille.</hi> </p>
+<p>Cujus personae est hoc pronomen [ <hi>ego</hi> ]? Primae.</p>
+<p>Unde hoc? Quia <hi>ego</hi> cum dico; non te, vel alium,
+sed me significo.</p>
+<p>
+          <pb n="0620D"/> <hi>Tu,</hi> cujus personae pronomen est? Secundae.</p>
+<p>Unde hoc probas? Quia <hi>tu</hi> cum dico, non me, vel
+alium, sed te significo.</p>
+<p> <hi>Ille,</hi> cujus personae pronomen est? Tertiae.</p>
+<p>Unde hoc? Quia <hi>ille</hi> cum dico, non me, vel te,
+sed alium significo.</p>
+<p>Casus item pronominum quot sunt? Sex, quemadmodum
+nominum.</p>
+<p>Cujus casus est hoc pronomen? Nominativi.</p>
+<p>Unde hoc? Quia pro nominativo tantum casu nominis
+poni potest.</p>
+<p>Tu, cujus casus pronomen est? Nominativi et
+Vocativi.</p>
+<p>Unde hoc? Quia et pro nominativo et pro vocativo
+casu nominis poni potest.</p>
+<p>Inveniuntur formae casuales in pronominibus an
+non? Inveniuntur.</p>
+<p>Unde hoc? Quia alia eorum sunt non optata [ <hi>Lege</hi> 
+monoptota], ut <hi>eccum, ellum;</hi> alia triptota, ut <hi>sui,
+<pb n="0621A"/>
+sibi, se;</hi> alia tetraptota, ut <hi>meus, mei, meae, meum;</hi> 
+alia pentaptota, ut <hi>ille, illius, illi, illum, ab illo.</hi> </p>
+<p>Cur non annumeras diptota et hexaptota? Quia
+nulla ejusdem modi reperiuntur pronomina.</p>
+<p>Quid igitur est hoc pronomen [ <hi>ego</hi> ]? Tetraptotum.</p>
+<p>Unde hoc? Quia quatuor casibus variatur.</p>
+<p>Quibus? Nominativo, genitivo, dativo, accusativo.</p>
+<p>Cur non annumeras ablativum? Quia similis est
+accusativo.</p>
+<p>Unde? Sicut enim dicimus in accusativo <hi>me,</hi> sic
+etiam dicimus in ablativo <hi>a me.</hi> Similiter et de caeteris,
+sicut in nomine respondendum.</p>
+<p>Quot declinationibus pronomina inflectuntur?
+Quatuor.</p>
+<p>Quibus? Prima, secunda, tertia, quarta.</p>
+<p>Quot earum in quibus pronominibus cognoscuntur?
+Duae in primitivis, et duae in derivativis.</p>
+<p>Primitiva pronomina quot sunt? Septem.</p>
+<p>Quae? <hi>Meus, tuus, suus, noster, vester, nostras</hi> et
+<pb n="0621B"/> <hi>vestras.</hi> </p>
+<p>Primae igitur pronominis declinatio quae est? Cujus
+genitivus et dativus <hi>i</hi> finitur; accusativus et
+ablativus, <hi>e</hi> producta.</p>
+<p>Quomodo? Ut <hi>mei, mihi, me, a me, tui, tibi, te, a
+te; sui sibi, se, a se;</hi> nec inveniuntur plura hujus
+declinationis pronomina.</p>
+<p>Secunda quae est? Cujus genitivus <hi>hujus</hi> [Forte <hi>us</hi> ],
+dativus <hi>i</hi> littera terminatur pro tria genera, excepto <hi>huic,</hi> 
+ quod differentiae causa <hi>c</hi> accipit in dativo, ne si <hi>hui</hi> 
+ diceremus, non pronomen, sed interjectio putaretur.</p>
+<p>Quomodo? Ut <hi>ille, illius, illi; iste, istius, isti; ipse,
+ipsius, ipsi; hic, hujus, huic; is, ejus, ei; quis, cujus,
+cui; totus totius toti;</hi> nec inveniuntur plura hujus
+declinationis pronomina.</p>
+<p>Tertia quae est? Cujus genitivus in masculino, secundam
+nominis declinationem sequitur, in feminino
+primam, in neutro item secundam.</p>
+<p>
+          <pb n="0621C"/>Quomodo? Sic: <hi>meus, mei, mea, meae, meum, mei;
+tuus, tui, tua, tuae tuum, tui; suus, sui, sua, suae,
+suum, sui,</hi> et similiter reliqua.</p>
+<p>Quarta quae est? Cujus inflexio tertiae nominis
+declarationem sequitur.</p>
+<p>Quomodo? Ut <hi>nostras, nostratis; vestras, vestratis;
+cujas, cujatis.</hi> </p>
+<p>Pronomina finita sunt tria, <hi>ego, tu, ille;</hi> minus
+quam finita, septem: <hi>ille, ipse, iste, is, hic, idem,
+sui.</hi> Infinita quinque, <hi>quis, qualis, quantus, quotus,
+quot.</hi> Relativa infinitorum, <hi>talis, tantus, totus, tot;</hi> 
+et septem minus quam finita, quae sunt infiniti pronominis
+responsiva. Possessiva septem: <hi>meus, tuus,
+suus, noster, vester, nostras</hi> et <hi>vestras.</hi> </p>
+<p>Pronomina <hi>a</hi> finita feminina sunt omnia, et tam
+secundae quam tertiae declinationis; ut <hi>illa, ipsa, ista,
+ea, quanta, quota, tota, mea, sua, nostra, vestra. E</hi> 
+finita, masculina sunt omnia, et secundae declinationis,
+ut <hi>ille, ipse, iste.</hi> Finitum unum invenitur, <hi>sui,</hi> 
+quod est omnis generis, et primae declinationis. <hi>U</hi> 
+<pb n="0621D"/>
+finitum unum invenitur, <hi>tu,</hi> quod est omnis generis
+et primae declinationis. <hi>As</hi> finita tria inveniuntur, <hi>nostras, vestras, cujas,</hi> 
+ quae sunt omnis generis et
+quartae declinationis. Quorum neutrum <hi>e</hi> finitur, <hi>is</hi> 
+finita quatuor inveniuntur, <hi>is, quis, qualis, talis,</hi> et
+sunt quartae declinationis, sed <hi>is</hi> et <hi>quis</hi> masculina, <hi>qualis</hi> 
+ et <hi>talis</hi> communia sunt, et neutrum in <hi>e</hi> mittunt. <hi>Us</hi> 
+ finita septem: <hi>quantus, quotus, tantus, totus,
+meus, tuus, suus,</hi> quae sunt omnia masculina, mobilia,
+per tria genera; sed <hi>quantus, quotus, tantus, meus,
+tuus, suus,</hi> tertiae; <hi>totus</hi> secundae est declinationis. <hi>C</hi> 
+finitum unum invenitur, masculinum, <hi>hic;</hi> unum
+femininum, <hi>haec;</hi> unum neutrum, <hi>hoc;</hi> et differentiae
+causa <hi>c,</hi> indicativo accipiunt. <hi>D</hi> finita quatuor: <hi>illud, istud, id, quod,</hi> 
+ et sunt secundae declinationis. <hi>M</hi> 
+ finita tredecim, <hi>idem, ipsum, quantum, quotum,
+tantum, totum, meum, tuum, suum, nostrum, vestrum,
+eccum, ellum,</hi> et sunt tertiae declinationis, excepto <hi>totum</hi> 
+ quod est secundae, et <hi>eccum, ellum,</hi> quae minime
+declinantur, et accusativum tantum singularem
+<pb n="0622A"/>
+ac pluralem habent. <hi>Er</hi> finita duo, <hi>noster, vester,</hi> 
+quae sunt tertiae declinationis. <hi>T</hi> finita duo, <hi>quot, tot,</hi> 
+quae sunt omnis generis, et nullius declinationis.
+Quaecunque vero praeter haec pronomina inventa
+fuerunt, ab his composita sunt, et eorum regulas
+sequi debent. Primae personae unum, <hi>ego;</hi> secundae
+unum, <hi>tu.</hi> Reliquae tertiae sunt, exceptis <hi>meus, noster,</hi> 
+primae; <hi>tuus, vester,</hi> secundae personae possessiva.</p>
+<p> <hi>Doceo,</hi> quae pars orationis est? Verbum.</p>
+<p>Verbum quid est? Pars orationis cum tempore et
+persona, sine casu, aut agere aliquid aut pati, aut
+neutrum significans.</p>
+<p>Verbo quot accidunt? Septem.</p>
+<p>Quae? Qualitas, conjugatio, genus, numerus, figura,
+tempus, persona.</p>
+<p>Qualitas verborum in quo est? In modis et formis.</p>
+<p>Modi qui sunt? Indicativus, ut <hi>lego;</hi> imperativus,
+ut <hi>lege;</hi> optativus, <hi>ut utinam legerem;</hi> conjunctivus,
+<pb n="0622B"/> <hi>cum legam;</hi> 
+ infinitivus, <hi>legere;</hi> impersonalis, <hi>legitur.</hi> </p>
+<p>Cujus modi est hoc verbum? Indicativi.</p>
+<p>Unde hoc? Quia <hi>doceo</hi> cum dico, me aliquid docere
+indico.</p>
+<p> <hi>Doce,</hi> cujus modi verbum est? Imperativi.</p>
+<p>Unde hoc? Quia <hi>doce</hi> cum dico, tibi ut aliquid doceas
+impero.</p>
+<p> <hi>Utinam docerem</hi> cujus modi verbum est? Optativi.</p>
+<p>Unde hoc? Quia <hi>utinam docerem</hi> cum dico, ut
+aliquid doceam opto.</p>
+<p> <hi>Cum doceam</hi> cujus modi verbum est? Conjunctivi.</p>
+<p>Unde hoc? Quia <hi>cum doceam</hi> quando dico, ut plenum
+sensum efficiam, necesse est ut huic verbo
+alium modum conjungam.</p>
+<p>Quomodo? Ut <hi>cum doceam, discis.</hi> </p>
+<p> <hi>Docere,</hi> cujus modi verbum est? Infinitivi.</p>
+<p>Unde hoc? Quia <hi>docere</hi> cum dico, nec numerum,
+nec personam definio, nisi alio modo addito, utrumque
+distinguam, ut <hi>docere volo, vis, vult; docere volumus,
+vultis, volunt.</hi> </p>
+<p>
+          <pb n="0622C"/> <hi>Docetur,</hi> cujus modi verbum est? Impersonalis.</p>
+<p>Unde hoc? Quia <hi>docetur</hi> cum dico, a qua persona
+aliquid doceatur non definio, nisi additis pronominibus
+dicam: <hi>docetur a me,</hi> a <hi>te, ab illo, a nobis, a
+vobis, ab illis.</hi> In hunc modum de omnibus verbis
+per caeteros numeros et personas et tempora, facile
+responderi potest, quod a nobis studio brevitatis
+omissum est.</p>
+<p>Formae verborum quot sunt? Quatuor.</p>
+<p>Quae? Perfecta, ut <hi>lego;</hi> meditativa, ut <hi>lecturio;</hi> frequentativa,
+ut <hi>lectito;</hi> inchoativa, ut <hi>fervesco, calesco.</hi> </p>
+<p>Cujus formae est hoc verbum [ <hi>doceo</hi> ]? Perfectae.</p>
+<p>Unde hoc? Quia <hi>doceo</hi> cum dico, neque meditationem,
+neque frequentationem, neque inchoationem
+actionis, sed absolute praesentem actionem significo.</p>
+<p> <hi>Doceor,</hi> cujus formae verbum est? Perfectae.</p>
+<p>Unde hoc? Quia <hi>doceor</hi> cum dico, neque meditationem,
+neque inchoationem passionis, sed praesentem
+passionem significo.</p>
+<p>
+          <pb n="0622D"/> <hi>Lecturio,</hi> cujus formae verbum est? Meditativae.</p>
+<p>Unde hoc? Quia in <hi>urio</hi> desinit, et meditationem
+futurae actionis significat.</p>
+<p> <hi>Lectito,</hi> cujus formae verbum est? Frequentativae.</p>
+<p>Unde hoc? Quia in <hi>tito</hi> desinit, et frequentiam actionis
+significat.</p>
+<p> <hi>Fervesco,</hi> cujus formae verbum est? Inchoativae.</p>
+<p>Unde hoc? Quia in <hi>sco</hi> desinit, et fervoris inchoationem
+significat: quae omnia facilius dignoscuntur,
+si singularum formarum terminationes diligentius
+memoriae commendentur. Est ergo meditativae formae
+una tantum terminatio, <hi>urio,</hi> ut <hi>esurio, lecturio,
+parturio.</hi> Frequentativae quatuor: in <hi>to,</hi> ut <hi>clamito;</hi> 
+in <hi>so,</hi> ut <hi>merso;</hi> in <hi>xo,</hi> ut <hi>nexo;</hi> in <hi>tito,</hi> ut <hi>lectito,
+dictito,</hi> Inchoativae, una solummodo <hi>sco,</hi> ut <hi>floresco,
+uresco:</hi> quaecunque autem verba hujusmodi terminationibus
+et significationibus carent, perfectae formae
+absque omni ambiguitate pronuntianda sunt.</p>
+<p>Conjugationes verborum quot sunt? Tres.</p>
+<p>Quae? Prima, secunda, tertia.</p>
+<p>
+          <pb n="0623A"/>Prima quae est? Quae in indicativo modo tempore
+praesenti, numero singulari, secunda persona, verbo
+activo et neutrali, <hi>a</hi> productum habet ante novissimam
+litteram, ut <hi>amo, amas.</hi> Passivo communi et deponenti
+antepenultimam syllabam, ut <hi>amor, amaris;</hi> 
+et futurum tempus ejusdem modi, in <hi>bo</hi> et in <hi>bor</hi> 
+syllabam mittit, ut <hi>amo, amabo; amor; amabor.</hi> </p>
+<p>Secunda quae est? Quae indicativo modo, tempore
+praesenti, numero singulari, secunda persona, verbo
+activo et neutrali <hi>e</hi> productam habet ante novissimam
+litteram. Passivo communi et deponenti ante novissimam
+syllabam, ut <hi>doceo, doces; doceor, doceris;</hi> et
+futurum tempus ejusdem modi in <hi>bo</hi> et in <hi>bor</hi> syllabam
+mittit, ut <hi>doceo, docebo; doceor, docebor.</hi> </p>
+<p>Tertia quae est? Quae in indicativo modo, tempore
+praesenti, numero singulari, secunda persona, verbo
+activo et neutrali, <hi>i</hi> correptam habet, vel <hi>i</hi> productam,
+ante novissimam litteram. Passivo communi et
+deponenti pro <hi>i,</hi> littera <hi>e</hi> correptam habet, vel <hi>i</hi> productam
+ante novissimam syllabam, ut <hi>lego, legis; legor,
+<pb n="0623B"/>
+legeris; audio, audis; audior, audiris.</hi> Et futurum
+tempus ejusdem modi in <hi>am</hi> et in <hi>ar</hi> syllabam
+mittit, ut <hi>lego, legam; legor, legar; audio, audiam;
+audior, audiar.</hi> </p>
+<p>Ubi discerni potest, utrum <hi>i</hi> littera correpta sit
+an producta? In imperativo et infinitivo.</p>
+<p>Quomodo? Nam correpta <hi>i</hi> littera in <hi>e</hi> convertitur;
+producta si fuerit, non mutatur.</p>
+<p>Quando tertia conjugatio futurum tempus non in <hi>am</hi> 
+ tantum, sed etiam in <hi>bo</hi> mittit? Interdum cum <hi>i</hi> 
+litteram non correptam habuerit, sed productam ut <hi>eo, is, ibo; queo, quis, quibo.</hi> </p>
+<p>Cujus conjugationis est hoc verbum? Secundae.</p>
+<p>Unde hoc? Quia indicativo modo, tempore praesenti,
+numero singulari, secunda persona <hi>e</hi> productam
+habet ante novissimam litteram, ut <hi>doceo, doces;</hi> 
+et futurum tempus ejusdem modi <hi>in bo</hi> syllabam
+mittit, ut <hi>doceo, docebo.</hi> </p>
+<p> <hi>Doceor,</hi> cujus conjugationis verbum est? Secundae.</p>
+<p>
+          <pb n="0623C"/>Unde hoc? Quia indicativo modo, tempore praesenti,
+numero singulari, secunda persona, <hi>e</hi> productam
+habet ante novissimam syllabam, ut <hi>doceor,
+doceris;</hi> et futurum tempus ejusdem modi in <hi>bor</hi> syllabam
+mittit, <hi>doceor docebor.</hi> </p>
+<p> <hi>Clamo,</hi> cujus conjugationis verbum est? Primae.</p>
+<p>Unde hoc? Quia indicativo modo, tempore praesenti,
+numero singulari, secunda persona habet ante
+novissimam litteram, ut <hi>clamo, clamas;</hi> et futurum
+tempus ejusdem modi <hi>in bo</hi> syllabam mittit, ut <hi>clamo,
+clamabo.</hi> </p>
+<p> <hi>Clamor,</hi> cujus conjugationis verbum est? Ejusdem.</p>
+<p>Unde hoc? Quia indicativo modo, tempore praesenti,
+numero singulari, secunda persona, <hi>a</hi> habet ante
+novissimam syllabam, ut <hi>clamor, clamaris;</hi> et futurum
+tempus ejusdem modi in <hi>bor</hi> syllabam mittit, ut <hi>clamor, clamabor.</hi> </p>
+<p> <hi>Scribo,</hi> cujus conjugationis verbum est? Tertiae
+<pb n="0623D"/>
+correptae.</p>
+<p>Unde hoc? Quia indicativo modo, tempore praesenti,
+numero singulari, secunda persona, <hi>i</hi> correptam
+habet ante novissimam litteram, ut <hi>scribo,
+scribis;</hi> et futurum ejusdem modi in <hi>am</hi> syllabam
+mittit, ut <hi>scribo, scribam.</hi> </p>
+<p>Unde cognoscitur quod <hi>i</hi> littera in hoc verbo correpta
+sit? Quia imperativo et infinitivo in <hi>e</hi> convertitur,
+ut <hi>scribe, scribere.</hi> </p>
+<p> <hi>Scribor,</hi> cujus conjugationis verbum est? Ejusdem.</p>
+<p>Unde hoc? Quia indicativo modo, tempore praesenti,
+numero singulari, secunda persona, <hi>e</hi> correptam
+habet ante novissimam syllabam, ut <hi>scribor,
+scriberis;</hi> et futurum tempus ejusdem modi in <hi>ar</hi> syllabam
+mittit, ut <hi>scribor, scribar.</hi> </p>
+<p> <hi>Nutrio,</hi> cujus conjugationis verbum est? Tertiae
+productae.</p>
+<p>Unde hoc? Quia indicativo modo, tempore praesenti,
+numero singulari, secunda persona, <hi>i</hi> productam
+<pb n="0624A"/>
+habet ante novissimam litteram, ut <hi>nutrio, nutris;</hi> 
+et futurum tempus ejusdem modi non in <hi>am</hi> 
+tantum, sed etiam in <hi>bo</hi> syllabam mittit, ut <hi>nutriam,
+nutribo.</hi> </p>
+<p>Unde cognoscitur quod <hi>i</hi> littera in hoc verbo producta
+sit? Quia imperativo et infinitivo non mutatur
+in <hi>e</hi> correptam, sed permanet, ut <hi>nutri, nutrire.</hi> </p>
+<p> <hi>Nutrior,</hi> cujus conjugationis verbum est? Ejusdem.</p>
+<p>Unde hoc? Quia indicativo modo, tempore praesenti,
+numero singulari, secunda persona, <hi>i</hi> productam
+habet ante novissimam syllabam, ut <hi>nutrior,
+nutriris;</hi> et futurum tempus ejusdem modi non in <hi>ar</hi> 
+tantum, sed etiam in <hi>bor</hi> mittit, ut <hi>nutriar, nutribor.</hi> </p>
+<p>Genera verborum quot sunt? Quinque.</p>
+<p>Quae? Activa, passiva, neutra, deponentia, communia.</p>
+<p>Activa quae sunt? Quae in <hi>o</hi> desinunt, et accepta <hi>r</hi> 
+littera faciunt ex se passiva, ut <hi>lego, legor.</hi> </p>
+<p>Passiva quae sunt? Quae in <hi>r</hi> desinunt, et ea dempta
+<pb n="0624B"/>
+redeunt in activa, <hi>ut legor, lego.</hi> </p>
+<p>Neutra quae sunt? Quae in <hi>o</hi> desinunt, ut activa;
+sed, accepta <hi>r</hi> littera, Latina non sunt, ut <hi>sto,
+curro.</hi> </p>
+<p>Deponentia quae sunt? Quae similiter ut passiva in <hi>r</hi> 
+ desinunt, sed ea dempta, Latina non sunt, ut <hi>luctor,
+loquor.</hi> </p>
+<p>Communia quae sunt? Quae in <hi>r</hi> litteram similiter
+desinunt, ut deponentia, sed in duas formas cadunt,
+patientis et agentis, ut <hi>osculor, criminor.</hi> Dicimus
+namque <hi>osculor te, osculor a te; criminor te, criminor
+a te.</hi> </p>
+<p>Cujus generis est hoc verbum [ <hi>doceo</hi> ]? Activi.</p>
+<p>Unde hoc? Quia in <hi>o</hi> desinit, et accepta <hi>r</hi> littera
+facit ex se passivum: ut <hi>doceo, doceor.</hi> </p>
+<p> <hi>Doceor,</hi> cujus generis verbum est? Passivi.</p>
+<p>Unde hoc? Quia in <hi>r</hi> desinit, et ea dempta redit
+in activum, ut <hi>doceor, doceo.</hi> </p>
+<p> <hi>Sto,</hi> cujus generis verbum est? Neutri.</p>
+<p>
+          <pb n="0624C"/>Unde hoc? Quia in <hi>o</hi> desinit, ut activum, sed, accepta <hi>r</hi> 
+ littera, Latinum non est; <hi>sto</hi> dicimus, <hi>stor</hi> 
+non dicimus.</p>
+<p> <hi>Loquor</hi> cujus generis verbum est? Deponentis.</p>
+<p>Unde hoc? Quia in <hi>r</hi> desinit, sed, ea dempta, Latinum
+non est; <hi>loquor</hi> namque dicimus, <hi>loquo</hi> non
+dicimus.</p>
+<p> <hi>Criminor,</hi> cujus generis verbum est? Communis.</p>
+<p>Unde hoc? Quia in <hi>r</hi> similiter desinit, ut deponens;
+sed in duas formas cadit, patientis et agentis,
+ut <hi>criminor te, criminor a te.</hi> </p>
+<p>Numeri verborum quot sunt? Duo.</p>
+<p>Qui? Singularis, ut <hi>lego;</hi> pluralis, ut <hi>legimus.</hi> </p>
+<p>Cujus numeri est hoc verbum? Singularis.</p>
+<p>Unde hoc? Quia <hi>doceo</hi> cum dico, me solummodo
+aliquid docere significo.</p>
+<p> <hi>Docemus,</hi> cujus numeri est? Pluralis.</p>
+<p>Unde? Quia <hi>docemus</hi> cum dico, nos plures aliquid
+docere significo.</p>
+<p>Figurae verborum quot sunt? Duae.</p>
+<p>
+          <pb n="0624D"/>Quae? Simplex, ut <hi>lego;</hi> composita, ut <hi>negligo.</hi> </p>
+<p>Quot modis verba componuntur? Quatuor.</p>
+<p>Quibus? Ex duobus integris, ut <hi>perlego;</hi> ex duobus
+corruptis, ut <hi>efficio;</hi> ex integro et corrupto, ut <hi>deficio;</hi> 
+ ex corrupto et integro, ut <hi>offero;</hi> aliquando
+ex compluribus, ut <hi>derelinquo.</hi> </p>
+<p>Est hoc verbum simplex an compositum? Simplex.</p>
+<p>Unde hoc? Quia neque ex duobus integris, neque
+ex duobus corruptis, neque ex integro et corrupto,
+neque ex corrupto et integro, neque ex compluribus
+est compositum.</p>
+<p> <hi>Perlego,</hi> simplex an compositum est? Compositum.</p>
+<p>Quomodo? Ex duobus integris.</p>
+<p>Quibus? <hi>Per</hi> praepositione, et <hi>lego</hi> verbum; utraque
+enim integra perseverant, cum dicimus <hi>perlego.</hi> 
+In hunc modum et de caeteris respondendum est.</p>
+<p>Tempora verborum quot sunt? Tria.</p>
+<p>
+          <pb n="0625A"/>Quae? Praesens, ut <hi>lego;</hi> praeteritum, ut <hi>legi;</hi> futurum,
+ut <hi>legam.</hi> </p>
+<p>Quot sunt tempora in declinatione verborum?
+Quinque.</p>
+<p>Quae? Praesens, ut <hi>lego;</hi> praeteritum imperfectum,
+ut <hi>legebam;</hi> praeteritum perfectum, ut <hi>legi;</hi> praeteritum
+plusquam perfectum, ut <hi>legeram;</hi> futurum ut <hi>legam.</hi> </p>
+<p>Cujus temporis est hoc verbum? Praesentis.</p>
+<p>Unde hoc probas? Quia <hi>doceo</hi> cum dico, me in
+praesente aliquid docere significo. Potest et de caeteris
+temporibus congrua responsio fieri; sed facilius
+ex ipsa sui diversitate et proprietate agnosci possunt.</p>
+<p>Personae verborum quot sunt? Tres.</p>
+<p>Quae? Prima, ut <hi>lego?</hi> secunda, ut <hi>legis;</hi> tertia, ut <hi>legit.</hi> </p>
+<p>Cujus personae est hoc verbum? Primae.</p>
+<p>Unde hoc probas? Quia <hi>doceo</hi> cum dico, me aliquid
+docere significo.</p>
+<p> <hi>Doces,</hi> cujus personae verbum est? Secundae.</p>
+<p>
+          <pb n="0625B"/>Unde hoc probas? Quia <hi>doces</hi> cum dico, te aliquid
+docere significo.</p>
+<p> <hi>Docet,</hi> cujus personae verbum est? Tertiae.</p>
+<p>Unde hoc probas? Quia <hi>docet</hi> cum dico, non me
+vel te, sed alium quemlibet docere aliquid significo;
+sed et de hoc accidenti, et de caeteris omnibus in hac
+duntaxat parte orationis, multo facilior cognitio quam
+responsio est.</p>
+<p> <hi>Prudenter,</hi> quae pars orationis est? Adverbium.</p>
+<p>Adverbium quid est? Pars orationis quae, adjecta
+verbo, significationem ejus explanat atque implet.</p>
+<p>Adverbio quot accidunt? Tria.</p>
+<p>Quae? Significatio, comparatio, figura.</p>
+<p>Significatio adverbiorum in quo est? Quia sunt
+aut loci adverbia, aut temporis, etc., ut sequitur.</p>
+<p>Da adverbium loci. Ut <hi>hic,</hi> vel <hi>ibi, intus,</hi> vel <hi>foris,
+illuc,</hi> vel <hi>inde.</hi> </p>
+<p>
+          <pb n="0625C"/>Da temporis. Ut <hi>heri, hodie, nuper.</hi> </p>
+<p>Da numeri. Ut <hi>semel, bis.</hi> </p>
+<p>Negandi. Ut <hi>non.</hi> </p>
+<p>Affirmandi. Ut <hi>etiam, quidni.</hi> </p>
+<p>Demonstrandi. Ut <hi>en, ecce.</hi> </p>
+<p>Optandi. Ut <hi>utinam.</hi> </p>
+<p>Hortandi. Ut <hi>eia.</hi> </p>
+<p>Ordinis. Ut <hi>deinde.</hi> </p>
+<p>Interrogandi. Ut <hi>cur, quamobrem.</hi> </p>
+<p>Similitudinis. Ut <hi>quasi, ceu.</hi> </p>
+<p>Qualitatis. Ut <hi>docte, pulchre.</hi> </p>
+<p>Quantitatis, Ut <hi>multum, parum.</hi> </p>
+<p>Dubitandi. Ut <hi>forsitan, fortasse.</hi> </p>
+<p>Personalia. Ut <hi>mecum, tecum, nobiscum, vobiscum.</hi> </p>
+<p>Vocandi. Ut <hi>heus.</hi> </p>
+<p>Respondendi. Ut <hi>heu.</hi> </p>
+<p>Separandi. Ut <hi>seorsum.</hi> </p>
+<p>Jurandi. Ut <hi>vere, veraciter.</hi> </p>
+<p>Eligendi. Ut <hi>potius, imo.</hi> </p>
+<p>Congregandi. Ut <hi>simul, una.</hi> </p>
+<p>
+          <pb n="0625D"/>Prohibendi. Ut <hi>ne.</hi> </p>
+<p>Eventus. Ut <hi>forte, fortuitu.</hi> </p>
+<p>Comparandi. Ut <hi>magis,</hi> vel <hi>tam.</hi> </p>
+<p>Cujus significationis est hoc adverbium? Qualitatis.</p>
+<p>Unde hoc? Quia <hi>prudenter</hi> cum dico, qualitatem
+profecto significo.</p>
+<p>Quomodo? Ut <hi>prudenter loquitur.</hi> </p>
+<p> <hi>Hic,</hi> cujus significationis? Adverbium est loci.</p>
+<p>Unde hoc? Quia <hi>hic</hi> cum dico, locum profecto
+significo.</p>
+<p>Quomodo? Ut <hi>hic habito.</hi> </p>
+<p>Significationes adverbiorum localium quot sunt?
+Quatuor.</p>
+<p>Quae? In loco, ut <hi>intus, foris;</hi> de loco, ut <hi>de, unde;</hi> 
+ad locum, ut <hi>huc, illuc;</hi> per locum, ut <hi>hac, illac.</hi> </p>
+<p>Quid significat hoc adverbium? In loco. In hunc
+modum et de caeteris respondendum speciebus.</p>
+<p> <hi>Hodie,</hi> cujus significationis adverbium est? Temporis.</p>
+<p>
+          <pb n="0626A"/>Unde hoc? Quia <hi>hodie</hi> cum dico, procul dubio
+tempus significo, ut <hi>hodie lego.</hi> </p>
+<p>Temporalium adverbiorum differentiae quot sunt?
+Tres.</p>
+<p>Quae? Quia aut praesens tempus ostendunt, ut <hi>nunc;</hi> 
+ aut praeteritum, ut <hi>heri;</hi> aut futurum, ut <hi>cras.</hi> </p>
+<p>Quid horum significat hoc adverbium? Praesens.</p>
+<p> <hi>Non,</hi> cujus significationis adverbium est? Negandi.</p>
+<p>Unde hoc? Quia <hi>non</hi> cum dico, aliquod prorsus nego.</p>
+<p>Quomodo? Ut <hi>non feci, non dixi, non volui.</hi> </p>
+<p> <hi>Quidni,</hi> cujus significationis adverbium est? Affirmandi.</p>
+<p>Unde? Quia <hi>quidni</hi> cum dico, aliquid profecto affirmo,
+ut si quaeratur ab aliquo an velim scire grammaticam,
+et respondeam, <hi>quidni.</hi> </p>
+<p> <hi>En,</hi> cujus significationis adverbium est? Demonstrandi.</p>
+<p>Unde? Quia <hi>en</hi> cum dico, aliquid profecto demonstro,
+ut <hi>en agros.</hi> </p>
+<p> <hi>Utinam,</hi> cujus significationis adverbium est? Optandi.</p>
+<p>
+          <pb n="0626B"/>Unde hoc? Quia <hi>utinam</hi> cum dico, aliquid prorsus
+opto, ut <hi>utinam sapiens sim, utinam pie et benigne
+vivam.</hi> </p>
+<p> <hi>Eia,</hi> cujus significationis adverbium est? Hortandi.</p>
+<p>Unde? Quia <hi>eia</hi> cum dico, aliquid omnino hortor,
+ut <hi>eia lege.</hi> </p>
+<p> <hi>Deinde,</hi> cujus ordinis significationis adverbium
+est? Ordinis.</p>
+<p>Unde? Quia <hi>deinde</hi> cum dico, ordinem procul dubio
+alicujus rei ostendo, ut si dicam: <hi>Primum didici
+figuras litterarum, deinde connexiones syllabarum,
+postremo legendo notitiam assecutus sum.</hi> </p>
+<p> <hi>Cur,</hi> cujus significationis adverbium est? Interrogandi.</p>
+<p>Unde? Quia <hi>cur</hi> cum dico, aliquid profecto interrogo,
+ut <hi>cur ita agis? cur ita loqueris?</hi> </p>
+<p> <hi>Quasi,</hi> cujus significationis adverbium est? Similitudinis.</p>
+<p>
+          <pb n="0626C"/>Unde? Quia <hi>quasi</hi> cum dico, quamdam similitudinem
+induco, ut: <hi>Candet quasi fax, rubet quasi rosa,
+pallet quasi mortuus, nigrescit quasi pix.</hi> </p>
+<p> <hi>Multum,</hi> cujus significationis adverbium est? Quantitatis.</p>
+<p>Unde? Quia <hi>multum</hi> cum dico, quantitatem profecto
+significo, ut <hi>multum legit, multum didicit, multum novit.</hi> </p>
+<p> <hi>Forsitan,</hi> cujus significationis adverbium est? Dubitandi.</p>
+<p>Unde? Quia <hi>forsitan</hi> cum dico, dubitare me aliquid
+ostendo, ut <hi>forsitan melius tempus erit, forsitan
+laetiores dies venturi sunt.</hi> </p>
+<p> <hi>Mecum,</hi> cujus significationis adverbium est? Personalis.</p>
+<p>Unde? Quia ad primam personam refertur, ut <hi>mecum
+legit;</hi> similiter <hi>tecum,</hi> ad secundam, ut <hi>tecum
+habitat;</hi> et <hi>secum</hi> ad tertiam, ut <hi>secum cogitat;</hi> necnon
+et in plurali numero ad primam personam, ut <hi>nobiscum vivit;</hi> 
+ et ad secundam, ut <hi>nobiscum discit;</hi> 
+et ad tertiam, ut <hi>haesitant, et secum quaerunt.</hi> </p>
+<p>
+          <pb n="0626D"/> <hi>Heus,</hi> cujus significationis adverbium est? Vocandi.</p>
+<p>Unde? Quia <hi>heus</hi> cum dico, aliquem prorsus voco,
+ut <hi>heus juvenis, heus frater.</hi> </p>
+<p> <hi>Heu,</hi> cujus significationis adverbium est? Respondendi.</p>
+<p>Unde? Quia <hi>heu</hi> cum adverbialiter dico, alicui me
+vocanti respondeo.</p>
+<p> <hi>Seorsum,</hi> cujus significationis adverbium est? Separandi.</p>
+<p>Unde? Quia <hi>seorsum</hi> cum dico, separatim aliquid
+fieri ostendo, ut <hi>seorsum oves, seorsum hirci pascuntur.</hi> </p>
+<p> <hi>Vere,</hi> cujus significationis adverbium est? Jurandi.</p>
+<p>Unde? Quia <hi>vere</hi> cum dico, aliquid juramento affirmo,
+ut <hi>vere ita est, vere ita non est.</hi> </p>
+<p> <hi>Potius,</hi> cujus significationis adverbium est? Eligendi.</p>
+<p>Unde? Quia <hi>potius</hi> cum dico, aliquid e duobus vel
+pluribus eligi significo, ut: <hi>Tunicam potius volo quam
+pallium,</hi> et: <hi>Salutem potius desidero quam divitias.</hi> </p>
+<p>
+          <pb n="0627A"/> <hi>Simul,</hi> cujus significationis adverbium est? Congregandi.</p>
+<p>Unde? Quia <hi>simul</hi> cum dico, duo aut quaedam in
+unum convenisse, aut conventura esse significo, ut: <hi>Simul venerunt, simul apud quemlibet hospitantur, simul
+discessuri sunt.</hi> </p>
+<p> <hi>Ne,</hi> cujus significationis adverbium est? Prohibendi.</p>
+<p>Unde hoc? Quia <hi>ne</hi> cum dico, aliquid omnino
+prohibeo, ut <hi>ne dixeris, ne loquaris.</hi> </p>
+<p> <hi>Forte,</hi> cujus significationis adverbium est? Eventus.</p>
+<p>Unde? Quia <hi>forte</hi> cum dico, aliquid evenisse significo,
+ut: <hi>Dum indicativus pergit, forte latrones incurrit;
+dum celeriter properat, forte duriter impegit.</hi> </p>
+<p> <hi>Magis,</hi> cujus significationis adverbium est? Comparandi.</p>
+<p>Unde hoc? Quia <hi>magis</hi> cum dico, aliqua inter se
+omnino comparo, ut <hi>magis iste doctus, quam ille est;</hi> 
+et <hi>magis hic quam ille sapit.</hi> </p>
+<p>Comparatio adverbiorum in quo est? In tribus
+<pb n="0627B"/>
+gradibus comparationis, positivo, comparativo, superlativo.</p>
+<p>Da adverbium positivi gradus. Ut <hi>docte.</hi> </p>
+<p>Comparativi gradus. Ut <hi>doctius.</hi> </p>
+<p>Superlativi. Ut <hi>doctissime.</hi> </p>
+<p>Quae adverbia comparantur? Quae aut ex nomine
+comparativo veniunt, aut nomen ex se comparativum
+faciunt, ut <hi>docte,</hi> quia venit ex nomine comparativo,
+quod est <hi>doctus,</hi> facit <hi>doctius, doctissime.</hi> Et <hi>ultra,</hi> 
+quia facit nomina comparativa <hi>ulterior, ultimus.</hi> Comparatur
+autem <hi>ulterius, ultime.</hi> </p>
+<p>Comparatur hoc adverbium an non? Comparatur.</p>
+<p>Unde hoc? Quia ab eo quod est <hi>prudens,</hi> nomine
+comparativo venit: comparatur ut <hi>prudenter, prudentius,
+prudentissime.</hi> </p>
+<p> <hi>Ne,</hi> comparatur, an non? Non.</p>
+<p>Unde hoc? Quia neque ex nomine comparativo
+venit, neque nomen ex se comparativum facit.</p>
+<p>Figurae adverbiorum quot sunt? Duae.</p>
+<p>
+          <pb n="0627C"/>Quae? Simplex, ut <hi>docte, prudenter;</hi> composita, ut <hi>indocte, imprudenter.</hi> </p>
+<p>Est adverbium simplex an compositum? Simplex.</p>
+<p>Unde hoc? Quia neque ex duobus integris, neque
+ex duobus corruptis, etc. Sic et de reliquis adverbiis
+sive compositis, sive simplicibus ad formam aliarum
+partium respondendum est.</p>
+<p> <hi>Docens,</hi> quae pars orationis est? Participium.</p>
+<p>Participium quid est? Pars orationis, partem capiens
+nominis, partem verbi; recipit namque a nomine
+genera et casus; a verbo, tempora et significationes;
+ab utroque numerum et figuram.</p>
+<p>Participio quot accidunt? Sex.</p>
+<p>Quae? Genera, casus, tempora, significationes, numeri,
+figurae.</p>
+<p>Genera participiorum quot sunt? Quatuor.</p>
+<p>Quae? Masculinum, ut <hi>hic lectus;</hi> femininum, ut <hi>haec lecta;</hi> 
+ neutrum, ut <hi>hoc lectum;</hi> commune tribus
+<pb n="0627D"/>
+generibus, ut <hi>hic</hi> et <hi>haec</hi> et <hi>hoc legens.</hi> </p>
+<p>Cujus generis est hoc participium? Omnis.</p>
+<p>Unde hoc? Quia omnia participia in <hi>ens</hi> vel in <hi>ans</hi> 
+desinentia omnis generis habentur?</p>
+<p> <hi>Doctus</hi> cujus generis participium est? Masculini.</p>
+<p>Unde hoc? Quia omnia participia in <hi>us</hi> desinentia,
+masculini generis habentur.</p>
+<p> <hi>Docta,</hi> cujus generis participium est? Feminini.</p>
+<p>Unde? Quia omnia participia in <hi>a</hi> desinentia feminini
+generis habentur.</p>
+<p> <hi>Doctum,</hi> cujus generis participium est? Neutri?
+Unde hoc? Quia omnia participia in <hi>um</hi> desinentia
+neutri generis habentur.</p>
+<p> <hi>Docens</hi> fixum an mobile participium est? Fixum.</p>
+<p>Unde hoc? Quia in alterum genus flecti non potest.</p>
+<p> <hi>Lectus,</hi> fixum an mobile participium est? Mobile.</p>
+<p>Unde hoc? Quia in alterum genus flecti potest, ut <hi>lectus, lecta, lectum,</hi> 
+ et omnia participia in <hi>us</hi> finita
+mobilia sunt.</p>
+<p>
+          <pb n="0628A"/>Casus participiorum quot sunt? Sex.</p>
+<p>Qui? Nominativus, ut <hi>hic legens;</hi> genitivus, ut <hi>hujus
+legentis;</hi> dativus, ut <hi>huic legenti;</hi> accusativus, ut <hi>hunc legentem;</hi> 
+ vocativus, ut <hi>o legens;</hi> ablativus, ut <hi>ab hoc legente.</hi> </p>
+<p>Cujus casus est hoc participium? Nominativi et vocativi.</p>
+<p>Unde hoc? Quia vel ad tertiam, vel ad secundam
+personam verbi refertur, ut <hi>docens proficit, docens
+proficis.</hi> Verum et in hac parte, et in pronominibus,
+sicut in nomine praemonuimus, casuum proprietates
+melius ex aliarum partium connexione, in sententiis
+et plena oratione probantur.</p>
+<p>Tempora participiorum quot sunt? Tria.</p>
+<p>Quae? praesens, ut <hi>legens;</hi> praeteritum, ut <hi>lectus;</hi> 
+futurum, ut <hi>legendus.</hi> </p>
+<p>Cujus temporis est hoc participium? Praesentis.</p>
+<p>Unde hoc? Quia omnia participia in duas desinentia
+consonantes praesentis temporis habentur.</p>
+<p>
+          <pb n="0628B"/> <hi>Doctus,</hi> cujus temporis participium est? Praeteriti.</p>
+<p>Unde hoc? Quia omnia participia in <hi>tus</hi> desinentia
+pariter temporis habentur. Similiter in <hi>sus</hi> et in <hi>xus,</hi> 
+ ut <hi>laesus, nexus.</hi> </p>
+<p> <hi>Docturus,</hi> cujus temporis participium est? Futuri.</p>
+<p>Unde hoc? Quia omnia participia in <hi>rus</hi> desinentia,
+futuri item temporis habentur. Similiter in <hi>dus,</hi> ut <hi>legendus, docendus.</hi> </p>
+<p>Significationes participiorum in quo sunt? Quia
+ab activo verbo duo participia veniunt, praesens et
+futurum, ut <hi>legens, lecturus.</hi> A passivo duo, praeteritum
+et futurum, ut <hi>lectus, legendus.</hi> A neutro, duo,
+sicut ab activo, praesens et futurum, ut <hi>stans, staturus.</hi> 
+A deponenti tria: praesens, praeteritum et futurum,
+ut <hi>loquens, locutus, locuturus.</hi> A communi, quatuor:
+praesens, praeteritum, et duo futura, ut <hi>criminans,
+criminatus, criminaturus, criminandus.</hi> </p>
+<p>Cujus significationis est hoc participium? Activae.</p>
+<p>Unde hoc? Quia ab eo quod est <hi>doceo,</hi> activo
+verbo, derivatur. Similiter et de caeteris significationibus
+<pb n="0628C"/>
+respondendum est.</p>
+<p>Numeri participiorum quot sunt? Duo.</p>
+<p>Qui? Singularis, ut <hi>hic legens;</hi> pluralis, ut <hi>hi legentes.</hi> </p>
+<p>Cujus numeri hoc est participium? Singularis.</p>
+<p>Unde hoc? Quia <hi>docens</hi> cum dico, unum docentem,
+non plures significo; et <hi>docentes</hi> cum dico, plures
+docentes, non unum significo.</p>
+<p>Figurae participiorum quot sunt? Duae.</p>
+<p>Quae? Simplex, ut <hi>legens?</hi> composita, ut <hi>negligens.</hi> </p>
+<p>Est hoc participium simplex, an compositum? Simplex.</p>
+<p>Unde hoc? Quia neque ex duobus integris, et caetera,
+sicut in superioribus partibus demonstrata sunt.</p>
+<p>Inveniuntur formae casuales in participiis, an non?
+Inveniuntur.</p>
+<p>Quae? Triptota in omnibus formis et neutralibus, ut <hi>docta, doctae, doctam: docto, doctito.</hi> 
+ Pentaptota in
+omnibus masculinis, ut <hi>lectus, ti, to, tum, te;</hi> et in
+omnibus omnis generis participii, ut <hi>legens, tis, ti,
+<pb n="0628D"/>
+tem, a legente;</hi> caeteris formis carent participia.</p>
+<p>Quot declinationibus inflectuntur? Tribus.</p>
+<p>Quibus? Feminina omnia prima; masculina et neutralia,
+secunda; omnis generis, tertia.</p>
+<p>Da declinationem participii, etc.</p>
+<p> <hi>Ast,</hi> quae pars orationis est? Conjunctio.</p>
+<p>Conjunctio quid est? Pars orationis adnectens ordinansque
+sententiam.</p>
+<p>Conjunctioni quot accidunt? Tria.</p>
+<p>Quae? Potestas, figura, ordo.</p>
+<p>Potestas conjunctionum quot species habet? Quinque.</p>
+<p>Quas? Copulativas, disjunctivas, expletivas, casuales,
+rationales.</p>
+<p>Da copulativas. <hi>Et, que, at, atque, ac, ast.</hi> </p>
+<p>Da disjunctivas. <hi>Aut, ve, vel, ne, nec, neque.</hi> </p>
+<p>Da expletivas. <hi>Quidem, equidem, saltem, videlicet,
+<pb n="0629A"/>
+quanquam, quamvis, quoque, aut, porro, porro autem,
+tamen.</hi> </p>
+<p>Da casuales. <hi>Si, etsi, etiamsi, siquidem, quando,
+quandoquidem, quin, quinetiam,</hi> et <hi>quatenus, sin, seu,
+sive, nam, namque, ni, nisi, nisi si, si enim, etenim,
+ne, sed, interea, licet, quamobrem, praesertim, item,
+itemque, caeterum, alioquin, praeterea.</hi> </p>
+<p>Da rationales. <hi>Ita, itaque, enim, enimvero, quia,
+quapropter, quoniam, quoniam quidem, quippe, ergo,
+ideo, igitur, scilicet, videlicet, propterea.</hi> </p>
+<p>Cujus speciei est haec conjunctio? Copulativae. Unde
+hoc? Quia copulat tam verba quam sensum.</p>
+<p> <hi>Aut,</hi> cujus speciei conjunctio est? Disjunctivae.</p>
+<p>Unde hoc? Quia sensum disjungit, licet verba copuletur
+et conjungat.</p>
+<p> <hi>Quidem,</hi> cujus speciei conjunctio est? Expletivae.</p>
+<p>Unde hoc? Quia ad explendum vel sensum vel
+ornatum sententiae interponitur.</p>
+<p> <hi>Si,</hi> cujus speciei conjunctio est? Casualis.</p>
+<p>Unde hoc? Quia causam praecedentem significat.</p>
+<p>
+          <pb n="0629B"/> <hi>Enim</hi> cujus speciei conjunctio est? Rationalis.</p>
+<p>Unde hoc? Quia rei praecedentis rationem reddit.</p>
+<p>Figurae conjunctionum quot sunt? Duae.</p>
+<p>Quae? Simplex, ut <hi>nam;</hi> composita, ut <hi>namque.</hi> </p>
+<p>Est haec conjunctio simplex an composita? Simplex.</p>
+<p>Unde hoc? Quia neque ex duobus integris, neque
+ex duobus corruptis, etc., sicut in aliis partibus demonstrata
+sunt.</p>
+<p>Ordo conjunctionum in quo est? Quia aut praepositivae
+conjunctiones sunt, ut <hi>at, ast;</hi> aut subjunctivae,
+ut <hi>que, aut;</hi> aut communes, ut <hi>et, igitur.</hi> </p>
+<p>Cujus ordinis est haec conjunctio? Praepositivi.</p>
+<p>Unde hoc? Quia semper in oratione praeponitur.</p>
+<p> <hi>Que,</hi> cujus ordinis conjunctio est? Subjunctivi.</p>
+<p>Unde hoc? Quia semper in oratione subjungitur.</p>
+<p> <hi>Igitur,</hi> cujus ordinis conjunctio est? Communis.</p>
+<p>Unde hoc? Quia semper in oratione ad votum
+uniuscujusque vel praeponitur, vel subjungitur. Sciendum
+est conjunctiones copulativas, ordinis praepositivi
+<pb n="0629C"/>
+esse tres, <hi>at, ac, ast.</hi> Subjunctivi, unam, <hi>que;</hi> 
+communis, <hi>et, atque.</hi> Disjunctivas ordinis praepositivi,
+duas, <hi>aut, ne.</hi> Subjunctivi unam, <hi>ve;</hi> communis tres, <hi>que, ne, ve.</hi> 
+ Expletivas ordinis praepositivi, unam, <hi>porro,
+autem;</hi> subjunctivi tres, <hi>quidem, quoque, autem;</hi> 
+communis septem, <hi>equidem, saltem, videlicet, quanquam,
+quamvis, porro, tamen.</hi> Casualis ordinis praepositivi
+quatuordecim, <hi>etsi, etiamsi, quin, sin, seu,
+sive, ni, nisi si, si enim, quamobrem, praesertim,
+itemque, caeterum, alioquin.</hi> Communis quatuordecim, <hi>siquidem, quandoquidem, quinetiam, quatenus, nam,
+namque, nisi, etenim, ne, sed, interea, licet, item,
+praeterea.</hi> 
+ Rationalis ordinis praepositivi, unam, <hi>enimvero.</hi> 
+Communis quatuordecim: <hi>itaque, enim, quia,
+quapropter, quoniam, quoniam quidem, quippe, ergo,
+ideo, igitur, scilicet, videlicet, propter, idcirco.</hi> </p>
+<p> <hi>Ad,</hi> quae pars orationis est? Praepositio.</p>
+<p>Praepositio quid est? Pars orationis, quae praeposita
+aliis partibus orationis, significationem earum
+<pb n="0629D"/>
+aut complet, aut mutat, aut minuit.</p>
+<p>Praepositioni quid accidit? Unum.</p>
+<p>Quid? Casus tantum.</p>
+<p>Quot? duo.</p>
+<p>Qui? Accusativus et ablativus.</p>
+<p>Da praepositiones casus accusativi. <hi>Ad, apud, ante,
+adversum, cis, citra, circum, circa, contra, erga, extra,
+inter, intra, infra, juxta, ob, pone, per, prope, sed
+enim, post, trans, ultra, praeter, propter, supra, usque,
+penes.</hi> </p>
+<p>Quomodo? Dicimus enim, <hi>ad patrem, apud villam,
+ante aedes, adversum inimicos, cis Rhenum, citra forum,
+circum vicinos, circa templum, contra hostem,
+erga propinquos, extra terminos, inter naves, intra
+moenia, infra tectum, juxta macellum, ob augurium,
+pone tribunal, per parietem, prope fenestram, secundum
+fores, post tergum, trans ripam, ultra fines, praeter
+officium, propter rem, supra coelum, usque oceanum,
+penes arbitros.</hi> </p>
+<p>
+          <pb n="0630A"/>Da praepositiones casus ablativi. <hi>A, ab, abs, cum,
+coram, clam, de, e, ex, per, prae, palam, sine, obsque,
+tenus.</hi> </p>
+<p>Quomodo? Dicimus enim, <hi>a domo, ab homine, abs
+quolibet, cum exercitu, coram testibus, clam custodibus,
+de foro, e jure, ex praefectura, pro clientibus, prae
+timore, palam omnibus, sine labore, absque injuria,
+tenus pube, quod nos dicimus pubetenus.</hi> </p>
+<p>Da utriusque casus praepositiones. <hi>In, sub, super,
+subter.</hi> </p>
+<p> <hi>In</hi> et <hi>sub,</hi> quando accusativo casui junguntur?
+Quando vel nos, vel quoslibet, in locum ire, isse,
+ituros esse significamus.</p>
+<p>Quando ablativo? Quando vel nos, vel quoslibet in
+loco esse, fuisse, futuros esse significat.</p>
+<p>Da hujus rei exempla. <hi>In</hi> accusativi casus: <hi>Itur
+in antiquam silvam. In</hi> ablativi casus: <hi>Stans celsa in
+puppi. Sub</hi> accusativi casus: <hi>Postesque sub ipsos
+Nituntur gradibus. Sub</hi> ablativi casus:
+<l>Arma sub adversa posuit radiantia quercu.</l>
+        </p>
+<p>
+          <pb n="0630B"/> <hi>Super,</hi> quam vim habet? Ubi locum significat,
+magis accusativo casui servit, quam ablativo; ubi
+mentionem alicujus facimus, ablativo tantum.</p>
+<p>Quomodo servit casui accusativo locum significans?
+Ut <hi>Saeva sedens super arma.</hi> </p>
+<p>Quando ablativo?
+<l>Sedibus optatis gemina super arbore sidunt.</l> 
+Et,
+<l>Flore super viridi. Sunt nobis mitia poma.</l>
+        </p>
+<p>Quomodo servit ablativo? Quando mentionem alicujus
+facimus, ut:
+<l>Multa super Priamo rogitans, super Hectore multa.</l>
+        </p>
+<p> <hi>In,</hi> quam vim habet? Etiam tum accusativo casui
+servit, cum significat contra; ut, <hi>in alterum, in desertorem.</hi> </p>
+<p> <hi>Subter,</hi> quam vim habet? Eamdem quam superiores,
+<pb n="0630C"/>
+ad locum et in loco significantes.</p>
+<p>Quomodo servit accusativo, ad locum significans?
+Ut:
+<l>Fluminaque antiquos subter labentia muros.</l>
+        </p>
+<p>Quomodo ablativo significans in loco? Ut:
+<l>Ferre jubet subter densa testudine casus.</l>
+        </p>
+<p>Cujus casus est haec praepositio? Accusativi.</p>
+<p>Unde hoc? Quia casui accusativo semper in oratione
+praeponitur.</p>
+<p>Quomodo? Ut <hi>ad patrem.</hi> Sic et de caeteris accusativi
+casus praepositionibus respondendum.</p>
+<p> <hi>Ab,</hi> cujus casus praepositio est? Ablativi.</p>
+<p>Unde? Quia casui ablativo semper in oratione
+praeponitur.</p>
+<p>Quomodo? Ut <hi>ab homine.</hi> Sic et de caeteris ablativi
+casus praepositionibus respondendum.</p>
+<p> <hi>In,</hi> cujus casus praepositio est? Utriusque.</p>
+<p>Unde hoc? Quia tam accusativo quam ablativo casui
+<pb n="0630D"/>
+semper in oratione praeponitur.</p>
+<p>Quomodo accusativo? Ut <hi>itur in antiquam silvam.</hi> </p>
+<p>Quomodo ablativo? Ut <hi>stans celsa in puppi.</hi> </p>
+<p>Cujus casus est <hi>in,</hi> hoc loco? Illius vel illius. Sic
+et de caeteris utriusque casus praepositionibus respondendum.</p>
+<p>Quae praepositiones sunt, quae dictionibus serviunt,
+et separari non possunt? <hi>Di, dis, re, se, am, con.</hi> </p>
+<p>Quomodo? Dicimus enim, <hi>diduco, distraho, recipio,
+servabo, amplector, congredior.</hi> </p>
+<p>Habet haec praepositio cum eis aliquam communionem,
+an non? Non.</p>
+<p>Unde? Quia separari potest.</p>
+<p>Quomodo? Ut <hi>ad patrem.</hi> </p>
+<p>Quae sunt quae jungi non possunt? <hi>Apud</hi> et <hi>penes.</hi> </p>
+<p>Habet haec praepositio cum eis aliquam communionem,
+an non? Non.</p>
+<p>Unde hoc? Quia jungi potest.</p>
+<p>Quomodo? Ut <hi>addo.</hi> </p>
+<p>
+          <pb n="0631A"/>Quae junguntur et separantur? Caeterae ferme
+omnes.</p>
+<p>Habet haec praepositio cum eis aliquam communionem,
+an non? Habet omnino.</p>
+<p>Unde hoc? Quia, ut supra responsum est, et jungitur
+et separatur. Sciendum vero accusativas praepositiones
+quae jungi possunt esse undecim. <hi>Ad,</hi> ut <hi>admoneo; ante,</hi> 
+ ut <hi>antecedo; circum,</hi> ut <hi>circumeo;
+circa,</hi> ut <hi>circumcirca; contra,</hi> ut <hi>contradico; inter,</hi> 
+ut <hi>interdico; ob,</hi> ut <hi>oberro; per,</hi> ut <hi>permitto; post,</hi> ut <hi>postpono; trans,</hi> 
+ ut <hi>transfero; praeter,</hi> ut <hi>praeterfluo.</hi> </p>
+<p>Quae jungi non possunt? Quindecim. <hi>Apud, adversum,
+cis, citra, erga, extra, infra, juxta, prope, secundum,
+ultra, propter, supra, usque, penes.</hi> Sed ex his
+duas tantum Donatus assignat, <hi>apud</hi> et <hi>penes;</hi> caeteras
+idcirco praetermisisse videtur, quia magis adverbia
+sunt; unde et pleraeque earum comparationem recipiunt,
+et verbis adjectae, sine casibus proferuntur;
+nam comparationem recipiunt, ut <hi>citra, citerius, citime,</hi> 
+unde etiam nomen <hi>citerior, citimus</hi> derivatur.
+<pb n="0631B"/>
+Similiter <hi>extra, exterius, extime;</hi> unde et nomen <hi>exterior, extimis,</hi> 
+ vel <hi>extremus</hi> derivatur. Similiter <hi>supra, superius, supreme,</hi> 
+ unde etiam nomen <hi>superior,
+supremus</hi> derivatur. Verbis bene adverbialiter
+junguntur, ut <hi>citra habitat, extra jacet, infra latet,
+juxta sedet, prope incedit, ultra progreditur, supra
+conscendit,</hi> et <hi>jubet usque morari,</hi> et <hi>usque ambo defessi
+simus.</hi> Denique <hi>adversum</hi> et <hi>secundum,</hi> manifeste
+nomina loco adverbiorum vel praepositionum posita
+dignoscuntur, quarum partium plurima similitudo et
+quaedam videtur esse germanitas, ut et praepositiones
+in adverbia et adverbia in praepositiones frequentissime
+transeant. Item ablativi casus praepositiones,
+<pb n="0631C"/>
+quae jungi possunt, sunt octo: <hi>a,</hi> ut <hi>amitto; ab,</hi> ut
+<pb n="0632A"/> <hi>abnego; abs,</hi> 
+ ut <hi>abstraho; de,</hi> ut <hi>demulceo; e,</hi> ut <hi>emitto; ex,</hi> 
+ ut <hi>exeo; pro,</hi> ut <hi>protego; prae,</hi> ut <hi>praefero.</hi> 
+Quae jungi non possunt, septem: <hi>cum, coram, clam,
+palam, sine, absque, tenus.</hi> Quae si quis scire desiderat,
+quantam cum adverbiis habeant vicinitatem,
+legat Prisciani de praepositione tractatus. Item utriusque
+casus praepositiones omnes jungi possunt: <hi>in,</hi> ut <hi>incolo; sub,</hi> 
+ ut <hi>subsisto; super,</hi> ut <hi>superpono; subter,</hi> 
+ut <hi>subterjaceo.</hi> </p>
+<p> <hi>Evax,</hi> quae pars orationis est? Interjectio.</p>
+<p>Interjectio quid est? Pars orationis significans
+mentis affectum voce incondita.</p>
+<p>Interjectioni quid accidit? Tantum significatio.</p>
+<p>Significatio interjectionis in quo est? Quia aut
+laetitiam significamus, ut <hi>evax,</hi> aut dolorem, ut <hi>heu,</hi> 
+aut admirationem, ut <hi>pape,</hi> aut metum, ut <hi>atat,</hi> et
+si qua sunt similia.</p>
+<p>Cujus significationis est haec interjectio? Laetandi.</p>
+<p>
+          <pb n="0632B"/>Unde hoc? Quia <hi>evax</hi> cum dicimus, laetari nos
+profecto significamus.</p>
+<p> <hi>Heu,</hi> cujus significationis interjectio est? Dolendi.</p>
+<p>Unde hoc? Quia <hi>heu</hi> cum dicimus, dolere nos
+prorsus significamus.</p>
+<p> <hi>Pape,</hi> cujus significationis? Interjectio est admirandi.</p>
+<p>Unde hoc? Quia <hi>pape</hi> cum dicimus, aliquid profecto
+miramur.</p>
+<p> <hi>Atat,</hi> cujus significationis interjectio est? Metuendi.</p>
+<p>Unde hoc? Quia <hi>atat</hi> cum dicimus, aliquid nos
+metuere significamus. Sunt et aliae plurimae interjectionum
+significationes, quae tamen ex his quatuor
+veluti quibusdam perturbationum fontibus, dimanare
+<pb n="0632C"/>
+noscuntur.
+</p>
+</div1>
+</body>
+  </text>
+</TEI>

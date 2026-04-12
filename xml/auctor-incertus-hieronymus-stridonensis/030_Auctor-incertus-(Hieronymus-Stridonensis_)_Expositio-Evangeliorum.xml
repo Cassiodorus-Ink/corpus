@@ -1,0 +1,3444 @@
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+        schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+     <fileDesc>
+         <titleStmt>
+              <title>Expositio Evangeliorum</title>
+              <author>Auctor incertus (Hieronymus Stridonensis?)<date/> </author>
+         </titleStmt>
+         <editionStmt>
+              <edition>early modern edition, no apparatus</edition>
+              <editor>Jacques-Paul Migne</editor>
+         </editionStmt>
+         <publicationStmt>
+                 <publisher>J. P. Migne</publisher>
+                 <pubPlace>Parisiis</pubPlace>
+                 <date>1846</date>
+              </publicationStmt>
+          <seriesStmt>
+           <title>Patrologia Latina, vol. 30</title>
+           <idno>AuInHiS.ExpEva</idno>
+          </seriesStmt>
+          <notesStmt>
+  			<note/>
+ 		  </notesStmt>
+  		<sourceDesc>
+    		<p>Patrologia Latina</p>
+  		</sourceDesc>
+ 	</fileDesc>
+      <encodingDesc>
+         <projectDesc>
+        <p>this file was encoded in TEI xml for the University of Zurich's <emph>Corpus Corporum</emph> project (www.mlat.uzh.ch) by Ph. Roelli in 2019</p>
+      </projectDesc>
+          <editorialDecl>
+             <normalization>
+          <p>Classical Latin orthography</p>
+        </normalization>
+          </editorialDecl>
+      </encodingDesc>
+ 	  <profileDesc>
+		<creation>
+ 		<date/>
+  		</creation>
+  	  <langUsage>
+  		<language ident="lat">latin</language>
+  	  </langUsage>
+  	  <textClass>
+  		<keywords>
+ 		 <list>
+ 		  <item/>
+		  <item/>
+	  	 </list>
+  		</keywords>
+  		<keywords scheme="genre">
+  		 <list>
+   			<item/>
+  		</list>
+  		</keywords>
+  		<keywords scheme="period">
+ 		 <list>
+   			<item/>
+  		 </list>
+  		</keywords>
+ 	   </textClass>
+ 	</profileDesc>
+ </teiHeader>
+<text>
+ <body>	
+
+<note>
+        <div1>
+          <head>ADMONITIO IN EXPOSITIONEM SEQUENTEM.</head>
+<p> <hi>Falso ascriptis Hieronymo in novum Testamentum commentariis, hunc primus accensuit editor Benedictinus,
+quem S. Doctoris nomine insignitum in codicibus mss. reperit, ex uno autem, ut visus illi est, antiquiore Gemeticensi
+descripsit. Titulus erat, quem et retinemus,</hi> Expositio quatuor Evangeliorum de brevi Proverbio edita
+Hieronymi Presbyteri; <hi>quibus sane verbis, num ab ipso dicatur Hieronymo adornata, an ab aliis ejusdem scriptis
+excepta, quantum scio, dubium adhuc relinquitur. Verus ejus auctor visus est Martianaeo Valafridus Strabo
+Fuldensis; ita tamen, ut quae immania sunt toto contextu orationis vitia, imperitissimo antiquario tribui omnia
+velit. Sed enim, si bene Valafridum novimus, multo est ille pluris faciendus, quam ut possit hujus consarcinatori
+operis comparari: neque vero credibile est, tantum a bono scriptore potuisse ob libraria menda dignitatis decedere.
+Praeterea nec videmus, ex quo veterum testimonio eam ille conjecturam fecerit; nihil enim ejusmodi Valafrido
+tribuunt, qui de ejus scriptis agunt, Sigebertus, Anonymus Mellicensis, Trithemius, Miraeus, atque alii.
+Sed quisquis ille auctor fuerit, Martianaeus certe minus fuisset male de re litteraria meritus, si ab illo evulgando
+prorsus abstinuisset: quod enim omne genus mendis, quorum parvo negotio tolli pars magna poterat, horrentem
+exaggeratumque edidit, ut tertio quoque versu interceptus sensus mancusque esset; chartas, ut ne quid plus dicam,
+turpi oscitatione male perdidit. Nos quando integrum amplius non erat librum praetermittere, pene innumera,
+quantum absque codicum mss. suffragio licuit, emendavimus, aut, qui essent emendanda, in notis ostendimus.</hi> </p>
+</div1>
+      </note>
+
+<div1>
+        <head>EXPOSITIO QUATUOR EVANGELIORUM <hi>De brevi Proverbio edita.</hi> </head>
+<div2>
+          <head>PROLOGUS.</head>
+          <p>
+<pb n="0531B"/>Primum quaerendum est omnium librorum tempus,
+locus, persona: et quare non de duodecim
+<pb n="0532B"/>
+Evangelia recipiantur nisi quatuor: quia totus mundus
+ex quotuor elementis est, id est, coelo, terra,
+<pb n="0533A"/>
+igne, aqua. Per coelum Joannes ostenditur: quia sicut
+coelum omnia superat, ita et Joannes, qui dixit: <hi>In principio erat Verbum.</hi> 
+ Per Matthaeum terra: qui
+dixit: <hi>Liber generationis Jesu Christi.</hi> Per Lucam
+ignis, qui dixit: <hi>Nonne cor jam ardens erat in nobis?</hi> 
+Per Marcum aqua: qui dixit: <hi>Vox clamantis in deserto,</hi> 
+ Id est, quatuor flumina de uno fonte quatuor
+evangelistas significat, id est, Christum. Fison, <hi>insufflictio,</hi> 
+significat Joannem; Geon, <hi>velocitas,</hi> significat
+Matthaeum; Tigris, <hi>felicitas,</hi> significat Marcum;
+Eufrates, <hi>fertilitas,</hi> significat Lucam. Irrigant
+mundum, id est, Ecclesiam, et significant quatuor
+virtutes, id est, prudentiam, temperantiam, fortitudinem,
+et justitiam: et sicut paradisum irrigant
+quatuor flumina, sic et cor nostrum hae quatuor
+<pb n="0533B"/>
+virtutes. Et homo ex quatuor elementis consistit: ex
+aere, igne, et aqua, et terra. Ex aere, flatus: igne,
+sanguis: aqua, flamma, terra, corpus. Per caput
+coelum, ubi sunt duo luminaria: pectus, aer: venter,
+aquam: pedes, terram. Item, Adam a quatuor
+stellis nomen accepit, quod est <hi>artis, dosis, anatholis,
+mesimbrio,</hi> vel quatuor significant evangelistas.
+Et sicut de Adam omnis homo nascitur: ita per
+quatuor evangelistas omnes ad fidem veniunt. Item
+arca Noe quadrata legitur ex lignis facta longitudo
+CCC cubitorum, et latitudo L, altitudo XXX, et uno
+cubito consummata, significat Ecclesiam: per quatuor
+evangelistas longitudo spes vitae aeternae, latitudo
+charitas, altitudo fides Trinitatis, unum cubitum
+unum Dominum colere. Bitumina intus et foris,
+<pb n="0533C"/>
+charitatem Dei et proximi significant. Item arca testamenti,
+ubi erant duae tabulae et virga Aaron, quatuor
+circulis aureis portabatur; et vectes ex auro
+cooperti, quatuor evangelistas significant; arca Ecclesiam,
+vectes doctores. Sicut illi circumdati erant
+ab annulis, ita sacerdotes de veteri, et novo Testamento
+docti. Quatuor evangelistae portant Ecclesiam
+ab haeresi defendendo. Per virgam crux ostenditur:
+et sicut quadratum lignum in qua parte versum fuerit,
+firmum stat, ita homo ex quatuor evangelistis
+edoctus contra haeresim, et tribulationem firmus fiat.
+Item Matthaeus <hi>donatus:</hi> Marcus <hi>donum excelsum:</hi> 
+Lucas <hi>consurgens:</hi> Joannes <hi>gratia Domini.</hi> Item
+rota in rota, spiritus in rota praedicatio Evangelii
+in mundo gyrans: Spiritus in rota Spiritus sanctus
+<pb n="0533D"/>
+in Evangelio. Item vas linteum, et super ipsum quatuor
+lineae quatuor evangelistas significant: haec
+sunt, munda et immunda, Judaei et Gentes. Item
+quatuor animalia habent oculos ante et retro clamantia, <hi>Sanctus:</hi> 
+ quatuor evangelistae sunt. Item
+<pb n="0534A"/>
+supplantavit Jacob ter fratrem suum, primum per
+benedictionem, secundo per lentem, tertio per benedictionem:
+Esau diabolum significat, Jacob Christum,
+qui ipsum ter vicit et supplantavit: ita et nes
+debemus supplantare fratrem nostrum diabolum,
+treis vicibus, in cogitatione, in verbo, et in opere.
+Ideo frater noster est, quia Deus ipsum creavit, qui
+et nos, unum patrem habemus Deum: et bonum
+illum creavit, sed per suum vitium superbiendo se
+privavit. Quatuor evangelistae significant Matthaeus
+faciem hominis: Lucas vituli: Marcus leonis: Joannes
+aquilae: Dominus Jesus Christus totum implevit,
+homo nascendo, vitulus immolando, leo surgendo,
+aquila ascendendo. Rota in rota, lege in
+legem, vetus in novum. Cur quatuor evangelistae
+<pb n="0534B"/>
+non per quatuor apostolos scribuntur, nisi per duos
+discipulos, et duos apostolos, quia filii Jacob de
+duabus liberis, et duabus ancillis nati sunt. Matthaeus
+mel: Marcus lac: Lucas oleum: Joannes
+vinum.
+</p>
+        </div2>
+
+<div2>
+          <head>IN EVANGELIUM SECUNDUM MATTHAEUM.</head>
+<p> <hi>Liber generationis Jesu Christi filii David filii
+Abrahae.</hi> Ideo duos patres nominat, quia de David
+dicitur: <hi>De fructu ventris tui ponam super sedem
+meam.</hi> De Abraham dicitur: <hi>In semine tuo benedicentur
+omnes gentes.</hi> Ideo David ante Abraham scribitur,
+quia propinquior est Christo de illo stirpe
+nascendo. <hi>Jacob genuit Joseph,</hi> secundum creationem
+dixit: Lucas secundum legem dixit, ut filius
+Heli esset. Ideo mulieres in genealogia Christi sunt,
+<pb n="0534C"/>
+quia ipsae ad vitam aeternam veniunt ut viri: et
+ideo peccatores in genealogia Christi nominantur,
+quia ipse dixit: <hi>Non veni vocare justos, sed peccatores.</hi> 
+Lucas de Christo ab Adam dicens, ostendit
+quod per Christi genus Adae solvitur a peccato, sive
+quod de Christo exeunt, qui revertuntur ad Patrem.
+Figura XLII virorum in genealogia Christi, hoc est, XLII
+mansiones filiis Israel ab Aegypto, usque ad terram
+repromissionis, id est, de mundo ad coelum: quod
+significat per terna genera venire ad Christum, per
+fidem, spem, et charitatem. Quid per XIV, nisi per X
+verba Legis, et per quatuor virtutes: prima prudentia,
+servire Deo, non idolis: secunda temperantia,
+non concupiscere: tertia justitia, non adulterare:
+quarta fortitudo, dimittere, non occidere. Per quatuor
+<pb n="0534D"/>
+fuit perditio mundi, per virum, per mulierem,
+per lignum, per serpentem, et per quatuor restauratur,
+per Christum, per Mariam, per crucem, per
+virum Joseph. Serpens qui fuit in Israel Christum
+significavit: Ipsa de aere facta cum quatuor rotis
+<pb n="0535A"/>
+rotundis: qui eam videbant sanabantur: Et elevavit
+illum in caput virgae, ut toti viderent eam, et
+fugissent animalia deserti, prae timore rotarum, et
+sic unusquisque sanatus est, si inspexerit Christum
+in caput virgae, id est, in crucem. Quatuor rotae,
+quatuor evangelistas significant: sic fugit diabolus
+Evangelium, quando sonat in coelum.</p>
+<p> <hi>Christi autem generatio sic erat.</hi> Id est, secundum
+carnem, dixerunt. Ideo Christi dicitur, ut ab ipso
+derivativo vocabulo Christiani vocentur: per etymologiam
+iterum Christus, id est, <hi>unctus,</hi> quia per
+ipsum post lavacrum chrismae unctionem percepimus.
+Sic erat per aeternitatem. Sonat Maria, <hi>stella
+maris;</hi> quia stella dulcis est, mare amarum est;
+sic Maria, in mari mundi fuit inter peccatores velut
+<pb n="0535B"/>
+stella maris: quia ut mors est, stella viros ad
+portum adducit, si sequantur illam: sic Maria in
+mundo ubi natus est Christus, qui omnes ad vitam
+ducit, si sequantur illum. <hi>Desponsata mater ejus,</hi> id
+est, pro quatuor causis, ut non lapidaretur ut adultera,
+et ut in fugam haberet solatium, et genealogia
+Christi per Joseph, ut partus celaretur diabolo. <hi>Antequam convenirent,</hi> 
+ id est, antequam fuissent in
+ qua habitatione: <hi>inventa est ab Joseph in utero:</hi> 
+non in vulva, ut mulier, sed ut virgo, <hi>habens de Spiritu
+sancto,</hi> id est, factus ex Spiritu Spiritus, sicut
+ipse facit pomum super lignum, et Evam de osse
+Adae.</p>
+<p> <hi>Joseph autem vir ejus;</hi> ideo vir ejus dicitur, et
+ideo <hi>justus,</hi> ne alii humanitatis conjunctionem suspicaverint.
+<pb n="0535C"/> <hi>Noluit eam traducere:</hi> 
+ id est, in judicio,
+ne legem transisset: quia sciebat virginem, ut diabolum
+partus ejus lateret. <hi>Haec autem eo cogitante,</hi> 
+id est, dimittere, an tenere cogitabat. Hic prophetia
+impletur, <hi>Adjutor in opportunitatibus, in tribulatione.
+Angelus Domini in somnis dixit.</hi> Non in somno, quia
+saepius illi angelus in somnis venit. Non semel, quia
+mysterium Dei non potest cognoscere semel: <hi>Joseph
+fili David,</hi> id est, prophetia impleta in Joseph per
+David, <hi>De fructu ventris tui,</hi> et reliqua. <hi>Noli timere,</hi> 
+id est, dilige, et gaude conjugem, non nuptialem;
+neque creationem [ <hi>Fort.</hi> coitionem], sed cohabitationem:
+tuam dixit, ut credidisset non ab alio, sed
+de Spiritu sancto conceptum. <hi>Pariet filium,</hi> id est,
+ut majus gaudium esset illi de filio, sicut inter homines
+<pb n="0535D"/>
+mos est. <hi>Et vocabis nomen ejus.</hi> Item ad laetitiam
+ejus esset. <hi>Jesum,</hi> ac dixisset Salvatorem: <hi>salvum faciet populum suum:</hi> 
+ non dixit omnes, nisi
+qui credunt in eum, <hi>a peccatis eorum:</hi> id est, quod
+non potuit alius medicus facere. <hi>Hoc autem totum
+<pb n="0536A"/>
+factum est,</hi> id est, quod angelus dixit: <hi>ut adimpleretur
+quod dictum est a Domino,</hi> id est, per prophetam
+Isaiam de Christo, hic ad litteram tantum. <hi>Ecce virgo
+in utero habebit, et vocabit nomen ejus Emmanuel:</hi> 
+ideo hoc nomen interpretatum [ <hi>Fort.</hi> ininterpretatum]
+est, quia in utraque lingua excelsum dicitur <hi>nobiscum Deus,</hi> 
+ id est, Deus et homo, in una fide sit. <hi>Fecit sicut praecepit ei angelus:</hi> 
+ ostendit quod ipse
+visionem Domini meruit videre, qui fecit sicut ei
+praecepit.</p>
+<p> <hi>Et non cognoscebat eam, donec peperit filium suum.</hi> Donec pro numquam dicitur. Primogenitus in lege
+dicitur, qui prius aperuit vulvam. Non quem sequuntur
+filii, sed qui prius nascitur. Christus pro
+tribus dicitur primogenitus, in resurrectione a mortuis,
+<pb n="0536B"/>
+et a Maria, et a creaturis. <hi>Cum ergo natus esset</hi> 
+Jesus, tres confirmat causas, locum, tempus, personam: <hi>in Bethlehem:</hi> 
+ aptum fuit, quia <hi>domus panis</hi> 
+interpretatur, ut ibi panis vivus coelestis nasceretur.
+Juda est respice Bethlehem gentium. <hi>In diebus Herodis
+regis,</hi> id est, refert reges et duces Judaeae, ut
+dictum est: <hi>Non deficiet princeps de Juda, nec dux
+de femoribus ejus, donec veniat cui repromissum est,
+ipse erit exspectatio gentium.</hi> Ideo dixit Herodem regem
+contra Judaeos, quia ipsi dixerunt ad crucem, <hi>Non habemus regem nisi Caesarem. Ecce magi ab
+Oriente veniunt:</hi> 
+ dum Oriens est qui quaeritur, ideo
+ab Oriente indicatur; ipse ad semetipsum nos ducit.
+In Jerosolyma venerunt, quia <hi>de Sion exibit lex, et
+verbum Domini de Jerusalem.</hi> </p>
+<p>
+            <pb n="0536C"/> <hi>Dicentes ubi est qui natus est rex Judaeorum?</hi> Id est,
+rex confessionum. Addunt causam inquirentibus,
+Quis dixit vobis? <hi>vidimus enim stellam ejus in Oriente:</hi> 
+stella muta, sed lucida, lux ducit ad verbum. Item <hi>stellam ejus,</hi> 
+ et non coeli et terrae, necnon eorum
+fuit, sed Filii Dei. Nec fuit postea nec antea similis
+Christo in carne, ideo stella illos, ut coelestis coelestes
+ad coelestem duxisset: et ideo non alia creatura
+sed muta, ut mutus muta ad mutum duxisset.
+Munerant, qui idolis adorabant. <hi>Herodes rex turbatus
+est,</hi> id est, per invidiam ne se suosque filios superasset:
+sive timuerunt omnes, ne non illis bene
+esset. Rex justus dum apud regem iniquum fuerit,
+ut non tam fiunt chari apud alium regem socii regis:
+vel ideo turbati sunt ut regi placuissent. Item
+<pb n="0536D"/>
+ad litteram, turbatio fit malis ostensio bona, et malus
+oculus solis ortu turbatur.</p>
+<p> <hi>Et congregans omnes principes sacerdotum et scribas
+populi:</hi> id est, sperans, ut cum advenissent, vel consilium
+recepisset, ut Deus, <hi>Interroga patrem tuum, et
+<pb n="0537A"/>
+annuntiabit tibi, majores tuos et dicent tibi,</hi> patres
+principes seniorum et scribas. <hi>Ubi Christus nasceretur.</hi> 
+Non dixit ubi natus est, ubi est? <hi>At illi dixerunt
+in Bethlehem Judae,</hi> verbis dicunt, quod factis negant,
+caeci palpant ut Isaac Jacob: dum ire negligunt,
+quem adorando monstrant. Tres magi, tres filios Noe,
+cum tribus muneribus, Trinitatem adorare significant. <hi>Tunc Herodes, clam vocatis,</hi> 
+ hic defecit historia,
+dum secreti indicat tempus stellae, propter hoc distant
+opiniones, quando magi venerunt. Nam post annum
+unum aut duos, alii dicunt: non in Bethlehem,
+sed in Aegypto, inveniunt eum; et si in duodecim
+dies, quomodo de longa terra Persae vel Evilae, Arabiae
+vel Cedar in XII dies venire potuerunt? Sed
+potest id facere Deus cujus verbo saxa volant, montes
+<pb n="0537B"/>
+movebunt, cui natura est fieri quod jubet. <hi>Diligenter</hi> 
+tamen <hi>didicit ab eis tempus stellae,</hi> id est, ut
+ sciret in quo tempore: forte putavit quod ab ipso
+natus esset filius, vel de suo genere.</p>
+<p> <hi>Qui cum audissent regem, abierunt.</hi> Quando ad
+Christum quaerendum mittit, audiendus est: et
+quando ad se reverti jubet, contemnendus est. Cum
+enim Salvatorem in altum duceret, renuit, ipse non
+renuit: dum vero deorsum dimittit et se adorare
+jubet, recusavit legaliter, <hi>Dominum Deum tuum adorabis,</hi> 
+et reliqua. Sic illi exeuntes exire sciunt, redire
+nesciunt. <hi>Et ecce stellae, quam viderant,</hi> et reliqua.
+Dubium fit ubi se abscondit, quando isti abierunt.
+Aliquid humani consilii: quia Dominus abscondit
+a cordibus nostris, ut etiam inquiratur.
+<pb n="0537C"/>
+Stella, fides, an lex? Compunctio quae nos ducit ad
+Christum, antecedebat eos, quando venerunt ad
+Christum, stella eos perduxit: nam ad Herodem
+stella eos non duxit. Herodes diabolum significabat,
+quia qui exiet de diaboli suggestione, ad Christum
+cum fidei stella vadit. <hi>Videntes stellam gavisi sunt,</hi> 
+et reliqua, quia mos est omnibus, perditione inventa
+gaudere ejus. Ideo ostendit, et excelsiorem puerum,
+quam suam matrem.</p>
+<p> <hi>Et intrantes domum,</hi> et reliqua: utrum domum
+an diversorium? <hi>Et procidentes adoraverunt eum,</hi> ante
+stellam adorabant: cessavit creatura, dum creator
+adoratur. <hi>Et apertis thesauris suis,</hi> et reliqua: aurum
+regi, thus Deo, myrra sepulcrum. Utrum unus
+aurum, alius thus, tertius myrram obtulit: non scitur:
+<pb n="0537D"/>
+an unusquisque tria obtulit dona, aperte non
+dicitur, sed utrumque in figura. Non discordant,
+quia tres fideles unum sunt, et in unum essent tres
+fructus, tricesimus, quadragesimus, centesimus:
+tricesimus in fide Trinitatis, quadragesimus in perfectione
+actualis vitae, centesimus aeternae vitae contemplatione.
+Unusquisque tria offerebant, per aurum
+conscientiam puram, per thus orationem rectam,
+<pb n="0538A"/>
+per myrram mortificationem voluntatis. Item
+tria munera, cogitatio sancta, verbum bonum, et
+opus perfectum. Stella sic apparuit tantum in ejus
+nativitate, sicut columba in baptismo. Nam stella
+quando antecedebat eos, non longe a terra.</p>
+<p> <hi>Et responso accepto in somnis,</hi> et reliqua. Ideo in
+somnis oculo clauso, ut Deum invisibilem, et incomprehensibilem
+adorarent, et vigiles non aperiantur
+oculi ad creaturas, sed ad creatorem. <hi>Ne
+redirent ad Herodem,</hi> id est, post poenitentiam ad
+diabolum. <hi>Per aliam viam reversi sunt in suam regionem.</hi> 
+Regio paradisus est. Ille per aliam viam regreditur,
+qui totam vitam suam emendat, et de pravitate
+venit ad sanctitatem.</p>
+<p> <hi>Qui cum recessissent, ecce angelus Domini,</hi> et reliqua.
+<pb n="0538B"/>
+Gabriel, <hi>fortitudo Dei</hi> dicitur. Dignum erat ut
+infirmitatem humanitatis fortitudo Dei confortaret.
+Et aliter: quia tunc angelus nobis appropinquat,
+cum nos recesserimus ab Herode diabolo. <hi>Fugit in
+Aegyptum:</hi> fuga victoriam ostendit, sicut Jesu Nave
+quando dixit, <hi>Dividite vos, et ite in fugam donec cives
+foras exeant, postea convertite, et vincetis eos.</hi> Christus
+primus fugit, donec retro diabolum vincit. Sic
+Joseph in Aegypto a domina sua fugit inclyta, et
+postmodum ipse super Aegyptum rex fuit. <hi>Usque
+dum dicam tibi:</hi> hic ostendit quod non semper fugiendum
+est diabolum, ut Paulus apostolus ait: <hi>Resistite
+diabolo, et fugiet a vobis.</hi> Noctem hic ostendit,
+quod <hi>secessit</hi> litterae tenebrae Legis apud Judaeos
+post Christum usque hodie. <hi>Usque ad mortem Herodis:</hi> 
+<pb n="0538C"/>
+exspectat, id est, tres annos: gentiles significat
+Trinitatem credituros. Et non pervenit usque
+ad mortem. Herodes indicat Judaeos, qui ad Christum
+veniunt post mortem litterae Legis. <hi>Ex Aegypto
+vocavi filium meum,</hi> primi Moyses et Aaron provocant
+Christum.</p>
+<p> <hi>Tunc Herodes videns, quod illusus sit a magis.</hi> Hic
+prophetia impletur, <hi>draco iste quem formasti ad illudendum
+eis. Et mittit et occidit omnes pueros,</hi> ut regem
+natum inveniret: hic plus illuditur, quos exstinctos
+putavit, vivos in paradisum misit. <hi>A bimatu
+et infra,</hi> id est, ab anno praeterito et sequenti, quia
+infantiae nomen annorum duorum. <hi>Vox in Roma,</hi> et
+reliqua. Rachel interpretatur <hi>ovis videns Deum:</hi> Rama <hi>excelsus.</hi> 
+ Rachel, Ecclesia, quae plorat in valle
+<pb n="0538D"/>
+lacrymarum, quos perdidit, qui ante peccaverunt,
+de quibus non vult consolari, quia non sunt Christiani.
+Rachel mater fuit Benjamin, sive quia ibi
+mortua est et sepulta, ubi parvuli occisi sunt. <hi>Defuncti
+sunt enim,</hi> et reliqua. Ideo synecdoche, pars
+pro toto.</p>
+<p> <hi>Venit in civitatem Nazareth,</hi> id est, <hi>flos munditiae;</hi> 
+aptum fuit, ibi habitare, qui dixit, <hi>Ego sum
+<pb n="0539A"/>
+flos campi et lilium convallium.</hi> Archelaus, <hi>leo investigans,</hi> 
+Nazaraeus sanctus. <hi>Surge, accipe puerum et matrem
+ejus.</hi> Primo surge a terra qui terrena relinquis. <hi>Et puerum,</hi> 
+ postea matrem jubet accipere. Potius
+Deum amare, postea proximum. Archelaus, haeresis,
+qui se putant esse quod non sunt, et caeci
+sunt.</p>
+<p> <hi>In diebus illis.</hi> Non ad regem Archelaum dicendum,
+sed a XV anno Tiberii Caesaris; quia in ipso
+anno factum est verbum Domini super Joannem,
+ante Christum, vox ante verbum, lucerna ante solem,
+flos ante fructum. <hi>Poenitentiam agite,</hi> et non
+operamini, quia opera foras corpora dicitur; agite
+interiori homini, de corde agatur. Poenitentia vera
+est, amissa deflere, et poenitenda non committere.</p>
+<p>
+            <pb n="0539B"/> <hi>Appropinquavit enim regnum coelorum:</hi> id est,
+baptismum, vel Evangelium Christi, martyrium,
+vel Ecclesia. <hi>Vox clamantis in deserto,</hi> Joannis Christi
+trinum in modum fit clamor, si longe est: <hi>Longe a
+peccatoribus salus;</hi> secundo ad surdum, <hi>Sicut aspis
+surda,</hi> et reliqua: tertio indignatur, id est, <hi>indignatus
+est furor tuus. In deserto,</hi> id est, sine lege, sine rege,
+sine sacerdote, vel prophetia erant Judaei. Ut qui
+amant amico conjugem conjungere sponsam: sic Joannes
+Ecclesiam Christo conjunxit. Ideo amicus sponsi
+dicitur. Joannes habebat vestem de pilis camelorum,
+ipse in jejunio natus est, et habebat vestitum et cibum
+jejunii; aptum fuit, dum poenitentiam docuit,
+ut prius in se impleret, ut omnis qui verbum praedicat,
+exemplo confirmet. Vestitum Joannis de camelotis,
+<pb n="0539C"/>
+significat Ecclesiam gentium, vel divitias eorum,
+quos Christus collegit, et fit Ecclesia. <hi>Zona,</hi> 
+id est, mortificatio vitiorum: <hi>circa lumbos,</hi> id est,
+quia ibi est fornicatio viri et mulierum in umbilico. <hi>Escam ejus locustae,</hi> 
+ miserrimae aves sunt, ostendunt
+Judaeos, qui sunt litteram legis uti locustae; <hi>mel silvestre,</hi> 
+ significat dulces sermones Dei, vel Judaeos
+qui susceperunt dulcem praedicationem, et venerunt
+ad Christum.</p>
+<p> <hi>Tunc exibant ad eum Jerosolyma,</hi> et reliqua. Id
+est, Judae terra, pro habitatoribus dicitur. Jerosolyma, <hi>visio pacis,</hi> 
+ indicat pacificos, qui ad Christum
+veniunt per confessionem. Jordanis, id est, <hi>descensio,</hi> 
+significat descendentes in humilitate ad Christum.</p>
+<p>
+            <pb n="0539D"/> <hi>Et baptizabant in Jordane.</hi> Ostendit quia per descensionem
+humiles venerunt ad baptismum. <hi>Confitentes
+peccata sua;</hi> ostendit quod oportet confiteri
+peccata, antequam ac communionem veniat. <hi>Pharisaei,</hi> 
+id est, <hi>divisi,</hi> vel Sarabatae vocantur, Saducaei, <hi>justificati</hi> 
+ apud semetipsos.</p>
+<p> <hi>Et dixit eis, Progenies viperarum.</hi> Idem venenum
+in lingua tantum est; nam patricidas et matricidas
+<pb n="0540A"/>
+viperas pharisaei, et saducaei simulant qui matrem
+suam synagogam, et patres et prophetas occiderunt. <hi>Quis demonstravit vobis,</hi> 
+ et reliqua: id est, <hi>quis,</hi> 
+ non pro possibilitate, sed pro difficultate, dum
+dicitur, <hi>facite fructus bonos,</hi> id est, deponite omne
+vitium; vel <hi>facite fructum dignum poenitentiae,</hi> id est,
+qui habet duas tunicas, det non habenti: qui facit
+illicite, ab illicitis abstineat.</p>
+<p> <hi>Potest Deus a lapidibus istis,</hi> et reliqua. Lapides
+erant, quia lapides colebant, sed plures inde ad
+Christi fidem venerunt. Id est, lapides simulant,
+quia gravi et duri et frigidi in fide sunt. <hi>Securis posita
+est,</hi> id est, Evangelium, <hi>ad radicem arborum,</hi> id
+est, Judaeis. Securis ex ferro et ligno constat: sic
+Christus ex divinitate et humanitate: radices, cogitationes:
+<pb n="0540B"/>
+arborum, peccatorum; vel radices filii,
+arborum, parentum.</p>
+<p> <hi>Omnis arbor, qui non facit fructum bonum, excidetur:</hi> id est, dividetur ab Ecclesia. <hi>In ignem mittetur,</hi> 
+id est, in die judicii. <hi>Fortior me est:</hi> id est, non
+solum de Joanne, sed de omnibus fortior est Christus:
+ideo fortior, quia in Spiritu sancto et in igne
+baptizat. <hi>Calciamenta portare,</hi> ideo non possum incarnationem
+ejus plenius enarrare.</p>
+<p> <hi>Ipse vos baptizabit igne:</hi> id est, in judicio, vel in
+Spiritu sancto et igne. <hi>Cujus ventilabrum,</hi> et reliqua,
+id est, justum judicium; <hi>in manu,</hi> id est, in potestate
+sua; <hi>area,</hi> id est, mundus vel Ecclesia: <hi>triticum,</hi> 
+id est, sanctum: <hi>in horreum,</hi> in regna coelorum: <hi>paleae,</hi> 
+ peccatores, quia palea levis est, et
+<pb n="0540C"/>
+portatur a vento, et ignis comburit: sic peccatores,
+ipsi custodiunt ignem, quia non deficit ignis,
+nisi deficiant ligna.</p>
+<p> <hi>Tunc venit Jesus ad Galilaeam, ut baptizaretur,</hi> et
+reliqua. Christus ad Joannem venit, id est, sponsa
+osculatur sponsum, quia Joannis per Ecclesiam
+sponsus est. Hic dicit, <hi>osculetur me osculo oris sui:</hi> 
+vel ideo Christus a Joanne baptizatur, ut servus
+non se excuset suo Domino baptizari, vel Dominus
+non dedignetur a servo suo baptizari. <hi>Ego a te debeo
+baptizari.</hi> Per istam causam Joannes cognovit
+Christum inter multos, dum Jordanis fugit illum, et
+montes exsultaverunt: quia creatura creatorem
+agnovit; et ideo ad Joannem venit, ut mundaret
+aquas, et ut Spiritu sancto demonstraretur. Quatuor
+<pb n="0540D"/>
+causas. <hi>Sine modo,</hi> id est, donec baptizati essent
+ambo, id est, ab undis Christus, vel martyrio, ad
+te pervenit. <hi>Omnem justitiam,</hi> et reliqua, id est, legem
+naturae, vel legem litterae, quia mos fuit in eis seniores
+honorare. Baptismum Christi. Ut non different
+ baptismum Joannis de baptismo Christi.
+Quia aqua lavat et exstinguit; ideo per aquas baptismum
+fuit: ita Joannes lavat et exstinguit peccatum,
+<pb n="0541A"/>
+vivificat et satiat: ita baptismus mari. Et
+quia duobus substantiis baptizantur, id est, aqua et
+vox sacerdotis, visibilem et invisibilem, corpus et
+animam. <hi>Ascendit de aqua,</hi> significat, postea ascendere
+per bona opera, et gradu humilitatis descendere:
+quia Jordanis <hi>descensio</hi> dicitur. <hi>Ecce aperti
+sunt coeli,</hi> id est, baptismum ostendit: coelum apertum
+est unicuique post culpam Adae. <hi>Et vidit spiritum
+descendentem sicut columbam:</hi> ostendit quod in
+forma columbae tantum, quia ab aere spiritus corpus
+accepit: similitudo columbae ad hoc facta est, nam
+antea non fuit. Ideo in columba venit spiritus in
+Christum, quia avis mitis est: ita Christus mitis
+sine macula. Nam aliter, septem figuras habet columba,
+septiformis Spiritus significatur; et ideo per
+<pb n="0541B"/>
+columbam venit spiritus in Christo, sicut stella quae
+nec antea fuit, nec postea. Vel ideo quia filius in
+corpore, quia sicut non potuissent homines praesentiam
+Filii Dei sustinere sine corpore: ita nec spiritum
+sine columbae specie sustinuissent. Cur super
+apostolos in igne, et Christo in columba, ad litteram
+dicendum ostendunt. <hi>Et vox de coelis,</hi> hic Trinitas
+comparatur. Vox Patris Filium dicit, spiritus
+per columbam. <hi>Hic est Filius meus,</hi> et reliqua: quia
+prius filius Adam displicuit, in Christo autem complacuit.</p>
+<p> <hi>Tunc Jesus ductus est,</hi> id est, a Spiritu sancto ductus
+in deserto post baptismum: ostendunt quod
+per jejunium et orationem vincitur diabolus. Debemus
+et nos in desertum duci a vitiis, ut vincamus
+<pb n="0541C"/>
+ipsa. <hi>Ut tentaretur a diabolo,</hi> id est, ut diabolum
+vinceret. <hi>Quadraginta diebus et quadraginta noctibus,</hi> 
+ne haeretici dicerent, quod nocte manducasset. XL
+signum quod Moyses jejunavit in monte, et XL Elias:
+et fuit cum discipulis suis quadraginta diebus post
+resurrectionem: et XL dierum diluvium, quia per
+haec peccatum Adae delere debuit. <hi>Postea esuriit,</hi> 
+indicat verum hominem, ut diabolus falleret ejus
+nativitate.</p>
+<p> <hi>Accedens tentator,</hi> id est, tamquam piscis tentat
+hamum, et vincitur: ut qui primum hominem per
+gulam vicit, a secundo per abstinentiam vincatur. <hi>Si filius Dei es, dic ut lapides,</hi> 
+ et reliqua: per etymologiam,
+panis a pascendo, ut videret si de petra
+potuisset hoc facere: vel quia mystice diaboli cibus,
+<pb n="0541D"/>
+homines lapidei et duri in peccato; sed ille,
+qui de aqua vinum, et de petra aquam produxit,
+potuit hoc si voluisset.</p>
+<p> <hi>Non in solo pane vivit homo:</hi> et reliqua, id est,
+non vixisset homo, si non voluisset Deus, et jam panem
+manducasset, et si non manducasset panem, si
+voluisset, vixisset, sicut Moyses et Elias, XL diebus. <hi>Verbum Dei,</hi> 
+ animae, id est, aeternam vitam. <hi>In
+sancta civitate,</hi> id est, Jerusalem; <hi>super pinnam templi,</hi> 
+id est, super murum arcae maceriae, elationem
+significant: non est, ut a capite se tentare dimisit,
+<pb n="0542A"/>
+qui per membrum a Pilato crucifigi permisit. Has
+tres tentationes in Adam prius diabolus exigit: per
+gulam dixit, <hi>gusta:</hi> per vanam gloriam, <hi>eritis sicut
+dii:</hi> per avaritiam, <hi>scientes bonum et malum;</hi> sed per
+has tres iterum tentavit Christum: gula, de petra
+fieri panem: per vanam gloriam, <hi>mitte te deorsum:</hi> 
+per avaritiam, <hi>omnia tibi dabo,</hi> et reliqua. Sed qui
+eum in abyssum, verbo praedicationis, ducit: ostendit
+per has tres vincere diabolum. Hic ostendit verum
+Deum et verum hominem: homo quem tentat
+diabolus, Deus est, cui angeli ministrabant. XL dies,
+decima sunt anni, ut sicut ab omnibus rebus decimas
+dare debemus: ita et dierum vitae nostrae Deo
+decimas dare studeamus.</p>
+<p> <hi>Quoniam angelis suis,</hi> et reliqua: ut vicisset Christum
+<pb n="0542B"/>
+exemplo, hoc sicut Christus illum exemplo
+suo vicit per scripturam. Sed diabolus non rectum
+illum psalmum de Christo intelligit: ait illi Jesus, <hi>Non tentabis Dominum Deum tuum,</hi> 
+ hic dicit: dum
+ego sum Dominus Deus tuus, cur me tentas?</p>
+<p> <hi>Et ostendit ei omnia regna mundi:</hi> id est, aurum,
+argentum. <hi>Haec omnia tibi dabo,</hi> et reliqua. Vere
+cadit, qui adorat diabolum; quicumque monachus
+principi propter mercedem curaverit, se diabolo
+mancipatur. <hi>Vade retro,</hi> id est, regnum tuum nunc,
+vel in judicio in infernum.</p>
+<p> <hi>Dominum tuum adorabis,</hi> et reliqua: per tria
+exempla Deuteronomii quo significatur Evangelium,
+id est, iteratio legis, Dominus diabolum vicit:
+item significat, id est, tentatio in David et Goliat.
+<pb n="0542C"/>
+V lapides, V libri Moysi: qui de uno occidit diabolum,
+id est, unum librum ut lapidem. Per III tentationes,
+id est, suggestio, delectatio, consensio; sed
+Christum per solam suggestionem tentavit, quia suggestio
+ex diabolo fit.</p>
+<p> <hi>Cum autem audisset Jesus, quod Joannes traditus
+esset, secessit in Galilaeam:</hi> id est, a Judaeis, abiit ad
+gentes, vel relicta synagoga cum Lege sua, collocavit
+Ecclesiam et Evangelium. Galilaea, <hi>volubilitas</hi> 
+dicitur: ad eos venit qui de malo ad bonum veniunt:
+et quia pro sanitate puellae venit, et mulierem in
+via sanavit, significat synagogam et Ecclesiam. Relicta
+civitate Galilaea, venit in Cafarnaum: villa pulcherrima
+figurat Ecclesiam. Nazareth <hi>flos</hi> dicitur:
+quia de flore fructus fit; Cafarnaum <hi>villa pinguedinis:</hi> 
+<pb n="0542D"/>
+lux illuminat, et pinguedo sanguine caret. Ostendit,
+quod Christus a flore litterae legis, pervenit
+ad fructum pinguedinis Evangelii lucis, id est,
+scientiae.</p>
+<p> <hi>In finibus Zabulon, et Nephthalim:</hi> Zabulon, <hi>habitatio pulchritudinis</hi> 
+ dicitur: Nephthalim, <hi>oblivio</hi> 
+dicitur. Hic ostendit quia qui obliviscitur peccata
+sua, ipse in pulchritudine habitat. <hi>Trans Jordanem,</hi> 
+et reliqua: quia pro timore gentium populorum,
+iste in nocte manebat in campo.</p>
+<p> <hi>Vidit lucem magnam,</hi> ut dicit: <hi>Lux orta est eis,
+<pb n="0543A"/>
+qui sedebant in tenebris,</hi> id est, ignorantiae peccatorum, <hi>lux orta est eis,</hi> 
+ id est, Christus.</p>
+<p> <hi>Poenitentiam agite,</hi> id est, vinum in vulnere ponite; <hi>appropinquavit enim regnum coelorum,</hi> 
+ id est,
+oleum in vulnus: consolationem dat, quia in Veteri
+pecora immolabant, in Novo unusquisque Domino
+offeret. <hi>Ambulabat,</hi> ostendit nobis in mundo esse
+praesenti, transiendo, non amando. <hi>Juxta mare,</hi> 
+mundana carne, mare Galilaeae, ipse est stagnum
+Genezareth, lacus salinarum, et mare Tiberiadis,
+et lacus Cineret.</p>
+<p> <hi>Venit post me,</hi> et reliqua: id est, animas trahere
+de pelago peccati ad littus requiae aeternae, quia mos
+est piscantibus navem et retem in mare habere: ita
+apostoli Ecclesiam, Evangelia, et mundum, pisces,
+<pb n="0543B"/>
+homines: mittentes retias in mare, praedicationem
+in mundum.</p>
+<p> <hi>Illi, relictis retibus et patre, secuti sunt eum.</hi> Idem, <hi>patre diabolo:</hi> 
+ retias habitationis, et negotia saeculi.
+Petrus et Andraeas retias miserunt in mare: ostendunt,
+quod Dominus elegit alios cupientes, rebus
+mundi adhaerentes. Jacobus et Joannes retias refecerunt,
+ut mitterent eas in mare, id est, quod elegit
+alios cupientes adhaerere rebus mundi. Quis plus
+reliquit de his quatuor? Petrus et Andraeas plus reliquerunt,
+quia propria eorum sunt, nam his duobus:
+aliis fuit non sua.</p>
+<p> <hi>Faciam vos,</hi> et reliqua. Mutavit affectum, non officium,
+sed his quatuor, haec est prima quadriga:
+nunc bini et bini mittuntur in Ecclesiam, sicut in
+<pb n="0543C"/>
+arca Noe. Bini et bina animalia, quatuor virtutes
+significant: justitia, prudentia, fortitudo, temperantia.
+Per tres vocationes vocati sunt populi: prima
+per Joannem, ad amicitiam, <hi>ecce Agnus Dei:</hi> secunda,
+ad credulitatem, Joanne dicente, <hi>Hoc primum signum
+fecit Jesus in Cana Galileae, ut crederent in eum discipuli
+ejus:</hi> tertia vocatio ad apostolatum, <hi>Venite post me,</hi> 
+et reliqua.</p>
+<p> <hi>Circuibat Jesus totam Galilaeam,</hi> et reliqua. Sicut
+Gedeon vincebat Philistinos, ita Christus daemonia. <hi>Docens,</hi> 
+ id est, ea quae legis erant: praedicans, id
+est, Evangelium. <hi>Omnem languorem,</hi> id est, medicus
+fuit populi, id est, Israel: languor corporis, infirmitas
+animae.</p>
+<p> <hi>Et abiit opinio ejus in totam Syriam:</hi> id est, in
+<pb n="0543D"/>
+omnes gentes. <hi>Omnes male habentes,</hi> id est, multis
+peccatis insani fuerunt, vel mala fide. <hi>Et quia daemonia
+habebant:</hi> id est, in anima idolis creditur: <hi>lunaticos,</hi> 
+ id est, lunatici putabant de ortu lunae infirmitates.</p>
+<p> <hi>Obtulerunt ei paralyticos:</hi> id est, pigri ad bonum
+agendum. <hi>Et secutae sunt eum turbae multae,</hi> id est:
+primo discipuli ad fidem: secundi infirmi pro sanitate:
+tertii legis periti, ad reprehendendum: quarti
+pauperes, pro eleemosyna: quintae mulieres, ne
+ipsae desperarent: sexti parvulorum, ut dixit: <hi>Sinite
+<pb n="0544A"/>
+parvulos venire. Decapoli:</hi> id est, qui verba Legis
+observant, <hi>et de Jerusalem,</hi> id est, quod videntes
+pacem, Christum secuti essent, <hi>et de Judaea:</hi> id est,
+qui per confessionem secuti sunt Christum.</p>
+<p> <hi>Videns autem Jesus turbas.</hi> Item quatuor turbae
+secutae sunt Christum, et ipsae quatuor sequuntur
+Ecclesiam; prima ut Christum per timorem et amorem,
+item ad Ecclesiam veniunt: secunda, qui pro
+cupiditate cibi aut potus: tertia, pro invidia, ut
+habeant quod accusent: quarta doctores. Christus
+tria refugia habuit, ut fugeret turbas, in monte, in
+deserto, in nave super mare; haec tria nobis relinquit:
+in altitudinem mandatorum descendere in deserto,
+deserere vitia, et in unitatem Ecclesiae intrare.
+Navis Ecclesiam significat: ut qui habet
+<pb n="0544B"/>
+gubernatorem et navigatores, et aqua, qui jactant,
+hi de nave. Idem episcopi, et laboratores, et qui
+ministeria intus faciunt, et tres offendunt naves,
+periculum in undis, in vento, in silice: sic Ecclesiae
+periculum undis, tentationis diaboli, in vento peccatorum,
+in silice, falsis fratribus. Quando ascendebat
+in montem significabat theorica, id est, contemplativa:
+quando descendit, docet practica, id
+est, actuale. <hi>Et cum sedisset,</hi> indicat incarnationem
+ejus non apparuisse, quia qui sedit, vestimento corpus
+suum defendit.</p>
+<p> <hi>Accesserunt ad eum discipuli ejus:</hi> id est, corpus
+et anima. <hi>Et aperiens os suum,</hi> id est, qui aperuit
+ora prophetarum. <hi>Beati pauperes spiritu,</hi> id est, qui
+pro Spiritu sancto pauperes sunt, cum divites esse
+<pb n="0544C"/>
+possint. <hi>Beati mites,</hi> id est, qui nulli malum pro
+malo reddit; <hi>quoniam ipsi possidebunt terram,</hi> de
+qua dicitur, <hi>credo videre,</hi> et reliqua. <hi>Beati qui lugent
+nunc,</hi> non de omni fletu hoc dicit: sed de tribus,
+quos saeculum oportet habere: primum fletum pro
+peccato suo: secundum, pro peccato proximi: tertio
+pro amore coelesti. Lacrymae tres naturas habent:
+amara, pro peccato non flere: calida, per calorem
+charitatis proximi deflere delicta, jacent a coelo,
+pro ejus amore flere. Tribus causis lacrymae funduntur:
+pro recordatione, pro timore futuri, pro
+peregrinatione.</p>
+<p> <hi>Beati qui esuriunt,</hi> et reliqua: id est, cui non sufficit
+quidquid boni facit, nisi amplius facere vult. <hi>Ipsi saturabuntur,</hi> 
+ id est, in regno Dei. <hi>Beati misericordes:</hi> 
+<pb n="0544D"/>
+id est, qui miserentur, de miseria liberantur,
+et cum dono suo in coelum vadent. <hi>Beati mundo
+corde,</hi> id est, qui puro corde; non tangitur ulla conscientia
+peccati, quia mundus Deus mundos corde
+respicit.</p>
+<p> <hi>Beati pacifici:</hi> id est, in quatuor partes, inter
+Deum, et hominem et proximum, inter hominem et
+amicum suum. Oportet vitium odire, et hominem
+diligere.</p>
+<p> <hi>Beati qui persecutionem patiuntur propter justitiam,</hi> id est, in Christo. Hae octo beatitudines ad octo homines
+<pb n="0545A"/>
+pertinent, qui fuerunt in arca, et modo debent
+esse, quia septem mulieres unum virum habuerunt
+Christum: id est, in resurrectione. Hae octo beatitudines
+in Christo complentur. Beati pauperes spiritu: <hi>Filius hominis non habet ubi caput reclinet.</hi> 
+ Beati mites: <hi>Discite a me, quia mitis sum.</hi> 
+ Beati qui lugent: <hi>Videns civitatem flevit super eam.</hi> 
+ Beati qui esuriunt: <hi>Meus cibus est ut faciam voluntatem Patris mei.</hi> 
+ Beati
+misericordes, id est, <hi>Misericordiam volo, et non sacrificium.</hi> 
+Beati mundo corde, id est: <hi>Estote sancti,
+quoniam ego sanctus sum.</hi> Beati pacifici: <hi>Pacem meam
+do vobis,</hi> et reliqua. Beati qui persecutionem patiuntur,
+id est: <hi>Si me persecuti sunt, et vos persequentur.</hi> </p>
+<p> <hi>Vos estis sal terrae:</hi> Id est, apostoli et doctores
+dicuntur: <hi>terrae,</hi> hujus mundi dicitur. <hi>Quod si sal
+<pb n="0545B"/>
+evanuerit,</hi> et reliqua. Si doctor erraverit, in quo
+emendatur? Sal saporat, vermes occidit. <hi>Projiciatur
+et conculcetur ab hominibus,</hi> id est, exeant extra Ecclesiam,
+et reputentur in parte gentilium. <hi>Vos estis
+lux mundi:</hi> id est, quia lux absconsa revelat, et tenebras
+illuminat: ita et vos tenebras peccatorum
+illuminate. Alias vero, sicut sol semper in coelo
+manet: ita et vos ibi manete.</p>
+<p> <hi>Non potest civitas abscondi:</hi> Id est, Ecclesia, <hi>super
+montem,</hi> id est, super Christum. <hi>Neque accendunt
+lucernam,</hi> id est, apostolos et doctores. <hi>Non
+ponunt sub modio,</hi> id est, sub timore, vel amore.
+Quatuor similitudines habent apostoli: sal, sol, lucerna,
+civitas. <hi>Super candelabrum,</hi> id est, Ecclesia. <hi>Ut luceant omnibus qui in domo sunt:</hi> 
+ id est, in Ecclesia,
+<pb n="0545C"/>
+vel in mundo. <hi>Sic luceat lux vestra,</hi> id est,
+doctrina, sive bona opera. <hi>Et glorificent Patrem vestrum,</hi> 
+id est, in benefactis vestris.</p>
+<p> <hi>Nolite putare, quia non veni solvere legem:</hi> Id est,
+quodcumque opus factum est, ipse implevit. Quando
+filii Israel peccaverunt, Moyses et Levi tres gladios
+ad vindictam super eos acceperunt, quod Christus
+fecit cum dixit: <hi>Non veni pacem mittere, sed gladium.
+Et implere,</hi> id est, quod minus erat, quia vetus Lex,
+si quis adulterasset, puniri jubebat: nunc autem
+non solvitur, sed impletur, cum dicitur: <hi>Qui viderit
+mulierem ad concupiscendam eam,</hi> et reliqua: et iterum: <hi>De omni verbo otioso, rationem reddere in die
+judicii.</hi> 
+ Ecce non veni solvere legem, sed augere
+quod vetus non dixit.</p>
+<p>
+            <pb n="0545D"/> <hi>Amen dico vobis. Amen,</hi> id est, <hi>vere,</hi> sive fideliter. <hi>Iota unum,</hi> 
+ nomen litterae, quae uno ducto: fit deca
+littera, id est, decem verba Legis, apud Graecos
+litterae, quod nos unum diximus. <hi>Unus apex,</hi> unum
+punctum, ad litteram; ad sensum autem, minima
+mandata Legis. <hi>Donec omnia fiant,</hi> quia quae lege
+minima fuerunt, plena mysteriis fiunt; iota vetus
+Lex, apex Nova.</p>
+<p> <hi>Qui enim solverit unum de mandatis istis minimis.</hi> Id est, qui multum docet, et minime implet. Pharisaei
+excolantes culicem, et camelum glutientes: id
+<pb n="0546A"/>
+est, qui aliis minime praedicat, et sibi majora committit. <hi>Minimus vocabitur in regno coelorum,</hi> 
+ id est,
+in Ecclesia. <hi>Nisi abundaverit justitia vestra plus quam
+scribarum et pharisaeorum:</hi> quia illi magna docebant,
+et modicum faciebant, vel quia alia mandata de lege
+repudiabant: quae non amabant, non dicebant, et
+quae amabant, dicebant.</p>
+<p> <hi>Audistis quia dictum est antiquis, non occides:</hi> id
+est, non solvere legem. <hi>Qui irascitur fratri suo:</hi> id
+est, ira in corde sine voce, reus erit in judicio, id
+est, in die judicii. <hi>Racha,</hi> id est, <hi>vacuus</hi> vel <hi>inanis.
+Fatue,</hi> id est, sine cerebro: <hi>reus erit gehennae ignis,</hi> 
+id est, gehenna duplex poena, eo quod animam et
+corpus punit.</p>
+<p> <hi>Si offeres munus tuum ad altare,</hi> et reliqua: <hi>vade
+<pb n="0546B"/>
+reconciliari fratri tuo:</hi> id est, munus, orationem,
+oblationem aut teipsum ad communionem offers:
+numquam ad Ecclesiam veniendum est, usquequo
+fratri non reconciliaberis. <hi>Relinque ibi munus tuum:</hi> 
+quomodo hoc impletum erit? pariter ambos increpat,
+si est in propinquo, bene, et si longe, mente
+tamen debet reconciliare, et jam quod dictum est,
+cum omnibus hominibus pacem habere.</p>
+<p> <hi>Esto consentiens adversario tuo,</hi> id est Evangelium: <hi>dum es in via cum eo,</hi> 
+ id est, in ista vita: sive adversario
+tuo diabolo, ut non facias quod suggerit tibi, ne
+tibi augeatur poena pro tuo peccato. Si infans gladium
+petit, non ei porrigas, unde se pungat: et sic
+ei consentis. <hi>Ne forte adversarius tradat te judici,</hi> id
+est, ne lex Evangelii tradat te Christo judici: quia
+<pb n="0546C"/>
+non consensisti Evangelio, ministro, id est, angelo,
+qui animas in poenam mittit in carcerem, id est,
+in infernum.</p>
+<p> <hi>Non exies inde,</hi> id est, quia de inferno nemo exit,
+donec novissimum quadrantem reddat: <hi>donec,</hi> pro <hi>semper</hi> 
+ accipitur. Quadrans est quarta pars nummi,
+quae pro lavatione in mercede datur, vel pro minimo
+peccato dicitur: quadrantem reddere, in infernum
+mitti, vel quia homo de quatuor elementis factus est. <hi>Audisti quia dictum est antiquis, Non moechaberis,</hi> 
+ id est,
+non adulterabis. <hi>Qui viderit mulierem ad concupiscendum
+eam.</hi> Duae concupiscentiae sunt, prima, quam si
+possibilitas sequatur affectus, operis non sequitur:
+secunda quae consummatur, si possibilitas suppetat:
+moechatus in corpore, et in corde fit.</p>
+<p>
+            <pb n="0546D"/> <hi>Si oculus tuus dexter scandalizat te: erue eum, et
+projice abs te.</hi> Id est, princeps vel doctor tuus, erue,
+id est, separa eum a te, si te Dei servitio prohibuerit;
+unum membrum tuum, id est, melius est tibi ut
+princeps pereat, quam cum illo vadas in infernum. <hi>Oculus,</hi> 
+ id est, desiderium tuum, quia corpus per
+illum in gehennam mittitur. <hi>Dextra manus,</hi> id est,
+minister, aut ira tua: <hi>scandalizat te,</hi> id est, amanda
+a te: <hi>manus,</hi> id est opus malum abscide.</p>
+<p> <hi>Non jurare:</hi> id est, non perjurare: <hi>non jurare omnino:</hi> 
+id est, numquam jurare: <hi>neque per coelum, quia
+<pb n="0547A"/>
+sedes est Dei:</hi> aliter <hi>est, est: non, non,</hi> id est, verbum
+dici in ore et in corde: <hi>quod amplius est a malo
+est,</hi> id est, ex indignitate illius, cui non creditur.</p>
+<p> <hi>Oculum pro oculo,</hi> id est, non reddere malum pro
+malo. <hi>Si quis percusserit te in dexteram maxillam,</hi> id
+est, si haereticus percusserit te in dogma malae scripturae,
+praebe illi aliud dogma divinae Scripturae, ad
+vivendum. <hi>Qui vult tunicam tuam tollere,</hi> id est, crimen
+quod in te homines sciunt de te, dispoliare: <hi>Dimitte et pallium,</hi> 
+ id est, criminis, cujus solus conscius
+es, da ei confessionem. <hi>Et si quis te angarisaverit
+mille passus, vade cum illo alia mille,</hi> id est, ut
+exieris corpore, vade et mente. <hi>Qui petit a te da ei,</hi> 
+id est, qui interrogat, dic ei, sive pauperi eleemosynam.</p>
+<p>
+            <pb n="0547B"/> <hi>Dictum est antiquis, Diliges proximum tuum, et odio
+habebis inimicum tuum.</hi> Quomodo dixit, <hi>non solvere
+legem,</hi> recte implet, quia in vetere dicit de diabolo,
+inimicum odire: hic autem de utroque. Treis modis
+diligimus inimicos: corde qui nos corde odit: opere
+bene facere illi, qui nos opere persequitur: orare
+verbo, qui nos verbo criminant. <hi>Calumniantibus vobis,</hi> 
+id est, falsa accusatio. <hi>Ut sitis filii patris vestri,</hi> et reliqua:
+id est, quasi aliquis portasset aurum, argentum
+nobis: et si maledixisset nos, et percussisset,
+dilexerimus eum, et cum illa defecissent, et nos defecissemus:
+ideo non deficiente vita promittitur. <hi>Qui
+solem suum,</hi> et reliqua: <hi>et pluit super justos,</hi> quia in
+atroque totus mundus continetur: in sole, arida, et
+calida, in pluvia, humida et frigida: de his quatuor
+<pb n="0547C"/>
+factus est mundus: sic nos debemus dare inimicis
+nostris cibum et potum, vestimentum, et verbum
+dilectionis.</p>
+<p> <hi>Si enim diligitis eos,</hi> et reliqua. Publicanus dicitur,
+quia publice peccat, aut qui rem publicam agit: ethnici,
+gentiles. <hi>Estote perfecti,</hi> id est, ut perfecte haec
+impleatis in eleemosynis, in jejuniis, in orationibus: <hi>ne coram hominibus videamini,</hi> 
+ id est, quod bona opera
+per laudem humanam non fiant.</p>
+<p> <hi>Cum ergo facis eleemosynam,</hi> id est, fac sacerdoti,
+et pauperi, et inimico. <hi>Hypocrita</hi> dicitur fictus. <hi>Perceperunt
+mercedem suam,</hi> non Dei: <hi>Nesciat sinistra
+tua,</hi> id est, vana gloria: <hi>dextera,</hi> omnia propter
+Deum fac. <hi>Intra in cubiculum,</hi> id est, in cordis secreta: <hi>clauso ostio,</hi> 
+ id est, contra vanam gloriam.</p>
+<p>
+            <pb n="0547D"/> <hi>Nolite multum loqui,</hi> id est, ne multas petitiones,
+aut multa verba dicere, sive per altitudinem vocis
+Deum rogare. <hi>Scit enim Pater quod vobis opus est, sic
+ergo orate, Pater noster,</hi> id est, vivamus in terra, ut
+patrem habeamus in coelo; charitatem et fraternitatem
+ostendimus dum dicimus <hi>noster.</hi> Hoc dicit imperator,
+et mendicus: dicit dominus et servus; simul
+dicunt: <hi>Pater noster.</hi> Ergo qui unum patrem habent,
+fratres sunt: ideo non dedignetur dominus servum
+suum fratrem habere, quem Dominus Christus frater
+<pb n="0548A"/>
+voluit esse. Et sic faciamus ut haeredes patris possimus
+esse; nam et lex humana, haereditare facit
+filios.</p>
+<p> <hi>Sanctificetur nomen tuum:</hi> hic rogamus, ut in nobis
+sanctificetur, id est in operibus nostris; nam ejus
+nomen semper sanctum est. <hi>Veniat regnum tuum,</hi> id
+est, sicut optant filii regnum patri suo: ita et nos
+oramus, ut ille regnet in nobis, et non diabolus:
+ille, et non peccatum, sive Ecclesia, sive Evangelium.</p>
+<p> <hi>Fiat voluntas tua,</hi> et reliqua. Sicut angeli in coelo
+sine culpa famulantur: ita et nos: vel sicut in animabus,
+ita et in corpore: vel sicut Christiani, ita
+haeretici: sicut Ecclesia, ita Synagoga: sicut justitia,
+ita peccatum. Convertant, ut illis fiat voluntas
+<pb n="0548B"/>
+tua.</p>
+<p> <hi>Panem nostrum quotidianum:</hi> id est, omni die
+usque ad caput anni: <hi>hodie,</hi> id est, semper: <hi>panem,</hi> 
+id est Christum. Sic agere debemus, ut eum quotidie
+possimus accipere ad remedium. <hi>Et dimitte nobis,</hi> et
+reliqua: hic cautionem cum Deo facimus: si dimittemini,
+dimittetur vobis.</p>
+<p> <hi>Et ne nos inducas in tentationem.</hi> Sicut seduxisti
+homines in diluvio, vel illos in Sodoma, vel Pharaonem
+in mare, sive in tentatione diaboli, aut hominum
+insidias.</p>
+<p> <hi>Sed libera nos a malo.</hi> Id est, a diabolo, a peccato,
+ab homine malo. Hae septem orationes: ut septem
+gratiae Spiritus sancti: quatuor communes sunt omnibus:
+tres petitiones ad coelestia pertinent, id est,
+<pb n="0548C"/>
+sanctificetur nomen tuum, adveniat regnum tuum,
+fiat voluntas tua: quatuor ad istam vitam.</p>
+<p> <hi>Cum autem jejunaverint,</hi> et reliqua, <hi>exterminant
+facies suas.</hi> Id est, transfigurant se, id est, <hi>ut videantur
+ab hominibus,</hi> quia jejunant. <hi>Unge caput tuum, et
+lava faciem tuam,</hi> id est quod Domino dare vis, qui
+est caput tuum, proximo tuo da. <hi>Noli thesaurizare
+in terra,</hi> id est, in coelo: ne <hi>aerugo,</hi> id est, vana gloria,
+aut ira, <hi>tinea,</hi> invidia aut superbia, <hi>fures,</hi> daemones,
+aurum, sensus, mundus, vestimentum; nam
+cibus, praedicatio divina.</p>
+<p> <hi>Lucerna corporis tui:</hi> id est, doctor, vel princeps
+tuus; <hi>corporis,</hi> id est, hominis interioris, <hi>si simplex
+fuerit</hi> unius rei. <hi>Nemo potest duobus dominis servire;
+ubi fuerit thesaurus tuus,</hi> et reliqua: <hi>aut unum odio
+<pb n="0548D"/>
+habebit,</hi> id est, qui nec sibi bonus; <hi>alium diliget,</hi> qui
+sibi bonus: id est, diabolum contemnere, Deum
+amare. Qui divitiis servit, diabolo servit. <hi>Mammona</hi> 
+dicuntur divitiae, sive nomen diaboli.</p>
+<p> <hi>Nonne anima plus est quam esca.</hi> Id est, qui minora
+dat Deo, et majora diabolo. <hi>Respicite volatilia coeli,</hi> 
+et reliqua. Quia mos est avium in altum volare, et
+canticum cantare, et aliquid sibi voluerint in terra,
+accipiunt a Domino: ita et homines debent coelestia
+cogitare, et Deum laudare: et cum cibis indigent,
+<pb n="0549A"/>
+a Domino in terra accipiunt reparationem divinitatis. <hi>Quanto magis Pater vester,</hi> 
+ qui bonus est natura, <hi>dabit bona petentibus se,</hi> 
+ id est, fidem per charitatem. <hi>Intrate per angustam portam,</hi> 
+ ubi non capient peccatores,
+nisi deponant quas portant sarcinas. Duo, id
+est, charitatem Dei et proximi: duo Inminaria, superius
+Evangelium, inferius vetus Lex, ubi quis offendat,
+non intrat. <hi>Quam lata porta,</hi> et reliqua: id
+est, divitiis et propria voluntate servientes.</p>
+<p> <hi>Attendite vobis,</hi> id est, a falsis doctoribus cavete: <hi>in vestimentis ovium,</hi> 
+ id est, boni doctoris, lupi rapaces,
+id est, animas in perditione rapiunt. <hi>A fructibus
+eorum,</hi> id est, ex operibus, <hi>cognoscetis eos,</hi> id est, <hi>numquid colligunt de spinis:</hi> 
+ id est, de haereticis, <hi>uvas,</hi> 
+ id est, virginitatem: <hi>de tribulis ficus,</hi> id est,
+<pb n="0549B"/>
+conjugem de haereticis. <hi>Arbor bona,</hi> homo bonus, <hi>arbor mala,</hi> 
+ homo malus: qui agit opera mala.</p>
+<p> <hi>Non omnis qui dicit mihi, Domine, Domine,</hi> et reliqua.
+De illis dicit qui amant in angulis stare orantes. <hi>Sed qui facit voluntatem Patris mei,</hi> 
+ id est, qui
+servat mandata. <hi>Multi mihi dicunt, Domine,</hi> id est,
+multi sunt qui intrant per eam: <hi>Quia numquam novi
+vos,</hi> id est, bonum, vel haeretici. <hi>Discedite a me,</hi> id
+est, qui sperant non esse remissionem peccatorum. <hi>Omnis qui audit verba mea,</hi> 
+ et reliqua; qui contra
+praedicationem non agit, assimilabitur viro sapienti, <hi>qui aedificavit domum super petram,</hi> 
+ id est, super opus
+bonum, ne intraret pluvia in eum, id est, doctrina
+haeretica: flumina, persecutiones haereticorum,
+venti, daemones. Nubes accipiunt pluviam de mare,
+<pb n="0549C"/>
+haeretici doctrina de mundo. <hi>Et non cecidit domus,</hi> 
+id est, non cadit, qui super fidem stat in Christo.</p>
+<p> <hi>Et omnis qui audit verba mea, et non faciet ea.</hi> Id
+est, mos fuit in Lege quod non esset in populo qui
+non esset mundos, et si sanitatem accepisset, ostendisset
+se sacerdoti: et offerebatur pro eo munus: <hi>duos turtures, aut duos pullos columbarum.</hi> 
+ Et fuerat
+cum eis juxta hoc opus, lignum hysopum, et coccinum
+erga cacumen ipsius ligni, et dispergebatur
+sanguis alterius avis super istud lignum: super alterum
+avem, et ipse dimittebatur in aere. Lignum crux
+Christi; coccinum, passio ejus. Et oportet ad
+martyrium ire, per passionem Christi, et sanguis
+noster spargatur super crucem ejus, nam ascendat
+ad Ecclesiam, post passionem corporis nostri in
+<pb n="0549D"/>
+martyrio.</p>
+<p> <hi>In testimonio illis.</hi> Id est, ut non solvisset legem,
+vel vidissent quod natus esset a lepra. Centurio
+figurat doctores, puer paralyticus contractus, significat
+genus humanum, in peccatis conclusum. Invenit
+Jesus in centurione trina mysteria, primam humilitatem,
+ubi ait: <hi>Domine, non sum dignus, ut intres sub
+lectum meum:</hi> secunda fides, ubi ait, <hi>tantum dic verbum,
+et sanabitur:</hi> tertia, id est, prudentia, ubi dixit, <hi>homo sub potestate.</hi> 
+ Miratur Jesus in centurione,
+id est, invenit in eo sapientiam, qua fuerat doctus per
+praedicationem divinam. <hi>Ab oriente conversi,</hi> id est,
+ab infantia; <hi>ab occidente,</hi> id est, a senectute; <hi>a meridie,</hi> 
+a juventute; <hi>ab aquilone,</hi> id est, de potestate
+<pb n="0550A"/>
+diaboli, veniunt ad fidem, <hi>recumbent,</hi> id est, inhabitant.
+Quare cum tribus tantum, id est, propter remissionem.
+Qui concupiscunt, <hi>illuc flebunt:</hi> illis est
+stridor dentium, quorum Deus venter est. Socrum
+Petri febricitantem: id est, synagogae dubietas.</p>
+<p> <hi>Tetigit manum.</hi> Praestavit auxilium, dimissa febre,
+id est, desinit incredulitas. <hi>Ministrabat ei,</hi> id est,
+benedicebat ei: per vesperum, ostendit ei finem
+mundi. Daemonia, id est, peccata: per vulpes, id
+est, homines incredulos: per volucres, homines divites.
+Non reclinet caput, ubi non est fides. <hi>Mortuos
+mortuum sepelire,</hi> id est, corpus animam: aliter, si
+peccator laudat peccatorem.</p>
+<p> <hi>Navis,</hi> id est, Ecclesiae: <hi>motus et fluctus,</hi> id est,
+tentatio: dormitatus, id est, incarnatus, sive crucifixus:
+<pb n="0550B"/>
+ventus, id est, subitanea tentatio. Daemoniacus,
+gentilis, gens cum perfidia. <hi>Per monumenta,</hi> hoc
+sunt corpora: per viam non transit, id est, per
+genitilitatem ad regnum. Grex porcorum ostendunt
+homines ante conversionem: <hi>dimersi in mare,</hi> id est,
+in profundum. Per pastorem ostendit philosophos.</p>
+<p> <hi>Surrexit.</hi> id est, curatus est: <hi>reversus in domum
+suam,</hi> id est, ad primam creationem. Sponsus, Christus
+est: sponsa, Ecclesia: filii sponsi, Apostoli sunt.
+Rudis pannis, doctrina Evangelii: scissis pannis, hoc
+sunt homines veteres. Vinum novum, et utres veteres,
+nova praedicatio ad homines veteres. Princeps
+figuram tenet prophetarum, vel patriarcharum.
+Puella haec est synagoga. Tenuit Jesus manum ejusdem
+puellae, id est, auxilium ei praestitit. <hi>Messis
+<pb n="0550C"/>
+multa,</hi> id est, corda parata: messores, doctores. <hi>Non
+duas tunicas,</hi> id est, non dupla mente nec dupla fiducia,
+in novum, aut in vetus Testamentum. <hi>Non
+calciamentum,</hi> id est, non testimonium malorum: <hi>neque virgam,</hi> 
+ id est, non fortitudinem, sed per patientiam.
+Pax reversa, id est, merces recepta: per
+pulverem, inquinamentum. Hoc sunt, quia pulvis
+tribus modis impedit, gressus obligat, oculos obscurat,
+vestimenta inquinat. Serpens cruciata abscondit
+caput suum, id est, apostoli cruciati, non negantes
+Christum. Persecutiones, hoc sunt haereses, <hi>De civitate
+in aliam,</hi> id est, per singulas quaestiones librorum.</p>
+<p> <hi>Nihil opertum quod non reveletur:</hi> id est, passio
+Christi et omnium doctorum. <hi>Quod dico in tenebris,</hi> 
+id est, ad Judaeos, <hi>dicite in lumine,</hi> id est, in Ecclesia.
+<pb n="0550D"/>
+Duo passeres, id est, corpus et anima, seu Christus,
+et Barabbas. <hi>Asse,</hi> id est, fides: <hi>per gladium,</hi> hoc
+sunt verbum praedicationis. Aliter, <hi>duo passeres,</hi> id
+est, duo Testamenta. <hi>Asse,</hi> hoc est, Christus. <hi>Separare
+patrem a filio,</hi> hoc est, fideles ab infidelibus.
+Accipit crucem, id est, crucia teipsum. Scandalizare
+in Christo, id est negare Christum. <hi>Arundinem vento
+agitatam,</hi> hoc sunt homines adulatores: vacuos sine
+fructu. <hi>Regnum coelorum vim patitur,</hi> hoc est, quia
+per cruciationes carnis et poenitentiae, pervenitur ad
+regnum Dei. <hi>Ipse est Elias,</hi> qui Joannes, quia ipse
+spiritus erat in Elia in secundo adventu, qui in
+Joanne fuit in primo adventu. Pueri sedentes in foro,
+hoc sunt prophetae. <hi>Cantavimus vobis, et non saltasti
+<pb n="0551A"/>
+tibias,</hi> id est, nuntiavimus vobis adventum, et non
+credidistis. <hi>Lamentavimus, et non planxistis,</hi> annuntiavimus
+vobis poenitentiam, expavistis confessioni.
+Quatuor modis sunt laudationes: <hi>Confitebor tibi, Domine,
+Pater coeli;</hi> fidei, <hi>Credo in Deum Patrem:</hi> 
+martyrum: <hi>Qui confitetur me coram hominibus:</hi> 
+peccatorum: <hi>Confitemini Domino quoniam bonus,
+Abscondisti a sapientibus,</hi> id est, qui sapientia hujus
+mundi utuntur; <hi>revelasti parvulis,</hi> id est, discipulis.
+Vocatio quatuor modis facta est in novo: <hi>Venite ad
+me omnes, qui laboratis.</hi> In vetere: <hi>Venite, filii, audite
+me:</hi> in futuro, <hi>Venite, benedicti.</hi> </p>
+<p> <hi>Jugum,</hi> id est, doctrina levis est volentibus, gravis
+nolentibus eam. Perfectio treis modis intelligitur,
+id est, discipulorum, per baptismum: peccatorum,
+<pb n="0551B"/>
+per remissionem: Judaeorum, per renovationem novi
+Testamenti. <hi>Per sata,</hi> id est, messis, quod significat
+Legem veterem. Sabbatum requies novi Testamenti;
+discipuli vellentes spicas, id est, trahentes testimonia
+de veteri, ad confirmandum novum: confricantes
+manibus, id est, exprimentes in sensum spiritalem.
+Homo manum aridam habens, ostendit avaritiam,
+qui cupidus est in accipiendum, avarus ad largiendum.
+Qui solebat rapere, discat largire. <hi>Extendit
+manum,</hi> id est, purgato corde, restituta est; significat
+conversionem ad fidem. <hi>Lignum fumigans,</hi> id est,
+corda gentium parata ad fidem. <hi>Hominem daemoniacum,
+mutum et caecum,</hi> significat humanum genus. <hi>In
+domo alligavit fortem,</hi> id est, Christus alligavit diabolum. <hi>Vasa ejus,</hi> 
+ hoc sunt corda gentium. <hi>Progenies
+<pb n="0551C"/>
+viperarum, quomodo potestis loqui bona cum sitis
+mali?</hi> per viperam ostendit synagogam: progenies,
+id sunt Judaei; sicut occidit filius viperam matrem
+suam, sic Judaei Christum, qui est sapientia omnium
+mater. <hi>Generatio mala et adultera,</hi> idem, deserentes
+Dominum, adhaerentes idolis.</p>
+<p> <hi>Regina Austri venit a finibus terrae:</hi> significat gentes: <hi>audire sapientiam Salomonis,</hi> 
+ id est, doctrinam
+Christi. <hi>Immundus spiritus exit ab homine,</hi> id est, a
+Judaeis; <hi>abiit per arida loca,</hi> id est, per gentes; <hi>revertit
+in domum,</hi> id est, ad Judaeos; <hi>invenit eam scopis
+mundatam,</hi> id est, traditionum paternarum; <hi>assumpsit secum septem spiritus nequiores,</hi> 
+ hoc sunt
+omnes dies eorum in malo opere versi; <hi>intrantes in
+domum,</hi> id est, in corda persecutorum, quia Christum
+<pb n="0551D"/>
+persecuti sunt et prophetas. <hi>Mater et fratres,</hi> id
+est, synagoga et Judaei; <hi>foras stantes,</hi> id est, extra
+Ecclesiam; <hi>quaerentes colloqui tecum,</hi> ostendit in futuro
+conversionem Judaeorum ad fidem. <hi>Exiit Jesus
+de domo; sedebat ad mare,</hi> duobus modis intelligitur,
+id est, de coelo in mundum, de Judaeis ad gentes. <hi>Ascendit in navi,</hi> 
+ id est, in coelos; <hi>turbas ad littus,</hi> 
+significatur praesens vita. <hi>In similitudinem,</hi> hoc in
+parabolis; <hi>seminat ipse qui praedicat:</hi> seminat, id est,
+verbum Dei: <hi>secus viam,</hi> id est, qui audit verbum
+Dei, et non intelligit: <hi>in petrosa,</hi> id est, qui audit
+verbum Dei, et accepit illum, et accedente tentatione,
+negat illum; <hi>in spinis,</hi> id est, audit verbum, et propter
+<pb n="0552A"/>
+divitias suffocat illud: <hi>in terram bonam,</hi> id est,
+qui audit et intelligit. <hi>Et facit fructum tricesimum,</hi> 
+ostendit ordinem conjugatorum, sequentium mandatum
+Dei; fructus sexagesimus ordinem viduarum,
+perseverantium in Domino; fructus centesimus, hoc
+sunt ordines martyrum, monachorum, vel virginum. <hi>Qui habet dabitur ei,</hi> 
+ ostendit apostolos: qui habent
+Christum, dabitur eis et intellectus. <hi>Et qui non habet,
+ipsum quod habet auferetur ab eo,</hi> ostendit
+Judaeos; ipsam Legem quam habebant, auferetur ab
+eis. <hi>Videntes non videant,</hi> hoc sunt Judaei, qui oculis
+videntes, corde non credebant; <hi>audientes non audiant:</hi> 
+ostendit curas corporis: audiebant et duris
+cordibus non intelligebant. <hi>Simile est regnum coelorum
+homini qui seminavit semen bonum in agro suo;</hi> 
+<pb n="0552B"/>
+qui seminat filius hominis est: semen verbum Dei
+in corda credentium: in agro, id est, in mundum:
+zizania, filii nequam, id est operarii iniquitatis. Inimicus
+qui seminavit, id est, diabolus. Messis, consummatio
+saeculi est: messores, angeli sunt. Pro
+quid fasciculus dicitur? quia non omnes aequaliter
+judicantur, sed adulteri cum adulteris, et omnes
+pares aequaliter. <hi>Granum sinapis,</hi> significat Christum:
+homo seminans, Deus Pater est: <hi>in agro,</hi> id est, in
+mundo. <hi>Minimum omnibus seminibus:</hi> significat Christum,
+refutatum a Judaeis. <hi>Cum autem creverit,</hi> id est,
+surrexerit, <hi>fit arbor,</hi> id est, ascendit ad coelum; <hi>rami ejus,</hi> 
+ hoc sunt apostoli; <hi>volucres in ramis ejus,</hi> 
+id sunt sancti, qui terrena despiciunt, coelestia concupiscunt.
+Aliter granum sinapis, sermo sancti
+<pb n="0552C"/>
+Evangelii: homo seminans, Christus est, in agro, in
+mundo. <hi>Minimum omnium,</hi> id est, servatum in cordibus
+fidelium, propter sapientiam philosophorum; <hi>fit arbor,</hi> 
+ id est ascendit super omnem sapientiam
+mundanam; <hi>ramos ejus,</hi> ostendit explanationes singulorum
+doctorum; <hi>volucres,</hi> id est, amatores scientiae,
+de semente accepto, id est, doctrina Evangelii.</p>
+<p> <hi>Mulier,</hi> id est, sapientia, <hi>abscondit in farina,</hi> id
+est, in corda fidelium, <hi>sata tria,</hi> ostendit tres filios
+Noe; <hi>donec fermentatum est totum,</hi> id est, dum praedicatum
+est Evangelium in totum mundum. <hi>Simile
+est regnum coelorum thesauro abscondito,</hi> thesaurus,
+id est, Christus vel sapientia: <hi>in agro,</hi> id est Ecclesia,
+sive in Scripturis divinis. <hi>Vendidit omnia,</hi> id est,
+<pb n="0552D"/>
+reliquit vilia, seu res terrenas: <hi>emit agrum,</hi> id est,
+regnum coelorum. Homo negotians, qui quaerit doctrinam
+divinam, invenit unam margaritam, id est,
+sapientiam Christi; vendidit omnia, id est, vitia. <hi>Simile est regnum coelorum sagenae missae in mare,</hi> 
+per sagenam, verbum praedicationis ostenditur; <hi>in
+mare,</hi> id est, in mundo; <hi>ex omni genere piscium congreganti,</hi> 
+id est, omne genus humanum. Audit verbum
+Dei secus littus, id est, prope finem mundi:
+paterfamilias, Christus est, scribae doctores apostoli
+sunt: <hi>venit in patriam suam,</hi> id est ad Judaeos. Tetrarcha,
+id est, quarta pars regni.</p>
+<p> <hi>Alligavit Joannem et misit in carcerem:</hi> ostendit
+<pb n="0553A"/>
+terminum Legis veteris. Herodiades significat synagogam;
+puella saltavit in convivio, ostendit gentes
+saltantes ante idola: <hi>caput Joannis in disco,</hi> significat
+corpus Christi in altare, caput illius in corde fidelium; <hi>datum est puellae,</hi> 
+ id est, Ecclesiae ex gentibus; <hi>attulit
+matri suae,</hi> ostendit conversionem Judaeorum, in
+futurum; secutae ostendit pedestres; ostendit, non
+cum pecuniis anteguis, sed cum proprio labore debet
+homo sequi Deum. <hi>Curavit infirmos,</hi> id est, abluit
+peccatis et ab idolis. <hi>Hora jam praeteriit,</hi> id est, littera
+legis; <hi>quinque panes,</hi> id est, quinque libri Moysi; <hi>duo pisces,</hi> 
+ id est, duo Testamenta, sive duo ordines,
+id est, sacerdotum et prophetarum, sive duo libri
+Josuae. <hi>Turba discumbebat super fenum,</hi> id est,
+super arida corda, sive super vitia discumbebat. <hi>Et
+<pb n="0553C"/>
+acceptis panibus, intuens in coelum,</hi> id est, abstraxit
+sensum; <hi>fregit,</hi> id est, historiam legis expressit in
+spiritalem sensum, et apparuit intellectus; <hi>benedixit,</hi> 
+id est, multiplicavit. <hi>Duodecim cofinos plenos,</hi> id est,
+de doctrina sancta duodecim apostolos, pro qua
+causa non computantur mulieres et parvuli sicut
+viri, quia parvuli non valent repugnare contra vitia
+sua; sic et mulieres, quia imperfectus sexus est. <hi>Jussit
+ascendere in naviculam,</hi> id est, in Ecclesiam; <hi>praecedere
+trans fretum,</hi> id est, de Judaeis ad gentes. Quatuor
+modis vocatur: prima natura: secunda cognatione:
+tertia gente: quarta affectu. Quatuor modis
+dicitur homo; quid dicitur, id est, bonum, bene, <hi>poenitentiam agite,</hi> 
+ et reliqua; malum male, <hi>sanguis
+ejus super nos;</hi> bonum male, ubi dicitur de caeco,
+<pb n="0553C"/> <hi>tu solus discipulus ejus es?</hi> 
+ malus bene, ubi Apostolus
+ait, <hi>tradidi hujusmodi hominem in interitum Satanae,
+ut spiritus salvus fiat. Vespere autem facto, solus
+erat,</hi> ostendit finem mundi. Solus venit redimere
+humanum genus.</p>
+<p> <hi>Navis in medio mare:</hi> id est, Ecclesia in medio
+mundi: <hi>jactabatur fluctibus,</hi> id est, persecutiones patiebatur;
+ventus contrarius, id est, diabolus; quarta
+vigilia noctis venit Jesus, ostendit in quarta lege,
+id est, Evangelii. <hi>Ambulans Jesus super mare,</hi> id est,
+calcans amaritudines saeculi; ambulavit Petrus super
+aquas, super amaritudines, sive calcans vitia
+peccatorum. Petro mergente in mare, id est, dubietate
+fidei; sic omnis qui dubitat in fide, mergit in
+peccatum. <hi>Extendit manum Jesus,</hi> apprehendit eum,
+<pb n="0553D"/>
+id est, dedit ei adjutorium fidei. Haec sunt quatuor
+leges: prima in natura: secunda lex littera: tertia
+prophetarum: quarta evangelistarum. <hi>Cum transfretasset,</hi> 
+id est, cum transisset; <hi>venerunt in terra
+Genesar,</hi> id est, de Judaeis ad gentes; <hi>obtulerunt ei
+male habentes,</hi> id est, idolis servientes.</p>
+<p> <hi>Mulier Chananaea:</hi> ostendit primitivam Ecclesiam:
+filia ejus a daemonio vexata, id est, Ecclesia
+gentium, ab idolis corrupta. <hi>Sanata est puella ex illa
+hora,</hi> ostendit conversionem gentium, ex illa hora
+qua Christo crediderunt. <hi>Non sum missus nisi ad
+<pb n="0554A"/>
+oves quae perierunt domus Israel,</hi> ostendit corporaliter
+ad Judaeos; aliter, quia omnes credentes in
+Deum Israel vocantur. <hi>Sumere panem,</hi> id est, doctrinam; <hi>filiorum,</hi> 
+ id est, Judaeorum; <hi>dari canibus,</hi> id
+est, gentibus. <hi>Catelli edunt,</hi> id est, gentes; <hi>accipiunt
+de micis,</hi> id est, de minoribus mandatis.</p>
+<p> <hi>Misereor turbae:</hi> ostendit quia Deus totus misericors
+est; <hi>triduum perdurant mecum,</hi> ostendit fidem
+Trinitatis; <hi>non habent quid manducent,</hi> id est, non
+habent verbum praedicationis; <hi>Nolo eos dimittere jejunos,
+ne deficiant in via,</hi> id est, ne pereant in via
+erroris in praesente vita, quia <hi>fides sine operibus mortua
+est.</hi> Per septem panes ostendit eptaticum, per
+paucos pisces ostendit ordinem prophetarum, vel
+sacerdotum. <hi>Super terram discumbens,</hi> ostendit perfectiores
+<pb n="0554B"/>
+jam calcasse vitia sua: per septem sportas,
+septem doctores Spiritus sancti. Pharisaei, <hi>divisi,</hi> 
+Saducaei, <hi>justificati:</hi> coelum serenum, id est, resurrectio
+Christi: coelum rubicundum, effusio sanguinis:
+coelum triste, passionem Christi ostendit:
+tempestas rutilans significat persecutionem. <hi>Cavete a
+fermento Pharisaeorum,</hi> id est, a doctrina eorum. <hi>Simon,</hi> 
+id est, <hi>obediens,</hi> id est, <hi>filius Jona,</hi> id est, <hi>columba,</hi> 
+quod interpretatur Spiritus sanctus: <hi>caro et
+sanguis non revelavit tibi,</hi> id est, pater et mater non
+ostendit tibi. Portae inferni sunt peccata hominum:
+claves regni coelorum, potestas est ligandi et solvendi,
+id est, per poenitentiam aperientur. <hi>Multa pati
+a senioribus et scribis,</hi> haec dicens Jesus ostendit
+passionem et resurrectionem. <hi>Dicit ad Petrum, Vade
+<pb n="0554C"/>
+post me,</hi> ostendit ipsum crucifixum. <hi>Post me abneget
+semetipsum,</hi> id est, contemnat voluptatem carnis. <hi>Qui amat,</hi> 
+ voluptatem, <hi>propriam animam perdit:</hi> 
+anima hic, pro voluptate ponitur: <hi>qui perdit animam
+suam, inveniet eam.</hi> Duobus modis animam perdit
+homo, per martyrium, et abnegationem corporis:
+inveniet eam, id est, in regnum Dei: commutationem
+dat pro anima, qui carnem suam cruciat, et
+animam nutrit.</p>
+<p> <hi>Post sex dies,</hi> jam in septimo, ostendit aetates
+mundi, septima quae requies intelligitur. <hi>Petrum, Jacobum
+et Joannem,</hi> hic ostendit totam Ecclesiam; <hi>ducit illos in montem,</hi> 
+ id est, in regnum Dei. <hi>Splenduit
+facies ejus sicut sol,</hi> id est, sancti in gloria Patris:
+aliter vetus Testamentum splenduit in Novum.
+<pb n="0554D"/> <hi>Vestimenta alba sicut nix,</hi> 
+ id est, congregatio omnium
+fidelium. Per Moysen ostendit litteram Legis: per
+Eliam, ordinem prophetarum. Christus cum discipulis
+ostendit novum Testamentum. Nubes tetra,
+id est, Legis littera. Nubes candida, id est, praedicatio
+Evangelii. Nubes pluvialis, id est, praedicatio
+apostolorum, qui faciebant fructum poenitentiae,
+post ascensionem Christi.</p>
+<p> <hi>Cum venisset ad turbas,</hi> id est, cum descendisset
+in mundum. <hi>Homo genibus provolutus,</hi> ostendit ordinem
+prophetarum, qui rogabat pro se, quasi Ecclesia:
+<pb n="0555A"/>
+filius ejus lunaticus, ostendit populum gentium,
+adorantes idola. <hi>Cadit in ignem,</hi> id est, in cupiditatem: <hi>crebro in aquam,</hi> 
+ id est, in luxuriam.</p>
+<p> <hi>Transi hinc,</hi> de Judaeis ad gentes: <hi>Vade ad mare,</hi> 
+id est, ad gentes. <hi>Mitte hamum,</hi> id est, verbum praedicationis. <hi>Piscis qui primum ascendit</hi> 
+ in alium, ostendit
+ cornemium: <hi>in ore ejus invenies staterem,</hi> id est, confessionem
+fidei, humanitatem et divinitatem. <hi>Da eis
+pro me et pro te,</hi> id est, pro me, fidem, et pro te, excusationem. <hi>Parvulus intrat in regnum coelorum,</hi> 
+ id est,
+non aetate parvus, sed mente purus: unde ait Apostolus, <hi>Estote parvuli in malitia. Qui scandalizaverit unum
+ex his,</hi> 
+ id est, sive injuria corporali, sive in adversione
+fidei. <hi>Suspendatur mola,</hi> id est, cura, sive circuitus hujus
+saeculi: <hi>in collo ejus,</hi> in labore saeculi: <hi>dimergatur
+<pb n="0555B"/>
+in mare,</hi> id est in saeculum. <hi>Manus tua,</hi> id est, parens
+tuus: <hi>pedes,</hi> id est, minister: <hi>oculus,</hi> id est,
+episcopus tuus, aut sacerdos, seu doctor et senior. <hi>Nec contemnatis unum ex his,</hi> 
+ ne contra eorum innocentiam.
+Ovis quae erravit, ostendit humanum genus:
+pastor, Christus est; oves relictae in montibus, ostendit
+ordines angelorum, qui consistunt in coelestibus.</p>
+<p> <hi>Si peccaverit frater tuus, corripe eum inter te et
+ipsum:</hi> ut detectio peccati non fiat, et improperium
+fratri non nascatur; <hi>dic Ecclesiae,</hi> id est, congregationi
+fidelium; <hi>ethnicus,</hi> id est, gentilis, et publicanus
+est, qui publice peccat. Non imago eorum sit
+tibi in odio, sed opera eorum. <hi>Si duo consenserint,</hi> 
+id est, caro et anima. Si caro consenserit animae:
+qui petit, per fidem accepit.</p>
+<p>
+            <pb n="0555C"/> <hi>Simile est regnum coelorum homini regi, qui voluit
+rationem ponere cum servis suis.</hi> Qui decem millia
+talenta, est qui peccat in Deum. Qui debet centum
+denarios, est qui peccat in fratrem suum; conservi
+qui judicaverunt, angeli sunt. <hi>Cum consummasset Jesus
+sermones istos,</hi> migravit ad Galilaeam, id est, in
+fine mundi, de gentibus ad Judaeam.</p>
+<p> <hi>Relinquit homo patrem et matrem:</hi> ostendit quia
+relinquit Christus Patrem in coelo; sic tamen relinquit,
+ut non deserat: matrem, id est, synagogam. <hi>Adhaerebit uxori suae,</hi> 
+ id est, Christus Ecclesiae. <hi>Erunt
+duo in carne una,</hi> ostendit quia Christus est caput,
+corpus vero Ecclesia. Uxor deseritur a viro, id est,
+cum discesserit quis a Christo, tunc conjungit se
+haeresi in uno scelere. Quatuor animae pereunt, id
+<pb n="0555D"/>
+est, qui dimittit uxorem suam extra rationem, et qui
+dimissam ducit. <hi>Difficile dives intrabit,</hi> et reliqua: de
+his dicit qui sub avaritia possident; <hi>foramen acus,</hi> 
+posterula Jerusalem dicitur. Alio modo foramen acus,
+confessio fidei, vel poenitentiae: divites Judaei dicuntur:
+camelus populus gentium. Tertio modo foramen
+acus, ostendit passionem Christi; camelus, id
+est, qui portat pecccata generis humani. <hi>In regeneratione,</hi> 
+id est, per resurrectionem.</p>
+<p> <hi>Erunt novissimi primi: et primi novissimi.</hi> Novissimi
+fuerunt populus gentium; Judaei fuerunt primi,
+<pb n="0556A"/>
+facti sunt novissimi. Sic de Petro et latrone: sic de
+infante et seniore: <hi>Pater familias conduxit operarios
+in vineam suam,</hi> pater Christus est: <hi>prima mane,</hi> 
+ostendit initium mundi: <hi>operarios,</hi> cultores mandatorum
+Dei: <hi>vinea,</hi> id est Ecclesia: in vetere vinea,
+lex, sive synagoga: denarium diurnum, vitam aeternam.
+In foro, id est, in mundo. Prima hora venit
+Abel: tertia hora Noe, et filii ejus: sexta hora venit
+Abraham: nona hora venit Moyses et David: undecima
+hora venit populus gentium. Alio modo, prima
+hora, id est, infantia: secunda hora adolescentia:
+sexta juventus: nona senectus: undecima decrepita
+aetas. Quacumque hora conversus ingemuerit homo ex
+toto corde accipit denarium diurnum. <hi>Sero factum,</hi> id
+est, fine mundi. Procurator vineae, Christus; qui murmuraverunt
+<pb n="0556B"/>
+Judaei sunt, dicentes <hi>Portavimus pondus
+diei,</hi> id est, portantes legem et prophetas.</p>
+<p> <hi>Jericho,</hi> interpretatur <hi>luna:</hi> significat defectionem
+populi. Duo caeci significant Judaeos et gentes; <hi>sedentes
+secus viam,</hi> id est, praesens vita juxta finem: <hi>transire Jesum,</hi> 
+ id est, per incarnationem et humanitatem
+transivit per mundum; stare Jesum, divinitatem
+ostendit. <hi>Cum appropinquasset Jerosolyma,</hi> id
+est, cum venisset in mundum. Bethfage, id est, <hi>domus
+buccae,</hi> vel <hi>maxillae:</hi> Mons Oliveti, id est, nomen
+trium luminum, id est, refectio laboris, consolatio
+operis, notitia veri luminis. <hi>Castellum quod contra
+vos est,</hi> id est, Jerusalem, quae contra legem Evangelii
+repugnabat. <hi>Solvite et adducite mihi,</hi> ostendit conversionem
+Judaeorum, sive gentium, per praedicationem
+<pb n="0556C"/>
+apostolorum. <hi>Dominus opus habet,</hi> non aliud
+nisi fidem: ad Sion, id est, <hi>specula: vitae filia Sion,</hi> 
+id est, congregatio fidelium: per vestimenta, ostendit
+doctrinam: <hi>fecerunt eum desuper sedere,</hi> id est,
+Christus in corda fidelium; <hi>straverunt vestimenta in
+via,</hi> conversionem humilitatis ostendit. <hi>Ramos de arboribus,</hi> 
+id est, doctrina gentium: turba quae praecedit,
+ostendit Judaeos: turba sequens, significat gentes. <hi>Osanna,</hi> 
+ salvum me fac, sive salvifica: sicut
+salvas Judaeos, salva et gentes: sicut salvas angelos,
+salva humanum genus. Aliter <hi>ramos de arboribus,</hi> 
+id est, simplices doctores, qui per simplicitatem
+doctrinam patrum quasi surculos abscindunt. <hi>Intravit Jesus in templum,</hi> 
+ id est, in Ecclesiam, <hi>Ejecit
+vendentes et ementes,</hi> id est, qui dona Spiritus
+<pb n="0556D"/>
+sancti vendunt et emunt, qui baptismum vel quamcumque
+sacrationem. Cathedra, id est, doctrina:
+mensa, id est, mandata legis: <hi>pueros clamantes in
+templo,</hi> id est, in Ecclesia. <hi>Relictis illis, abiit foras,</hi> 
+ostendit relictos Judaeos: abiit ad gentes. Bethania,
+id est, <hi>domus obediens. Ibi mansit,</hi> ostendit Christum
+in corde obedientium manere: revertitur in
+civitatem, ostendit in primo adventu venisse ad Judaeos.
+Quid esuriit nisi fidem Judaeorum? Arbor fici,
+id est, synagoga: <hi>secus viam,</hi> juxta litteram. <hi>Nihil
+invenit in ea, nisi folia,</hi> id est, substitutionem Judaeorum,
+<pb n="0557A"/>
+et doctrinarum paternarum. Arefacta ficulnea,
+ostendit synagogam sine poenitentia. Mens, id
+est, Christus. <hi>Tollite hinc,</hi> id est, Judaeis; <hi>jactate in
+mare,</hi> id est, in corda credentium.</p>
+<p> <hi>Homo qui habebat duos filios:</hi> homo Christus est: <hi>duos filios,</hi> 
+ Judaeos et gentes. <hi>Quis ex eis fecit voluntatem
+Patris, qui dixit eo, et non fecit?</hi> ostendit Judaeos: <hi>et qui dixit non eo, et fecit?</hi> 
+ ostendit populum
+gentium qui fecit per confessionem fidei. <hi>Paterfamilias
+plantavit vineam:</hi> homo Deus Pater est: vinea,
+synagoga. <hi>Sepe circumdedit,</hi> id est, custodia angelorum. <hi>Torcular,</hi> 
+ id est, templum martyrium; <hi>turrem
+in medio,</hi> ostendit doctrinam Legis: <hi>agricola,</hi> doctores
+sunt. <hi>Cum autem tempus fructi appropinquasset,</hi> id
+est, adventus Christi; <hi>servi missi,</hi> prophetae sunt:
+<pb n="0557B"/>
+quem primum occiderunt, est Jeremias et Isaias:
+quem lapidaverunt, est Stephanus. <hi>Ejecerunt eum
+extra vineam,</hi> id est, Jerusalem, in montem Calvariae.
+Hic vinea, et alii coloni, ostendit Ecclesiam
+gentium, qui reddunt fructum, id est, confessionem
+poenitentiae et fidei. <hi>Lapis,</hi> id est, Christus: <hi>scissus
+de monte sine manibus,</hi> id est, sine actu virili, et concubitu:
+de matre sine semine, de patre sine tempore. <hi>Factus in caput anguli,</hi> 
+ continet duos parietes,
+ostendit novum et vetus Testamentum, Judaeos et
+gentes. <hi>Qui ceciderit super lapidem, confringetur,</hi> significat
+gentes super Christum, de infidelitate ad
+fidem, confringetur super, id est, in humilitatem. <hi>Super quem vero ceciderit lapis, conteret eum,</hi> 
+ ostendit
+Judaeos superstitiosos.</p>
+<p>
+            <pb n="0557C"/> <hi>Homo rex qui fecit nuptias filio suo.</hi> Homo Deus
+Pater est: per nuptias ostendit copulationem Christi
+et Ecclesiae. Sicut Eva ex costa Adae, sic Ecclesia
+ex latere Christi redempta est: et sicut ex virgine
+terra processit Adam: ita et Christus ex virgine
+Maria natus. <hi>Misit servos suos,</hi> id est, patriarchas; <hi>iterum misit alios,</hi> 
+ id est, prophetas. <hi>Prandium
+paratum,</hi> id est, Scripturam sanctam; <hi>tauri occisi,</hi> 
+ostendit qui pro Christo sanguinem fuderunt: <hi>altilia,</hi> 
+id est, saginata. <hi>Abierunt in villam,</hi> id est, in cupiditatem: <hi>alii in negotiationem,</hi> 
+ id est, in mundo, sicut
+ait Apostolus: <hi>Nemo militans Deo, implicat se negotiis
+saecularibus, ut placeat ei, cui se probavit. Reliqui
+tenuerunt servos ejus,</hi> ostendit impetum persecutionis. <hi>Ait servis suis,</hi> 
+ id est, apostolis. <hi>Nuptiae factae
+<pb n="0557D"/>
+sunt,</hi> id est, corda credentium conjuncta cum Christo
+pro amore charitatis. <hi>Ite ad exitus viarum,</hi> id est,
+ad gentes. <hi>Congregaverunt bonos et malos,</hi> ostendit
+praesentem vitam. <hi>Intravit rex ad discumbentes,</hi> 
+ostendit secundum adventum. <hi>Homo non habens vestem
+nuptialem,</hi> ostendit charitatem, ut ait, fides sine
+charitate mortua est.</p>
+<p> <hi>Mulier,</hi> id est, synagoga, per septem viros: eptaticum
+intelligitur. <hi>Mulier defuncta,</hi> id est, littera
+defuncta transiendo de veteri Testamento in novo. <hi>In resurrectione cui erit?</hi> 
+ id est, Ecclesiae Christi. <hi>Dixit Dominus,</hi> 
+ id est, Deus Pater, <hi>Domino meo,</hi> id
+<pb n="0558A"/>
+est, Christo: <hi>donec ponam inimicos tuos scabellum
+pedum tuorum,</hi> ostendit quia humiliavit Judaeos, et
+gentes per patientiam sub pedibus ejus, ut per vindictam
+puniantur persecutores et in futuro. <hi>Super
+cathedram Moysi,</hi> id est, super doctrinam ipsius;
+phylacteria, id est, X verba Legis in chartula conscripta
+portantes pharisaei in fronte.</p>
+<p> <hi>Jerusalem, Jerusalem:</hi> geminans ostendit affectum
+doloris? <hi>sicut gallina congregat pullos sub alas suas,</hi> 
+in spiris pinnis, id est, sublevatis alis, ita et Christus
+expandit palmas in cruce, ut congregaret filios suos,
+sicut canticum Deuteronomii asserit: <hi>Expandit alas
+suas, et assumpsit eos super scapulas suas. Ecce relinquetur
+domus vestra deserta,</hi> ostendit quia derelicti
+sunt a lege sua et a prophetia, et a sacerdotio. <hi>Non
+<pb n="0558B"/>
+me videbitis donec dicatis: Benedictus qui venit in nomine
+Domini,</hi> ostendit quia in secundo adventu, <hi>videbit
+eum omnis caro, et plangent super se omnes tribus
+terrae qui pupugerunt eum. Non relinquetur hic
+lapis super lapidem,</hi> ostendit dispersionem Judaeorum. <hi>Tunc scandalizabuntur multi,</hi> 
+ ostendit quia per
+magnitudinem persecutionis negabunt Christum. <hi>Abominatio,</hi> 
+ ostendit statuam antichristi positam in
+templo: <hi>desolatio,</hi> id est, consummatio. <hi>Qui sunt in
+Judaea,</hi> id est, in confessione fidei. <hi>Fugiant ad montes,</hi> 
+id est, ad doctrinam apostolorum: <hi>qui in tecto,</hi> 
+id est, in contemplativa vita: <hi>non descendat in domum,</hi> 
+id est, in activa vita: <hi>in agro,</hi> id est, in praedicatione
+Evangelii: <hi>non tollat tunicam suam,</hi> id est,
+non revertatur ad pristinam conversationem suam.</p>
+<p>
+            <pb n="0558C"/> <hi>Vae praegnantibus,</hi> id est, concupiscentibus res alienas: <hi>vae nutrientibus,</hi> 
+ id est, in opere perpetrantibus;
+per eremum, ostendit persecutionem, per
+sabbatum finem mundi. <hi>Ubi fuerit corpus, illuc congregabuntur
+aquilae:</hi> corpus Christus est: aquilae
+animae sanctorum sunt. Aliter in resurrectione unaquaeque
+anima proprium corpus sumet: per solem,
+ostendit praedicationem Evangelii: per lunam, Ecclesiam:
+per stellas sanctos, sive praedicatores. <hi>Virtutes coelorum commovebuntur,</hi> 
+ hoc est agmina
+angelorum ad judicandum: <hi>parebit signum in coelo,</hi> 
+id est, crux Christi: per tubam ostendit sonitum angelorum. <hi>Erunt duo in agro,</hi> 
+ id est, in praedicationem
+Evangelii; <hi>unus assumetur,</hi> id est, qui complet
+praedicationem in opere: <hi>alius relinquetur,</hi> id est, in
+<pb n="0558D"/>
+opere justitiae; <hi>in mola,</hi> in mundo: <hi>duo molentes,</hi> 
+id est, in Ecclesia catholica, et haereticorum.</p>
+<p> <hi>Simile est regnum coelorum decem virginibus, quae
+accipientes lampades suas,</hi> id est, in resurrectione,
+corpora sua. Virgines sunt eo quod Christum non
+negaverunt. <hi>Quinque prudentes,</hi> eo quod propter
+regnum Dei laboraverunt: <hi>quinque fatuae,</hi> ostendit
+qui pro retributione humanae laudis gesserunt. Dormitare,
+est ante mortem languescere, dormire vero,
+in morte quiescere est. <hi>Media nocte,</hi> id est, in errore,
+sive in securitate negligentes. <hi>Nescio vos,</hi> id est,
+nescio opera vestra bona.</p>
+<p>
+            <pb n="0559A"/> <hi>Homo proficiscens,</hi> Christus est; peregre profectus,
+id est, de mundo ad Patrem. <hi>Vocavit servos
+suos,</hi> id est, doctores: <hi>dedit illis bona sua,</hi> id est,
+doctrinam Evangelii: <hi>quinque talenta,</hi> id est, quinque
+sensus, visus, auditus, odoratus, gustus et tactus:
+quos per consuetudinem solebat movere, ut
+causas transitorias convertat ad aeternam. Sic de visu
+dictum est, <hi>Averte oculos meos,</hi> et reliqua. De auditu, <hi>Saepi aures tuas, nec audiant linguas blasphemiae.</hi> 
+ De
+odoratu, <hi>Bonus odor sumus Deo, in his qui salvi sunt:</hi> 
+de gustu, <hi>Nolite maledicere, sed benedicite:</hi> de tactu, <hi>Qui furabatur jam non furetur, sed laboret manibus,
+unde tribuet et indigenti.</hi> 
+ Ideo fiunt decem talenta:
+duo talenta, id est, intellectus et operatio; qui
+habet haec, et implet exemplis, et verbis docet, salvat
+<pb n="0559B"/>
+semetipsum, et alios instruit. Ideo geminatur
+talentum: unum talentum ostendit intellectum. <hi>Abscondit
+in terra,</hi> id est, qui praedicationem Evangelii
+pro terrenis rebus docet: <hi>post multum vero temporis,</hi> 
+id est, in fine mundi. <hi>Metit ubi non seminavit,</hi> id
+est, ubi non fuit praedicatio: <hi>tollite talentum,</hi> id
+est intellectum: date ei qui geminavit in bono
+opere. Quinque sensus, sicut ait Apostolus, <hi>ipsi sibi
+sunt lex, qui ostendunt opus legis in cordibus suis.</hi> 
+Qui habet fidem, et charitatem, dabitur ei intellectus,
+et operatio virtutum; <hi>qui non habet, ipsum
+quod habet auferetur ab eo,</hi> id est, qui habet fidem,
+et non habet charitatem, ipsa fides morietur in eo. <hi>Majestatem,</hi> 
+ id est, potestatem, dignitatem. <hi>Haedos</hi> 
+Judaeos: oves vero populos gentium. Dextrum, id
+<pb n="0559C"/>
+est, prosperum, sive rectum: sinistrum, adversum
+sive poenale, quia apud Deum nihil est sinistrum.</p>
+<p> <hi>Cum autem esset in Bethania,</hi> id est, <hi>in domo obedientiae:</hi> 
+hic domus pro mundo ponitur. <hi>Mulier,</hi> id
+est, futura Ecclesia: <hi>alabastrum,</hi> id est, corpus hominis:
+per unguentum, ostendit fidem confessionis:
+caput Christi Deus Pater, recumbes, idem Christus
+super Ecclesiam: <hi>Pauperes semper habebitis,</hi> id est,
+spiritualiter qui indigent doctrinam, sive corporaliter
+qui cibos indigent. <hi>Me autem non semper habebitis,</hi> 
+ostendit secundum carnem. Joseph venditur in
+Aegyptum XX argenteis, ut satiaret famem corporis:
+Christus venditus XXX argenteis, pro peccatis hominum,
+et fame fidei. Opportunitas, id est, tempus
+congruum; per azymam sinceritatis, sinceritatem
+<pb n="0559D"/>
+mentis ostendit. <hi>Bibam illud in regnum Patris mei
+vobiscum,</hi> id est, membris suis: <hi>in regnum,</hi> id est,
+in Ecclesia. <hi>Percutiam pastorem,</hi> id est Christi: <hi>dispergentur
+oves,</hi> id sunt apostoli. <hi>Praecedam vos in
+Galilaeam:</hi> hoc est, relictis Judaeis, abiit ad gentes.</p>
+<p> <hi>Si possibile est, transeat a me calix iste,</hi> id est, passio:
+hoc dixit pro parte carnis; per gladium ostendit
+verbum divinum. <hi>Amputavit auriculam,</hi> id est,
+amputatum auditum Judaeorum; immunditiam purgaret:
+flagellatus tenuit, ut nos de flagellis peccatorum
+<pb n="0560A"/>
+liberaret. Sicut Adam extendit palmam in lignum
+vitae: ita et Judaei extenderunt palmas in
+Christo: proinde et Christus extendit palmam in
+lignum vitae: ita et Judaei extenderunt palmas in
+ligno crucis, ut nos ab omni stimulo liberaret. Per
+cantum galli ostendit refectionem Spiritus sancti: <hi>vinctus</hi> 
+ ductus, ut vincula peccatorum nostrorum
+solveret.</p>
+<p> <hi>Corbana</hi> Hebraice, Gazophylacia Graece, Latine
+divitiarum custodia dicitur. Per effusionem sanguinis
+Christi redemptum est humanum genus: per
+pretium sanguinis, emptus est ager ad sepulturam
+peregrinorum. Hyrus Pompeius est, Barabbas ductus
+in desertum, id est, in infernum: alter immolatus,
+id est, Christus pro peccato hominum. Exuerunt
+<pb n="0560B"/>
+Christum, id est, exspoliatum, a fide Judaeorum.
+Induerunt chlamyde coccineo, id est, Christum
+indutum fide gentium: aliter per coccineum chlamydem
+ostendit effusionem sanguinis ipsius, sive
+martyrium. <hi>Exuerunt eum chlamyde, et induerunt
+eum vestimentis suis,</hi> ostendit in fine mundi conversionem
+Judaeorum.</p>
+<p> <hi>Milites sibi diviserunt vestimenta ejus:</hi> figuram
+tenet Evangelii, qui diviserunt inter se doctrinam
+Christi. Per scissionem veli ostendit scissionem
+regni Judaeorum. Alio modo, <hi>velum scissum est,</hi> ostendit
+scissionem Legis litterae per revelationem Spiritus
+sancti, vel per ascensionem Christi scissi sunt
+coeli humano generi. <hi>Terra mota,</hi> ostendit gratiam
+Dei, commota de Judaeis ad gentes; <hi>petrae scissae,</hi> 
+<pb n="0560C"/>
+hoc sunt corda gentium scissa ad fidem; <hi>monumenta
+aperta,</hi> id est, corda ad fidem.</p>
+<p> <hi>Monumentum,</hi> id est, Ecclesia ex gentibus: <hi>novum,</hi> 
+ostendit, quia non fuit ante praedicatum verbum
+Dei gentibus; <hi>excisum monumentum in petra,</hi> 
+ostendit Ecclesiam scissam de duritia gentilitatis; <hi>lapidem volutum ad ostium monumenti,</hi> 
+ ostendit duritiam
+in corda Judaeorum.</p>
+<p> <hi>Vesper sabbati:</hi> id est, fine mundi; <hi>prima sabbati,</hi> 
+ostendit diem resurrectionis; <hi>revoluto lapide,</hi> significat
+revolutam duritiam Judaeorum in futurum; per
+fulgorem ostendit terrorem: per candorem vestimenti
+ostendit consolationem recorrectionis; <hi>in Galilaea,
+in monte,</hi> ostendit de populo Judaeorum ad
+gentes.
+</p>
+        </div2>
+
+<div2>
+          <head>IN EVANGELIUM SECUNDUM MARCUM.</head>
+
+<pb n="0560D"/>
+<p> <hi>Initium Evangelii Jesu Christi Filii Dei,</hi> quod dicit
+Filii Dei, ostendit nativitatem secundum divinitatem:
+secundum carnem ostendit, dum dicit Jesus, <hi>Ecce mitto,</hi> 
+ id est, vox Patris: <hi>Angelum meum,</hi> id
+est, Joannem: <hi>ante faciem tuam,</hi> id est, Praecursorem
+Christi, notitiam ejus facientem. Vox Joannis
+est clamans, Christus est. <hi>In deserto,</hi> significat Judaeos,
+a Lege, a regno, et a sacerdotio derelictos; <hi>parate viam,</hi> 
+ id est, corda, sive opera; <hi>rectas facite
+<pb n="0561A"/>
+ejus semitas,</hi> id est cogitationes cordis vestri. Per
+baptismum aquae, ostendit ablutionem corporis et
+animae: baptismum poenitentiae, remissio est peccatorum. <hi>Venit in domum Simonis Andreae,</hi> 
+ id est, ad
+Judaeos; <hi>diluculo valde surgens,</hi> ostendit adventum
+Christi, et initium novi Testamenti; <hi>abiit in desertum
+locum,</hi> id est, ad Judaeos; <hi>ibique orabat,</hi> id est,
+ibi praedicabat.</p>
+<p> <hi>Non posset in civitatem introire.</hi> Hoc propter frequentiam
+populi; per paralyticum ostendit humanum
+genus: per lectum, corpus. A quatuor portabatur,
+hoc sunt quatuor elementa per quae constat
+homo, aut quatuor ordines Evangelii, aut quatuor
+virtutes animae, id est: fortitudo, justitia, prudentia,
+et temperantia. Fortitudo est pugnare contra
+<pb n="0561B"/>
+vitia: justitia est diligere Deum ex toto corde, et
+proximum sicut seipsum: prudentia est providere
+futura: temperantia est omni irae imponere modum. <hi>Nudaverunt tectum,</hi> 
+ id est, historiam Legis patefacientes; <hi>submiserunt grabbatum,</hi> 
+ ostendit denudatam
+litteram Legis, manifestum sensum Evangelii.</p>
+<p> <hi>Praecepit eis, ut in navicula sibi deservirent,</hi> id est,
+Ecclesia praedicarent. <hi>Ascendit in montem,</hi> significat
+ascensionem ejus cum carne in coelum; tonans,
+Christus est; filii tonitrui, apostoli sunt; nubes,
+prophetae; pluvia, praedicatio est. <hi>Lucerna sub modio,</hi> 
+id est, qui pro cupiditate saeculi docet: sub lecto,
+id est, obscuritate delinquentium. <hi>Non est absconditum,
+quod non manifestetur;</hi> occulta lege Judaeorum,
+quae manifestata est gentibus. Homo qui seminavit,
+<pb n="0561C"/>
+ostendit doctorem: quod seminavit, id est, verbum
+divinum; in terra, in corde hominum; dormientem,
+id est, nescientem; per noctem, adversitatem, sive
+ignorantiam ostendit; per diem vero prosperitatem,
+sive ignorantiam ostendit; per diem vero prosperitatem,
+sive scientiam ostendit; per germen, compunctionem
+cordis, per herbam, fidem operum; per
+spicam, perfectionem operationis; plenum fructum
+in spica, ostendit consummationem operum: per
+falcem, amputatio praesentis vitae, et consummatio
+saeculi.</p>
+<p> <hi>Dimittens turbam Judaeorum, abiit in navem,</hi> id est,
+in Ecclesiam ex gentibus. Aliae naves erant cum
+illo, id est, diversae Ecclesiae haereticorum: per procellam
+venti, ostendit persecutiones contra fideles;
+<pb n="0561D"/>
+fluctus mittebat, ut impleretur navis, ostendit persecutionem
+Antichristi, seu saevissimam, ut prope ad
+negationem veniant multi: <hi>dilecti a Deo,</hi> perseverant
+in fide. Dormire Christum in puppe, ostendit
+probationem fidelium in persecutione. <hi>Excitant eum,</hi> 
+id est, invocant eum in persecutione, in adjutorium
+sibi. <hi>Facta est tranquillitas magna,</hi> id est, post persecutionem
+Antichristi, et post resurrectionem. Homo
+habens spiritum immundum, significat humanum
+genus; <hi>catenas disrumpens,</hi> ostendit gentes
+praevaricantes legem naturae suae: sive doctrinam
+<pb n="0562A"/>
+philosophorum. Sic et Judaei disrumpentes litteram
+Legis, sive prophetiam. <hi>Concidit lapidibus,</hi> ostendit
+populum gentium adorantem lapides.</p>
+<p>Homo sedens, vestitus ad fidem Jesu, ostendit
+vestitum fide, et charitate; sana mente, id est, pura
+atque sincera mente. <hi>Erogaverat substantiam suam in
+medicis,</hi> id est, quia totam fidem, et conversationem
+et spem suam in philosophis posuerat. <hi>Misit binos,</hi> 
+ostendit duo Testamenta, ut eadem ubique praedicent:
+similiter et quia charitas in minus duobus non
+consistit. Per virgam, consolationem, sive disciplinam
+ostendit, ut Paulus ait: <hi>Quid vultis in virga veniam
+ad vos, an in spiritu mansuetudinis, et consolationis?
+Calciati sandalibus,</hi> pro tribus causis, propter
+spinas, id est, pro obligatione divitiarum, vel sollicitudine
+<pb n="0562B"/>
+saeculi: propter frigus, id est, pro cupiditate
+mentis aut infidelitate: propter serpentes, id
+est, pro cupiditate mentis aut infidelitate: propter
+serpentes, id est, propter doctrinam haereticorum. <hi>Non duabus tunicis,</hi> 
+ id est, non dupla mente, nec
+dubietate inter fidem, et infidelitatem, non dupla
+fiducia in novo aut in veteri. Non sicut simulatores,
+qui ab hominibus laudem quaerunt; per coenam quam
+non subsequitur prandium, consummatio saeculi,
+quod veniente Christo consummationem suam vidit. <hi>Jam praeteriit hora,</hi> 
+ id est, littera Legis, unde ait, <hi>vetera transierunt, et ecce facta sunt nova.</hi> </p>
+<p> <hi>Naves in medio maris,</hi> id est, Ecclesia in fluctuatione
+mundi. Jesus solus in mare, significat solus
+natus in terra sine tactu; ventus contrarius, ostendit
+<pb n="0562C"/>
+persecutionem diaboli post ascensionem Christi
+in apostolos. <hi>Voluit praeterire eos,</hi> ostendit ad probandos
+eos. Genesareth portum aptum interpretatur. <hi>Abiit in partes Tyri et Sydonis,</hi> 
+ id est, ad gentes; <hi>ingressus in domo,</hi> 
+ id est, in mundum.</p>
+<p> <hi>Neminem voluit scire,</hi> ostendit humilitatem. <hi>Non
+potuit latere,</hi> id est, quia opera ejus manifesta sunt
+semper. Per mulierem intelligitur primitiva Ecclesia. <hi>Procidit ante pedes Jesu,</hi> 
+ apostoli sunt, <hi>sine
+prius saturare filios,</hi> id est, Judaeos, ut percipiant
+mandata legis Evangelii: et si indigne judicaverint
+regnum Dei, tunc accipiant gentes illud. <hi>Invenit
+puellam jacentem super lectum,</hi> id est, invenit eam
+in pristino corporis sui. Per surdum et mutum,
+ostendit humanum genus; surdus erat qui non audiebat
+<pb n="0562D"/>
+mandata Dei; nec dicere valebat mutus, quia
+confessionem laudis reddere non valebat, et confessionem
+fidei non habebat. <hi>Educit eum extra turbam,</hi> 
+ostendit remotam vitam, quia in remotione
+semper cognoscit homo caecitatem peccatorum ad
+pristinam conversationem bonae naturae. <hi>Misit digitos
+in aures,</hi> cordis ejus: <hi>et aperuit os ejus,</hi> in confessione
+fidei. <hi>Suspiciens in coelo,</hi> ostendit ut omnes
+laudes Deo referrent: <hi>ingemuit,</hi> id est, pro peccatis
+generis humani, quae in mundo eminebant. Aliter,
+<pb n="0563A"/>
+ut exemplum daret nobis, ut cum supplicationibus
+rogemus Deum.</p>
+<p>Per caecum genus humanum ostendit: <hi>qui adduxerunt
+eum ad Jesum,</hi> ostendit doctores. <hi>Apprehensa
+manu,</hi> id est, dedit operationem. <hi>Eduxit eum
+extra vicum,</hi> ostendit remotionem contemplationis
+vitae, sive extra pristinam conversationem. <hi>Exspuens
+in oculos,</hi> per sputum, incarnationem Christi ostendit,
+per quam illuminatus est genus humanum: <hi>impositis
+manibus,</hi> id est, dedit adjutorium operationis.</p>
+<p> <hi>Video homines velut arbores,</hi> hic ostendit exemplum
+humilitatis, ut nullus extollatur de virtutibus,
+sed minorem et inferiorem se existimet omnibus. <hi>Iterum imposuit manus super oculos: et aperti sunt,</hi> 
+<pb n="0563B"/>
+ostendit quia aperuit corda hominum, ut viderent
+scientiam Dei clare, et sine dubio crederent: <hi>restitutus
+est,</hi> id est, in bonis operibus.</p>
+<p> <hi>Misit illum in domum suam,</hi> id est, revocavit illum
+ad pristinum mundanae naturae: descensio
+Christi de monte, ostendit ejus descensionem e coelis.
+Hic discipuli ordinem tenent prophetarum vel
+patriarcharum. <hi>Turbae inquirentes ab eis,</hi> adventum
+Christi ostendit: quod turbae legem a prophetis et
+patriarchis conquirebant. <hi>Salutabunt eum,</hi> hic salutem
+pro humilitate intelligit. <hi>Qui attulit filium suum,</hi> 
+ordinem tenet patriarcharum: filius genus humanum
+ostendit: per spumam superbiam ostendit:
+per stridorem dentium, per arescere, avaritiam
+ostendit. <hi>Discipuli non potuerunt curare:</hi> hic discipuli
+<pb n="0563C"/>
+figuram tenent patriarcharum, quia neque prophetae
+neque patriarchae potuerunt curare humanum
+genus, nisi veniens Christus suo sanguine redemit
+illum, ut ait propheta, <hi>frater non redemit,</hi> id est,
+Moyses per Legem, <hi>redimit homo,</hi> id est, Christus.
+Ab infantia, id est, prima aetate generis humani: <hi>dixit,</hi> 
+ pater infanti, <hi>Credo, adjuva incredulitatem
+meam,</hi> ostendit dixisse, si deest fides, adauge. <hi>Multum
+discerpens eum:</hi> ostendit, quia quando vidit diabolum
+evasurum de terra in fine mundi: tunc datur
+illi potestas, ut faciat quantum vult propter electos
+Dei: cum vidit se de unoquoque homine per confessionem,
+et poenitentiam expelli, tunc contra illos
+plus suscitavit vitia, et crudelissimas impugnationes. <hi>Factus est velut mortuus,</hi> 
+ hic exemplum ostendit:
+<pb n="0563D"/>
+purgatum hominem, id est, qui per confessionem et
+poenitentiam, mortificat semetipsum. Hic videtur duo
+miracula fecisse Jesus, a daemonio curavit, et quasi
+mortuum suscitavit: sic suscitavit genus humanum
+a morte peccatorum, et liberavit a daemonio
+servitutis; per molam, circuitus saeculi ostenditur:
+per asinum immunditia peccatorum.</p>
+<p> <hi>Mergere in mare,</hi> id est, humiliare se in sacculo
+per poenitentiam, vel perire in proprio peccato:
+quia levius est pro se solo poenam sustinere, quam
+<pb n="0564A"/>
+et alii a regno Dei disturbent. Per vermes ostendit
+sero poenitentes, semper comedit illum in poena,
+quia dum spatium habuit non emendavit. Omnis
+igne salietur: per ignem accensio Spiritus sancti intelligitur,
+quia sicut omnis caro periit sine sale, ita
+et omnis homo sine scientia verbi Dei infatuetur. <hi>Habete salem in vobis,</hi> 
+ id est, habete sapientiam Dei
+in vobis. <hi>Veniunt in finibus Judae,</hi> ostendit in futurum
+reversuros ad fidem Christi Judaeos.</p>
+<p> <hi>Ultra Jordanem,</hi> id est, ad gratiam baptismi. <hi>Sinite
+parvulos venire ad me,</hi> hic parvuli tenent figuram
+gentium: discipuli qui prohibebant, figuram
+tenent Judaeorum. Camelos per foramen acus non
+posse transire, nisi depositis oneribus: sic et Judaei,
+nisi deposito onere peccatorum, sive divitiis, non possunt
+<pb n="0564B"/>
+intrare in regnum Dei. Quid relinquit Petrus
+qui dixit, <hi>Nos omnia relinquimus?</hi> ostendit quia
+multum relinquit homo, qui semetipsum postponit. <hi>Praecedat eos,</hi> 
+ id est, praecedat oves suas exemplis:
+per calicem, ostendit passionem; per baptismum,
+mortificationem, sive dormitationem Ecclesiae. Sicut
+Adam per tria peccavit, id est, concupivit, praevaricavit,
+superbe egit: ita et Christus tres dies fuit in
+sepulcro: similiter et proinde ter mergitur homo
+sub unda baptismi: unde ait Apostolus: <hi>Consepulti
+enim sumus cum Christo per baptismum; in morte
+enim ipsius baptizati sumus. Qui voluerit in vobis primus
+esse, erit omnium servus:</hi> hic ostendit doctores
+Ecclesiae: caecus tenet figuram gentium. <hi>Sedebat
+juxta viam,</hi> id est, juxta fidem.</p>
+<p>
+            <pb n="0564C"/> <hi>Clamabat ad Jesum, Miserere mei.</hi> Moralis sensus:
+cum incumbimus in oratione, tunc turba, fantasma,
+mentes fidelium increpant, ut taceant, dum volunt
+nos excludere ab oratione perseverantibus nobis. <hi>Tunc Jesus stans,</hi> 
+ secus nos: stare enim divinitatis
+est, transire vero humanitatis est: <hi>praecepit illos vocare,</hi> 
+id est, per praedicationem apostolorum: vocat
+gentes ad fidem. <hi>Projecit vestimenta sua,</hi> id est, pristinam
+conversationem suam: <hi>exsiliens,</hi> id est, de
+ignorantia ad scientiam, de infidelitate ad fidem. <hi>Invenietis pullum alligatum,</hi> 
+ ostendit gentes alligatas,
+cum culpa peccatorum: <hi>super quem nemo sedit,</hi> id
+est, ubi nullus doctor praedicavit: <hi>Solvite, et adducite
+ad me,</hi> id est, per praedicationem adducite ad
+fidem.</p>
+<p>
+            <pb n="0564D"/> <hi>Vidit arborem fici,</hi> ostendit quia longe erat fides
+Judaeorum a Christo. <hi>Non erat tempus ficorum,</hi> id
+est, non erat tempus Judaeorum, ut crederent, quod
+se indigne judicaverunt regnum. <hi>Non sinebat vas
+transferre per templum,</hi> id est, corda fidelium. Non
+vult Christus aliud fieri opus, vel transire nisi quod
+sanctum est: <hi>tradi eam colonis,</hi> id est, custodire Legem: <hi>torcular,</hi> 
+ hoc est templum Salomonis; aliter
+ostendit martyrium. <hi>Venit ad synagogam,</hi> synagoga
+<pb n="0565A"/>
+saepe custodia angelorum: <hi>turrem,</hi> hoc est Lex: <hi>ejecerunt
+eum extra vineam,</hi> id est, de Judaeis ad gentes.
+Aliter de civitate Jerosolyma in montem Calvariae.</p>
+<p> <hi>Vidua misit duos nummos,</hi> quod est, quadrans, per
+quos intelligit hominem quadrantem, qui se Deo obtulit. <hi>Quaecumque petieritis, credentes in oratione, fient
+vobis:</hi> 
+ quomodo sic sanctus Paulus dicit: <hi>Ter rogavi
+Dominum pro stimulo, et non recessit a me.</hi> Diabolus
+petiit, ut tentaret Job, et permisit eum Deus.
+Paulus non est exauditus, ut per ipsum stimulum
+coronaretur: diabolus exauditus est, ut per ejus tentationes
+Job coronaretur. Proinde Apostolus ait, <hi>Nescimus
+quid petamus,</hi> nisi Christus, qui interpellat
+pro nobis. <hi>Gens adversus gentem,</hi> id est, paganorum
+<pb n="0565B"/>
+adversus christianorum. Moraliter caro adversus
+animam: regnum diaboli contra regnum Christi: vitia
+carnis adversus spiritum bonae operationis. Terrae
+motus, id est, de infidelitate ad fidem, id est,
+corpus sive anima audiendi verbum Dei. <hi>Stantibus
+propter me in testimonia illis,</hi> id est, si crediderint
+testimonium vestrum: erit illis ad vitam: et si non
+crediderint, erit illis ad poenam.</p>
+<p> <hi>De die et hora nemo scit, nisi Pater,</hi> ostendit pro
+parte corporis, quia corpus Christi Ecclesia est.
+Quod dicit nescitis tempus, id est, exitum uniuscujusque,
+sive consummationem saeculi.</p>
+<p> <hi>Homo peregre profectus est,</hi> id est, Christus de
+mundo cum carne ad coelum: <hi>reliquit domum suam,</hi> 
+id est, Ecclesiam: doctoribus uniuscujusque operis,
+<pb n="0565C"/>
+id est, uniuscujusque gratiae virtutis: per genitorem,
+episcopum ostendit, sive doctorem. Sero super
+Sodomam pluit ignis, et sulphur de coelo: media
+nocte percussa est Aegyptus in primogenitis
+suis: mane subversa est Sodoma, et ascendit favilla
+ejus usque ad coelum. <hi>Ne veniat repente, inveniat
+vos dormientes,</hi> id est, in ignorantia, seu in securitate
+negligentiae.</p>
+<p> <hi>Fregit alabastrum,</hi> significat corpus Christi vulneratum
+in cruce: per unguentum confessio fidei
+ostenditur: caput Christi Deus Pater est. <hi>Quaerebat
+opportune, ut traderet eum,</hi> ostendit quia opportune
+tempus advenerat ad perditionem Judaeorum, sive
+Judaeae, et opportunitas redemptionis Ecclesiae. <hi>Primo
+die azymorum,</hi> id est, die Jovis; azyma sinceritatis
+<pb n="0565D"/>
+facta est Ecclesia. Transitus quatuor modis dicitur,
+id est, de mundo ad Patrem, de Judaeis ad gentes,
+et nos de infidelitate ad fidem, de morte ad vitam.</p>
+<p> <hi>Homo languenam aquae bajulans,</hi> figuram tenet
+apostolorum, sive successorum et baptizatorum, per
+quos baptismum efficitur: languena baptismus Trinitatis
+significat. <hi>Pascha manducare cum discipulis
+suis,</hi> ostendit se cum discipulis ad Judaeos: aliter
+manducat in membris suis qui est Ecclesia. Per coenaculum
+altior via ostenditur: per stratum magnum
+<pb n="0566A"/>
+amplectitudo Ecclesiae ostenditur. Agnum immolatum
+in Aegypto: ostendit immolatum in novo Testamento
+mysterium corporis et sanguinis; quod vetus
+sacrificium Judaeorum recessit, id est sanguis hircorum
+et taurorum: nam nostrum sacrificium, quod
+vinum dicitur Melchisedech, oblatum est, revertente
+Abraham de caede. Pro quid sigillatim interrogabant,
+ostendit ut nullus confidat de conscientia sua. <hi>Relicto syndone, fugiit nudus ab eis,</hi> 
+ ostendit relicta
+malitia Judaeorum; <hi>nudus fugiit,</hi> ostendit quod Apostoli
+nudi a superstitionibus Judaeorum abierunt ad
+gentes. <hi>Calefaciebat se Petrus ad ignem,</hi> significat tepiditatem
+apostolorum, et suam negationem et infidelitatem
+Judaeorum.</p>
+<p> <hi>Videbunt filium hominis sedentem a dextris virtutis,</hi> 
+<pb n="0566B"/>ostendit quia vidit illum Stephanus: vidit et Saulus,
+quando prostratus fuit in via: viderunt, et alii plures.
+Pilatus interpretatur <hi>os malleatoris:</hi> qui format,
+non formatur: ita et persecutores formant animas
+justorum ad regnum coelorum; ipsi informes remanserunt
+a gratia Dei. Spineam coronam Dominus in se
+suscepit, ut spinas peccatorum nostrorum ablueret:
+unde dictum est Adae: <hi>Spinae et tribuli germinentur
+tibi:</hi> de tertia hora quod dicit Jesum crucifixum,
+ostendit eum judicatum, ut crucifigeretur: sexta
+hora levatus est in cruce. <hi>Eli, Eli lamma sabactani,
+quod est, Deus, Deus meus, quare me dereliquisti,</hi> ostendit
+pro parte carnis, non secundum divinitatem relinqui,
+quia unitas est potestatis. Reliquit carnem
+filii ad horam in passione, ut per proprium filium
+<pb n="0566C"/>
+adoptatos filios haberet. Sicut spongia plena cavernas
+aceto: ita et Judaei pleni erant superstitionibus,
+et acerba doctrina. Joseph figuram tenet primitivae
+Ecclesiae ex gentibus. <hi>Mercatus est syndonem,</hi> per
+pretium syndonis ostendit confessionem fidei: per
+syndonem ostendit mortificationem Ecclesiae, sive
+gratiam baptizatorum: <hi>involutum corpus Jesu in syndone
+novo,</hi> id est, circumdato Christi Ecclesia, et revocationem
+regenerationis: per monumentum et
+syndonem, ostendit altare in quo corpus Christi ponitur.
+Aliter Ecclesia, qui receperunt Christum per
+fidem in cordibus suis: sive manducandum corpus
+illius, et sumendum sanguinem ejus. Petra Christus
+est.</p>
+<p> <hi>Monumentum scissum petra,</hi> ostendit Ecclesiam
+<pb n="0566D"/>
+aedificatam de latere Christi. <hi>Advolvit lapidem ad
+ostium monumenti;</hi> ostendit absconsum Christum in
+lege et prophetia; per revolutum lapidem, ostendit
+apertam historiam legis, Christum, in novo Testamento. <hi>Non est hic,</hi> 
+ id est, non est apud Judaeos, sed
+apud gentes. <hi>Ite, dicite discipulis et Petro:</hi> nominat
+pro negatione, ut non desperaret, et pro principatu
+apostolatus.</p>
+<p> <hi>Maria de qua ejecerat septem daemonia.</hi> Per septem
+daemonia ostendit totam vitam illius inquinatam,
+quia per septem dies volvitur. <hi>Praedicate Evangelium
+<pb n="0567A"/>
+omni creaturae,</hi> id est, omni homini: quia homo
+partem habet cum alia creatura, cum angelis intelligere,
+vel discernere, cum jumentis videre et sentire,
+cum arboribus vivere: lignum vivit ex viriditate,
+sic et homo per juventutem: cum lapidibus
+esse, quia sicut lapides, sunt et homines credentes.</p>
+<p> <hi>Daemonia ejicient:</hi> sive spiritaliter, sive corporaliter; <hi>linguis novis loquentur,</hi> 
+ sive diversis linguis;
+nova lingua praedicatio Evangelii est: <hi>serpentes tollent,</hi> 
+id est, venenum serpentinum, sive doctrinam
+haereticorum; <hi>si mortiferum biberint, non eis nocebit,</hi> 
+nec doctrina haereticorum; <hi>super aegros manus,</hi> id
+est, sive corporis, sive animae. Tres legimus cum
+corpore de mundo assumptos in coelum: Dominus
+<pb n="0567B"/>
+elevatus est a sua virtute, quia nec per concubitum
+genitus, nec per concubitum generans, sed ex virgine
+natus est: Enoch ablatus est, quia per concubitum
+generans: Elias cum curru raptus est, quia
+per concubitum genitus est, non per concubitum generans,
+quia virgo permansit.</p>
+</div2>
+
+<div2>
+          <head>IN EVANGELIUM SECUNDUM LUCAM.</head>
+<p>Lucas, <hi>ipse consurgens,</hi> Syrus natione Antiochensis,
+arte medicus, discipulus apostolorum, secutus
+est Paulum, serviens Deo sine crimine, numquam
+habens uxorem, LXXXIII annorum obiit in Bithynia,
+plenus Spiritu sancto, sepultus in Constantinopoli.
+In Achaia, Graeca lingua Evangelium scripsit: Matthaeus
+<pb n="0567C"/>
+scripsit Judaeis fidelibus: Marcus poenitentibus:
+Joannes perfectis: Lucas Graecis fidelibus.</p>
+<p> <hi>Fuit in diebus Herodis,</hi> et reliqua. Hic implevit
+ordinem, dixit regem et regionem in qua fuit, sacerdotem,
+et gentem ejus, et uxorem ipsius indicat: <hi>de vice Abia,</hi> 
+ id est, in diebus Domini. Zacharias, <hi>memor Domini</hi> 
+ interpretatur: cui <hi>apparuit angelus
+Domini a dextris altaris,</hi> ostendit quod ei quia memor
+Domini est, demonstratur mysterium Dei. Abia, <hi>pater Domini,</hi> 
+ interpretatur: aptum fuit, ut in tempore
+officii, patris Domini coeptus esset iste, qui
+Patrem Dominum praedicasset. Elisabeth, <hi>Dei mei
+saturitas,</hi> interpretatur: figuram Mariae portat, quae
+plena Deo fuit; <hi>et ambo justi coram Domino,</hi> non
+coram hominibus, quia olim sterilis in lege maledictum
+<pb n="0567D"/>
+fuit: <hi>incedentes in omnibus mandatis,</hi> id est,
+totam legem servabant.</p>
+<p> <hi>Non erat illis filius,</hi> quia Elisabeth sterilis: <hi>et
+ambo perseverabant in diebus suis.</hi> Ideo hae duae causae
+ memorantur: testimonium majus fuisset virtus. <hi>Ingressus Zacharias in templum,</hi> 
+ id est, Christus in
+Mariam: populus orat, idem primum rogat Zachariam
+populus, id est, libertatem de captivitate: <hi>apparuit
+ei angelus,</hi> non dixit, venit, quia ibi ante fuit. <hi>Zacharias turbatus est,</hi> 
+ id est, quia Judaei turbabuntur,
+<pb n="0568A"/>
+adveniente Christo. <hi>Exaudita est oratio tua,</hi> id
+est, magis quam petisti: rogasti pro liberatione plebis,
+et donatus est tibi Praecursor. <hi>Et multi in nativitate
+ejus gaudebunt,</hi> quia post perditionem gaudebunt
+in vitam aeternam.</p>
+<p> <hi>Quia ipse dixit, ecce agnus Dei,</hi> et reliqua: praecedit
+Christum, ante baptizatur, et praedicavit, ante conspectus,
+ante natus, et mortuus: sex causas, quia
+sex menses inter eos erant. <hi>Ego sum Gabriel,</hi> id est, <hi>fortitudo Dei. Concepit Elisabeth,</hi> 
+ non dixit de Zacharia: <hi>cognovit uxorem suam:</hi> 
+ quia defecit ab eis
+voluntas desiderii: <hi>et occultabat se,</hi> propter pudicitiam:
+ut probaret quod conceperat, si verum fuisset; <hi>mensibus quinque,</hi> 
+ id est, V millia saeculi, sive
+quinque libri Moysis.</p>
+<p>
+            <pb n="0568B"/> <hi>Auferre opprobrium meum,</hi> id est, sterilitatis opprobrium,
+et conceptionis in senectute: <hi>inter homines,</hi> 
+quia non fuit opprobrium apud Deum. Sicut in
+sexto mense missus est Gabriel a Domino in civitatem:
+ita in sexto milliario mundi missus est Christus.
+Joseph, <hi>salvator,</hi> interpretatur, qui salvavit
+Aegyptum de fame: sive Maria <hi>benedicta,</hi> id est, a
+carne Christi: turbata autem quia nesciebat, si praeterito,
+an futuro quod angelus dixit: <hi>Spiritus sanctus
+venit in te:</hi> Spiritus nomen est omnis gratiae, quando
+inspiratur, quomodo agnovit Maria, quod dixit angelus,
+vel dum plena erat spiritu, sciebat quod angelus
+locutus est ei. <hi>Virtus Altissimi obumbrabit tibi,</hi> 
+id est, abscondit te in Aegypto fugiendo. <hi>Cognata
+tua,</hi> ideo dicitur, quia Elisabeth de tribu Levi fuit,
+<pb n="0568C"/>
+id est, de tribu Dei: <hi>ecce ancilla Domini,</hi> ut dicit,
+filius ancillae tuae.</p>
+<p> <hi>Abiit in montem cum festinatione:</hi> quia omnis voluntatem
+Dei implere, festinare debet. <hi>Exsultavit
+infans in utero matris ejus,</hi> id est, honoravit filius
+filium, sicut honoravit mulier mulierem. <hi>Exclamavit
+voce magna.</hi> Aptum fuit, quia de Joanne dictum
+est, <hi>vox clamantis in deserto. Joannes est nomen ejus;</hi> 
+cur non dixit Joannes: erit? quia <hi>ab angelo vocatus est
+antequam conciperetur. Et mirati sunt,</hi> id est, convenientia
+inter patrem et matrem. <hi>Benedictus Dominus
+noster</hi> bonitatem Dei dum rogavit Zacharias pro liberatione
+plebis, illi Praecursor donatus est. <hi>Erexit
+cornu salutis,</hi> id est, Christus quia cornu nec caro
+est nec ossus; sic et Christus, nec ossus, nec caro
+<pb n="0568D"/>
+est: tantum divinitas. <hi>Puer crescebat,</hi> id est, corpore. <hi>Haec descriptio prima facta est,</hi> 
+ id est, Romanis, quia
+Julius primus regnavit Romanis, sed non tenuit
+universum mundum: et post eum regnavit Augustus:
+post Augustum Tiberius. In tempore Augusti et Tiberii
+tempus Christi completur baptismum suum:
+quia XV anno de regno Augusti venerunt in uno curro
+ad civitatem suam Augustus et filius ejus Tiberius.
+Post quam adsuerunt agnum mundi, ostendit
+quod in regno ejus nasceretur ipse, qui regnaret in
+universo mundo, et pater unitatem filii sui voluntatem.
+<pb n="0569A"/>
+Ipso tempore apparuit circulus aereus erga solem,
+ostendit quod nascitur in tempore ejus, cujus
+potestas et pulchritudo, et lux, et sapientia circumdedisset
+omnem potentiam; primam pulchritudinem,
+lucem et sapientiam. Ipso tempore fluxit fons oleum
+a taberna meritoria tota die, usque ad vesperum:
+ostendit quod nascitur in tempore ejus, a quo fluxisset
+fons olei, id est, spiritalis unctio per totum
+Evangelium usque in finem mundi. Augustus patrem
+figurat. Tiberius filium. Propterea census datur, ut
+sciret rex numerum hominum et magnitudinem. <hi>A praeside Syriae,</hi> 
+ ostendit locum de quo Christus
+fuit: <hi>ut profiterent singuli in suam civitatem,</hi> ostendit,
+ut nullus extra Ecclesiam censum Deo reddat. <hi>Positus
+in praesepio,</hi> id est, corpus Christi super altare:
+<pb n="0569B"/>
+bos et asinus in praesepio Christi ostendit gentes et
+Judaeos communicare super altare: <hi>locus in diversorio,</hi> 
+id est, domus inter duos muros, duas januas
+habet: figuram Ecclesiae, inter paradisum, et mundum.
+Exercitus militum ostendit ducem Christum
+sequi. <hi>Pastores loquebantur,</hi> aptum fuit, ut pastores
+loquerentur: aptum fuit, ut pastores testimonium
+darent de vero agno. <hi>Transeamus in Bethlehem,</hi> ostendit
+nobis non aspicere retro, nec ad dextram,
+nec ad laevam, nisi ad Christum. <hi>Invenerunt Mariam,
+Joseph et infantem,</hi> per hos tres sanatus est mundus.</p>
+<p> <hi>Maria conservabat omnia verba haec,</hi> id est, quod
+angelus ei dixit. <hi>Postquam consummati sunt dies
+octo, ut circumcideretur:</hi> et in octava beatitudine
+ostendit passionem Christi dum dicitur: <hi>Beati qui
+<pb n="0569C"/>
+persecutionem patiuntur.</hi> Circumcisio Christi die octavo,
+ostendit sanguinem martyrum, usque in diem
+judicii: sive quia implevit legem, et non solvit. <hi>Postquam impleti sunt dies purgationis ejus,</hi> 
+ id est,
+duodecim dies de puero, de puella triginta in Lege
+fuit, ut mulier non intret in Ecclesia. <hi>Par turturum,
+aut duos pullos columbarum,</hi> per saevitiam turturis
+ostendit esse prudentiam sicut serpentis, per columbam
+simplices esse: <hi>par,</hi> ostendit, ut totum se homo
+offerat Deo. <hi>Revelationem gentium,</hi> id est, gloriam
+fidei. <hi>Ecce positus in ruinam,</hi> id est, his qui non credunt;
+in resurrectionem, his qui credunt in eum: <hi>et signum,</hi> 
+ id est, Evangelium. <hi>Veni separare hominem
+adversus matrem,</hi> et reliqua; ut ipse ait; <hi>Quae
+est mater mea? Beatus ille venter qui te portavit,</hi> et
+<pb n="0569D"/>
+reliqua, id est, ut multi bonas cogitationes cogitent:
+dum non sola Maria mater Christi est.</p>
+<p> <hi>Et tuam ipsius animam pertranseat gladius,</hi> id est,
+sermo Dei, sive passio Christi. <hi>Vixerat cum viro suo
+annos septem,</hi> id est, synagoga cum eptatico: <hi>et non
+discedebat de templo,</hi> id est, quia non debet Ecclesia
+discedere de coelo. <hi>Puer autem crescebat,</hi> id est, corpore. <hi>Et confortabatur,</hi> 
+ id est, spiritu. <hi>Cum esset duodecim
+annorum,</hi> id est, duodecim tribus quae venerunt
+ad Christum: <hi>post triduum invenerunt eum: pater,</hi> id
+est, Ecclesia, et <hi>mater,</hi> id est, synagoga: <hi>qui quaerebant
+<pb n="0570A"/>
+eum,</hi> per tres Leges: <hi>et non invenerunt eum,</hi> nisi
+per Evangelium. <hi>Et erat illis subditus,</hi> ostendit quod
+filius hominis non venit ministrari, sed ministrare.</p>
+<p> <hi>Ab anno quinto decimo Tiberii Caesaris,</hi> primus rex,
+primus praeses in nativitate Christi memorantur, id
+est, dum non coeperant docere; nunc autem rex
+quartus tetrarcha commemoratur, dum ad praedicationem
+et ad baptismum venit. Rex significat Christum,
+et quatuor tetrarchae ostendunt quatuor Evangelia:
+duo sacerdotes, id est, duas leges: per senum
+numerum, factus est mundus. Primus rex de Romanis,
+ostendit unitatem regni Romanorum, et
+quartus tetrarcha super Judaeos, ostendit divisionem
+regni Judaeorum, <hi>Factum est verbum Domini super
+Joannem, vade et praedica baptismum: Vallis implebitur,</hi> 
+<pb n="0570B"/>
+id est, Judaei et gentes: <hi>montes et colles humiliabuntur,</hi> 
+id est, qui se humiliat exaltat: <hi>et erunt
+prava in directa,</hi> id est, qui fuit luxuriosus, sit castus: <hi>et aspera in vias planas,</hi> 
+ id est, qui superbus sit
+humilis. <hi>Videbit omnis caro salutare Dei,</hi> id est, Judaei
+et gentes, viri et mulieres:</p>
+<p> <hi>Venit ad Nazareth, in qua nutritus est,</hi> ostendit,
+Ecclesiam in qua nutritus sit, homo non obliviscatur; <hi>et surrexit legere,</hi> 
+ hic ostendit, si id juniori
+revelatum fuerit, <hi>senior taceat,</hi> id est, Evangelista
+et Pentateuchum: surgit et Petrus in medio discipulorum: <hi>stetit,</hi> 
+ ostendit quod non reddendum, praedicandum
+est; <hi>propter quod unxit me,</hi> id est, non
+oleum commune, sed spiritale: <hi>evangelizare pauperibus,</hi> 
+id est, ut beati pauperes spiritu, <hi>et captivis redemptionem,</hi> 
+<pb n="0570C"/>
+id est, Judaeis de Pharaone, et gentibus
+de diabolo: <hi>caecis visum,</hi> id est, Judaeis et gentibus: <hi>dimittere confractos,</hi> 
+ id est, Judaeos, lutum fabricando,
+et gentes idolis supplicando: <hi>annum Domini,</hi> id est,
+quia annus quatuor tempora habet, ostendit quatuor
+evangelistas: et duodecim menses, duodecim apostolos
+ostendit: <hi>et diem retributionis,</hi> id est, diem judicii:
+ad litteram, <hi>hodie impleta est Scriptura in auribus
+vestris.</hi> </p>
+<p> <hi>Multae viduae erant in Israel,</hi> id est, Ecclesia; Elias
+significat Christum: Neeman Syrus significat gentes:
+filia, id est, synagoga: Giezi, id est, Ecclesia: habens
+daemonium, id est, idolis credendo. <hi>Quid nobis
+et tibi?</hi> id est, nobis tormenta, tibi gloriam. <hi>Secus
+stagnum,</hi> id est, secus legem: <hi>duae naves,</hi> id est,
+<pb n="0570D"/>
+duas Ecclesias: <hi>duc in altum,</hi> id est, Christum ascendentem
+in coelum: <hi>tota die laborantes, nihil cepimus,</hi> 
+id est, per veterem Legem nullum duximus
+ad vitam. <hi>Impleverunt ambas naves,</hi> id est, quia per
+Ecclesiam et synagogam convertit: <hi>ita ut mergerentur,</hi> 
+id est, homo qui divitias, et paupertatem non
+sustinet. <hi>Exi a me, Domine, quia peccator sum,</hi> ostendit,
+id est, non exivit Dominus, quia non deserit
+veram humilitatem.</p>
+<p> <hi>Noli timere,</hi> id est, non timeat peccator medicum. <hi>Ambulabat magis sermo de illo,</hi> 
+ id est, sanitatis et
+<pb n="0571A"/>
+doctrinae. Quando orabat, ostendit theoricam vitam:
+quando sedebat, ostendit actualem vitam. <hi>Per tegulas,</hi> 
+id est, per divinitatem: <hi>surge, et ambula,</hi> 
+ostendit resurrectionem omnium. <hi>Exivit in monte
+orare,</hi> et descendit ad turbas, ostendit theoreticam,
+et actualem in unum.</p>
+<p>Quatuor beatitudines leguntur, quia quatuor virtutes
+cardinales continentur: caudes, Latine dicitur
+cordis: istae quatuor lenes, ostenduntur quatuor
+partes mundi. Item octo ad octo animas
+pertinet, quae fuerunt in arca Noe, per quas omnes
+genus humanum ostendit. <hi>Merces vestra multa est in
+gloria,</hi> id est, pro praedicatione, persecutione et
+patientia. <hi>Secundum haec faciebant patres eorum prophetis,</hi> 
+id est, odiebant, exprobrabant et ejiciebant
+<pb n="0571B"/>
+nomina eorum. <hi>Vae vobis divitibus! quia habetis consolationem
+vestram,</hi> et non Deo gratias agitis, non
+Deo, sed divitiis vestris. <hi>Vae vobis! cum benedixerint
+homines,</hi> id est, inimicis vestris. <hi>Nihil inde sperantes,</hi> 
+quod vos habetis date, ut in gloria recipiatis
+mercedem a Domino.</p>
+<p> <hi>Numquid potest caecus caecum ducere?</hi> id est, stultus
+stultum docere: <hi>ambo in foveam cadent,</hi> id est, in
+perditionem. <hi>Ibat in civitatem quod dicitur Naum,</hi> 
+ostendit post sanatum infirmum, quod suscitavit
+mortuum, quia infirmitas praecedit mortem. <hi>Filius
+unicus matris,</hi> id est, Adam de terra portatur a quatuor,
+id est, a quatuor elementis, unde homo est.
+Tangitur locus a Deo, id est, lignum crucis, quia
+periit Adam per lignum. Homo a terra portatur
+<pb n="0571C"/>
+quando sola terrena cogitat, sive quando aeger est,
+ambulare non potest; ab aqua portatur, quando
+luxuriare cogitat, sive quando pro nimio frigore
+corpus tangi non potest; ab aere portatur, quando
+omnia pro laude humana agit, sive quando pro aegritudine
+flare non potest; ab igne portatur, quando
+pro nimia febre, tangi non potest. Tres mortuos
+suscitavit Dominus, id est, filium unicum matris,
+et filiam principis, et Lazarum. Primum in domo, id
+est, in cogitatione: secundum in porta, id est, in
+verbo: tertium de monumento, id est, in opere. <hi>Qui minor est in regno Dei, major est illo,</hi> 
+ id est,
+Christus, quia angeli nati sunt: ut dicat, <hi>minuisti
+eum paulo minus ab angelis:</hi> tamen Christus major
+est Joanne regnante cum Patre. Justificata est sapientia
+a filiis suis, id est, <hi>populi et publicani justificaverunt
+Deum.</hi> </p>
+<p> <hi>Alabastrum unguenti,</hi> id est, corpus cum fide: <hi>stans retro,</hi> 
+ post ascensionem Domini: <hi>secus pedes,</hi> 
+id est, apostolorum: <hi>lacrymis rigabat,</hi> id est, charitas
+interna in Deo: <hi>capillis,</hi> id est, superfluos cibos,
+et vestimentum dare: <hi>osculabatur pedes ejus,</hi> 
+id est, cum omnibus pacem habere. <hi>Unus debebat
+denarios quingentos,</hi> id est, peccata gentium commissa
+<pb n="0572A"/>
+per quinque sensus: <hi>alius quinquaginta,</hi> id
+est, peccata Judaeorum. Ista mulier Maria Magdalena
+fuit, de qua ejecta sunt septem daemonia. <hi>Quis
+est qui peccata dimittit,</hi> id est, potentia divina et virtus.
+Ista Maria figurat Ecclesiam, de qua ejecit septem
+vitia, quod in septem dies peccavit homo.</p>
+<p> <hi>Vir quidam,</hi> id est, populus gentium: <hi>temporibus
+multis,</hi> id est, a principio mundi: <hi>vestimentum non
+induebatur,</hi> id est, fide: <hi>nec manebat in domo,</hi> id est,
+in Ecclesia: <hi>sed in monumentis,</hi> id est, consuetudo
+peccandi: <hi>catenis, et compedibus,</hi> id est, lex naturae
+et litterae: <hi>Sedentes,</hi> id est, in fide, post baptismum; <hi>vestitum,</hi> 
+ id est, in immortalitatem: <hi>ad pedes ejus,</hi> 
+id est, ad apostolos. <hi>Dimisit illum, et dixit, Redi in
+domum tuam,</hi> ostendit de theorica nos venire ad actuale.</p>
+<p>
+            <pb n="0572B"/> <hi>Mulier,</hi> id est, Ecclesia: <hi>fluxum sanguinis,</hi> id est,
+lex naturae: <hi>ab annis duodecim,</hi> id est, duae aetates. <hi>Tangit fimbriam vestimenti ejus,</hi> 
+ id est, credidit in
+minimum mandatum Christi. <hi>Quis est, qui me tetigit,</hi> 
+id est, qui me credidit: <hi>virtutem de me exisse,</hi> id est,
+ad probatum qui fidem habuit. Petrus, et Joannes,
+et Jacobus, id est, fides, spes, charitas: pater, id
+est, episcopus: mater, Ecclesia: castella et civitates,
+id est, servi, et domini. <hi>Narraverunt ei quae
+fecerant. Dies coepit declinare,</hi> id est, fieri nox. <hi>Dimitte
+turbam,</hi> Judaeos. <hi>Vos date illis manducare,</hi> id
+est, praedicate gentibus. <hi>Benedixit,</hi> id est, Evangelium; <hi>fregit,</hi> 
+ id est, ad litteram. <hi>Oportet filium hominis
+multa pati,</hi> id est, mori: navigantes ex politia
+<pb n="0572C"/>
+periculo navigii, qui tranquillitatem post vidit periculum:
+excessus ejus multa pati.</p>
+<p> <hi>Sequenti die,</hi> id est, in secunda lege: <hi>vir de turba
+exclamavit,</hi> id est, Abraham: <hi>filius unicus,</hi> id est,
+omne genus: <hi>subito clamans,</hi> id est, irascens: <hi>et
+elidit,</hi> in adulatione proximi: <hi>dissipat eum,</hi> id est,
+in desperatione: <hi>cum spuma,</hi> id est, cum stultitia. <hi>Manum super aratrum,</hi> 
+ id est, opus super Evangelium: <hi>retro,</hi> 
+ id est, in mundo: vomeres, id est, charitas:
+quatuor boves, id est, quatuor evangelistae. <hi>Designavit Dominus alios septuaginta,</hi> 
+ discipulos, sicut
+Moyses elegit septuaginta presbyteros de duodecim
+tribus, id est, ut septuaginta linguas, quae divisae
+erant per superbiam, in unam linguam, per humilitatem
+adunaret. <hi>Binos,</hi> animales in arca, et duo discipuli
+ad praedicationem, charitatem: ostendit novum
+et vetus Testamentum: corpus et anima, vir et mulier,
+et duo discipuli.</p>
+<p> <hi>Mitto vos sicut agnos inter lupos:</hi> Ego pastor, vos
+oves: lupi, id est, scribae et pharisaei. <hi>Daemonia
+subjecta sunt nobis,</hi> id est, quod in Lege non fuit, in
+ore: <hi>super serpentes,</hi> id est, super ethnicos, quia
+serpens non occidit, sed venenum doctrinae effundit: <hi>et scorpiones,</hi> 
+ quorum cauda et caput aequale
+<pb n="0573A"/>
+occidit: idem diabolus, qui initio et fine decipere
+vult. <hi>Homo descendebat,</hi> id est, mundus, qui anathema
+dicitur: <hi>in latrones,</hi> id est, daemones: <hi>dispoliaverunt
+illum,</hi> id est, de bona fide: <hi>flagellaverunt
+illum,</hi> id est, peccare fecerunt eum: <hi>semivivum reliquerunt,</hi> 
+id est, vivum corpus, conscientiam et animam
+mortuam. <hi>Sacerdos,</hi> id est, Aaron: <hi>Levita,</hi> id
+est, tribus Levi cum lege sua: <hi>Samaritanus,</hi> id est,
+Christus: qui est de suburbanis Samariae; ipse interpretatur <hi>custos,</hi> 
+ quia de Christo Deo, <hi>custodiens
+parvulos Dominus. Alligavit vulnera ejus,</hi> id est, per
+poenitentiam strinxit peccata: <hi>infundit oleo et vino,</hi> 
+severitate et suavitate Scripturae, praemio et poena: <hi>in jumentum suum,</hi> 
+ id est, in corpus suum; quia per
+passionem humanum genus perduxit <hi>ad stabulum,</hi> 
+<pb n="0573B"/>
+id est, ad Ecclesiam: <hi>duos denarios,</hi> id est, duas
+leges <hi>dedit stabulario,</hi> id est, ordo doctorum: <hi>quodcumque
+super erogaveris,</hi> id est, quodcumque feceris
+per diligentiam tuam de doctrina hominum: <hi>ego revertens,</hi> 
+id est, ad judicium, <hi>reddam tibi.</hi> </p>
+<p> <hi>Martha,</hi> id est, Ecclesia actualis. <hi>Maria,</hi> id est,
+Ecclesia theorica, quae verba Christi semper audit.
+Martha dixit, ut soror sua se adjuvasset, quia opus
+est activae vitae, ut ea contemplativa debeat adjuvari. <hi>Amice,</hi> 
+ id est, doctor: <hi>media nocte,</hi> id est, inopportunitate: <hi>tres panes,</hi> 
+ ostendit fidem Trinitatis. <hi>Amicus meus,</hi> 
+ id est, alius poenitentiam agens: <hi>de
+via,</hi> id est, de mundo: <hi>non habeo quod ponam ante
+eum,</hi> id est, non scio docere eum: <hi>ostium clausum,</hi> 
+id est, ostium coeli, quod non aperit, nisi charitas:
+<pb n="0573C"/> <hi>pueri mei mecum sunt,</hi> 
+ id est, virtutes coelestes. <hi>Quod deforis est, et intus,</hi> 
+ id est, fecit corpus, ipse
+fecit animam. <hi>Date eleemosynam, et omnia munda
+sunt:</hi> et si non dederitis, immunda sunt omnia quae
+habetis.</p>
+<p> <hi>Noli timere pusillus grex:</hi> id sunt Judaei, quia
+crediderunt, quod maledictus fuit in lege, qui pauper
+fiebat. <hi>Lumbi vestri praecincti:</hi> ostendit castitatem: <hi>lucernae ardentes,</hi> 
+ id est opera bona: <hi>ut cum
+venerit,</hi> id est, in dolore: <hi>et pulsaverit,</hi> id est, anima
+per mortem: <hi>et confestim aperiant,</hi> id est, semper
+paratum esse: <hi>transiens ministrabit illis,</hi> id est, post
+judicium vitam aeternam. <hi>Ignem veni mittere in terram,</hi> 
+id est, charitatem. Et illi Galilaei decem et
+octo significant, super quos ceciderit turris, id est,
+<pb n="0573D"/>
+Spiritus sanctus, quia Siloe <hi>missus,</hi> dicitur. <hi>Dimitte
+eam et hoc anno,</hi> id est, Evangelium: <hi>fodiam
+circa illam,</hi> id est, praedicem: <hi>coffinus stercoris,</hi> peccata
+confiteri: <hi>in futuro,</hi> id est, in diem judicii. <hi>Mulier,</hi> 
+ id est, humanum genus: <hi>spiritu infirmitatis,</hi> 
+id est, fide et opere: <hi>annos decem et octo,</hi> id est,
+duae leges, sive qui non impleverunt decem verba
+legis, et non crediderunt in resurrectionem, quia
+octavo die fit: per tres senos, ostendit, quod infirma
+fuit ante legem, sub lege, sub gratia. <hi>Inclinata
+ad terram,</hi> id est, terrena desideria: <hi>sursum
+<pb n="0574A"/>
+respicere,</hi> id est, quia coelestia per poenitentiam non
+requirebat: <hi>vocavit ad se,</hi> id est, per confessionem: <hi>et imposuit illi manum,</hi> 
+ id est, bona exempla: <hi>curata
+est,</hi> spes sanitatis: <hi>prima sabbati,</hi> id est, in futuram
+requiem. <hi>Dicite vulpi illi,</hi> id est, Herodes,
+quia diabolus animal est, interne habitat, vineam
+exterminat: ita Herodes diabolus exterminat vineam,
+ut dicitur, <hi>vineam de Aegypto transtulisti.</hi> </p>
+<p> <hi>Homo hydropicus,</hi> id est, humanum genus, fornicator: <hi>apprehensum sanavit,</hi> 
+ ostendit, quod tum impetus
+fornicationis sanatur. <hi>Homo,</hi> id est, Deus Pater: <hi>coena magna,</hi> 
+ id est, Evangelium: <hi>vocavit multos,</hi> 
+id est, Judaeos: <hi>misit servum suum,</hi> id est, Christum
+in carmen: <hi>parata sunt omnia,</hi> id est, quod de
+Christo prophetata sunt. <hi>Villam emi,</hi> id est, pro
+<pb n="0574B"/>
+avaritia ad Christum non veni: <hi>juga boum,</hi> id est, superbia:
+aliter juga boum, quinque sensus, vel quinque
+libri Moysi: <hi>mulierem duxi,</hi> id est, luxuriam. <hi>Pauperes et debiles,</hi> 
+ id sunt, qui cognoscunt peccata
+sua: <hi>ite in vias,</hi> id est, ad gentes: <hi>compellite intrare,</hi> 
+id est, per confessionem. <hi>Turrem aedificare,</hi> id est,
+Christum sequi: <hi>sumptus,</hi> id est, abrenuntiare
+mundo. <hi>Quis rex,</hi> id est, apostolos: <hi>committere bellum,</hi> 
+id est, compensationem operum: <hi>adversus
+alium regem,</hi> id est, adversus Christum: <hi>cum decem
+millibus,</hi> id est, cum operibus, quae sentit homo: <hi>cum viginti millibus,</hi> 
+ id est, cum operibus, quae sunt
+in occulto, et in palam: <hi>legationem mittit,</hi> id est,
+miserendo, eleemosynam dando: <hi>rogat, quae ad pacem
+sunt</hi> ut, est, <hi>non intres in judicio cum servo tuo,
+<pb n="0574C"/>
+Domine. In terra,</hi> id est, in divitias: <hi>in sterquilinium,</hi> 
+id est, in paupertatem. <hi>Mulier quaedam,</hi> id est,
+divitias: <hi>lucerna accensa,</hi> id est, Evangelium: <hi>drachma
+inventa in domo,</hi> id est, peccator in Ecclesia
+conversus.</p>
+<p> <hi>Homo quidam,</hi> id est, Deus Pater. <hi>Duos filios,</hi> Judaeos
+et gentes, quia Judaeis prius data est lex: <hi>da
+mihi portionem,</hi> id est, vitam praesentem: <hi>divisit
+substantiam,</hi> id est, dedit libertatem arbitrii utroque
+populo. <hi>Peregre profectus est,</hi> id est, a Deo: <hi>vivendo
+luxuriose,</hi> id est, idolis adorando; <hi>fame valida,</hi> id
+est, de verbo Dei: <hi>uni civium,</hi> id est, philosopho: <hi>in villa sua,</hi> 
+ id est, in mundo: <hi>pascere porcos,</hi> id est,
+ut more porcorum vixit: <hi>et de siliquis,</hi> id est, implere
+ventrem, et non impinguescere: <hi>porci,</hi> id est,
+<pb n="0574D"/>
+stulti. <hi>Mercenarii patris mei,</hi> id est, qui viliores sunt
+servi Dei: <hi>panibus saturantur:</hi> id est doctrina. <hi>Peccavi
+in coelo,</hi> ipsi dicunt hoc, qui diabolum patrem
+habent, qui peccavit in coelo. <hi>Misericordia motus,</hi> id
+est, venit in carne: <hi>ad servos suos,</hi> id est, ad apostolos: <hi>stola prima,</hi> 
+ fides, quam Adam perdidit: <hi>annulum,</hi> 
+id est, crux in fronte: <hi>calciamenta,</hi> id est,
+Evangelium: <hi>vitulum saginatum,</hi> id est, Christus ex
+duabus legibus. <hi>Mortuus erat,</hi> id est, Adam: <hi>revixit,</hi> 
+id est, per baptismum: <hi>perierat,</hi> id est, in desperatione; <hi>inventus est,</hi> 
+ id est, in spe. <hi>Filius senior,</hi> id est,
+<pb n="0575A"/>
+Judaei: <hi>in agro,</hi> id est, immundo desiderio: <hi>symphonia
+et chorus,</hi> id est, prophetia et Evangelium: <hi>duo servi,</hi> 
+ id est, Isaias, etc.</p>
+<p> <hi>Lazarus mendicus:</hi> nomen pauperis dicit, et divitis
+non; homines bonos scriptos in coelo, et malos
+non. <hi>Vulneribus plenus,</hi> id est, peccatis: dives Judaeos
+significat: pauper, gentes: canes, doctores, qui
+per linguam vulnera sanant. <hi>In sinu Abrahae,</hi> id est,
+in requie: <hi>sepultus in inferno,</hi> id est, in littera: <hi>elevans oculos suos,</hi> 
+ quia Judaei oculi fuerunt, id est,
+boni vivendo usque ad Christum: <hi>vidit Abraham:</hi> 
+sic erit post judicium de inferno, videbunt regnum
+Dei, ut majorem poenam habeant, a majore gaudio. <hi>Extremum digiti sui in aqua,</hi> 
+ id est, qui modicas
+eleemosynas dant: <hi>crucior in hac flamma,</hi> id est,
+<pb n="0575B"/>
+propria poena: <hi>chaos magnum,</hi> id est, confusio omnium
+rerum, sive vetus Lex, <hi>Recepisti bona in vita tua,</hi> 
+id est, bonum fecisti, recepisti: <hi>Lazarus mala,</hi> id
+est, quia vindictam de malis suis in vita sua
+non recepit. <hi>Quinque fratres,</hi> id est, quinque libri
+Moysi, observabant signum: <hi>ex mortuis resurrexerit,</hi> 
+id factum est, Christo resurgente: alii ex Judaeis,
+crediderunt. <hi>Si lapis moralis,</hi> id est, si gentiles ut
+equus molens non videt, cui servit, sic philosophus
+docet philosophiam, quae illi non prodest, sed sanctae
+Ecclesiae: <hi>auge nobis fidem,</hi> id est, dum auges
+mandatum.</p>
+<p> <hi>Huic arbori moro,</hi> id est, Evangelio, quod rubicundam
+Christi crucem nuntiat: sicut moro rubicundus
+est: <hi>eradicare,</hi> id est, e populo Judaico: <hi>et
+<pb n="0575C"/>
+transplantare,</hi> in populo gentili, id est, arbor moro:
+fructus ejus primus albus, postea rubicundus, deinde
+niger: ita diabolus, dum angelus albus fuit, niger
+in occasione Adae, rubeus in homicidio Cain et Abel. <hi>Duo molentes,</hi> 
+ ostendit duas Ecclesias, vel duo Testamenta:
+judex et vidua de semiplenis, et patientiam
+habebit in illis, sed non semper tacebunt. <hi>Duo
+ascenderunt,</hi> unus magnificabat sanctitatem suam et
+perdiderat eam: alter magnificabat peccata sua, et
+perierunt: <hi>jejuno bis in sabbato,</hi> id est, absque cibo
+et muliere. <hi>Quid faciam, ut vitam aeternam habeam?</hi> 
+id est, ut supra dictum, <hi>talium est regnum Dei:</hi> et ita
+Nicodemus similiter cogitabat, <hi>quomodo potest homo
+iterum renasci? Non occides,</hi> et reliqua: quare haec
+dixit, quia in ipso corruit. <hi>Cum appropinquaret Hierico,</hi> 
+<pb n="0575D"/>
+id est, cum venit ad incarnationem.</p>
+<p> <hi>Vir nomine Zachaeus,</hi> id est, Judaeus fuit, et Judaeos
+significat; interpretatur, <hi>justificatus,</hi> sicut Judaei
+se justificant: <hi>propter turbam,</hi> id est, divitiarum
+et vitiorum: <hi>in arbore,</hi> id est crucis: <hi>dimidium bonorum,</hi> 
+id est, substantiae meae: <hi>do pauperibus,</hi> id est, <hi>frange
+esurienti panem tuum: et si quid fraudavi, reddam
+quadrupulum:</hi> hoc in Lege de animabus dictum, et
+in Evangelio de omni creatura dicitur. <hi>Homo nobilis,</hi> 
+id est, Christus, <hi>abiit in regionem longinquam,</hi> id
+<pb n="0576A"/>
+est, in coelum: <hi>accipere regnum sibi,</hi> id est, regnum
+coeleste: <hi>et reverti ad judicium.</hi> Decem servi, id est,
+omne genus humanum: decem mna, decem verba
+legis: cives ejus, id est, Judaei.</p>
+<p> <hi>Miserunt legationem,</hi> id est, occisionem apostolorum:
+primus servus, et secundus ordo apostolorum.
+Mna uniuscujusque servi, id est, Scriptura: et similes
+sui, utrumque invenit. <hi>Lapides clamabunt,</hi> id
+sunt gentes: Judaei tacuerunt: <hi>flevit super eam,</hi> 
+ostendit nos flere peccata nostra: <hi>circumdabunt te,</hi> 
+id est, Romani circumdederunt eam: <hi>undique,</hi> id
+est, intus, et foras: <hi>ad terram,</hi> id est, in infernum: <hi>filius,</hi> 
+ id est, virtutes: quod faciebat in die, in
+nocte ruebat. <hi>Ingressus in templum,</hi> id est, quia die
+Dominico intravit in templum. <hi>Quaerebant eum perdere,</hi> 
+<pb n="0576B"/>
+ostendit novem servos, qui non negati sunt in
+ministeriis suis: <hi>homo quidam,</hi> id est, Deus Pater: <hi>plantavit vineam,</hi> 
+ id est, Judaeos: coloni, id sunt, legislatores: <hi>ipse peregre fuit,</hi> 
+ id est, omnes dimisit in
+libertate arbitrii sui: primum servum, id est, Isaiam:
+secundum, id est, Jeremiam: tertium, id est, Daniel: <hi>extra vineam,</hi> 
+ id est, extra Jerusalem. <hi>Quid faciet
+dominus vineae: venit et perdidit,</hi> id est, malus
+mala. <hi>Conquassabitur,</hi> id est, cruce conteret voluntates
+ejus: <hi>comminuet illum:</hi> id est, in vindicta crucis. <hi>Gens in gentem,</hi> 
+ id est, gens in Romanos: <hi>regnum in regno,</hi> 
+ id est, alii adversus Romanos: <hi>terrores,</hi> 
+ id est, quadrigae in aere audiebantur: <hi>signa erunt,</hi> 
+ ut fuit supra Jerusalem stella cum gladio
+igneo: <hi>contingunt in testimonio,</hi> id est, de Judaeis
+<pb n="0576C"/>
+ad Gentes. <hi>Ego do vobis os et sapientiam,</hi> in
+Moyse dicitur, <hi>Ostendit tibi Deus sapientiam.</hi> </p>
+<p> <hi>Capillus de capite non peribit,</hi> id est, mortalitate. <hi>Jerusalem calcabitur,</hi> 
+ id est, idola adorabuntur in ea: <hi>donec impleantur tempora gentium,</hi> 
+ id est, Judaeos
+conversos in finem mundi. <hi>Signa in sole,</hi> id est, litteram: <hi>sonus maris,</hi> 
+ id est, factum est mare Sodomiticum,
+pisces suos in terra jaciet. <hi>Venientem in
+nubibus coeli,</hi> id est, in prophetis et apostolis. <hi>Ficulnea
+et arbores,</hi> id est, synanoga et homines. <hi>In die
+docens in templum,</hi> id est, laboravit cum Judaeis: <hi>in
+nocte, in monte Oliveti,</hi> id est, requiescebat cum
+gentibus.</p>
+<p> <hi>Homo amphoram aquae portans,</hi> id est, Moyses et
+Joannes Baptista: <hi>domus coenaculi,</hi> id est, Ecclesia:
+<pb n="0576D"/> <hi>stratum,</hi> 
+ id est, fidem Trinitatis <hi>donec impleatur
+regnum Dei,</hi> id est, ministerium magnum: duo calices
+unum cum aqua, alterum cum vino, id est, cum
+mixtico aquae et vini in calice: vinum una aqua
+ostendit passionem per baptismum. <hi>Numquid aliquid
+defecit vobis,</hi> quando fiebat cum illis in carnem, id
+est, <hi>praecipiebat illis non habere curam saeculi:</hi> dum
+autem ab illis se separat, habere unicam fidem: <hi>emat gladium,</hi> 
+ id est, Legem: <hi>duo gladii,</hi> id sunt,
+duae Leges.</p>
+<p>
+            <pb n="0577A"/> <hi>Filius hominis sedens a dextris virtutis:</hi> ut <hi>Dixit
+Dominus Domino meo,</hi> et reliqua. <hi>In veste alba remisit
+eum ad Pilatum,</hi> id est, in fide Trinitatis: venit
+ad gentes, ad plebem Israel. <hi>Facti sunt amici,</hi> id est,
+uterque populus ad fidem Christi. Herodes significat
+populum gentium: Pilatus, Judaeos. Leviathan densi
+seduna, <hi>Barabbas</hi> filius diaboli dicitur. <hi>Flete super
+vos,</hi> id est, super gentem vestram: <hi>tunc incipient
+dicere,</hi> id est, plebs Israel: <hi>dicite montibus,</hi> id est,
+patriarchis: <hi>collibus,</hi> id est, prophetis. <hi>Dimitte illis,</hi> 
+id est, bibant sanguinem quem effuderint, ut fiant
+vasa misericordiae, quae sunt vasa irae. <hi>Nesciunt quid
+faciunt,</hi> et si scirent, Dominum majestatis numquam
+crucifixissent: quia per ignorantiam fecerunt. <hi>Hodie
+mecum eris in paradiso,</hi> id est, qui sequitur Christum,
+<pb n="0577B"/>
+tenebras non habet, sed lumen vitae.</p>
+<p> <hi>Joseph,</hi> id est, populus Israel: <hi>aromata, et unguenta,</hi> 
+id est, fides, spes, charitas: <hi>una sabbati,</hi> 
+id est, Evangelium, quod lucescit per noctem veteris
+Testamenti. Mulieres primae resurrectionem viderunt:
+aptum fuit, ut per ipsas prius salus cucurrisset,
+per quas prius accurrebat mors. <hi>Et ecce duo
+viri steterunt,</hi> in Matthaeo unus angelus, in Marco adolescens,
+in Joanne duo angeli, in Luca duo viri dicuntur,
+id est, multa itinera mulierum, et diversae
+sunt visiones: vel in unum, iterum et una visio et
+dissimiles sunt narrationes evangelistarum.</p>
+<p> <hi>Linteamina sola posita,</hi> ostendunt quod non indigent
+corpora vestimento post resurrectionem: <hi>secum
+mirans,</hi> id est, quod derelinquantur vestimenta.
+<pb n="0577C"/> <hi>Duo ex illis ibant,</hi> 
+ ostendit gentes, quia sic ostensus
+est illis, qui foris erant, sicut his qui intus erant: <hi>castellum,</hi> 
+ id est, mundum. <hi>Jerusalem,</hi> id est, coelestis: <hi>stadium,</hi> 
+ id est, octava pars de milliario: <hi>stadia</hi> 
+LX ostendit numerum dierum, in quibus factus
+est mundus. Nomen castelli Emmaus. <hi>Et ipse finxit
+se longius ire:</hi> id est, ad gentes: <hi>et cognoverunt in
+fractione panis,</hi> et non cognoverunt eum, cum praedicationem
+audirent. <hi>Evanuit ab oculis eorum:</hi> ostendit,
+quod non possumus tardare in theorica: <hi>et
+longius fuit ab eis,</hi> quando non cognoverunt, id est,
+quia longius possumus manere in actuali vita: <hi>cum
+aperiret nobis Scripturas. Pax vobis:</hi> nunc eos congregat
+in unam pacem. Quare non uno loco surrexit,
+et ascendit? quia honor descendit Jerusalem ad gentes.
+<pb n="0577D"/>
+Dominus hic implevit, quod ipse dixit, <hi>Orate
+pro persequentibus:</hi> dimisit.
+</p>
+        </div2>
+
+<div2>
+          <head>IN EVANGELIUM SECUNDUM JOANNEM.</head>
+<p> <hi>In principio erat Verbum,</hi> id est, quia omnia in
+ipso inchoantur et finiuntur. Verbum Patris filius
+apud Deum: quia filius apud patrem semper est. <hi>Deus erat Verbum,</hi> 
+ id est, Deus erat filius: <hi>hoc erat
+in principio apud Deum: omnia per ipsum facta sunt,
+et sine ipso factum est nihil:</hi> haec idola: <hi>quod est,
+in eo vita erat,</hi> hoc est, quia illi omnia antequam
+fiant, vivunt: <hi>vita erat lux hominum,</hi> lux et vita
+<pb n="0578A"/>
+Christus est: <hi>in tenebris lucet,</hi> id est, in populo Judaeorum
+per Legem et prophetas: Judaei eum non
+cognoverunt: <hi>erat lux vera, quae illuminat omnem hominem,</hi> 
+et reliqua: lux vera illuminat nascendo,
+nutriendo, vivendo, et per gratiam baptismi Spiritus
+sancti, illuminat scientiam: <hi>in mundo venit, mundum
+non cognovit,</hi> id est, populus Judaeorum: pars
+aliena, pars aliqua cognovit eum: <hi>in sua venit,</hi> in
+sua gente secundum carnem: <hi>sui eum non receperunt:
+quique eum receperunt, dedit potestatem filios
+Dei fieri:</hi> per fidem ex eo nati sunt per renovationem
+baptismi, et gratiam Spiritus sancti. <hi>Verbum
+caro factum est, et habitavit in nobis,</hi> id est, per assumptionem
+carnis: <hi>vidimus gloriam ejus,</hi> id est,
+per transfigurationem, et resurrectionem illius.</p>
+<p>
+            <pb n="0578B"/> <hi>Post me venit,</hi> ostendit, secundum carnem nativitatem: <hi>ante me factus est:</hi> 
+ id est, per ipsum facta
+sunt omnia; <hi>et quia prior me erat,</hi> et de plenitudine
+ejus nos omnes accepimus: nascendo, nutriendo,
+vivendo, gratiam pro gratia, veteris Testamenti
+gratia novi Testamenti. Item per fidem et charitatem:
+per litteram Legis, vel prophetiam: tres modi
+per gratiam baptismi gratiam aeternam. <hi>Filius qui
+est in sinu Patris,</hi> id est, in corde, vel in secreto: <hi>confessus est Joannes,</hi> 
+ non esse Christum: <hi>non negavit,</hi> 
+se praecursorem esse Christi. Aliter ostendit novum
+Testamentum: <hi>et ego nesciebam eum,</hi> ostendit
+Joannes non scire per baptismum Christi redemptum
+esse mundum, nam sciebat eum Filium Dei esse, et
+natum in carne.</p>
+<p>
+            <pb n="0578C"/> <hi>Rabbi, ubi habitas?</hi> id est, in qua doctrina commoveris,
+sive doces? <hi>venite,</hi> discite doctrinam meam,
+quia omnes vult venire ad se; <hi>apud eum manserunt
+die illo,</hi> ostendunt novum Testamentum, sive vitam
+praesentem: <hi>hora decima</hi> significat vespere mundi: <hi>in crastinum voluit exire in Galilaeam,</hi> 
+ id est, post
+resurrectionem suam ad gentes: sub fico, id est,
+sub Legis littera, vel synagoga: <hi>coelos apertos,</hi> id
+est, generi humano: <hi>angelos ascendentes, et descendentes,</hi> 
+id est, in ministerium Christi. <hi>Die tertio nuptiae
+factae sunt,</hi> id est, tertia lex: nuptiae copulatio
+Ecclesiae cum Christo intelligitur: Maria Jesu in
+nuptiis, ostendit synagogam: Jesus et discipuli
+ejus, figura Ecclesiae; <hi>deficiente vino,</hi> id est, defectio
+litterae Legis. <hi>Nondum venit hora mea,</hi> id est, nondum
+<pb n="0578D"/>
+venit tempus passionis Christi: <hi>sex hydriae,</hi> sex
+aetates, <hi>in vinum,</hi> Christus: <hi>Architriclinus</hi> Joannem
+ostendit, quod ante bibit Joannes passionem, quam
+Christus: <hi>aqua vinum factum,</hi> ostendit renationem
+et vetus Testamentum in novum. Aliter per aquam
+baptismum Joannis, per vinum passio Christi, item
+per vinum sanguis Christi, ut ipse ait, <hi>sanguis ejus
+verus potus est. Bonum vinum servare,</hi> ostendit mysterium:
+mysteria veteris Testamenti. Per oves vendentes,
+doctores ostendit, qui dona sacra vendunt;
+per oves homines simpliciter ostendit. <hi>Flagellum de
+<pb n="0579A"/>
+resticulis,</hi> id est, vindicta pro variis peccatis, unde
+ejiciuntur de Ecclesia. <hi>Jesus non credebat se ipsum
+illis,</hi> id est, pro parte carnis. <hi>Nicodemus nocte venit
+ad illum,</hi> per noctem ostendit litteram Legis, sive
+ignorantiam cordis, ut illustraretur a lumine scientiae
+Dei. <hi>Scimus quod a Deo venisti,</hi> ostendit eos,
+qui receperunt Christum per fidem: <hi>caro nascitur ex
+carne, et sanguine,</hi> ut vivat corporaliter in mundo,
+iterum renascitur anima ineffabiliter ex Spiritu
+sancto, ut vivat in aeternum.</p>
+<p> <hi>Spiritus ubi vult spirat,</hi> id est, quem vult illuminat,
+sicut dicit Apostolus, <hi>qui enim adhaeret Christo,
+unus Spiritus est. Vocem ejus audis,</hi> ostendunt illuminationem
+auris cordis; unde propheta ait, <hi>Audiam
+quid loquatur in me Dominus, Deus. Quod scimus,
+<pb n="0579B"/>
+loquimur, quod vidimus testamur,</hi> quod dicimus, scimus,
+ostendit per modos locutionis, sive tota Trinitas,
+vel Christus cum apostolis et prophetis: <hi>testamur,</hi> 
+id est, testimonium damus: <hi>testimonium
+nostrum non accipitis,</hi> id est, praedicationem nostram
+non creditis: Christus de coelo descendit assumendo
+carnem.</p>
+<p> <hi>Nemo ascendit ad coelum,</hi> nisi Christus; <hi>cum arbore,</hi> 
+id est, Ecclesia; <hi>sicut exaltatus serpens in deserto,</hi> 
+et Christus exaltatus est in ligno crucis:
+sicut illi percussi a serpentibus, per visum serpentis
+aerei liberabantur: ita et homo percussus a diabolo,
+qui credit passionem Christi, liberabitur. <hi>Venit in
+terram Judaeam,</hi> in terram confessionis: <hi>in Enon,</hi> 
+id est, nomen loci, ubi immolaverunt filios et filias
+<pb n="0579C"/>
+suas daemoniis, unde accepit nomen Gehenna: <hi>juxta
+Salim,</hi> quae interpretatur <hi>pacis,</hi> quam vocaverunt
+Jebus, unde acceperunt nomen Jebusei; <hi>nondum
+enim erat Joannes in carcere,</hi> ostendit, quia nondum
+erat consummatio Legis litterae. <hi>Illum oportet crescere,
+me autem minui:</hi> qui putabatur esse propheta,
+inventus est propheta. <hi>Quod vidi et audivi,</hi> secundum
+divinitatem, hoc testificatur: secundum divinitatem
+testimonium ejus nemo accepit. Hic totum pro parte
+ponitur; item credite, quia Deus verax est.</p>
+<p> <hi>Oportebat eum transire per Samariam,</hi> ostendit,
+sicut praedicavit Judaeis, praedicaret et gentibus: <hi>praedium,</hi> 
+ id est, agrum - fons ad fluendum, puteus
+ad potandum: <hi>Fatigatus Jesus ex itinere,</hi> ostendit veniendum
+per incarnationem super historiam Legis
+<pb n="0579D"/>
+litterae: per horam sextam fides Samaritanorum
+intelligitur, qui erant ferventes: <hi>mulier,</hi> id est, synagoga: <hi>haurire aquam,</hi> 
+ discere historiam Legis litterae: <hi>petit Jesus bibere,</hi> 
+ id est, petere fidem mulieris:
+puteus altus, id est, altitudo mysterii Legis: fons
+aquae salientis ad vitam aeternam, id est, praedicatio
+Evangelii ebulliente ex ore apostolorum, sive credentium. <hi>Quinque viros,</hi> 
+ ostendit quinque libros
+Moysi: <hi>et nunc quem habes, non est tuus,</hi> ostendit librum
+Josue. <hi>Reliquit hydriam suam,</hi> id est, pristinam
+conversationem: <hi>abiit in civitatem:</hi> ostendit
+<pb n="0580A"/>
+primitivam Ecclesiam quasi ad gentes, sive ad populum. <hi>Levate oculos vestros,</hi> 
+ id est, oculos fidei: <hi>albas messes,</hi> 
+ id est, corda fidelium: <hi>qui seminaverunt,</hi> 
+id est, prophetas: <hi>qui metunt,</hi> sunt apostoli. <hi>Mansit
+apud eos duos dies,</hi> id est, post duo Testamenta tradita
+Judaeis: <hi>abiit in Galilaeam,</hi> id est, ad gentes.
+Hic aliter, qui mortui sunt corporaliter, in futuro
+audiunt vocem ejus, et resuscitantur. Sicut habet
+in se vitam: ita et filius: quod dicitur, <hi>dedit filio,</hi> 
+hoc est, pro parte carnis. <hi>Qui bona fecerunt in resurrectionem
+vitae,</hi> hoc est, qui seipsum judicat, resurgit:
+et aliter, qui mortui sunt in peccatis, per
+conversionem fidei vivunt ad vitam: <hi>ipsi resurgunt
+ad judicium,</hi> qui hic male egerunt. Quod dicit, <hi>non
+facio a me quidquam,</hi> ostendit pro parte corporis:
+<pb n="0580B"/> <hi>sicut audio, et judico:</hi> 
+ judicium meum justum est: <hi>non quaero voluntatem meam, sed qui misit me Patris,</hi> 
+hic voluntatem suam posuit, pro membris.</p>
+<p> <hi>Si testimonium perhibeo de me, testimonium meum
+non est verum;</hi> sicut ait Salomon, <hi>Laudet te alienus,
+non os tuum. Neque vocem ejus audiunt umquam,</hi> 
+ostendit infideles, qui praedicationem ejus non receperunt. <hi>Ascendit in montem cum discipulis suis,</hi> 
+ id
+est, ad altiorem vitam ascendere tentans: Philippum,
+id est, ad probandum, non ad perdendum. <hi>Quinque panes,</hi> 
+ quinque libri Moysi; per ordeaceum,
+intelligitur asperitas Legis litterae: <hi>fenum multum,</hi> 
+perfectionem populi ostendit: <hi>ne quid pereat de
+reliquis,</hi> id est, nolite mittere doctrinam ubi non
+aedificat. <hi>Ascendit solus in montem,</hi> id est, ad Patrem;
+<pb n="0580C"/> <hi>descenderunt discipuli ad mare,</hi> 
+ hoc est ad gentes: <hi>ascenderunt in navem,</hi> 
+ id est, in Ecclesiam. <hi>Tenebrae
+factae sunt,</hi> id est, vesperascente mundo, aut impetum
+persecutionis post ascensionem Christi: <hi>remigantes,</hi> 
+id est, confugientes ad Christum.</p>
+<p> <hi>Jesum ambulantem super mare,</hi> id est, calcantem
+vitia mundi: <hi>turbas ascendentes in navem quaerentes
+Jesum,</hi> ostendit, ut omnes cum proprio labore requirant
+Christum. Manu dicitur apud Hebraeos, unde
+accepit nomen manna; apud Latinos hoc est panis
+vivus, sive corpus Christi transfiguratum mysterio.
+Tribus modis suscitatur homo, id est, de infidelitate
+ad fidem, de peccato ad poenitentiam, in novissima
+die corporaliter, in resurrectionem. <hi>Ego vivo propter
+Patrem,</hi> ostendunt secundum divinitatem; <hi>scenopegia,</hi> 
+<pb n="0580D"/>
+id est, fictio tabernaculorum. <hi>Vos ascendistis
+ad diem festum, ego non ascendo:</hi> vos quibus mundus
+delectatur, ego non ascendam, quia non sum de
+mundo. Die festo mediante, <hi>Ascendit Jesus Jerosolymam,</hi> 
+maxime incendente zelo Judaeorum: <hi>mea
+doctrina non est mea;</hi> et si mea, quomodo non mea?
+mea est, quae ex ore meo eis procedit: non est mea,
+quia <hi>quae a Patre audivi, haec loquor vobis.</hi> Aliter
+secundum carnem mea est, sed secundum divinitatem
+non est mea. <hi>Unum opus feci, et omnes miramini
+totum hominem sanum feci in sabbato,</hi> hoc est,
+<pb n="0581A"/>
+totum genus humanum in novo Testamento. <hi>Nolite
+judicare secundum faciem,</hi> id est, personam hominis
+nolite accipere. <hi>Nescitis unde sim,</hi> id est, secundum
+carnem.</p>
+<p> <hi>Adhuc modicum vobiscum sum,</hi> ostendit usque in
+passionem: <hi>quaeretis me et non invenietis,</hi> id est,
+corporaliter: <hi>et ubi ego sum, vos non potestis venire,</hi> 
+id est, per incredulitatem nisi per fidem. <hi>In novissimo
+autem die festivitatis,</hi> id est, peracta festivitate
+Judaeorum; <hi>qui sitit veniat, et bibat,</hi> id est, qui sitit
+verbum Dei veniat, et bibat doctrinam Evangelii: <hi>flumina de ventre,</hi> 
+ id est, doctrina de corde: <hi>fluent
+aquae
+vivae,</hi> id est, praedicatio Evangelii, quae donat
+perpetuam vitam: <hi>quia Jesus nondum erat honorificatus,</hi> 
+ostendit honorificationem passionis et resurrectionis:
+<pb n="0581B"/> <hi>reversi sunt unusquisque in domum suam,</hi> 
+ id
+est, in malitiam suam.</p>
+<p> <hi>Mulier in adulterio deprehensa,</hi> ostendit synagogam,
+quae adulteravit legem Moysi, secuta [ <hi>Suppl.</hi> est]
+eam traditionum paternarum, sive Ecclesiam ex
+gentibus, quae relinquens Deum, fornicata est cum
+daemonibus: <hi>qui adducunt eam in medio,</hi> ostendit Judaeos,
+qui accusatores sunt Ecclesiae Christi. <hi>Moyses
+mandavit lapidare: tu quid dicis?</hi> tentantes eum pro
+duabus causis, si dixisset lapidare, dixissent illi, non
+facit ille, quod docet, remittite ad nos: si dixisset
+non lapidari, dixissent: Contradictor Legis est. <hi>Jesus
+inclinans se deorsum,</hi> id est, de sedibus paternis in
+mundum ad redimenda peccata generis humani: <hi>digito
+scribebat in terra,</hi> ostendit peccata eorum:
+<pb n="0581C"/> <hi>erexit se,</hi> 
+ ut erigeret eos, qui incedebant in peccatis: <hi>iterum inclinans se, scribebat in terra,</hi> 
+ ostendit remissa
+peccata mulieris: <hi>remansit solus Jesus cum muliere
+in domo,</hi> id est, cum Ecclesia, in mundo. <hi>Qui
+sequitur me non ambulat in tenebris,</hi> ostendit non
+tantum gressus pedum, sed affectum cordis; non in
+tenebris, id est, ignorantiae, neque in tenebris peccatorum; <hi>sed habebit lumen vitae,</hi> 
+ id est lumen scientiae,
+et lumen perpetuum. <hi>Multa habeo de vobis loqui, et
+judicare,</hi> ostendit, quia si credideritis, multa vos docebo,
+et si non credideritis, multa loqui ad excusationem
+vestram.</p>
+<p> <hi>Ille ab initio homicida erat:</hi> quia semetipsum interfecit
+superbiendo; aliter primum hominem, quem
+Deus immortalem condidit, et ipsum fecit mortalem,
+<pb n="0581D"/>
+et per ejus suggestionem occisus est Abel. <hi>Quis ex
+vobis arguet me de peccato? Qui ex Deo est, Dei verba
+audit,</hi> id est, qui intelligit et facit: <hi>Samaritanus es,
+et daemonium habes,</hi> hic quod non fuit, nec habere:
+et quod erat, tacendo consensit. <hi>Ego gloriam meam
+non quaero, est qui quaerit, et judicet:</hi> Deus Pater:
+non quaero sicut simulatores faciunt, et injuste judicant. <hi>Abraham pater vester exsultavit ut videret diem
+meum: vidit, et gavisus est,</hi> 
+ id est, vidit fidem in
+spiritu, et vidit illum in persona angelorum: <hi>tres vidit,
+quasi unum salutavit,</hi> ubi dixit, <hi>Divertite, domini
+<pb n="0582A"/>
+mei, ad domum servi vestri, si inveni gratiam in oculis
+tuis. Amen, amen dico vobis,</hi> est amen geminatus intellectus,
+vere, sive, fideliter: annuntians novum et
+vetus Testamentum: <hi>ante Abraham ego sum:</hi> de divinitate
+locus est. <hi>Tulerunt lapides, ut jacerent in
+eum,</hi> id est, lapidea corda habentes: <hi>abscondit Jesus,</hi> 
+ostendit se absconsum a cordibus eorum. <hi>Et exivit
+de templo,</hi> id est, de populo Judaeorum. <hi>Jesus
+transiit per medium eorum, id est, abiit ad gentes.</hi> </p>
+<p> <hi>Vidit hominem caecum a nativitate,</hi> caecus humanum
+genus significat. <hi>Neque hic peccavit neque parentes
+ejus,</hi> ut intelligas hoc quod dixit neque peccavit:
+Adam primus creatus, ad videndum malum, clausos
+habuit oculos, cum transgressus fuit mandatum Dei:
+apertos oculos tenuit ad malum, et clausit ad bonum.
+<pb n="0582B"/>
+Quid igitur parentes nisi genus humanum, et instigatores
+vitiorum, aut ipsa vitia significantur? <hi>Me
+oportet operari,</hi> id est, predicare: <hi>donec dies est,</hi> id
+est, dum sum in mundo: <hi>veniet nox,</hi> id est, persecutio
+apostolorum, sive persecutio antichristi: <hi>nox
+quando nemo potest operari,</hi> id est, post uniuscujusque
+exitum. <hi>Exspuit in terram,</hi> id est, incarnationem
+Christi. <hi>Lutum fecit, linivit oculos meos:</hi> ostendit sicut
+primum hominem de limo terrae formavit: ita
+per eumdem genus luti reformavit genus humanum. <hi>Vade et lava ad natatoria Siloe,</hi> 
+ demonstrans baptismum:
+per parentes intelligitur diabolus seu vitia: <hi>qui dixerunt aetatem habet, ipse pro se loquatur,</hi> 
+ qui
+noluit hominem confiteri Christum: <hi>hunc nescimus
+unde sit,</hi> ostendit quia nesciebant ejus divinitatem.
+<pb n="0582C"/> <hi>In judicium ego veni in hunc mundum,</hi> 
+ ostendit, qui
+audit verbum, et recepit judicium, accepit ad condemnandum: <hi>ut qui non vident, videant,</hi> 
+ ostendit
+gentes, quae legem non acceperunt: <hi>et qui vident
+caeci fiant,</hi> id est, Judaei: qui videbant per legem
+caeci facti sunt, quia non crediderunt in Christum.</p>
+<p> <hi>Qui non intrat per januam,</hi> ostendit episcopos qui
+per praemia intrant, non per vocationem Dei, sive
+populi: pastores sunt ovium, qui pro lucro animarum,
+non pro ambitione saeculi sunt: <hi>huic ostiarius
+aperit:</hi> primus ostiarius Joannes Praecursor Christi:
+ scripturae scriptura divina: <hi>vocat nominatim,</hi> id
+est, <hi>novit Dominus qui sunt ejus: producit illas,</hi> in
+doctrinam, sive in regnum; <hi>ante illas vadit,</hi> id est,
+exemplum quod docuit prius fecit: praecedit illos in
+<pb n="0582D"/>
+regna coelorum; sive et omnes doctores boni praecedunt
+exemplis. <hi>Vocem meam audiunt,</hi> id est, doctrinam: <hi>alienum non sequuntur,</hi> 
+ id est, fidem et
+doctrinam haereticorum. <hi>Quotquot venerunt fures
+fuerunt, et latrones,</hi> id est, pseudoprophetae, qui
+fuerunt, et erunt tempore antichristi. <hi>Per me si quis
+intraverit, salvabitur,</hi> hoc est, qui per doctrinam
+Christi salvabitur, <hi>ingredietur,</hi> per poenitentiam in
+Ecclesiam: et egreditur, de praesenti saeculo ad regnum
+Dei. Aliter, egredere contra haereticos expugnandos. <hi>Fur non venit, nisi ut occidat et perdat,</hi> 
+<pb n="0583A"/>
+isti sunt ordines sacerdotum, qui pro gratia turpi
+lucri, non pro lucro animarum ingrediuntur. <hi>Ego
+veni, ut vitam habeatis,</hi> id est doctrinam meam: <hi>et
+abundantius habeatis,</hi> id est, vitam aeternam: <hi>mercenarius,</hi> 
+est qui pro lucro terreno docet: <hi>vidit lupum,
+et fugit,</hi> id est, diabolum, vel haereticum. <hi>Alias oves
+habeo, quae non sunt ex hoc ovili,</hi> gentes ostendit: sit <hi>unus pastor,</hi> 
+ id est, Ecclesia, et Christus: hic lapis
+angularis inter medium parietem, qui fit utraque
+unum.</p>
+<p> <hi>Potestatem habeo ponendi animam meam, et iterum
+sumendi eam:</hi> ostendit pro parte carnis. <hi>Pater quod
+dedit mihi majus est omnibus,</hi> ostendit Christum,
+vel Spiritum Dei majorem esse omnibus operibus
+saeculi. <hi>Ego dixi, Dii estis,</hi> tribus modis dicitur, id
+<pb n="0583B"/>
+est essentialiter, qui semper est, id est, Deus: nuncupative,
+dii estis: false deos dicit daemones, sive
+idola. <hi>Abiit trans Jordanem,</hi> id est, ad gentes, <hi>ubi
+Joannes primum baptizans, et mansit ibi,</hi> ostendit
+Ecclesiam. Lazarus figurat Judaeos quia Judaei infirmi
+erant a fide Christi: Martha et Maria doctrinam
+bonorum Judaeorum ostendit. <hi>Haec infirmitas
+non est ad mortem,</hi> ostendit, quia qui mortui sunt
+hominibus, Deo vivent: <hi>mansit ibi duos dies,</hi> id est,
+duo Testamenta. <hi>Eamus iterum in Judaeam,</hi> reversam
+fidem in Judaeos per Eliam et Enoch in finem
+mundi: <hi>duodecim horae sunt diei,</hi> dies Christus est:
+duodecim horae, duodecim apostoli: <hi>si quis ambulaverit
+in die non offendit:</hi> in die, id est, in doctrina
+Christi, aut apostolorum, non offendit in peccato:
+<pb n="0583C"/> <hi>quia lucem hujus mundi videt,</hi> 
+ id est, Christum per
+scientiam videt. <hi>Si quis ambulaverit in nocte, offendit,</hi> 
+per noctem intelliguntur tenebrae peccatorum,
+sive ignorantia cordis. <hi>Non eram ibi,</hi> ostendit
+praesentiam carnis: sciebat mortuum esse, id est,
+quia omnia novit: 1º in domo archisynagogi, 2º filium
+viduae in portam civitatis, 3º Lazarum de
+monumento: in domo, id est in corde: in porta,
+id est, in ore: in monumento, id est, opere: per
+eadem moritur homo, et per easdem resuscitabitur. <hi>Martha, ut audivit quia Jesus venit, obviavit ei:</hi> 
+ hic
+Martha significat Ecclesiam, quae obviavit Christo
+per fidem: <hi>Maria domi sedebat,</hi> contemplationis vitam
+ostendit. <hi>Qui credit in me, et mortuus fuerit, vivet:</hi> 
+sive corporaliter, sive in peccatis per poenitentiam:
+<pb n="0583D"/> <hi>omnis qui vivit, et credit in me,</hi> 
+ qui hic in bonis operibus
+vivit in Christo: <hi>Non morietur in aeternum. Lacrymatus
+est Jesus,</hi> ostendit sicut verus Deus, et
+verus homo exemplum compassionis; <hi>ligatis manibus
+et pedibus,</hi> ostendit vincula peccatorum: <hi>faciem
+sudario ligatus,</hi> id est, velamen super corda Judaeorum: <hi>solvite illum,</hi> 
+ id est, per praedicationem fidei.
+Judaei quanto majora signa videbant, tanto magis obcaecabantur. <hi>Tollent locum et gentem,</hi> 
+ locum Jerosolymam
+possident Romani et gentes, quae dispersae
+sunt per regiones. Princeps causas dixit, <hi>expedit
+unum hominem mori, quam tota gens pereat,</hi> quia
+<pb n="0584A"/>
+ministerium Dei habebat prae manibus et Spiritum
+Dei, hoc locutus est: <hi>ut filios Dei, qui divisi erant,
+congregaret in unum,</hi> in toto mundo.</p>
+<p> <hi>Martha ministrabat,</hi> ostendit activam vitam. <hi>Lazarus
+discumbens cum Jesu,</hi> significat Ecclesiam: <hi>Maria
+accepit libram unguenti:</hi> ita et totus mundus quod
+intelligitur, corda fidelium. Per unguentum odorem
+confessionis; Maria Ecclesiam significat: <hi>unxit pedes
+Jesu,</hi> id est, per confessionem poenitentiae: <hi>domus repleta est ex odore unguenti:</hi> 
+ ita et totus
+mundus repletus est de passione et resurrectione
+Christi. <hi>Ut audivit turba, quod Jesus venisset, acceperunt
+ramos palmarum, obviam Jesus exierunt,</hi> ostendit,
+quia tres secundum adventum post resurrectionem
+rapiuntur in aera cum Domino. <hi>Invenit asinum,</hi> 
+<pb n="0584B"/>
+per asinum populum gentilium ostendit: <hi>sedit super
+eum,</hi> id est, per confessionem fidei. <hi>Noli timere,</hi> 
+perditionem tuam: <hi>quia Salvator tuus venit, filia Sion,</hi> 
+ostendit congregationem fidelium ex Judaeis et Gentibus. <hi>Totus mundus post eum abiit,</hi> 
+ quia per passionem
+et resurrectionem suam totum mundum de
+peccato redemit: et secutus est eum. <hi>Accesserunt
+ad Philippum, et rogabant, ut viderent Jesum,</hi> ostendit
+gentes per praedicationem apostolorum conversas
+ad fidem: <hi>granum tritici,</hi> figuram Christi tenet: <hi>si
+mortuum fuerit,</hi> multa grana affert: sic et Christus.
+. . . . multiplicavit Ecclesiam suam.</p>
+<p> <hi>Clarificavi, et iterum clarificabo,</hi> id est, clarificasti
+illum in resurrectione Lazari, iterum clarifica illum
+in sua resurrectione: <hi>princeps mundi mittitur foras,</hi> 
+<pb n="0584C"/>
+id est, diabolus ejectus de potestate mundi per passionem
+crucis. <hi>Ambulate dum lucem habetis,</hi> id est,
+dum Christum corporaliter et spiritualiter vobiscum
+habetis: <hi>ne tenebrae vos comprehendant,</hi> id est, tenebrae
+ignorantiae et persecutiones peccatorum. <hi>Abscondit
+ab eis,</hi> id est, corporaliter, sive spiritualiter. <hi>Domine, quis credidit auditui nostro?</hi> 
+ quis pro raritate
+ponitur, sive pro difficultate: auditus, fides est,
+quam per Spiritum sanctum audivimus: <hi>brachium
+Domini,</hi> Filius Dei est: <hi>cui revelatum est,</hi> id est, aliqua
+pars: ex Judaeis revelatum ex gentibus, id est, <hi>qui credit in me,</hi> 
+ non solum secundum humanitatem,
+sed secundum divinitatem, aliter non solum in me,
+sed et in Patre, <hi>quia ego in Patre, et Pater in me. Qui
+videt me, videt qui me misit;</hi> ac si aperte dixisset,
+<pb n="0584D"/>
+qui vidit me verum hominem esse, et credit, me verum
+Deum esse, videt et Patrem secundum divinitatem.</p>
+<p> <hi>Non veni ut judicem, sed ut salvificem mundum,</hi> ostendit, quod per effusionem sanguinis redimeret
+mundum: <hi>dilexi vos,</hi> quia eram in mundum: <hi>usque
+in finem dilexit:</hi> exemplum dedit, ut omnes in Dei
+veritate permaneant usque in finem. <hi>Coena facta,</hi> 
+ostendit passionem Christi: Sicut post coenam prandium
+non fit: sic Christus postquam semel passus
+est, non ostendit se iterum passurum: <hi>surgens a
+coena,</hi> ostendit passionem nostram, resurrectionem,
+<pb n="0585A"/>
+sive ascensionem: <hi>ponit vestimenta sua,</hi> ostendit,
+quia deponenda erant vestimenta ejus ad crucem.</p>
+<p>
+            <note>(Incipit capitulatio.)</note> <hi>Accipiens linteum, praecinxit
+se linteo,</hi> id est, mortificatio ipsius: <hi>mittit
+aquam in pelvim,</hi> ostendit gratiam baptismi: <hi>coepit
+lavare pedes discipulorum suorum, et extergere linteo,</hi> 
+per lavationem pedum, baptismum apostolorum intelligitur,
+per extersionem lintei ostendit per passionem
+Christi extersionem peccatorum. <hi>Non lavabis
+pedes mihi in aeternum,</hi> pavore perterritus dicebat: <hi>si non lavero te, non habebis partem mecum,</hi> 
+ ostendit,
+qui non est lavatus per baptismum, et per confessionem
+poenitentiae, non habebit partem apud Dominum: <hi>accepit vestimenta sua,</hi> 
+ iterum ostenditur, quod revertetur
+ad Judaeos in finem mundi: <hi>non est servus
+<pb n="0585B"/>
+major domino suo, neque apostolus eo major, qui
+misit illum,</hi> id est, ego patior, et vos patimini.
+Aliter si ego me humilio usque ad vestigia vestra:
+ita et vos humiliate vos omnibus: <hi>levabit contra
+me calcaneum,</hi> id est, calcaneum extrema pars membri
+est.</p>
+<p> <hi>Et per buccellam introivit in eum Satanas,</hi> id est, sicut
+Apostolus ait, <hi>qui indigne accipit Corpus Domini,
+et sanguinem ejus, judicium manducat et bibit.
+Praeceptum novum do vobis, ut et diligatis invicem:</hi> in
+Vetere dicitur, <hi>diliges amicum, et odio habebis inimicum.</hi> 
+Dominus dicit, <hi>diligite inimicos vestros:</hi> hoc
+est praeceptum novum: <hi>non conturbetur cor vestrum,</hi> 
+hic praedicat apostolis de passione sua: <hi>credite in
+Deum, et in me credite, quia Filius Dei sum.</hi> </p>
+<p>
+            <pb n="0585C"/> <hi>Credite, in domo Patris mei,</hi> id est, in Ecclesia, <hi>mansiones multae sunt,</hi> 
+ id est, sicut in uno homine
+sensus divisus est: ita in Ecclesia, quae est corpus
+Christi, gratiae multae sunt: <hi>vado parare vobis locum,</hi> 
+id est, parabo vobis vitam, sicut Apostolus: <hi>advocatum
+habemus apud Patrem, qui interpellat pro nobis.
+Ego sum via et veritas, et vita,</hi> via sine errore
+Christus est, veritas sine falsitate, vita sine morte
+ipse est.</p>
+<p> <hi>Amodo nostis eum et vidistis eum,</hi> id est, quem
+cognoverunt oculis corporis, et cognoverunt oculis
+cordis, secundum divinitatem per illustrationem
+Spiritus sancti: <hi>majora horum facit,</hi> id est, quia
+Christus per fimbriam mulierem sanavit: apostoli
+vero per umbram infirmos curabunt. ( <hi>Explicit
+<pb n="0585D"/>
+Passio.</hi> )</p>
+<p> <hi>Rogabo Patrem meum, et alium Paraclitum dabit
+vobis:</hi> per bis spiritum acceptum dilectio Dei, et
+proximi intelligitur: <hi>spiritum veritatis, quem mundus
+accipere non potest,</hi> id est, qui mundum diligit,
+non accipit illum: <hi>non relinquam vos orphanos,</hi> id
+est, non relinquam vos secundum divinitatem: <hi>in
+illa die cognoscetis,</hi> id est, in futuro, sive in resurrectione
+Christi. <hi>Ego in Patre,</hi> id est, secundum divinitatem: <hi>vos in me,</hi> 
+ quia membra mea estis; <hi>et ego
+in vobis,</hi> id est, in dilectione cordis vestri: <hi>manifestabo
+ei meipsum,</hi> id est, credentes in divinitatem: <hi>mansionem apud eum faciemus:</hi> 
+ sicut ipse ait, <hi>ubi
+duo vel tres congregati fuerint in nomine meo, ibi sum
+<pb n="0586A"/>
+et ego;</hi> et reliqua: <hi>pacem meam do vobis,</hi> id est, sicut
+ego patienter suffero omnia, et vos patientiam habetis: <hi>pacem meam relinquo vobis,</hi> 
+ id est, sicut ego
+passus sum, ita et vos patiemini: <hi>non sicut mundus
+dat pacem, ego do vobis;</hi> mundus interruptam pacem
+dat, Deus aeternam dat: <hi>venit princeps mundi ad me,
+nihil in me invenit,</hi> id est, diabolus venit ad crucem,
+et in Domino non invenit peccatum: quaesivit capere,
+captus est ab eo: <hi>sicut praecepit mihi pater, sic
+facio,</hi> misit illum pater, ut sanguinem suum funderet
+pro genere humano, et ita fecit: <hi>ego sum vitis
+vera,</hi> unde perfluit sanguis, et aqua; <hi>et pater meus
+agricola est,</hi> id est, cultor Ecclesiae; <hi>vos palmites,</hi> id
+est, apostoli sive fideles Ecclesiae: <hi>sicut palmes non
+potest a se fructum ferre, nisi manserit in vite,</hi> sic
+<pb n="0586B"/>
+et unusquisque non fert fructum, nisi manserit in
+Christo.</p>
+<p> <hi>In hoc clarificatus est Pater meus, ut fructum primum
+afferatis,</hi> id est, sicut praedicationem ego et
+passionem fructificavi, ita et vos facite: <hi>sicut dilexit
+me Pater, et ego dilexi vos,</hi> id est, sicut misit me Pater
+praedicare, et pati, et ego mitto vos: <hi>majorem charitatem
+nemo habet,</hi> et reliqua: dilectio fortior est
+morte; ego per dilectionem patior pro vobis, et vos
+patimini pro Ecclesia: <hi>omnia quae audivi a Patre meo
+nota feci vobis,</hi> id est, praecepta Evangelii: <hi>elegi vos
+de mundo,</hi> id est de mundanis actibus: <hi>non estis de
+mundo,</hi> id est, quia non diligitis mundum: ut ait
+Salomon, talis est mulier adultera, quae cum comederit,
+tetigit os suum, dicit, non sum operata malum:
+<pb n="0586C"/>
+figurat Ecclesiam ex gentibus, quae per confessionem
+abstersit se de immunditia peccatorum. <hi>ab
+initio mecum estis,</hi> id est, ab initio praedicationis.</p>
+<p> <hi>Si ego non abiero, Paraclitus non veniet ad vos: cum
+venerit Paraclitus, arguet mundum de peccato,</hi> id est,
+qui non credit in me, credat per praedicationem
+Evangelii: <hi>de judicio autem,</hi> quia princeps mundi
+judicatus est: <hi>arguet de peccato,</hi> id est, ut per praedicationem
+vestram convertantur ad poenitentiam: <hi>de justitia,</hi> 
+ ut sicut diligit proximum, diligat et Deum
+ex toto corde: de judicio, ut quidquid vultis, ut faciant
+vobis homines, et vos facite illis: haec enim est
+Lex et Prophetae.</p>
+<p> <hi>Modicum non videbitis me,</hi> id est, dum jacui in sepulcro: <hi>modicum iterum, et videbitis me,</hi> 
+ id est, per
+<pb n="0586D"/>
+resurrectionem: <hi>venit hora quando non in proverbiis
+loquar vobiscum, sed palam de Patre manifestabo vobis,</hi> 
+id est, per resurrectionem: <hi>in illa die in nomine
+meo petetis,</hi> id est, quia ascendo ad Patrem, resurgendo
+per potestatem. <hi>Pater diligit vos,</hi> quia diligitis
+me: <hi>relinquo mundum et vado ad Patrem,</hi> id est, per
+praesentiam corporis, nam secundum divinitatem
+non relinquit mundum: <hi>pressuram habetis,</hi> id est, a
+mundanis hominibus tribulationem: <hi>ego vici mundum,</hi> 
+id est, alligavi fortem in mundo, qui est diabolus.</p>
+<p> <hi>Venit hora, Pater, ad clarificare filium tuum,</hi> id est,
+per resurrectionem: <hi>ut filius clarificet te,</hi> id est, per
+filium convertantur, et credant: <hi>ego te clarificavi super
+<pb n="0587A"/>
+terram,</hi> id est, notum feci omnibus apud te: <hi>manifestavi
+nomen tuum hominibus,</hi> ostendit, quod secundum
+divinitatem cum Patre erat, et corporaliter in
+terra: <hi>quos mihi dedisti de mundo tui erant,</hi> in praescientia
+ab initio tui erant: <hi>mihi eos dedisti,</hi> id est,
+ad docendum: <hi>et sermonem tuum servaverunt,</hi> id est,
+in fide permanserunt. <hi>Ego pro eis rogo, non pro
+mundo,</hi> quia scit Deus, qui sunt ejus: <hi>omnia tua mea
+sunt, et mea tua sunt: et clarificatus sum in eis,</hi> id
+est, in iisdem gentibus manifestatus sum, id est, quia
+crediderunt in me: in mundo sum corporaliter, et
+in mundo non sum corporaliter; <hi>et pro eis sanctifico
+meipsum,</hi> id est, per martyrium et resurrectionem: <hi>ego claritatem, quam dedisti mihi, dedi eis,</hi> 
+ id est,
+praecepta divina. <hi>Exivit cum discipulis suis trans torrentem
+<pb n="0587B"/>
+Cedron,</hi> ostendit impetum persecutionis. <hi>Iterum
+transiens Jesus cum discipulis suis,</hi> id est, de
+mundo ad Patrem, et de Judaeis ad gentes. <hi>Venerunt
+cum laternis et faculis,</hi> id est, ipsi sibi accenderunt
+lumen poenale: <hi>adduxerunt eum ad Annam,</hi> Anna <hi>gratia Dei</hi> 
+ interpretatur, qui gratia Dei acceperat
+principatum sacerdotis; sed illa visa est ostiaria,
+quae introduxit Petrum in atrium, significat primitivam
+Ecclesiam: <hi>exprobravit eum,</hi> quia Dei filium se
+esse dixisset, certe, <hi>non rapinam arbitratus est se esse
+aequalem Deo, sed semetipsum exinanivit, formam servi
+accepit.</hi> </p>
+<p> <hi>Jesus bajulans crucem suam:</hi> exemplum dedit sicut
+ipse dixit: <hi>qui vult post me venire, abneget semetipsum,</hi> 
+et reliqua; duo latrones crucifixi erant cum
+<pb n="0587C"/>
+Jesu; qui permansit unus in perfidia sua, ostendit
+Judaeos; qui confessus est, significat gentes: <hi>scriptum
+erat in titulo rex Judaeorum,</hi> id est, rex confessorum.
+Fecerunt quatuor partes de vestimentis Jesu: <hi>quatuor milites,</hi> 
+ id est, quatuor evangelistae <hi>vestimenta
+divisa,</hi> id est, praedicationem, incarnationem, passionem,
+et resurrectionem, quae praedicaverunt in
+quatuor partibus mundi. Tunica autem inconsutilis
+desuper contexta, ostendit quia divinitas in Patre
+et Filio inseparabilis est: <hi>non scindamus eam, sed
+sortiamus de illa, cujus erit,</hi> ostendit, quia viri catholici
+non scindunt unitatem divinitatis.</p>
+<p> <hi>Mulier, ecce filius tuus: discipulo, ecce mater tua:</hi> hic virginem commendavit, ut incorruptam servaret: <hi>non fregerunt crura Jesu,</hi> 
+ id est, quod figuratum
+<pb n="0587D"/>
+ante fuerat, per agnum in Aegypto: non crudum,
+nec coctum aqua, sed assum tantum igni, ostendit
+passionem Christi; baculum in manu, ostendit crucem
+Christi, de mundo ad Patrem: <hi>non comminuetis
+ex eo,</hi> ostendit, ut non fieret infracta crux Christi: <hi>lancea latus ejus punxerunt, ut impleretur Scriptura:
+viderunt in quem pupugerunt.</hi> </p>
+<p> <hi>Exivit sanguis et aqua:</hi> sicut ex latere Adae sumpta
+est Eva, ita ex latere Christi exivit redemptio Ecclesiae:
+per sanguinem remissio: per aquam baptismum. <hi>Duo discipuli currentes, Petrus et Joannes,</hi> 
+ ostendit
+duos populos currentes, Judaeos per legis litteram,
+gentes per legem naturae.</p>
+<p> <hi>Joannes praecucurrit citius, vidit linteamina posita,
+<pb n="0588A"/>
+et non introivit:</hi> Judaei per Legem et Prophetas viderunt
+Christum venturum, et adventum ipsius non
+receperunt. <hi>Venit Petrus sequens eum: vidit linteamina,
+et introivit,</hi> ostendit gentes, quae in adventum
+Christi, sive doctrinam illius: per linteamina incarnatio
+Christi intelligitur: per sudarium mysterium
+divinitatis intelligitur: sudarium non cum linteaminibus,
+sed separatim in unum locum involutum, ostendit,
+quia divinitas longe est remota a sensibus
+humanis, in unum locum, qui sunt universalis:
+tunc introivit et alius discipulus, qui prius venerat
+ad monumentum, ostendit Judaeos reversos ad fidem
+in finem mundi: angeli sedentes ad caput, et
+ad pedes, ostendit initium, et finem.</p>
+<p> <hi>Dixit Maria, nescio ubi posuerunt eum,</hi> ostendit secundum
+<pb n="0588B"/>
+carnem: <hi>diligebat mundum,</hi> et per fidem
+credebat, quod dixit Maria, ostendit cogitationem
+vocis: quia per dilectionem proximi cognoscit homo
+Deum: <hi>dixit Jesus, noli me tangere,</hi> id est, in corde
+tuo: <hi>tibi non ascendi,</hi> per divinitatem: discipuli piscantes
+totam noctem nihil ceperunt: piscatores doctores
+veteres, in nocte ostendit ante adventum
+Christi nullos ad perfectionem per praedicationem
+Legis veteris venisse. <hi>Mane autem facto,</hi> ostendit
+factum adventum Christi: <hi>mittite in dexteram partem,</hi> 
+id est, mittite praedicationem in gentibus. <hi>Erat
+enim Petrus nudus,</hi> id est, nudi erant a fide Christi: <hi>tunica succinxit se,</hi> 
+ fidem Ecclesiae: <hi>misit se in mare,</hi> 
+id est, in fluctuationes, et amaritudines mundi per
+dilectionem Christi: <hi>alii discipuli navigio venerunt,</hi> id
+<pb n="0588C"/>
+est, in Ecclesia, fluctuationem mundi calcantes: <hi>viderunt
+prunas, et piscem, et panem positum;</hi> per piscem
+ostendit fidem, per prunas calorem charitatis,
+per panem verbum divinum: <hi>trahentes rete in terram,</hi> 
+per littora ostendit finem mundi: <hi>plenum magnis piscibus,</hi> 
+id est, plenitudo et magnitudo Ecclesiae, per
+remissionem peccatorum: per tres, ostendit trinitatem: <hi>indivisum rete et non scissum,</hi> 
+ id est, Ecclesiam
+in futuro incorruptam: <hi>manducavit Jesus post resurrectionem,</hi> 
+ostendit veram incarnationem corporis,
+ut credentes crederent.</p>
+<p> <hi>Dixit Jesus, Simon Joannis, amas me,</hi> ostendit, sicut
+ter negavit, ut ter confiteretur fidem Trinitatis: <hi>pasce oves meas,</hi> 
+ id est, in Ecclesia: <hi>ingressus Jesus
+januis clausis,</hi> ostendit quia clausis ingressus est januis
+<pb n="0588D"/>
+uterum (sic et omnes sancti post resurrectionem
+induunt spiritale corpus, ubique sine metu ingredi
+possunt), unde integer, et incorruptus matrimonio:
+tres testificant hanc sententiam.</p>
+<p> <hi>Discipulus, quem amabat Jesus:</hi> Secunda virtus
+est, quod fecit Jesus in Cana Galileae, vinum de aqua
+expressit: <hi>opus paratum</hi> virginitatem Joannis ostendit,
+quia illi sponsa conjuncta est: testimonium, quo
+commendavit Jesus matrem suam Joanni. Maria Ecclesiam
+figurat, Joannes principatum, sicut fuit Joannes
+virgo matrimonio, sic fuit incorruptus et morte:
+Joannes genealogiam de divinitate narrat, nam alii
+de homine narrant: de divinitate Joannes, dicit, <hi>In
+principio erat Verbum.</hi> Iste jacebat super pectus Jesu,
+<pb n="0589A"/>
+et scientia divinitatis, quae fuerat in pectore Jesu,
+ascendit Joanni de conjunctione duorum pectorum.
+Insita arbor in altera, facit fructum arboris alterius,
+in qua plantatur. Si secundum ordinem canonis iste
+liber Matthaeo praemittendus esset: et quod in novissimam
+positus partem, est quia terra primum sanctificata
+<pb n="0590A"/>
+est, deinde aqua, et postea novissime ignis,
+quia clarior est, subtilior: item in similitudinem
+duarum legum, id est, vetus et nova: vetus prius
+tradita erat, nova tamen clarior est, et major, quia
+de coelestibus discernit, et abundantior ea, quod ad
+Evangelium Joannis pertinet ex supra dictis.
+</p>
+</div2>
+      </div1>
+</body>
+  </text>
+</TEI>
