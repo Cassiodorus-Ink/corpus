@@ -1,32 +1,40 @@
 # Tag Corrections
 
 This document catalogues non-TEI and incorrectly-cased element names found in
-the corpus XML files, and the intended correction for each.  All are encoding
-errors — HTML elements or uppercase variants of TEI elements that crept in
-during preparation of the source texts.
+the corpus XML files, and the intended handling for each.
 
-A correction script (`scripts/fix_tags.py`, to be written) should apply these
-transformations to the affected files.  After correction, `check_corpus.py
---text-loss` should report no further TL-7 findings for these tags.
+Two approaches are used depending on the case:
+
+- **Handle in tei2epub** (preferred where the tag is consistent across files):
+  the XML is left unchanged and the parser is taught to recognise the tag.
+- **Fix in XML** (TOFIX entries): for file-specific encoding accidents where
+  the tag has idiosyncratic meaning or structure that requires individual
+  inspection.
+
+The four global tei2epub fixes (`<P>`, `<B>`, `<b>`, `<LACUNA>`) were
+implemented in `tei2epub/parse.py` in April 2026.  All 1622 EPUBs were
+rebuilt.  `check_corpus.py` was updated to exclude these tags from TL-7
+findings.
 
 ---
 
 ## Corrections
 
-| Tag(s) | Count | Affected files | Action |
-|--------|-------|----------------|--------|
-| `<P>` | 2062 | 2 | Rename to `<p>` |
-| `<B>`, `<b>` | 683, 6 | ~20, 4 | Convert to `<hi>` |
-| `<H5>` | 129 | 5 | Probably `<head>` — verify in context first |
-| `<LACUNA>` (empty) | ~60 | ~56 | Convert to `<gap/>` |
-| `<LACUNA>` (with text) | ~6 | ~10 | Convert to `<unclear>...</unclear>` |
-| `<NOBR>` | 9 | 2 | See TOFIX — file-specific fix |
-| `<SUP>` | 6 | 1 | Flatten (or `<hi rend="sup">` if superscript rendering is added) |
-| `<BR>` | 3 | 1 | See TOFIX — file-specific fix |
-| `<TR>` | 1 | 1 | See TOFIX — file-specific fix |
-| `<TH>` | 1 | 1 | See TOFIX — file-specific fix |
-| `<SMALL>` | 1 | 1 | See TOFIX — file-specific fix |
-| `<L>` | 1 | 1 | See TOFIX — functions as `<lg>`, not `<l>` |
+| Tag(s) | Count | Files | Approach | Action |
+|--------|-------|-------|----------|--------|
+| `<P>` | 2062 | 2 | tei2epub | Treat as `<p>` |
+| `<B>` | 683 | ~20 | tei2epub | Drop (edition page reference, like digit `<emph>`) |
+| `<b>` | 6 | 4 | tei2epub | Treat as `<hi>` |
+| `<LACUNA>` (empty) | ~60 | ~56 | tei2epub | Render as `[...]` inline |
+| `<LACUNA>` (with text) | ~6 | ~10 | tei2epub | Render text content in `[...]` |
+| `<H5>` | 129 | 5 | TOFIX | Structural fix differs per file |
+| `<NOBR>` | 9 | 2 | TOFIX | Convert to `<foreign xml:lang="grc">` |
+| `<SUP>` | 6 | 1 | TOFIX | Convert to `<hi rend="sup">` |
+| `<BR>` | 3 | 1 | TOFIX | Structural fix (not a line break) |
+| `<TR>` | 1 | 1 | TOFIX | Unwrap to `<p>` |
+| `<TH>` | 1 | 1 | TOFIX | Unwrap to `<p>` |
+| `<SMALL>` | 1 | 1 | TOFIX | Unwrap to `<p>` |
+| `<L>` | 1 | 1 | TOFIX | Convert to `<lg>` |
 
 ---
 

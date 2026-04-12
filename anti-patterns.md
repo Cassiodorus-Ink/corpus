@@ -185,9 +185,24 @@ by `_parse_blocks`.  This includes `<table>`, `<list>`, `<figure>`, `<item>`,
 **Consequence**: content absent from EPUB.
 
 **Detection**: check each direct child of `<div2>`/`<div3>` against the known
-set; flag any with non-empty text content.
+set; flag any with non-empty text content.  `check_corpus.py --text-loss`
+implements this check.
 
-**Known instances**: not yet systematically surveyed.
+**Known instances**: surveyed April 2026 — 863 findings across 39 files.
+The most common remaining cases are `<H5>` (section headings), `<list>`,
+`<table>`, `<note>` at block level, and `<div>`/`<div1>` nested inside
+`<div2>`.  See `tag-corrections.md` and `TOFIX` for planned remediation.
+
+**Resolved instances**: `<P>` (uppercase paragraph), `<B>` (edition page
+reference), and `<LACUNA>` (manuscript gap marker) were previously flagged
+here but are now handled by tei2epub (April 2026): `<P>` is treated as
+`<p>`; `<B>` is dropped as a page reference; `<LACUNA>` is rendered as
+`[...]` or `[text]`.  See also the inline-handling note below.
+
+**Note on inline context**: `<b>` (HTML bold, 6 occurrences) and `<LACUNA>`
+with text content are handled in `_parse_inline` as of April 2026 — `<b>`
+renders as italic (same as `<hi>`), `<LACUNA>` renders its content in square
+brackets.
 
 ---
 
