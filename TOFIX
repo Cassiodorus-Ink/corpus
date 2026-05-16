@@ -83,59 +83,6 @@ The correct fix differs by file:
   titles ("EPITAPHIUM ROLLONIS.").  Structure needs individual inspection.
 
 
-* xml/smaragdus-s-michaelis/102_Smaragdus-S.-Michaelis_Commentaria-in-regulam-Sancti-Benedicti.xml
-* xml/gregorius-i/076_Gregorius-I_Moralia-II.xml
-
-Both files use <NOBR>...</NOBR> (HTML "no break") exclusively to wrap Greek
-text, including both literal Unicode Greek characters and XML numeric
-character references (e.g. &#931; = Σ).  Convert to
-<foreign xml:lang="grc">...</foreign>, which tei2epub already handles.
-Also convert any numeric character references in the Greek Unicode ranges
-(U+0370–U+03FF, U+1F00–U+1FFF) to literal Unicode characters throughout
-both files.
-
-Moralia-II additionally uses <SUP>o</SUP> (6 occurrences) for superscript
-ordinal indicators in a numbered list (1°, 2°, 3°, ...).  Convert to
-<hi rend="sup">o</hi>.  tei2epub should also be updated to render
-<hi rend="sup"> as an HTML <sup> element in the EPUB output.
-
-
-* xml/augustinus-hipponensis/037_Augustinus-Hipponensis_Enarrationes-in-Psalmos-2.xml
-
-Three <BR>...</BR> pairs appear inside a single <p>, used as block
-containers (not as HTML line breaks):
-
-  1. <BR>Unde haec tam clara repente</BR>       ← Virgil Aen. IX verse line
-  2. <BR>Tempestas? <emph><note>...</note></emph></BR>  ← second verse line
-  3. <BR>...long prose paragraph...</BR>        ← prose block
-
-The first two should become <l> elements (verse lines); the third should
-become a <p>.  The enclosing outer <p> should be split or restructured
-accordingly.
-
-
-* xml/smaragdus-s-michaelis/102_Smaragdus-S.-Michaelis_Commentaria-in-regulam-Sancti-Benedicti.xml
-
-Three stray HTML elements, each a one-off presentational accident:
-
-  <SMALL>[Opp. Rabani Mauri, tom. IV, pag. 246.]</SMALL>  — at the top of
-  the work inside a <div1>, wrapping a bibliographic source note.  Convert
-  to <p> (or <note> if editorial annotation is to be distinguished).
-
-  <TR><TH><p><hi>Explicit prologus</hi>.</p></TH></TR>  — at the end of the
-  prologue, wrapping the colophon.  Someone used an HTML table cell as a
-  decorative block.  Unwrap to a plain <p><hi>Explicit prologus</hi>.</p>.
-
-
-* xml/prudentius/060_Prudentius_Psychomachia.xml
-
-One occurrence of <L indent="900">...</L> (uppercase) wrapping a passage of
-~20 verse lines, each of which is individually marked up with lowercase <l>.
-The uppercase <L> is functioning as a verse group, not a single line.
-Convert to <lg rend="indent"> (preserving the indentation intent) and remove
-the indent attribute.  The individual <l> children need no change.
-
-
 * xml/gregorius-i/077_Gregorius-I_Dialogi.xml
 * xml/gregorius-i/066_Gregorisu-I_Prolegomena.xml
 
@@ -143,8 +90,3 @@ Both have a parallel Greek translation, which should be either removed or
 separated into a different book.  The "Prolegomena" is the life of St.
 Benedict, which is properly Book 2 of the Dialogues (separated by Migne
 and inserted into the volume with the Rule of St. Benedict).
-
-* xml/willelmus-malmesburiensis/179_Willelmus-Malmesburiensis_De-gestis-pontificum-Anglorum.xml
-
-A multi-book work, but with a flat, <div1>-only structure, so that chapters
-appear at the same level as books.
